@@ -16,3 +16,4 @@
 | INT-004 | 병렬 산출물 연결과 전투 검증 | 리드 AI · 통합 | 완료 | [에디터 검증 및 v1.2 배포](handoffs/INT-004.md). 실기기 입력 검증은 INT-001에서 대기 |
 | INT-005 | 하위 에이전트 운영 지침과 Codex Cloud 연결 | 리드 AI · 통합 | 대기 | 비공개 GitHub 게시 확인. Codex Cloud 환경 연결과 첫 체크아웃 검증 대기. [작업 카드](tasks/INT-005.md), [연결 인계](handoffs/INT-005.md) |
 | INT-006 | `develop` 중심 Git 브랜치 운영 적용 | 리드 AI · 통합 | 완료 | [작업 카드](tasks/INT-006.md), [브랜치 설정 인계](handoffs/INT-006.md) |
+| INT-007 | Android 실기기 검증 전 클라우드 소스 사전 점검 | Codex Cloud · 리드 AI 통합 | 통합 대기 | [작업 카드](tasks/INT-007.md), [클라우드 실행과 검증 기록](handoffs/INT-007.md) |

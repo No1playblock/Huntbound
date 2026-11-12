@@ -23,10 +23,13 @@ def read(path):
 
 
 def scalar(text, key):
-    values = re.findall(r"^\s*" + re.escape(key) + r":\s*([^\n]+)$", text, re.M)
+    values = re.findall(r"^[ \t]*" + re.escape(key) + r":[ \t]*([^\n]*)$", text, re.M)
     if len(values) != 1:
         raise ValueError(f"Expected one scalar {key}, found {len(values)}")
-    return values[0].strip().strip('\"\'')
+    value = values[0].strip().strip('"').strip("'")
+    if not value:
+        raise ValueError(f"Empty scalar {key}")
+    return value
 
 
 def main():
