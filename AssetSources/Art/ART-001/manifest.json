@@ -1,0 +1,57 @@
+{
+  "pixelsPerUnit": 100,
+  "meshType": "FullRect",
+  "clips": [
+    {
+      "id": "PlayerMove",
+      "frames": ["Player/walk-frame-0.png", "Player/walk-frame-1.png", "Player/walk-frame-2.png", "Player/walk-frame-3.png"],
+      "sizePx": [640, 640],
+      "pivot": [0.5, 0.075],
+      "facing": "right",
+      "fps": 8,
+      "loop": true,
+      "bodyHeightPxApprox": [407, 412, 408, 413],
+      "idleBodyHeightPxApprox": 402,
+      "idleTransformScaleMultiplier": 0.98
+    },
+    {
+      "id": "PlayerAttack",
+      "frames": ["Player/attack-frame-0.png", "Player/attack-frame-1.png", "Player/attack-frame-2.png", "Player/attack-frame-3.png"],
+      "sizePx": [640, 640],
+      "pivot": [0.5, 0.075],
+      "facing": "right",
+      "fps": 12,
+      "loop": false,
+      "impactFrameIndex": 1,
+      "bodyHeightPxApprox": [352, 412, 388, 428],
+      "idleBodyHeightPxApprox": 402,
+      "idleTransformScaleMultiplier": 0.94
+    },
+    {
+      "id": "SentinelMove",
+      "frames": ["Sentinel/walk-frame-0.png", "Sentinel/walk-frame-1.png", "Sentinel/walk-frame-2.png", "Sentinel/walk-frame-3.png"],
+      "sizePx": [640, 720],
+      "pivot": [0.5, 0.06666667],
+      "facing": "left",
+      "fps": 6,
+      "loop": true,
+      "bodyHeightPxApprox": [432, 432, 424, 427],
+      "idleBodyHeightPxApprox": 442,
+      "idleTransformScaleMultiplier": 1.03
+    },
+    {
+      "id": "SentinelAttack",
+      "frames": ["Sentinel/attack-frame-0.png", "Sentinel/attack-frame-1.png", "Sentinel/attack-frame-2.png", "Sentinel/attack-frame-3.png"],
+      "sizePx": [640, 720],
+      "pivot": [0.5, 0.06666667],
+      "facing": "left",
+      "fps": 8,
+      "loop": false,
+      "windupFrameIndex": 0,
+      "impactFrameIndex": 1,
+      "bodyHeightPxApprox": [391, 365, 373, 391],
+      "idleBodyHeightPxApprox": 442,
+      "idleTransformScaleMultiplier": 1.13
+    }
+  ]
+}
