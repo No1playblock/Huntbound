@@ -1,0 +1,639 @@
+{
+  "schema_version": 1,
+  "art_direction_brief": "../../../docs/handoffs/ART-002.md",
+  "assets": [
+    {
+      "id": "player-idle",
+      "role": "검객 기본 자세 및 후속 프레임 기준",
+      "path": "Player/player-idle-v1.png",
+      "status": "candidate",
+      "technical": {
+        "dimensions": "540x640",
+        "format": "PNG RGBA",
+        "alpha": true,
+        "frames": 1,
+        "frame_order": [
+          "idle"
+        ],
+        "facing": "screen-right",
+        "anchor": "두 발 사이 접지 기준",
+        "pivot_bottom_left_px": [
+          163,
+          14
+        ],
+        "unity_pivot_normalized": [
+          0.30185185185185187,
+          0.021875
+        ],
+        "pixels_per_unit": 100,
+        "filtering": "bilinear",
+        "mipmaps": false,
+        "mesh": "Full Rect",
+        "color_space": "sRGB",
+        "collision_role": "표시용. 전투 판정은 기존 2D 규칙 데이터에 따름."
+      },
+      "visual_locks": [
+        "비스듬한 정면 3/4",
+        "묶은 머리와 청록 도포",
+        "아이보리 교차 깃",
+        "적갈색 허리띠",
+        "청동 어깨 장식",
+        "완만하게 휜 외날검",
+        "왼쪽 위에서 들어오는 따뜻한 빛"
+      ],
+      "source": {
+        "kind": "AI-generated",
+        "url_or_tool": "Codex built-in ImageGen",
+        "creator": "ART-002 Codex",
+        "model": "미확인",
+        "created_at": "2026-11-13",
+        "original": "raw/player-idle-v1.png",
+        "original_dimensions": "1254x1254",
+        "original_sha256": "98D3A9734B70E2F020CE4D7EB67AFC9239CFCE666EC9EAB2FCF5CCE2E9C4E4B8",
+        "license": "생성물. 배포 조건 검토 전.",
+        "attribution": null,
+        "prompt_or_source_record": "player-idle-v1-prompt.txt",
+        "reference": "../../../Huntbound/Assets/Art/INT-003/Player.png"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "preview_type": "기존 플레이 화면에 합성한 800x480, 640x384 정지 비교",
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "transparent_pixels": 222116,
+        "alpha_content_bounds_top_left": [
+          18,
+          12,
+          521,
+          628
+        ],
+        "approved_by": null
+      }
+    },
+    {
+      "id": "arena-day",
+      "role": "낮 고갯길 전투 배경 및 밤 변형 기준",
+      "path": "Arena/arena-day-v1.png",
+      "status": "candidate",
+      "technical": {
+        "dimensions": "1774x887",
+        "format": "PNG RGB",
+        "alpha": false,
+        "frames": 1,
+        "frame_order": [
+          "day"
+        ],
+        "anchor": "center",
+        "unity_pivot_normalized": [
+          0.5,
+          0.5
+        ],
+        "pixels_per_unit": 100,
+        "mesh": "Full Rect",
+        "color_space": "sRGB",
+        "filtering": "bilinear",
+        "mipmaps": false,
+        "collision_role": "표시 전용. 이동 경계 및 공격 범위는 기존 Hunt.json 기준."
+      },
+      "visual_locks": [
+        "2:1 배경 프레이밍",
+        "상단 중앙 목조 고갯문",
+        "좌상단 쌀 수레",
+        "우상단 화덕",
+        "뒤쪽 돌담과 솔가지",
+        "넓고 평탄한 바닥 및 양측 좁은 암벽"
+      ],
+      "source": {
+        "kind": "AI-generated",
+        "url_or_tool": "Codex built-in ImageGen",
+        "creator": "ART-002 Codex",
+        "model": "미확인",
+        "created_at": "2026-11-13",
+        "original": "raw/arena-day-v1.png",
+        "original_dimensions": "1774x887",
+        "original_sha256": "3667449717CBF6EF0955070A0059F1E8A7E2330B24CDF5A9139258827C94AE00",
+        "license": "생성물. 배포 조건 검토 전.",
+        "attribution": null,
+        "prompt_or_source_record": "arena-day-v1-prompt.txt",
+        "reference": "../../../Huntbound/Assets/Art/INT-003/Arena.png"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "preview_type": "HuntView 카메라와 예고 크기를 재현한 800x480, 640x384 정지 합성",
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "transparent_pixels": 0,
+        "approved_by": null
+      }
+    },
+    {
+      "id": "arena-night",
+      "role": "같은 고갯길의 밤 전투 배경",
+      "path": "Arena/arena-night-v1.png",
+      "status": "candidate",
+      "technical": {
+        "dimensions": "1774x887",
+        "format": "PNG RGB",
+        "alpha": false,
+        "frames": 1,
+        "frame_order": [
+          "night"
+        ],
+        "anchor": "center",
+        "unity_pivot_normalized": [
+          0.5,
+          0.5
+        ],
+        "pixels_per_unit": 100,
+        "mesh": "Full Rect",
+        "color_space": "sRGB",
+        "filtering": "bilinear",
+        "mipmaps": false,
+        "collision_role": "표시 전용. 낮과 같은 Hunt.json 이동 경계."
+      },
+      "visual_locks": [
+        "낮 후보와 같은 카메라와 바닥 경계",
+        "상단 중앙 고갯문",
+        "좌상단 쌀 수레",
+        "우상단 화덕·모루",
+        "푸른 야간 조명과 화덕 안 보랏빛 도깨비불"
+      ],
+      "source": {
+        "kind": "AI-generated edit",
+        "url_or_tool": "Codex built-in ImageGen",
+        "creator": "ART-002 Codex",
+        "model": "미확인",
+        "created_at": "2026-11-13",
+        "original": "raw/arena-night-v1.png",
+        "original_dimensions": "1774x887",
+        "original_sha256": "03C46DC213530A6A7612409B84CC47813190FA8173D2008CD463EB82B59EC33A",
+        "license": "생성물. 배포 조건 검토 전.",
+        "attribution": null,
+        "prompt_or_source_record": "arena-night-v1-prompt.txt",
+        "reference": "Arena/arena-day-v1.png"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "preview_type": "HuntView 카메라와 상위 보스 예고를 800x480 및 640x384로 합성해 낮·밤 대조",
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "transparent_pixels": 0,
+        "approved_by": null
+      }
+    },
+    {
+      "id": "player-attack",
+      "role": "검객 기본 공격 준비·타격·회수",
+      "path": "Player/Attack/00-anticipation.png",
+      "status": "candidate",
+      "technical": {
+        "dimensions": "640x640 per frame",
+        "format": "PNG RGBA",
+        "alpha": true,
+        "frames": 3,
+        "frame_order": [
+          "Player/Attack/00-anticipation.png",
+          "Player/Attack/01-impact.png",
+          "Player/Attack/02-recovery.png"
+        ],
+        "impact_index": 1,
+        "frames_per_second": 12,
+        "loop": false,
+        "scale_multiplier_candidate": 1,
+        "pivot_bottom_left_px": [
+          190,
+          14
+        ],
+        "unity_pivot_normalized": [
+          0.296875,
+          0.021875
+        ],
+        "pixels_per_unit": 100,
+        "mesh": "Full Rect",
+        "filtering": "bilinear",
+        "mipmaps": false,
+        "color_space": "sRGB",
+        "collision_role": "표시 전용. 명중과 피해 타이밍은 기존 전투 규칙."
+      },
+      "visual_locks": [
+        "player-idle-v1 복식과 무기",
+        "오른쪽 정면 3/4",
+        "공통 발 기준점과 프레임 배율",
+        "준비 위쪽, 타격 수평, 회수 아래쪽"
+      ],
+      "source": {
+        "kind": "AI-generated",
+        "url_or_tool": "Codex built-in ImageGen",
+        "creator": "ART-002 Codex",
+        "model": "미확인",
+        "created_at": "2026-11-13",
+        "original": "raw/player-attack-v1.png",
+        "original_dimensions": "2170x725",
+        "original_sha256": "86023D5D1ABC64B286FA45C88F5CC0FEB6AC87E5ACE238C1727985935BB1CB8A",
+        "license": "생성물. 배포 조건 검토 전.",
+        "attribution": null,
+        "prompt_or_source_record": "player-attack-v1-prompt.txt",
+        "reference": "Player/player-idle-v1.png"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "preview_type": "밤 바닥에서 기본 자세와 공격 3포즈, 높이 86px 정지 비교 및 검수 GIF 프레임·간격 확인",
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "opaque_shape_bottom_from_top_px": [
+          626,
+          625,
+          626
+        ],
+        "approved_by": null
+      }
+    },
+    {
+      "id": "player-move",
+      "role": "검객 기본 이동 4포즈 루프",
+      "path": "Player/Move/00-contact-a.png",
+      "status": "candidate",
+      "technical": {
+        "dimensions": "640x640 per frame",
+        "format": "PNG RGBA",
+        "alpha": true,
+        "frames": 4,
+        "frame_order": [
+          "Player/Move/00-contact-a.png",
+          "Player/Move/01-passing-a.png",
+          "Player/Move/02-contact-b.png",
+          "Player/Move/03-passing-b.png"
+        ],
+        "frames_per_second": 8,
+        "loop": true,
+        "scale_multiplier_candidate": 1,
+        "pivot_bottom_left_px": [
+          190,
+          14
+        ],
+        "unity_pivot_normalized": [
+          0.296875,
+          0.021875
+        ],
+        "pixels_per_unit": 100,
+        "mesh": "Full Rect",
+        "filtering": "bilinear",
+        "mipmaps": false,
+        "color_space": "sRGB",
+        "collision_role": "표시 전용. 이동과 충돌은 기존 전투 규칙."
+      },
+      "visual_locks": [
+        "검객 기본 자세의 복식과 곡검",
+        "오른쪽 정면 3/4",
+        "골반과 바닥 기준 정렬",
+        "접지와 발 통과 번갈아 재생"
+      ],
+      "source": {
+        "kind": "AI-generated edit",
+        "url_or_tool": "Codex built-in ImageGen",
+        "creator": "ART-002 Codex",
+        "model": "미확인",
+        "created_at": "2026-11-13",
+        "original": "raw/player-move-v2.png",
+        "original_dimensions": "1226x1283",
+        "original_sha256": "6F1ED94E4D9A2FDBA78ABE968BE3ED569765DFD97DA61B650CFCEAE073C86D02",
+        "license": "생성물. 배포 조건 검토 전.",
+        "attribution": null,
+        "prompt_or_source_record": "player-move-v2-prompt.txt",
+        "reference": "raw/player-move-v1.png",
+        "initial_reference": "Player/player-idle-v1.png",
+        "initial_prompt": "player-move-v1-prompt.txt"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "preview_type": "밤 바닥에서 높이 86px 정지 비교 및 4프레임 GIF 파일 확인",
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "solid_shape_bottom_from_top_px": [
+          626,
+          626,
+          627,
+          627
+        ],
+        "approved_by": null
+      }
+    },
+    {
+      "id": "player-dodge",
+      "role": "검객 회피 시작·낮은 돌진·복귀",
+      "path": "Player/Dodge/00-push-off.png",
+      "status": "candidate",
+      "technical": {
+        "dimensions": "768x640 per frame",
+        "format": "PNG RGBA",
+        "alpha": true,
+        "frames": 3,
+        "frame_order": [
+          "Player/Dodge/00-push-off.png",
+          "Player/Dodge/01-low-dash.png",
+          "Player/Dodge/02-recovery.png"
+        ],
+        "frames_per_second_candidate": 15,
+        "duration_seconds": 0.2,
+        "loop": false,
+        "pivot_bottom_left_px": [
+          330,
+          14
+        ],
+        "unity_pivot_normalized": [
+          0.4296875,
+          0.021875
+        ],
+        "pixels_per_unit": 100,
+        "mesh": "Full Rect",
+        "filtering": "bilinear",
+        "mipmaps": false,
+        "color_space": "sRGB",
+        "collision_role": "표시 전용. 이동 및 무적 타이밍은 기존 회피 규칙."
+      },
+      "visual_locks": [
+        "검객 기본 자세의 복식과 곡검",
+        "오른쪽 정면 3/4",
+        "모든 프레임 같은 손의 곡검",
+        "골반 가로축과 바닥 기준",
+        "중간 프레임의 낮은 실루엣"
+      ],
+      "source": {
+        "kind": "AI-generated edit",
+        "url_or_tool": "Codex built-in ImageGen",
+        "creator": "ART-002 Codex",
+        "model": "미확인",
+        "created_at": "2026-11-13",
+        "original": "raw/player-dodge-v2.png",
+        "original_dimensions": "2172x724",
+        "original_sha256": "CDDD93599094EE5FE3A79D6BCABADD6FBFFD70A30345679A8FB13A78655D2EEF",
+        "license": "생성물. 배포 조건 검토 전.",
+        "attribution": null,
+        "prompt_or_source_record": "player-dodge-v2-prompt.txt",
+        "reference": "raw/player-dodge-v1.png",
+        "initial_reference": "Player/player-idle-v1.png",
+        "initial_prompt": "player-dodge-v1-prompt.txt"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "preview_type": "밤 바닥에서 높이 86px 정지 비교와 GIF 파일 확인",
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "solid_shape_bottom_from_top_px": [
+          625,
+          626,
+          626
+        ],
+        "approved_by": null
+      }
+    },
+    {
+      "id": "player-overhead-slash",
+      "role": "내려베기 기획 후보용 머리 위 준비·낮은 타격·회수",
+      "path": "Player/OverheadSlash/00-overhead.png",
+      "status": "candidate",
+      "technical": {
+        "dimensions": "640x768 per frame",
+        "format": "PNG RGBA",
+        "alpha": true,
+        "frames": 3,
+        "frame_order": [
+          "Player/OverheadSlash/00-overhead.png",
+          "Player/OverheadSlash/01-impact.png",
+          "Player/OverheadSlash/02-recovery.png"
+        ],
+        "impact_index": 1,
+        "loop": false,
+        "pivot_bottom_left_px": [
+          220,
+          14
+        ],
+        "unity_pivot_normalized": [
+          0.34375,
+          0.018229166666666668
+        ],
+        "pixels_per_unit": 100,
+        "mesh": "Full Rect",
+        "filtering": "bilinear",
+        "mipmaps": false,
+        "color_space": "sRGB",
+        "collision_role": "표시 전용. 내려베기 게임 규칙, 습득, 버튼, 타이밍은 별도 기획·통합."
+      },
+      "visual_locks": [
+        "기본 자세와 같은 검객과 한 자루 곡검",
+        "오른쪽 정면 3/4",
+        "뒤쪽 발 접지와 공통 프레임 배율",
+        "머리 위에서 낮은 대각선으로 이동하는 칼",
+        "양손으로 같은 칼자루 사용"
+      ],
+      "source": {
+        "kind": "AI-generated",
+        "url_or_tool": "Codex built-in ImageGen",
+        "creator": "ART-002 Codex",
+        "model": "미확인",
+        "created_at": "2026-11-13",
+        "original": "raw/player-overhead-slash-v1.png",
+        "original_dimensions": "2172x724",
+        "original_sha256": "E8EEA470A47CD67F0020D8612E0E25FCC48D89BCA480BE86FA5C01A8C8C2AE30",
+        "license": "생성물. 배포 조건 검토 전.",
+        "attribution": null,
+        "prompt_or_source_record": "player-overhead-slash-v1-prompt.txt",
+        "reference": "Player/player-idle-v1.png"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "preview_type": "밤 바닥에서 기본 공격 86px 캔버스와 동일 PPU로 정지 비교 및 GIF 파일 검사",
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "solid_shape_bottom_from_top_px": [
+          754,
+          754,
+          754
+        ],
+        "approved_by": null
+      }
+    },
+    {
+      "id": "boss-combo",
+      "role": "철갑 도깨비 상위 2연타의 두 예고·두 타격",
+      "path": "Sentinel/Combo/00-windup-1.png",
+      "status": "candidate",
+      "technical": {
+        "dimensions": "800x800 per frame",
+        "format": "PNG RGBA",
+        "alpha": true,
+        "frames": 4,
+        "frame_order": [
+          "Sentinel/Combo/00-windup-1.png",
+          "Sentinel/Combo/01-impact-1.png",
+          "Sentinel/Combo/02-windup-2.png",
+          "Sentinel/Combo/03-impact-2.png"
+        ],
+        "windup_indices": [
+          0,
+          2
+        ],
+        "impact_indices": [
+          1,
+          3
+        ],
+        "playback": "시뮬레이션 이벤트에 대응. 2타 후 기존 회복 표현 검토.",
+        "pivot_bottom_left_px": [
+          480,
+          35
+        ],
+        "unity_pivot_normalized": [
+          0.6,
+          0.04375
+        ],
+        "pixels_per_unit": 100,
+        "mesh": "Full Rect",
+        "filtering": "bilinear",
+        "mipmaps": false,
+        "color_space": "sRGB",
+        "collision_role": "표시 전용. 실제 타격 범위는 보스 발 위치와 Hunt.json을 따름."
+      },
+      "visual_locks": [
+        "기존 철갑 도깨비의 갑옷, 가슴 코어, 돌망치",
+        "왼쪽 정면 3/4",
+        "공통 두 발 기준",
+        "1타 한 손, 2타 양손"
+      ],
+      "source": {
+        "kind": "AI-generated",
+        "url_or_tool": "Codex built-in ImageGen",
+        "creator": "ART-002 Codex",
+        "model": "미확인",
+        "created_at": "2026-11-13",
+        "original": "raw/boss-combo-v1.png",
+        "original_dimensions": "1261x1247",
+        "original_sha256": "E0435D0E00F52DB8B0643F0D5ED1F0655B4F2296193F63266747FFA8F5C9C9DA",
+        "license": "생성물. 배포 조건 검토 전.",
+        "attribution": null,
+        "prompt_or_source_record": "boss-combo-v1-prompt.txt",
+        "reference": "../../../Huntbound/Assets/Art/INT-003/Sentinel.png"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "preview_type": "밤 바닥의 상위 보스 표시 크기로 정지 비교 및 4프레임 GIF 검사",
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "approved_by": null
+      }
+    },
+    {
+      "id": "vfx-slash",
+      "role": "검객 기본 공격의 곡검 궤적",
+      "path": "VFX/vfx-slash-v1.png",
+      "status": "candidate",
+      "technical": {
+        "dimensions": "512x256",
+        "format": "PNG RGBA",
+        "alpha": true,
+        "frames": 1,
+        "frame_order": [
+          "slash"
+        ],
+        "pivot_bottom_left_px": [
+          256,
+          128
+        ],
+        "unity_pivot_normalized": [
+          0.5,
+          0.5
+        ],
+        "default_facing": "right",
+        "pixels_per_unit": 100,
+        "mesh": "Full Rect",
+        "filtering": "bilinear",
+        "mipmaps": false,
+        "color_space": "sRGB",
+        "collision_role": "표시 전용. 명중 범위 및 가드 결과는 전투 규칙을 따름."
+      },
+      "visual_locks": [
+        "우측으로 볼록한 얕은 호",
+        "아이보리 바깥 테두리와 옅은 청록",
+        "열린 내부 투명",
+        "한 번의 기본 공격 시각 효과"
+      ],
+      "source": {
+        "kind": "AI-generated",
+        "url_or_tool": "Codex built-in ImageGen",
+        "creator": "ART-002 Codex",
+        "model": "미확인",
+        "created_at": "2026-11-13",
+        "original": "raw/vfx-slash-v1.png",
+        "original_dimensions": "1586x992",
+        "original_sha256": "B4551C864B3953A2627C201F6996741334ED65479D275839B40D34EEBFBCE0E0",
+        "license": "생성물. 배포 조건 검토 전.",
+        "attribution": null,
+        "prompt_or_source_record": "vfx-slash-v1-prompt.txt",
+        "reference": "Player/Attack/01-impact.png"
+      },
+      "verification": {
+        "native_scale_reviewed": true,
+        "preview_type": "낮·밤 전장 정지 합성, 효과 캔버스 64x32px",
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "alpha_range": [
+          0,
+          255
+        ],
+        "transparent_pixels": 107831,
+        "approved_by": null
+      }
+    },
+    {
+      "id": "vfx-guard-break",
+      "role": "가드 파괴 시각 효과",
+      "status": "planned",
+      "path": null,
+      "technical": {
+        "usage": "표시 전용",
+        "dimensions": null,
+        "frames": null,
+        "anchor": null
+      },
+      "source": null,
+      "verification": null
+    },
+    {
+      "id": "vfx-telegraph",
+      "role": "보스 타격 예고",
+      "status": "planned",
+      "path": null,
+      "technical": {
+        "usage": "판정과의 정렬은 통합 검증",
+        "dimensions": null,
+        "frames": null,
+        "anchor": null
+      },
+      "source": null,
+      "verification": null
+    }
+  ]
+}
