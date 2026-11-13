@@ -1,0 +1,38 @@
+{
+  "schema_version": 1,
+  "assets": [
+    {
+      "id": "guard-break-cloud-smoke",
+      "role": "single-frame guard-break metal shard VFX source candidate",
+      "path": "AssetSources/Art/ART-002/cloud-smoke/guard-break.png",
+      "status": "unapproved-source-candidate",
+      "technical": {
+        "dimensions": [
+          1254,
+          1254
+        ],
+        "alpha": true,
+        "anchor": "center proposed (0.5,0.5), unverified",
+        "frames": 1,
+        "filtering": "Bilinear proposed, unverified",
+        "collision_role": "none"
+      },
+      "source": {
+        "kind": "generated",
+        "url_or_tool": "built-in image_gen.imagegen",
+        "creator": "Codex",
+        "created_at": "2026-11-13 KST",
+        "model": "unconfirmed",
+        "prompt_or_source_record": "docs/handoffs/ART-002.md Cloud smoke",
+        "edits": "none; byte-preserving decode of tool PNG response",
+        "license": "terms not reviewed in this smoke test"
+      },
+      "verification": {
+        "native_scale_reviewed": false,
+        "in_engine_reviewed": false,
+        "technical_checks_passed": true,
+        "approved_by": ""
+      }
+    }
+  ]
+}
