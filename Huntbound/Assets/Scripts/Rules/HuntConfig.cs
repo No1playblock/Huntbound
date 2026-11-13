@@ -7,6 +7,9 @@ public sealed class HuntConfig
     public string saveKey, title, normalName, hardName, weaponName, companionName;
     public string attackName, dodgeName, skillName, backName, victoryName, defeatName, lockedName, moveName;
     public string hubInfo, stageInfo, costInfo, resultInfo, playerInfo, enemyInfo, clearWarning, staggerName;
+    public string slashName, slashLearned, upgradePreview, slashPreview, unlockInfo;
+    public int attackGuardDamage, downwardSlashBonus;
+    public float downwardSlashWindup;
     public int health, attackDamage, skillBreak, weaponBonus, companionBonus, upgradeCost;
     public float speed, attackRange, attackCooldown, dodgeDistance, dodgeDuration, dodgeCooldown;
     public float skillRange, skillCooldown, staggerTime;
@@ -25,6 +28,11 @@ public sealed class HuntConfig
             config.arena.x <= 0 || config.arena.y <= 0 ||
             config.presentation == null || !config.presentation.IsValid ||
             config.feedback == null || !config.feedback.IsValid ||
+            config.attackGuardDamage <= 0 || config.downwardSlashBonus <= 0 ||
+            config.downwardSlashWindup <= 0 || config.downwardSlashWindup >= config.staggerTime ||
+            string.IsNullOrWhiteSpace(config.slashName) || string.IsNullOrWhiteSpace(config.slashLearned) ||
+            string.IsNullOrWhiteSpace(config.upgradePreview) || string.IsNullOrWhiteSpace(config.slashPreview) ||
+            string.IsNullOrWhiteSpace(config.unlockInfo) ||
             config.health <= 0 || config.speed <= 0 || config.attackDamage <= 0 || config.attackRange <= 0 ||
             config.attackCooldown <= 0 || config.dodgeDistance <= 0 || config.dodgeDuration <= 0 ||
             config.dodgeCooldown < config.dodgeDuration || config.skillRange <= 0 || config.skillBreak <= 0 ||
@@ -53,17 +61,19 @@ public sealed class HuntCombatFeedback
 {
     public float messageDuration, hitFlashDuration;
     public Color playerHitColor, enemyHitColor, guardHitColor;
-    public string attackCooldown, attackDuringDodge, attackOutOfRange, attackBlocked, attackHit;
+    public string attackCooldown, attackDuringDodge, attackOutOfRange, attackHit;
     public string breakCooldown, breakNoGuard, breakOutOfRange, breakHit, breakShattered;
-    public string dodgeCooldown, playerHit;
+    public string dodgeCooldown, playerHit, slashUnavailable, slashPreparing, slashHit, slashCancelled;
 
     internal bool IsValid => messageDuration > 0 && hitFlashDuration > 0 &&
         playerHitColor.a > 0 && enemyHitColor.a > 0 && guardHitColor.a > 0 &&
         !string.IsNullOrWhiteSpace(attackCooldown) && !string.IsNullOrWhiteSpace(attackDuringDodge) &&
-        !string.IsNullOrWhiteSpace(attackOutOfRange) && !string.IsNullOrWhiteSpace(attackBlocked) &&
+        !string.IsNullOrWhiteSpace(attackOutOfRange) &&
         !string.IsNullOrWhiteSpace(attackHit) && !string.IsNullOrWhiteSpace(breakCooldown) &&
         !string.IsNullOrWhiteSpace(breakNoGuard) && !string.IsNullOrWhiteSpace(breakOutOfRange) &&
         !string.IsNullOrWhiteSpace(breakHit) && !string.IsNullOrWhiteSpace(breakShattered) &&
+        !string.IsNullOrWhiteSpace(slashUnavailable) && !string.IsNullOrWhiteSpace(slashPreparing) &&
+        !string.IsNullOrWhiteSpace(slashHit) && !string.IsNullOrWhiteSpace(slashCancelled) &&
         !string.IsNullOrWhiteSpace(dodgeCooldown) && !string.IsNullOrWhiteSpace(playerHit);
 }
 

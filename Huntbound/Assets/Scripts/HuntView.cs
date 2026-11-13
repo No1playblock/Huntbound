@@ -8,16 +8,19 @@ public sealed class HuntView : MonoBehaviour
     [SerializeField] private StyleSheet styles;
     [SerializeField] private Camera arenaCamera;
     [SerializeField] private SpriteRenderer floor, player, enemy, warning;
-    [SerializeField] private Sprite fieldSprite, bossSprite;
+    [SerializeField] private Sprite fieldSprite, bossSprite, dayArena, nightArena;
+    private bool hardHunt;
 
     public event System.Action<HuntCombatCue> CombatCue;
+    public int StrikeIndex => hunt?.StrikeIndex ?? 0;
+    public bool IsSlashPreparing => hunt?.SlashPreparing == true;
     public bool IsBossActive => hunt?.BossActive == true;
 
     private HuntConfig config;
     private HuntRun hunt;
     private HuntRun.Screen renderedScreen;
     private VisualElement safe, hud, menu, stick, thumb;
-    private Button attack, dodge, skill;
+    private Button attack, dodge, skill, slash;
     private Label playerHp, enemyHp, phase, feedback;
     private Vector2 movement;
     private int? stickPointer;
@@ -83,6 +86,8 @@ public sealed class HuntView : MonoBehaviour
         attack = Action(config.attackName, hunt.Attack);
         dodge = Action(config.dodgeName, () => hunt.Dodge(movement));
         skill = Action(config.skillName, hunt.Skill);
+        slash = Action(config.slashName, hunt.DownwardSlash);
+        controls.Add(slash);
         controls.Add(dodge);
         controls.Add(skill);
         controls.Add(attack);
@@ -175,10 +180,12 @@ public sealed class HuntView : MonoBehaviour
         enemyHp.text = string.Format(config.enemyInfo, hunt.EnemyHealth, hunt.Guard);
         phase.text = hunt.Phase switch
         {
-            HuntRun.EnemyPhase.Warning => config.clearWarning,
+            HuntRun.EnemyPhase.Warning => string.Format(config.clearWarning, hunt.StrikeIndex, hunt.Enemy.strikes),
             HuntRun.EnemyPhase.Stagger => config.staggerName,
             _ => string.Empty
         };
+        slash.style.display = hunt.SlashUnlocked ? DisplayStyle.Flex : DisplayStyle.None;
+        slash.EnableInClassList("action-unavailable", !hunt.CanSlash);
         attack.EnableInClassList("action-unavailable", !hunt.CanAttack);
         dodge.EnableInClassList("action-unavailable", !hunt.CanDodge);
         skill.EnableInClassList("action-unavailable", !hunt.CanUseSkill || hunt.Guard == 0);
@@ -217,7 +224,6 @@ public sealed class HuntView : MonoBehaviour
             HuntFeedback.AttackCooldown => messages.attackCooldown,
             HuntFeedback.AttackDuringDodge => messages.attackDuringDodge,
             HuntFeedback.AttackOutOfRange => messages.attackOutOfRange,
-            HuntFeedback.AttackBlocked => messages.attackBlocked,
             HuntFeedback.AttackHit => messages.attackHit,
             HuntFeedback.BreakCooldown => messages.breakCooldown,
             HuntFeedback.BreakNoGuard => messages.breakNoGuard,
@@ -226,6 +232,10 @@ public sealed class HuntView : MonoBehaviour
             HuntFeedback.BreakShattered => messages.breakShattered,
             HuntFeedback.DodgeCooldown => messages.dodgeCooldown,
             HuntFeedback.PlayerHit => messages.playerHit,
+            HuntFeedback.SlashUnavailable => messages.slashUnavailable,
+            HuntFeedback.SlashPreparing => messages.slashPreparing,
+            HuntFeedback.SlashHit => messages.slashHit,
+            HuntFeedback.SlashCancelled => messages.slashCancelled,
             _ => string.Empty
         };
         feedback.text = string.Format(template, amount);
@@ -236,6 +246,9 @@ public sealed class HuntView : MonoBehaviour
     private void RenderArena()
     {
         HuntPresentation view = config.presentation;
+        var backdrop = hardHunt ? nightArena : dayArena;
+        if (backdrop != null)
+            floor.sprite = backdrop;
         float floorHalfHeight = config.arena.y * view.depthScale;
         float backdropWidth = (config.arena.x + view.sideMargin) * 2;
         float backdropHeight = floorHalfHeight * 2 + view.rearWallHeight + view.frontMargin;
@@ -292,7 +305,9 @@ public sealed class HuntView : MonoBehaviour
         {
             bool won = hunt.State == HuntRun.Screen.Victory;
             menu.Add(Caption(won ? config.victoryName : config.defeatName, "title"));
-            menu.Add(Caption(string.Format(config.resultInfo, hunt.Reward), "info"));
+            menu.Add(Caption(string.Format(config.resultInfo, hunt.Reward, hunt.Progress.material), "info"));
+            if (hunt.FirstClear)
+                menu.Add(Caption(config.unlockInfo, "info"));
             menu.Add(MenuButton(config.backName, hunt.ReturnToHub));
             return;
         }
@@ -301,15 +316,29 @@ public sealed class HuntView : MonoBehaviour
         menu.Add(Caption(config.title, "title"));
         menu.Add(Caption(string.Format(config.hubInfo, progress.material, progress.weapon, progress.companion), "info"));
         var stages = Element("row", false);
-        stages.Add(MenuButton(string.Format(config.stageInfo, config.normalName, config.normal.reward), () => hunt.Start(false)));
+        stages.Add(MenuButton(string.Format(config.stageInfo, config.normalName, config.normal.reward), () => StartHunt(false)));
         stages.Add(MenuButton(progress.hardUnlocked ? string.Format(config.stageInfo, config.hardName, config.hard.reward)
-            : config.lockedName, () => hunt.Start(true), progress.hardUnlocked));
+            : config.lockedName, () => StartHunt(true), progress.hardUnlocked));
         menu.Add(stages);
+        if (hunt.SlashUnlocked)
+            menu.Add(Caption(config.slashLearned, "info"));
+        menu.Add(Caption(string.Format(config.upgradePreview, config.weaponName,
+            hunt.AttackDamage, hunt.AttackDamage + config.weaponBonus), "preview"));
+        menu.Add(Caption(string.Format(config.slashPreview, hunt.AttackDamage + config.downwardSlashBonus,
+            hunt.AttackDamage + config.downwardSlashBonus + config.weaponBonus), "preview"));
+        menu.Add(Caption(string.Format(config.upgradePreview, config.companionName,
+            hunt.BreakDamage, hunt.BreakDamage + config.companionBonus), "preview"));
         var upgrades = Element("row", false);
         bool canBuy = progress.material >= config.upgradeCost;
         upgrades.Add(MenuButton(string.Format(config.costInfo, config.weaponName, config.upgradeCost), () => Upgrade(false), canBuy));
         upgrades.Add(MenuButton(string.Format(config.costInfo, config.companionName, config.upgradeCost), () => Upgrade(true), canBuy));
         menu.Add(upgrades);
+    }
+
+    private void StartHunt(bool hard)
+    {
+        if (hunt.Start(hard))
+            hardHunt = hard;
     }
 
     private void Upgrade(bool companion)

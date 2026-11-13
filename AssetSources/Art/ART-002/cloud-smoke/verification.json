@@ -1,0 +1,24 @@
+{
+  "path": "AssetSources/Art/ART-002/cloud-smoke/guard-break.png",
+  "format": "PNG",
+  "mode": "RGBA",
+  "size": [
+    1254,
+    1254
+  ],
+  "bytes": 1309787,
+  "alpha_extrema": [
+    0,
+    255
+  ],
+  "alpha_0": 790374,
+  "alpha_255": 438,
+  "alpha_partial": 781704,
+  "bbox": [
+    0,
+    0,
+    1253,
+    1254
+  ],
+  "sha256": "adaa94c2b5ea27acc0723e897fc32c3d8dd70957d88291bab0b0000511efb1d9"
+}

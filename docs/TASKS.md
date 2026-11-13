@@ -25,3 +25,5 @@
 | INT-006 | `develop` 중심 Git 브랜치 운영 적용 | 리드 AI · 통합 | 완료 | [작업 카드](tasks/INT-006.md), [브랜치 설정 인계](handoffs/INT-006.md) |
 | INT-007 | Android 실기기 검증 전 클라우드 소스 사전 점검 | Codex Cloud · 리드 AI 통합 | 완료 | PR #1을 `develop`에 병합하고 `ee754ef`에서 Unity 6000.4.7f1 C# 컴파일과 토벌 규칙 검사 13개 통과. [작업 카드](tasks/INT-007.md), [검증 기록](handoffs/INT-007.md) |
 | INT-008 | 로컬 작업을 Codex Cloud에 인계 | 리드 AI · 통합 | 작업 중 | [작업 카드](tasks/INT-008.md), [인계 기록](handoffs/INT-008.md) |
+| CODE-003 | 검격 가드 파괴·내려베기·성장 표시 | 클라우드 코딩 대화 | 완료 | [구현 인계](handoffs/CODE-003.md), Unity 검증은 INT-009 |
+| INT-009 | v1.3 빌드 4 통합과 테스트 배포 | 기획·통합 대화 | 완료 | [빌드·배포 기록](handoffs/INT-009.md). Android 실기기 검증 대기 |

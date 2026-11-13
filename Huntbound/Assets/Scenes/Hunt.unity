@@ -276,7 +276,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 0
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 16a170fd7fac4b042aa72e0ae0bb40d1, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 73a423d011c84b0fa0c05298fba2b3e4, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -367,7 +367,7 @@ SpriteRenderer:
   m_SortingLayer: 0
   m_SortingOrder: 3
   m_MaskInteraction: 0
-  m_Sprite: {fileID: 21300000, guid: 767017c455bb81240bc37d21ade45e3c, type: 3}
+  m_Sprite: {fileID: 21300000, guid: 63d86bfab76a44cc9fec6de0038093b9, type: 3}
   m_Color: {r: 1, g: 1, b: 1, a: 1}
   m_FlipX: 0
   m_FlipY: 0
@@ -524,6 +524,8 @@ MonoBehaviour:
   warning: {fileID: 90093867}
   fieldSprite: {fileID: 21300000, guid: 5df8a7c0611d7064894678e8981aa1f9, type: 3}
   bossSprite: {fileID: 21300000, guid: 1d4d89fb880000e45988ab736a53ae77, type: 3}
+  dayArena: {fileID: 21300000, guid: 73a423d011c84b0fa0c05298fba2b3e4, type: 3}
+  nightArena: {fileID: 21300000, guid: 5188353b8ac5479a9ba40420722a323c, type: 3}
 --- !u!114 &1389038134
 MonoBehaviour:
   m_ObjectHideFlags: 0
@@ -577,26 +579,25 @@ MonoBehaviour:
   hunt: {fileID: 1389038133}
   player: {fileID: 372362989}
   enemy: {fileID: 495551385}
-  playerIdle: {fileID: 21300000, guid: 767017c455bb81240bc37d21ade45e3c, type: 3}
+  playerIdle: {fileID: 21300000, guid: 63d86bfab76a44cc9fec6de0038093b9, type: 3}
   bossIdle: {fileID: 21300000, guid: 1d4d89fb880000e45988ab736a53ae77, type: 3}
   playerMove:
     frames:
-    - {fileID: 21300000, guid: 367c640f6efdd4f468b71bc1f74a21b0, type: 3}
-    - {fileID: 21300000, guid: 4321d82409db6244097296148078a9d8, type: 3}
-    - {fileID: 21300000, guid: 451f842920b80ce479421f3a84783a63, type: 3}
-    - {fileID: 21300000, guid: 232ac0a73aaa41d458840e616be83337, type: 3}
+    - {fileID: 21300000, guid: 5f577bb5d6dc47fba357fabaea293635, type: 3}
+    - {fileID: 21300000, guid: a68b2cdf0ca1453ca8b7dd88e16ae515, type: 3}
+    - {fileID: 21300000, guid: 91e3b6bc35df4363a64cf891cc08e0b7, type: 3}
+    - {fileID: 21300000, guid: f0fc138a42f64f42a70dba147dae5c10, type: 3}
     framesPerSecond: 8
     impactFrame: 0
-    scaleMultiplier: 0.98
+    scaleMultiplier: 1
   playerAttack:
     frames:
-    - {fileID: 21300000, guid: b24673acfeaba8e48b86cd9d1c1819e5, type: 3}
-    - {fileID: 21300000, guid: f224514b1800f824ab5f31552665373c, type: 3}
-    - {fileID: 21300000, guid: 217e40f30f3292845a9505ce93d8cfbe, type: 3}
-    - {fileID: 21300000, guid: 1c3df90aeeaa79644b218401f0ed08ef, type: 3}
+    - {fileID: 21300000, guid: 854b4af38c4240d28fcb795c635f3b65, type: 3}
+    - {fileID: 21300000, guid: acdb1d93b269428a8c36d3aac382935f, type: 3}
+    - {fileID: 21300000, guid: 53db01b66ba546b78b3044a07fc02aea, type: 3}
     framesPerSecond: 12
     impactFrame: 1
-    scaleMultiplier: 0.94
+    scaleMultiplier: 1
   bossMove:
     frames:
     - {fileID: 21300000, guid: af78f27591b44a741a185e01d891220b, type: 3}
@@ -608,13 +609,34 @@ MonoBehaviour:
     scaleMultiplier: 1.03
   bossAttack:
     frames:
-    - {fileID: 21300000, guid: 125dbeb40f49dc44fb2a9305cbd1aef5, type: 3}
-    - {fileID: 21300000, guid: 420cd76c88dbc5b488fccab402ce1fec, type: 3}
-    - {fileID: 21300000, guid: e98ce3366143fb445a0a51f514757210, type: 3}
-    - {fileID: 21300000, guid: 04924f9f1100c8f46b7dcc2be300676c, type: 3}
+    - {fileID: 21300000, guid: 037e6d6a171e4a0f9120e6fc18bcb18e, type: 3}
+    - {fileID: 21300000, guid: 2cb4dcde30604c7ea93f8e43977c84ea, type: 3}
     framesPerSecond: 8
     impactFrame: 1
-    scaleMultiplier: 1.13
+    scaleMultiplier: 1.111111
+  bossSecondAttack:
+    frames:
+    - {fileID: 21300000, guid: 0ed453692db54497b4a2c627bac400a1, type: 3}
+    - {fileID: 21300000, guid: efc717709a294464b2582e2ca8dbeebc, type: 3}
+    framesPerSecond: 8
+    impactFrame: 1
+    scaleMultiplier: 1.111111
+  playerDownwardSlash:
+    frames:
+    - {fileID: 21300000, guid: ecc8c565b3614dbb8f0a46063ac90f5a, type: 3}
+    - {fileID: 21300000, guid: 9183a86e16fb4c7c8a9928174edf271e, type: 3}
+    - {fileID: 21300000, guid: 294f96eed46e4b45b7571151d0476142, type: 3}
+    framesPerSecond: 12
+    impactFrame: 1
+    scaleMultiplier: 1.2
+  playerDodge:
+    frames:
+    - {fileID: 21300000, guid: 860d74051d2e44269a0d01e819e0f6f4, type: 3}
+    - {fileID: 21300000, guid: 0efe4836317a48b485186594a8cdc6aa, type: 3}
+    - {fileID: 21300000, guid: 3275ff5527834567af27a5303fb2f267, type: 3}
+    framesPerSecond: 15
+    impactFrame: 0
+    scaleMultiplier: 1
   effects: {fileID: 1389038137}
   attackSound: {fileID: 8300000, guid: 0838059e7d0b85e429178387e01feaa8, type: 3}
   dodgeSound: {fileID: 8300000, guid: f655fb5c36ff6f04cad163643ff23197, type: 3}

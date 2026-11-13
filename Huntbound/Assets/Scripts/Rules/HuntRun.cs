@@ -10,7 +10,10 @@ public enum HuntCombatCue
     EnemyWindup,
     EnemyAttack,
     GuardHit,
-    GuardBroken
+    GuardBroken,
+    DownwardSlashReady,
+    DownwardSlashImpact,
+    DownwardSlashCancelled
 }
 
 internal enum HuntFeedback
@@ -18,7 +21,6 @@ internal enum HuntFeedback
     AttackCooldown,
     AttackDuringDodge,
     AttackOutOfRange,
-    AttackBlocked,
     AttackHit,
     BreakCooldown,
     BreakNoGuard,
@@ -26,7 +28,11 @@ internal enum HuntFeedback
     BreakHit,
     BreakShattered,
     DodgeCooldown,
-    PlayerHit
+    PlayerHit,
+    SlashUnavailable,
+    SlashPreparing,
+    SlashHit,
+    SlashCancelled
 }
 
 public sealed class HuntRun
@@ -38,6 +44,8 @@ public sealed class HuntRun
     private HuntDifficulty difficulty;
     private float attackDelay, skillDelay, dodgeDelay, dodgeTime, phaseTime;
     private int strikesLeft;
+    private float slashTime;
+    private bool slashUsed;
     private Vector2 dodgeVelocity;
 
     public HuntProgress Progress { get; }
@@ -51,7 +59,17 @@ public sealed class HuntRun
     public int Guard { get; private set; }
     public int Reward { get; private set; }
     public bool BossActive { get; private set; }
-    public bool CanAttack => State == Screen.Battle && attackDelay <= 0 && dodgeTime <= 0;
+    public bool FirstClear { get; private set; }
+    public bool SlashUnlocked => Progress.hardUnlocked;
+    public bool SlashPreparing => slashTime > 0;
+    public int StrikeIndex => strikesLeft > 0 ? Enemy.strikes - strikesLeft + 1 : 0;
+    public int AttackDamage => config.attackDamage + config.weaponBonus * Progress.weapon;
+    public int BreakDamage => config.skillBreak + config.companionBonus * Progress.companion;
+    public bool CanSlash => State == Screen.Battle && SlashUnlocked && BossActive &&
+        Phase == EnemyPhase.Stagger && Guard == 0 && !slashUsed && !SlashPreparing &&
+        dodgeTime <= 0 && phaseTime > config.downwardSlashWindup &&
+        Vector2.Distance(PlayerPosition, EnemyPosition) <= config.attackRange;
+    public bool CanAttack => State == Screen.Battle && attackDelay <= 0 && dodgeTime <= 0 && !SlashPreparing;
     public bool CanDodge => State == Screen.Battle && dodgeDelay <= 0;
     public bool CanUseSkill => State == Screen.Battle && skillDelay <= 0;
 
@@ -74,6 +92,8 @@ public sealed class HuntRun
         PlayerPosition = config.spawn;
         PlayerHealth = config.health;
         Reward = 0;
+        FirstClear = false;
+        slashTime = 0;
         attackDelay = skillDelay = dodgeDelay = dodgeTime = 0;
         BossActive = false;
         Spawn(config.field);
@@ -104,6 +124,11 @@ public sealed class HuntRun
     {
         if (State != Screen.Battle)
             return;
+        if (SlashPreparing)
+        {
+            Feedback?.Invoke(HuntFeedback.SlashPreparing, slashTime);
+            return;
+        }
         if (dodgeTime > 0)
         {
             Feedback?.Invoke(HuntFeedback.AttackDuringDodge, 0);
@@ -124,29 +149,61 @@ public sealed class HuntRun
         }
         if (Guard > 0)
         {
-            Feedback?.Invoke(HuntFeedback.AttackBlocked, 0);
+            DamageGuard(config.attackGuardDamage);
             return;
         }
 
-        int previousHealth = EnemyHealth;
-        EnemyHealth = Mathf.Max(0, EnemyHealth - config.attackDamage - config.weaponBonus * Progress.weapon);
-        CombatCue?.Invoke(HuntCombatCue.EnemyHit);
-        Feedback?.Invoke(HuntFeedback.AttackHit, previousHealth - EnemyHealth);
-        if (EnemyHealth > 0)
-            return;
+        DamageHealth(AttackDamage, HuntFeedback.AttackHit);
+    }
 
+    private void DamageHealth(int damage, HuntFeedback feedback)
+    {
+        int previousHealth = EnemyHealth;
+        EnemyHealth = Mathf.Max(0, EnemyHealth - damage);
+        CombatCue?.Invoke(HuntCombatCue.EnemyHit);
+        Feedback?.Invoke(feedback, previousHealth - EnemyHealth);
+        if (EnemyHealth > 0 || State != Screen.Battle)
+            return;
+        slashTime = 0;
+        strikesLeft = 0;
         if (BossActive)
         {
             State = Screen.Victory;
             Reward = difficulty.reward;
             Progress.material += Reward;
-            Progress.hardUnlocked = true;
+            FirstClear = !Progress.hardUnlocked && difficulty == config.normal;
+            if (FirstClear)
+                Progress.hardUnlocked = true;
         }
         else
         {
             BossActive = true;
             Spawn(difficulty.boss);
         }
+    }
+
+    public void DownwardSlash()
+    {
+        if (State != Screen.Battle)
+            return;
+        if (!CanSlash)
+        {
+            Feedback?.Invoke(HuntFeedback.SlashUnavailable, 0);
+            return;
+        }
+        slashUsed = true;
+        slashTime = config.downwardSlashWindup;
+        CombatCue?.Invoke(HuntCombatCue.DownwardSlashReady);
+        Feedback?.Invoke(HuntFeedback.SlashPreparing, slashTime);
+    }
+
+    private void CancelSlash()
+    {
+        if (!SlashPreparing)
+            return;
+        slashTime = 0;
+        CombatCue?.Invoke(HuntCombatCue.DownwardSlashCancelled);
+        Feedback?.Invoke(HuntFeedback.SlashCancelled, 0);
     }
 
     public void Skill()
@@ -170,10 +227,17 @@ public sealed class HuntRun
         }
 
         skillDelay = config.skillCooldown;
+        DamageGuard(BreakDamage);
+    }
+
+    private void DamageGuard(int damage)
+    {
         int previousGuard = Guard;
-        Guard = Mathf.Max(0, Guard - config.skillBreak - config.companionBonus * Progress.companion);
+        Guard = Mathf.Max(0, Guard - damage);
         if (Guard == 0)
         {
+            strikesLeft = 0;
+            slashUsed = false;
             Phase = EnemyPhase.Stagger;
             phaseTime = config.staggerTime;
         }
@@ -193,6 +257,7 @@ public sealed class HuntRun
             return;
         }
 
+        CancelSlash();
         if (direction == Vector2.zero)
             direction = PlayerPosition - EnemyPosition;
         dodgeVelocity = direction.normalized * (config.dodgeDistance / config.dodgeDuration);
@@ -214,11 +279,36 @@ public sealed class HuntRun
         dodgeTime -= dodgeStep;
         var walk = Vector2.ClampMagnitude(movement, 1) * (config.speed * (delta - dodgeStep));
         PlayerPosition = Clamp(PlayerPosition + dodgeVelocity * dodgeStep + walk);
-        AdvanceEnemy(delta, invulnerable);
+        // Resolve a pending slash before advancing the enemy, but check the
+        // stagger remaining at the impact instant even on a long frame.
+        if (SlashPreparing)
+        {
+            float impactAfter = slashTime;
+            slashTime -= delta;
+            if (slashTime <= 0)
+            {
+                if (Phase == EnemyPhase.Stagger && phaseTime > impactAfter && Guard == 0 &&
+                    Vector2.Distance(PlayerPosition, EnemyPosition) <= config.attackRange)
+                {
+                    CombatCue?.Invoke(HuntCombatCue.DownwardSlashImpact);
+                    DamageHealth(AttackDamage + config.downwardSlashBonus, HuntFeedback.SlashHit);
+                }
+                else
+                {
+                    CombatCue?.Invoke(HuntCombatCue.DownwardSlashCancelled);
+                    Feedback?.Invoke(HuntFeedback.SlashCancelled, 0);
+                }
+            }
+        }
+        if (State == Screen.Battle)
+            AdvanceEnemy(delta, invulnerable);
     }
 
     private void Spawn(HuntEnemy enemy)
     {
+        strikesLeft = 0;
+        slashTime = 0;
+        slashUsed = false;
         Enemy = enemy;
         EnemyPosition = enemy.spawn;
         EnemyHealth = enemy.health;
@@ -259,6 +349,8 @@ public sealed class HuntRun
                 Feedback?.Invoke(HuntFeedback.PlayerHit, previousHealth - PlayerHealth);
                 if (PlayerHealth == 0)
                 {
+                    CancelSlash();
+                    strikesLeft = 0;
                     State = Screen.Defeat;
                     return;
                 }

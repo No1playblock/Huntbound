@@ -1,10 +1,10 @@
 {
   "saveKey": "mobile-rpg-hunt-v1",
   "title": "Huntbound",
-  "normalName": "Normal Hunt",
-  "hardName": "Hard Hunt",
-  "weaponName": "Upgrade Weapon",
-  "companionName": "Upgrade Companion",
+  "normalName": "Pass · Day",
+  "hardName": "Pass · Night",
+  "weaponName": "Sword HP",
+  "companionName": "Talisman Guard",
   "attackName": "Attack",
   "dodgeName": "Dodge",
   "skillName": "Break",
@@ -13,32 +13,50 @@
   "defeatName": "Hunt Failed",
   "lockedName": "Clear Normal to unlock",
   "moveName": "Move",
-  "hubInfo": "Materials {0}   /   Weapon +{1}   /   Companion +{2}",
+  "hubInfo": "Reclaimed Iron {0} / Sword +{1} / Talisman +{2}",
   "stageInfo": "{0}   /   Reward {1}",
   "costInfo": "{0}   /   Cost {1}",
-  "resultInfo": "Materials earned: {0}",
+  "resultInfo": "Reclaimed Iron +{0} / Balance {1}",
   "playerInfo": "HP {0} / {1}",
   "enemyInfo": "Enemy HP {0}   /   Guard {1}",
-  "clearWarning": "Incoming attack",
-  "staggerName": "Guard broken",
+  "clearWarning": "Incoming strike {0}/{1}",
+  "staggerName": "Guard broken · Remaining strikes cancelled",
   "feedback": {
     "messageDuration": 1.2,
     "hitFlashDuration": 0.19,
-    "playerHitColor": { "r": 1.0, "g": 0.28, "b": 0.31, "a": 1.0 },
-    "enemyHitColor": { "r": 1.0, "g": 0.52, "b": 0.45, "a": 1.0 },
-    "guardHitColor": { "r": 0.42, "g": 0.81, "b": 1.0, "a": 1.0 },
+    "playerHitColor": {
+      "r": 1.0,
+      "g": 0.28,
+      "b": 0.31,
+      "a": 1.0
+    },
+    "enemyHitColor": {
+      "r": 1.0,
+      "g": 0.52,
+      "b": 0.45,
+      "a": 1.0
+    },
+    "guardHitColor": {
+      "r": 0.42,
+      "g": 0.81,
+      "b": 1.0,
+      "a": 1.0
+    },
     "attackCooldown": "Attack ready in {0:0.0} s",
     "attackDuringDodge": "Attack after the dodge",
     "attackOutOfRange": "Attack missed · Move closer",
-    "attackBlocked": "Attack blocked · Use Break",
     "attackHit": "Hit · −{0:0} enemy HP",
     "breakCooldown": "Break ready in {0:0.0} s",
     "breakNoGuard": "No guard · Use Attack",
     "breakOutOfRange": "Break out of range · Move closer",
-    "breakHit": "Break · −{0:0} guard",
+    "breakHit": "Guard hit · −{0:0} guard",
     "breakShattered": "Guard shattered · Move in and attack",
     "dodgeCooldown": "Dodge ready in {0:0.0} s",
-    "playerHit": "You were hit · −{0:0} HP"
+    "playerHit": "You were hit · −{0:0} HP",
+    "slashUnavailable": "Slash needs melee, stagger time and an unused stagger",
+    "slashPreparing": "Preparing Downward Slash · {0:0.0} s",
+    "slashHit": "Downward Slash · −{0:0} HP",
+    "slashCancelled": "Downward Slash cancelled · Wait for the next stagger"
   },
   "health": 100,
   "speed": 4.6,
@@ -46,7 +64,7 @@
   "attackDamage": 13,
   "attackCooldown": 0.38,
   "dodgeDistance": 2.05,
-  "dodgeDuration": 0.20,
+  "dodgeDuration": 0.2,
   "dodgeCooldown": 0.95,
   "skillRange": 2.8,
   "skillBreak": 20,
@@ -55,7 +73,10 @@
   "companionBonus": 12,
   "upgradeCost": 3,
   "staggerTime": 1.8,
-  "arena": { "x": 7.0, "y": 3.1 },
+  "arena": {
+    "x": 7.0,
+    "y": 3.1
+  },
   "presentation": {
     "depthScale": 0.62,
     "sideMargin": 0.65,
@@ -64,23 +85,67 @@
     "playerHeight": 1.65,
     "enemyHeight": 3.1
   },
-  "spawn": { "x": -4.5, "y": 0.0 },
+  "spawn": {
+    "x": -4.5,
+    "y": 0.0
+  },
   "field": {
-    "spawn": { "x": -0.5, "y": 0.0 }, "health": 34, "guard": 0,
-    "damage": 9, "radius": 1.1, "speed": 2.0, "windup": 0.85, "recovery": 0.75, "strikes": 1, "displaySize": 0.55
+    "spawn": {
+      "x": -0.5,
+      "y": 0.0
+    },
+    "health": 34,
+    "guard": 0,
+    "damage": 9,
+    "radius": 1.1,
+    "speed": 2.0,
+    "windup": 0.85,
+    "recovery": 0.75,
+    "strikes": 1,
+    "displaySize": 0.55
   },
   "normal": {
     "reward": 3,
     "boss": {
-      "spawn": { "x": 3.8, "y": 0.3 }, "health": 84, "guard": 60,
-      "damage": 18, "radius": 1.5, "speed": 1.55, "windup": 1.0, "recovery": 0.9, "strikes": 1, "displaySize": 1.0
+      "spawn": {
+        "x": 3.8,
+        "y": 0.3
+      },
+      "health": 84,
+      "guard": 60,
+      "damage": 18,
+      "radius": 1.5,
+      "speed": 1.55,
+      "windup": 1.0,
+      "recovery": 0.9,
+      "strikes": 1,
+      "displaySize": 1.0
     }
   },
   "hard": {
     "reward": 5,
     "boss": {
-      "spawn": { "x": 3.8, "y": 0.3 }, "health": 112, "guard": 60,
-      "damage": 21, "radius": 1.6, "speed": 1.85, "windup": 0.82, "recovery": 0.8, "strikes": 2, "displaySize": 1.0
+      "spawn": {
+        "x": 3.8,
+        "y": 0.3
+      },
+      "health": 112,
+      "guard": 60,
+      "damage": 21,
+      "radius": 1.6,
+      "speed": 1.85,
+      "windup": 0.82,
+      "recovery": 0.8,
+      "strikes": 2,
+      "displaySize": 1.0
     }
-  }
+  },
+  "attackGuardDamage": 10,
+  "downwardSlashBonus": 8,
+  "downwardSlashWindup": 0.4,
+  "slashName": "Downward\nSlash",
+  "slashLearned": "Downward Slash learned · Tap in melee during stagger",
+  "upgradePreview": "{0}: {1} → {2}",
+  "slashPreview": "Downward Slash HP: {0} → {1}",
+  "unlockInfo": "Night hunt unlocked · Downward Slash learned"
 }
