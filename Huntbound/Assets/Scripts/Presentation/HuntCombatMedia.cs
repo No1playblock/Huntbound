@@ -19,6 +19,8 @@ public sealed class HuntCombatMedia : MonoBehaviour
         {
             if (frames == null || frames.Length == 0 || framesPerSecond <= 0)
                 return null;
+            if (float.IsPositiveInfinity(time))
+                return null;
             int frame = Mathf.FloorToInt(time * framesPerSecond);
             if (loop)
                 frame %= frames.Length;
@@ -30,9 +32,13 @@ public sealed class HuntCombatMedia : MonoBehaviour
     [SerializeField] private SpriteRenderer player, enemy;
     [SerializeField] private Sprite playerIdle, bossIdle;
     [SerializeField] private Sequence playerMove, playerAttack, bossMove, bossAttack;
+    [SerializeField] private Sequence playerDownwardSlash, bossSecondAttack, playerDodge;
     [SerializeField] private AudioSource effects;
     [SerializeField] private AudioClip attackSound, dodgeSound, hitSound;
 
+    private bool downwardSwing;
+    private float dodgeFrameTime = float.PositiveInfinity;
+    private Sequence activeBossAttack;
     private Vector3 previousPlayer, previousEnemy;
     private float playerWalk, enemyWalk;
     private float playerAttackTime, bossAttackTime;
@@ -46,24 +52,47 @@ public sealed class HuntCombatMedia : MonoBehaviour
         switch (cue)
         {
             case HuntCombatCue.PlayerAttack:
+                downwardSwing = false;
                 playerSwing = true;
                 playerAttackTime = playerAttack.ImpactTime;
                 attackFacesLeft = enemy.transform.position.x < player.transform.position.x;
                 Play(attackSound);
                 break;
+            case HuntCombatCue.DownwardSlashReady:
+                playerSwing = false;
+                downwardSwing = true;
+                attackFacesLeft = enemy.transform.position.x < player.transform.position.x;
+                break;
+            case HuntCombatCue.DownwardSlashImpact:
+                downwardSwing = false;
+                if (playerDownwardSlash != null)
+                {
+                    playerSwing = true;
+                    playerAttackTime = playerDownwardSlash.ImpactTime;
+                    downwardSwing = true;
+                }
+                Play(attackSound);
+                break;
+            case HuntCombatCue.DownwardSlashCancelled:
+                downwardSwing = playerSwing = false;
+                break;
             case HuntCombatCue.PlayerDodge:
+                dodgeFrameTime = 0;
                 Play(dodgeSound);
                 break;
             case HuntCombatCue.PlayerHit:
                 Play(hitSound);
                 break;
             case HuntCombatCue.EnemyWindup:
+                activeBossAttack = hunt.StrikeIndex > 1 && bossSecondAttack != null &&
+                    bossSecondAttack.At(0, false) != null ? bossSecondAttack : bossAttack;
+                bossSwing = false;
                 bossAnticipating = true;
                 break;
             case HuntCombatCue.EnemyAttack:
                 bossAnticipating = false;
                 bossSwing = true;
-                bossAttackTime = bossAttack.ImpactTime;
+                bossAttackTime = (activeBossAttack ?? bossAttack).ImpactTime;
                 break;
             case HuntCombatCue.GuardBroken:
                 bossAnticipating = bossSwing = false;
@@ -81,8 +110,9 @@ public sealed class HuntCombatMedia : MonoBehaviour
     {
         if (!player.enabled || !enemy.enabled)
         {
-            tracking = playerSwing = bossSwing = bossAnticipating = false;
+            tracking = downwardSwing = playerSwing = bossSwing = bossAnticipating = false;
             playerWalk = enemyWalk = 0;
+            dodgeFrameTime = float.PositiveInfinity;
             return;
         }
 
@@ -97,14 +127,19 @@ public sealed class HuntCombatMedia : MonoBehaviour
         playerWalk = playerMoving ? playerWalk + delta : 0;
         enemyWalk = enemyMoving ? enemyWalk + delta : 0;
 
-        Sprite swing = playerSwing ? playerAttack.At(playerAttackTime, false) : null;
+        Sequence playerSequence = downwardSwing && playerDownwardSlash != null ? playerDownwardSlash : playerAttack;
+        Sprite swing = hunt.IsSlashPreparing ? playerDownwardSlash?.At(0, false) :
+            playerSwing ? playerSequence.At(playerAttackTime, false) : null;
         playerSwing = swing != null;
         playerAttackTime += delta;
         if (playerSwing)
             player.flipX = attackFacesLeft;
         Sprite walk = playerMoving ? playerMove.At(playerWalk, true) : null;
-        Apply(player, playerIdle, swing ?? walk ?? playerIdle,
-            swing != null ? playerAttack.ScaleMultiplier : walk != null ? playerMove.ScaleMultiplier : 1);
+        Sprite dodge = playerDodge?.At(dodgeFrameTime, false);
+        dodgeFrameTime += delta;
+        Apply(player, playerIdle, dodge ?? swing ?? walk ?? playerIdle,
+            dodge != null ? playerDodge.ScaleMultiplier :
+            swing != null ? playerSequence.ScaleMultiplier : walk != null ? playerMove.ScaleMultiplier : 1);
 
         if (!hunt.IsBossActive)
         {
@@ -112,13 +147,14 @@ public sealed class HuntCombatMedia : MonoBehaviour
             return;
         }
 
-        Sprite strike = bossSwing ? bossAttack.At(bossAttackTime, false) : null;
+        Sequence bossSequence = activeBossAttack ?? bossAttack;
+        Sprite strike = bossSwing ? bossSequence.At(bossAttackTime, false) : null;
         bossSwing = strike != null;
         bossAttackTime += delta;
-        Sprite warning = bossAnticipating ? bossAttack.At(0, false) : null;
+        Sprite warning = bossAnticipating ? bossSequence.At(0, false) : null;
         Sprite advance = enemyMoving ? bossMove.At(enemyWalk, true) : null;
         Apply(enemy, bossIdle, strike ?? warning ?? advance ?? bossIdle,
-            strike != null || warning != null ? bossAttack.ScaleMultiplier : advance != null ? bossMove.ScaleMultiplier : 1);
+            strike != null || warning != null ? bossSequence.ScaleMultiplier : advance != null ? bossMove.ScaleMultiplier : 1);
     }
 
     private static void Apply(SpriteRenderer renderer, Sprite idle, Sprite sprite, float multiplier)

@@ -14,7 +14,7 @@
 }
 
 .title { font-size: 42px; margin-bottom: 12px; }
-.info { font-size: 23px; margin-bottom: 20px; }
+.info { font-size: 23px; margin-bottom: 14px; white-space: normal; -unity-text-align: middle-center; }
 .row { flex-direction: row; }
 
 .menu-button {
@@ -80,3 +80,5 @@
     background-color: rgb(68, 136, 166);
 }
 .stick-text { position: absolute; font-size: 19px; }
+
+.preview { font-size: 21px; margin-bottom: 6px; }
