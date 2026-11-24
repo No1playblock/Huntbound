@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "id": "MAIN_1_4",
+  "title": "1-4 · 봉인 분류실",
+  "arena": {
+    "x": 6,
+    "y": 4
+  },
+  "start": {
+    "x": -3,
+    "y": 0
+  },
+  "facing": {
+    "x": 1,
+    "y": 0
+  },
+  "doorWidth": 1.2,
+  "triggerDepth": 0.4,
+  "rooms": [
+    {
+      "id": "D66_14_R1",
+      "kind": "combat",
+      "title": "분류실 외곽",
+      "objective": "분류실 진입선 확보",
+      "environment": "Delivery/ChapterStages/INT095/Environment-D66_14_R1",
+      "enemies": [
+        {
+          "role": "purple",
+          "position": {
+            "x": 2.5,
+            "y": 0.7
+          },
+          "health": 36,
+          "guard": 0,
+          "delay": 2.2
+        }
+      ],
+      "walkFootprint": "Delivery/ChapterStages/INT095/Footprint-D66_14_R1"
+    },
+    {
+      "id": "D66_14_R2",
+      "kind": "combat",
+      "title": "분류 통로",
+      "objective": "분류 장부 경로 확보",
+      "environment": "Delivery/ChapterStages/INT095/Environment-D66_14_R2",
+      "enemies": [
+        {
+          "role": "patrol",
+          "position": {
+            "x": -0.3,
+            "y": 1.0
+          },
+          "health": 48,
+          "guard": 12,
+          "delay": 1.6
+        },
+        {
+          "role": "red",
+          "position": {
+            "x": 2.9,
+            "y": -0.9
+          },
+          "health": 36,
+          "guard": 0,
+          "delay": 3.2
+        }
+      ],
+      "walkFootprint": "Delivery/ChapterStages/INT095/Footprint-D66_14_R2"
+    },
+    {
+      "id": "D66_14_R3",
+      "kind": "combat",
+      "title": "봉인 기록함",
+      "objective": "분류 기록 회수 확정",
+      "environment": "Delivery/ChapterStages/INT095/Environment-D66_14_R3",
+      "enemies": [
+        {
+          "role": "purple",
+          "position": {
+            "x": 2.7,
+            "y": 1.3
+          },
+          "health": 36,
+          "guard": 0,
+          "delay": 1.8
+        },
+        {
+          "role": "red",
+          "position": {
+            "x": 3.0,
+            "y": -1.3
+          },
+          "health": 36,
+          "guard": 0,
+          "delay": 3.2
+        }
+      ],
+      "walkFootprint": "Delivery/ChapterStages/INT095/Footprint-D66_14_R3"
+    }
+  ],
+  "doors": [
+    {
+      "id": "D69_14_D1",
+      "from": "D66_14_R1",
+      "to": "D66_14_R2",
+      "exit": {
+        "x": 5,
+        "y": 0
+      },
+      "arrival": {
+        "x": -5,
+        "y": 0
+      }
+    },
+    {
+      "id": "D69_14_D2",
+      "from": "D66_14_R2",
+      "to": "D66_14_R3",
+      "exit": {
+        "x": 5,
+        "y": 0
+      },
+      "arrival": {
+        "x": -5,
+        "y": 0
+      }
+    }
+  ],
+  "bidirectional": true
+}

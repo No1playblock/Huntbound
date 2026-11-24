@@ -1,0 +1,34 @@
+{
+  "schemaVersion": 1,
+  "id": "REM_PRODUCTION_EQUIPMENT_V1",
+  "maximumLevel": 5,
+  "weaponTierBonus": 6,
+  "commonCosts": [0,3,6,9,12,15],
+  "specialCosts": [0,1,2,3,4,5],
+  "rarities": [
+    {"id":"REM_COMMON","name":"일반","percent":100,"dropWeight":8000},
+    {"id":"REM_RARE","name":"레어","percent":125,"dropWeight":1800},
+    {"id":"REM_EPIC","name":"에픽","percent":150,"dropWeight":200}
+  ],
+  "maintenance": [
+    {"slotId":"REM_HAND","specialId":"REM_POSTMARK_ALLOY","healthPerLevel":0,"basicPerLevel":3,"guardPerLevel":0},
+    {"slotId":"REM_VEST","specialId":"REM_REINFORCEMENT_FABRIC","healthPerLevel":5,"basicPerLevel":0,"guardPerLevel":0},
+    {"slotId":"REM_GLOVES","specialId":"REM_REINFORCEMENT_FABRIC","healthPerLevel":0,"basicPerLevel":0,"guardPerLevel":1}
+  ],
+  "definitions": [
+    {"id":"REM_POSTMARK_STANDARD","name":"회수봉","slotId":"REM_HAND","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon","health":0,"basicHp":0,"guardHp":0,"resendHp":0},
+    {"id":"REM_WEAPON_RIVET","name":"리벳 회수봉","slotId":"REM_HAND","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon","health":0,"basicHp":4,"guardHp":0,"resendHp":0},
+    {"id":"REM_WEAPON_WEDGE","name":"쐐기 회수봉","slotId":"REM_HAND","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon","health":0,"basicHp":0,"guardHp":6,"resendHp":0},
+    {"id":"REM_WEAPON_TWIN_RING","name":"이중테 회수봉","slotId":"REM_HAND","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon","health":0,"basicHp":2,"guardHp":3,"resendHp":0},
+    {"id":"REM_WEAPON_BRACED","name":"보호틀 회수봉","slotId":"REM_HAND","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon","health":10,"basicHp":1,"guardHp":0,"resendHp":0},
+    {"id":"REM_WEAPON_CONDUCTOR","name":"전달선 회수봉","slotId":"REM_HAND","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon","health":0,"basicHp":1,"guardHp":0,"resendHp":3},
+    {"id":"REM_VEST_WATERPROOF","name":"방수 조끼","slotId":"REM_VEST","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-vest-empty","health":20,"basicHp":0,"guardHp":0,"resendHp":0},
+    {"id":"REM_VEST_PADDED","name":"완충 조끼","slotId":"REM_VEST","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-vest-empty","health":10,"basicHp":0,"guardHp":2,"resendHp":0},
+    {"id":"REM_VEST_WORK","name":"작업 조끼","slotId":"REM_VEST","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-vest-empty","health":10,"basicHp":2,"guardHp":0,"resendHp":0},
+    {"id":"REM_VEST_CIRCUIT","name":"회선 조끼","slotId":"REM_VEST","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-vest-empty","health":8,"basicHp":0,"guardHp":0,"resendHp":3},
+    {"id":"REM_GLOVES_GRIP","name":"집게 장갑","slotId":"REM_GLOVES","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-gloves-empty","health":0,"basicHp":0,"guardHp":4,"resendHp":0},
+    {"id":"REM_GLOVES_COURIER","name":"집배 장갑","slotId":"REM_GLOVES","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-gloves-empty","health":0,"basicHp":3,"guardHp":0,"resendHp":0},
+    {"id":"REM_GLOVES_RELAY","name":"전달 장갑","slotId":"REM_GLOVES","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-gloves-empty","health":0,"basicHp":0,"guardHp":0,"resendHp":3},
+    {"id":"REM_GLOVES_PADDED","name":"보호 장갑","slotId":"REM_GLOVES","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-gloves-empty","health":12,"basicHp":0,"guardHp":1,"resendHp":0}
+  ]
+}

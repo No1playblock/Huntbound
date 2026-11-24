@@ -1,0 +1,25 @@
+{
+  "schema": 1,
+  "placements": [
+    {"id": "canal-outer-water", "resource": "Delivery/Environment/warehouse-canal-water", "surface": "ground", "position": {"x": 0, "y": -0.47, "z": 0}, "scale": {"x": 1, "y": 1, "z": 1}, "sortingOrder": -210, "tiled": true, "size": {"x": 48, "y": 38}},
+    {"id": "canal-far-quay", "resource": "Delivery/Environment/BakeryAlley103/outer-pavement-mirror-tile", "surface": "ground", "position": {"x": 0, "y": -0.17, "z": 10}, "scale": {"x": 1, "y": 1, "z": 1}, "sortingOrder": -201, "tiled": true, "size": {"x": 36, "y": 8}},
+    {"id": "canal-far-quay-face", "resource": "Delivery/Environment/warehouse-front-cut-face", "surface": "front", "position": {"x": 0, "y": -0.2, "z": 6.01}, "scale": {"x": 4.55, "y": 0.55, "z": 1}, "sortingOrder": -190},
+    {"id": "canal-skyline", "resource": "Delivery/Environment/BakeryAlley103/far-roofline", "surface": "upright", "position": {"x": 0, "y": -0.4, "z": 14.1}, "scale": {"x": 2.4, "y": 2.1, "z": 1}, "sortingOrder": -120},
+    {"id": "canal-back-cut", "resource": "Delivery/Environment/warehouse-front-cut-face", "surface": "front", "position": {"x": 0, "y": -0.04, "z": 4.01}, "scale": {"x": 1.55, "y": 0.73, "z": 1}, "sortingOrder": -95},
+    {"id": "canal-front-cut", "resource": "Delivery/Environment/warehouse-front-cut-face", "surface": "front", "position": {"x": 0, "y": -0.05, "z": -4.01}, "scale": {"x": 1.55, "y": 0.81, "z": 1}, "sortingOrder": -83},
+    {"id": "canal-west-cut", "resource": "Delivery/Environment/warehouse-front-cut-face", "surface": "front", "position": {"x": -6.01, "y": -0.04, "z": 0}, "scale": {"x": 1.04, "y": 0.73, "z": 1}, "sortingOrder": -84, "yaw": 90},
+    {"id": "canal-east-cut", "resource": "Delivery/Environment/warehouse-front-cut-face", "surface": "front", "position": {"x": 6.01, "y": -0.04, "z": 0}, "scale": {"x": 1.04, "y": 0.73, "z": 1}, "sortingOrder": -84, "yaw": 90},
+    {"id": "canal-north-left-rail", "resource": "Delivery/Environment/floodgate-railing", "surface": "upright", "position": {"x": -3, "y": 0, "z": 4.03}, "scale": {"x": 0.83, "y": 0.35, "z": 1}, "sortingOrder": 99},
+    {"id": "canal-south-left-rail", "resource": "Delivery/Environment/floodgate-railing", "surface": "upright", "position": {"x": -3, "y": 0, "z": -4.04}, "scale": {"x": 0.83, "y": 0.35, "z": 1}, "sortingOrder": 93},
+    {"id": "canal-north-right-rail", "resource": "Delivery/Environment/floodgate-railing", "surface": "upright", "position": {"x": 3, "y": 0, "z": 4.03}, "scale": {"x": 0.83, "y": 0.35, "z": 1}, "sortingOrder": 99},
+    {"id": "canal-south-right-rail", "resource": "Delivery/Environment/floodgate-railing", "surface": "upright", "position": {"x": 3, "y": 0, "z": -4.04}, "scale": {"x": 0.83, "y": 0.35, "z": 1}, "sortingOrder": 93},
+    {"id": "canal-west-rear-rail", "resource": "Delivery/Environment/floodgate-railing", "surface": "upright", "position": {"x": -6.03, "y": 0, "z": 2.05}, "scale": {"x": 0.56, "y": 0.34, "z": 1}, "sortingOrder": 98, "yaw": 90},
+    {"id": "canal-east-rear-rail", "resource": "Delivery/Environment/floodgate-railing", "surface": "upright", "position": {"x": 6.03, "y": 0, "z": 2.05}, "scale": {"x": 0.41, "y": 0.34, "z": 1}, "sortingOrder": 98, "yaw": 90},
+    {"id": "canal-west-fore-rail", "resource": "Delivery/Environment/floodgate-railing", "surface": "upright", "position": {"x": -6.03, "y": 0, "z": -2.05}, "scale": {"x": 0.56, "y": 0.34, "z": 1}, "sortingOrder": 98, "yaw": 90},
+    {"id": "canal-east-fore-rail", "resource": "Delivery/Environment/floodgate-railing", "surface": "upright", "position": {"x": 6.03, "y": 0, "z": -2.05}, "scale": {"x": 0.41, "y": 0.34, "z": 1}, "sortingOrder": 98, "yaw": 90},
+    {"id": "canal-west-bollard", "resource": "Delivery/Environment/warehouse-mooring-post", "surface": "upright", "position": {"x": -7.85, "y": -0.37, "z": -4.1}, "scale": {"x": 0.54, "y": 0.53, "z": 1}, "sortingOrder": 80},
+    {"id": "canal-west-light", "resource": "Delivery/Environment/warehouse-worklight", "surface": "upright", "position": {"x": -7.85, "y": -0.22, "z": 5.55}, "scale": {"x": 0.36, "y": 0.37, "z": 1}, "sortingOrder": 79},
+    {"id": "canal-east-bollard", "resource": "Delivery/Environment/warehouse-mooring-post", "surface": "upright", "position": {"x": 8.05, "y": -0.37, "z": -4.1}, "scale": {"x": 0.54, "y": 0.53, "z": 1}, "sortingOrder": 80},
+    {"id": "canal-east-light", "resource": "Delivery/Environment/warehouse-worklight", "surface": "upright", "position": {"x": 8.05, "y": -0.22, "z": 5.55}, "scale": {"x": 0.36, "y": 0.37, "z": 1}, "sortingOrder": 79}
+  ]
+}

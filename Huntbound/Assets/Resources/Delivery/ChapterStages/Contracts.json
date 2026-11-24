@@ -1,0 +1,69 @@
+{
+  "domain": 1,
+  "contracts": [
+    {
+      "completionId": "REM_MAIN_1_2_COMPLETED",
+      "requires": [
+        "MAIN_1_1"
+      ],
+      "stageId": "MAIN_1_2",
+      "terminalConditionId": "REM_MAIN_STAGE_EXPLICIT_DELIVERY",
+      "contractId": "REM_MAIN_1_2_COMPLETION",
+      "version": 1
+    },
+    {
+      "completionId": "REM_MAIN_1_3_COMPLETED",
+      "requires": [
+        "MAIN_1_1",
+        "MAIN_1_2"
+      ],
+      "stageId": "MAIN_1_3",
+      "terminalConditionId": "REM_MAIN_STAGE_EXPLICIT_DELIVERY",
+      "contractId": "REM_MAIN_1_3_COMPLETION",
+      "version": 1
+    },
+    {
+      "completionId": "REM_MAIN_1_4_COMPLETED",
+      "requires": [
+        "MAIN_1_1",
+        "MAIN_1_2",
+        "MAIN_1_3"
+      ],
+      "stageId": "MAIN_1_4",
+      "terminalConditionId": "REM_MAIN_STAGE_EXPLICIT_DELIVERY",
+      "contractId": "REM_MAIN_1_4_COMPLETION",
+      "version": 1
+    },
+    {
+      "completionId": "REM_MAIN_1_5_COMPLETED",
+      "requires": [
+        "MAIN_1_1",
+        "MAIN_1_2",
+        "MAIN_1_3",
+        "MAIN_1_4"
+      ],
+      "stageId": "MAIN_1_5",
+      "terminalConditionId": "REM_MAIN_STAGE_EXPLICIT_DELIVERY",
+      "contractId": "REM_MAIN_1_5_COMPLETION",
+      "version": 1
+    },
+    {
+      "completionId": "REM_MAIN_1_6_COMPLETED",
+      "requires": [
+        "MAIN_1_1",
+        "MAIN_1_2",
+        "MAIN_1_3",
+        "MAIN_1_4",
+        "MAIN_1_5"
+      ],
+      "stageId": "MAIN_1_6",
+      "terminalConditionId": "REM_MAIN_STAGE_EXPLICIT_DELIVERY",
+      "contractId": "REM_MAIN_1_6_COMPLETION",
+      "version": 1
+    }
+  ],
+  "id": "REM_CHAPTER1_COMPLETION_V1",
+  "firstCompletionId": "REM_TUTORIAL_FIRST_DELIVERY",
+  "firstActivityId": "bakery-first-delivery",
+  "schemaVersion": 1
+}

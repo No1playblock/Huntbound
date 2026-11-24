@@ -1,0 +1,51 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <Style src="../PlayerTitle/PlayerTitle.uss" />
+  <Style src="../PlayerTitle/Hub05States.uss" />
+  <Style src="PreviewCommon.uss" />
+  <Style src="NonGrowthAuthoring.uss" />
+  <ui:VisualElement name="playerHubCanvas" class="preview-canvas hub-canvas" picking-mode="Ignore">
+    <ui:VisualElement name="background" picking-mode="Ignore" class="preview-art preview-cover" style="position: absolute; left: 0px; top: 0px; width: 1920px; height: 1080px;background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-wallpaper-int086');" />
+    <ui:VisualElement name="frame" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; left: 0px; top: 0px; width: 1920px; height: 1080px; background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-perimeter-frame'); background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1;" />
+    <ui:VisualElement name="playerHubNavigation" class="player-title" picking-mode="Ignore" style="position: absolute; left: 0px; top: 0px; width: 1920px; height: 1080px;">
+      <ui:VisualElement name="hubEmblem" picking-mode="Ignore" class="preview-art preview-icon" style="left: 900px; top: 20px; width: 117px; height: 58px; position: absolute; background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-icon-emblem'); background-size: contain;" />
+      <ui:VisualElement name="hubSecondaryPipe" picking-mode="Ignore" class="preview-art preview-icon" style="left: 176px; top: 918px; width: 836px; height: 49px; position: absolute; background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-secondary-pipe'); background-size: contain;" />
+      <ui:VisualElement name="hubPostmark" class="preview-art preview-icon" picking-mode="Ignore" style="position: absolute; left: 1634px; top: 42px; width: 240px; height: 107px; background-image: resource('Delivery/UiKitV3/UX029/Inventory086/postmark');" />
+      <ui:Label picking-mode="Ignore" name="mainHeading" class="player-title-heading" style="position: absolute; left: 460px; top: 81px; width: 1000px; height: 88px; font-size: 66px;" text="DEAD LETTER SHIFT" />
+      <ui:Button name="chapterDispatchOpen" class="preview-art hub-control approved-art approved-variant-art int076-hub-activity-card preview-frame" style="left: 165px; top: 225px; width: 842px; height: 197px; position: absolute; right: auto; bottom: auto; background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1;">
+        <ui:VisualElement name="mainStoryIllustration" picking-mode="Ignore" class="preview-art preview-icon" style="left: 20px; top: 15px; width: 358px; height: 166px; position: absolute; right: auto; bottom: auto; background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-vignette-story'); background-size: contain;" />
+        <ui:VisualElement name="chapterDispatchOpenMedal" picking-mode="Ignore" class="preview-art preview-icon" style="left: 509px; top: -27px; width: 90px; height: 90px; position: absolute; background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-medal-story'); background-size: contain;" />
+        <ui:VisualElement name="chapterDispatchOpenArrow" picking-mode="Ignore" class="preview-art preview-icon" style="left: 769px; top: 76px; width: 28px; height: 45px; position: absolute; background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-icon-chevron'); background-size: contain;" />
+        <ui:Label picking-mode="Ignore" name="chapterDispatchOpenLabel" class="hub-button-caption" style="left: 448px; top: 64px; width: 246px; height: 55px; position: absolute; right: auto; bottom: auto; font-size: 36px;" text="메인 스토리" />
+      </ui:Button>
+      <ui:Button name="playerRecoveryOpen" class="preview-art hub-control approved-art approved-variant-art int076-hub-activity-card preview-frame" style="left: 165px; top: 444px; width: 842px; height: 197px; position: absolute; right: auto; bottom: auto; background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1;">
+        <ui:VisualElement name="recoveryIllustration" picking-mode="Ignore" class="preview-art preview-icon" style="left: 20px; top: 15px; width: 358px; height: 166px; position: absolute; right: auto; bottom: auto; background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-vignette-recovery'); background-size: contain;" />
+        <ui:VisualElement name="playerRecoveryOpenMedal" picking-mode="Ignore" class="preview-art preview-icon" style="left: 509px; top: -27px; width: 90px; height: 90px; position: absolute; background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-medal-recovery'); background-size: contain;" />
+        <ui:VisualElement name="playerRecoveryOpenArrow" picking-mode="Ignore" class="preview-art preview-icon" style="left: 769px; top: 76px; width: 28px; height: 45px; position: absolute; background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-icon-chevron'); background-size: contain;" />
+        <ui:VisualElement name="playerRecoveryOpenLock" picking-mode="Ignore" class="preview-art preview-icon" style="left: 756px; top: 68.5px; width: 48px; height: 60px; position: absolute; background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-icon-lock'); display: none; background-size: contain;" />
+        <ui:Label picking-mode="Ignore" name="playerRecoveryOpenLabel" class="hub-button-caption" style="left: 448px; top: 64px; width: 246px; height: 55px; position: absolute; right: auto; bottom: auto; font-size: 36px;" text="반송품 회수" />
+        <ui:Label name="playerRecoveryOpenCondition" picking-mode="Ignore" class="hub-activity-condition" style="left: 410px; top: 128px; width: 320px; height: 34px; position: absolute; white-space: normal;" />
+      </ui:Button>
+      <ui:Button name="playerSealOpen" class="preview-art hub-control approved-art approved-variant-art int076-hub-activity-card preview-frame" style="left: 165px; top: 663px; width: 842px; height: 197px; position: absolute; right: auto; bottom: auto; background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1;">
+        <ui:VisualElement name="sealIllustration" picking-mode="Ignore" class="preview-art preview-icon" style="left: 20px; top: 15px; width: 358px; height: 166px; position: absolute; right: auto; bottom: auto; background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-vignette-seal'); background-size: contain;" />
+        <ui:VisualElement name="playerSealOpenMedal" picking-mode="Ignore" class="preview-art preview-icon" style="left: 509px; top: -27px; width: 90px; height: 90px; position: absolute; background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-medal-seal'); background-size: contain;" />
+        <ui:VisualElement name="playerSealOpenArrow" picking-mode="Ignore" class="preview-art preview-icon" style="left: 769px; top: 76px; width: 28px; height: 45px; position: absolute; background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-icon-chevron'); background-size: contain;" />
+        <ui:VisualElement name="playerSealOpenLock" picking-mode="Ignore" class="preview-art preview-icon" style="left: 756px; top: 68.5px; width: 48px; height: 60px; position: absolute; background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-icon-lock'); display: none; background-size: contain;" />
+        <ui:Label picking-mode="Ignore" name="playerSealOpenLabel" class="hub-button-caption" style="left: 448px; top: 64px; width: 246px; height: 55px; position: absolute; right: auto; bottom: auto; font-size: 36px;" text="반송국 진압" />
+        <ui:Label name="playerSealOpenCondition" picking-mode="Ignore" class="hub-activity-condition" style="left: 410px; top: 128px; width: 320px; height: 34px; position: absolute; white-space: normal;" />
+      </ui:Button>
+      <ui:Button name="deliveryGrowthOpen" class="preview-art hub-control approved-art approved-variant-art int076-hub-secondary-button preview-frame" style="left: 236px; top: 889px; width: 343px; height: 84px; position: absolute; right: auto; bottom: auto; background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1;">
+        <ui:VisualElement class="hub-secondary-content" picking-mode="Ignore">
+          <ui:VisualElement name="deliveryGrowthOpenIcon" picking-mode="Ignore" class="preview-art preview-icon hub-secondary-icon" style="background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-icon-inventory'); background-size: contain;" />
+          <ui:Label picking-mode="Ignore" name="deliveryGrowthOpenLabel" class="hub-button-caption" text="인벤토리" />
+        </ui:VisualElement>
+      </ui:Button>
+      <ui:Button name="playerUpgradeOpen" class="preview-art hub-control approved-art approved-variant-art int076-hub-secondary-button preview-frame" style="left: 621px; top: 889px; width: 343px; height: 84px; position: absolute; right: auto; bottom: auto; background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1;">
+        <ui:VisualElement class="hub-secondary-content" picking-mode="Ignore">
+          <ui:VisualElement name="playerUpgradeOpenIcon" picking-mode="Ignore" class="preview-art preview-icon hub-secondary-icon" style="background-image: resource('Delivery/UiKitV3/UX029/Hub05/hub-icon-upgrade'); background-size: contain;" />
+          <ui:Label picking-mode="Ignore" name="playerUpgradeOpenLabel" class="hub-button-caption" text="강화" />
+        </ui:VisualElement>
+      </ui:Button>
+      <ui:VisualElement name="playerHubRecovery" class="hub-recovery" picking-mode="Ignore" style="position: absolute; left: 1080px; top: 880px; width: 650px; height: 140px;" />
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>

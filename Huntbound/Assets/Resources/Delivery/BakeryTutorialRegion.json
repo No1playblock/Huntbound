@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "id": "bakery-tutorial",
+  "version": 1,
+  "activityId": "bakery-first-delivery",
+  "combatResource": "Delivery/FirstRoom",
+  "progression": "linear",
+  "startRoomId": "BAK_T01",
+  "bossRoomId": "BAK_T03",
+  "bossUnlockRoomId": "BAK_T02",
+  "retryPolicy": "NewRun",
+  "arena": { "x": 4.5, "y": 3 },
+  "startPosition": { "x": -2.8, "y": 0 },
+  "startFacing": { "x": 1, "y": 0 },
+  "doorWidth": 1.2,
+  "triggerDepth": 0.4,
+  "profiles": [
+    {
+      "id": "patrol",
+      "resource": "Delivery/FirstRoom",
+      "resourceType": "DeliveryConfig",
+      "health": 48,
+      "guard": 12
+    },
+    {
+      "id": "supervisor",
+      "resource": "Delivery/WarehouseSupervisor",
+      "resourceType": "DeliverySupervisorConfig",
+      "health": 96,
+      "guard": 24
+    }
+  ],
+  "rooms": [
+    {
+      "id": "BAK_T01", "title": "제빵소 앞 골목 · 1/3", "kind": "combat", "x": 0, "y": 0,
+      "objective": "회수 순찰기를 제압하세요 · 보라 돌진은 흡수 가능, 빨간 돌진은 회피",
+      "clearedObjective": "골목 제압 완료 · 동쪽 차양 옆 통로로 이동하세요",
+      "encounter": {
+        "id": "BAK_T01_ENCOUNTER",
+        "enemies": [
+          { "id": "BAK_T01_PATROL_A", "profileId": "patrol", "position": { "x": 0.6, "y": 0 }, "initialDelaySeconds": 1.6 }
+        ]
+      }
+    },
+    {
+      "id": "BAK_T02", "title": "차양 옆 통로 · 2/3", "kind": "combat", "x": 1, "y": 0,
+      "objective": "회수 순찰기 두 기를 제압하세요 · 위치와 공격 대상을 고르세요",
+      "clearedObjective": "통로 제압 완료 · 동쪽 다락 아래로 이동하세요",
+      "encounter": {
+        "id": "BAK_T02_ENCOUNTER",
+        "enemies": [
+          { "id": "BAK_T02_PATROL_A", "profileId": "patrol", "position": { "x": -0.5, "y": 1 }, "initialDelaySeconds": 1.6 },
+          { "id": "BAK_T02_PATROL_B", "profileId": "patrol", "position": { "x": 1.5, "y": -0.8 }, "initialDelaySeconds": 2.6 }
+        ]
+      }
+    },
+    {
+      "id": "BAK_T03", "title": "제빵소 다락 아래 · 3/3", "kind": "boss", "x": 2, "y": 0,
+      "objective": "경비 감독기를 제압하세요 · 보라 돌진 흡수, 빨간 충격파 회피",
+      "clearedObjective": "경비 감독기 정지 · 미루 구조와 배달 완료를 확인하세요",
+      "encounter": {
+        "id": "BAK_T03_ENCOUNTER",
+        "enemies": [
+          { "id": "BAK_T03_SUPERVISOR", "profileId": "supervisor", "position": { "x": 0.6, "y": 0 }, "initialDelaySeconds": 1.8 }
+        ]
+      }
+    }
+  ],
+  "doors": [
+    {
+      "id": "BAK_D01", "a": "BAK_T01", "b": "BAK_T02", "sideA": "E", "sideB": "W",
+      "anchorA": { "x": 3.5, "y": 0 }, "anchorB": { "x": -3.5, "y": 0 }, "requiresClear": "BAK_T01"
+    },
+    {
+      "id": "BAK_D02", "a": "BAK_T02", "b": "BAK_T03", "sideA": "E", "sideB": "W",
+      "anchorA": { "x": 3.5, "y": 0 }, "anchorB": { "x": -3.5, "y": 0 }, "requiresClear": "BAK_T02"
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "currentVersion": 1,
+  "versions": [
+    {
+      "version": 1,
+      "materialId": "REM_MAINTENANCE_PART",
+      "rules": [
+        {
+          "stageId": "MAIN_1_1",
+          "firstQuantity": 0,
+          "repeatQuantity": 1
+        },
+        {
+          "stageId": "MAIN_1_3",
+          "firstQuantity": 2,
+          "repeatQuantity": 1
+        },
+        {
+          "stageId": "MAIN_1_4",
+          "firstQuantity": 2,
+          "repeatQuantity": 1
+        },
+        {
+          "stageId": "MAIN_1_5",
+          "firstQuantity": 3,
+          "repeatQuantity": 2
+        },
+        {
+          "stageId": "MAIN_1_6",
+          "firstQuantity": 4,
+          "repeatQuantity": 3
+        }
+      ]
+    }
+  ]
+}

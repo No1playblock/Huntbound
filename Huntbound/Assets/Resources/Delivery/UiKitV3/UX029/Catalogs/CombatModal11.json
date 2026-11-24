@@ -1,0 +1,72 @@
+{
+  "assets": [
+    {
+      "id": "int078-modal-abandon-envelope",
+      "resource": "Delivery/UiKitV3/UX029/CombatModal11/abandon-envelope",
+      "width": 924,
+      "height": 599
+    },
+    {
+      "id": "int076-modal-pause-panel",
+      "resource": "Delivery/UiKitV3/UX029/Combat086/pause-panel",
+      "width": 782,
+      "height": 650,
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    {
+      "id": "int076-modal-failure-ribbon",
+      "resource": "Delivery/UiKitV3/UX029/CombatModal11/failure-ribbon",
+      "width": 836,
+      "height": 187
+    },
+    {
+      "id": "int076-modal-pill",
+      "resource": "Delivery/UiKitV3/UX029/CombatModal11/modal-pill-normal",
+      "width": 518,
+      "height": 92,
+      "left": 54,
+      "top": 37,
+      "right": 54,
+      "bottom": 37,
+      "pressed": "Delivery/UiKitV3/UX029/CombatModal11/modal-pill-pressed",
+      "focus": "Delivery/UiKitV3/UX029/CombatModal11/modal-pill-focus",
+      "disabled": "Delivery/UiKitV3/UX029/CombatModal11/modal-pill-disabled",
+      "selected": "Delivery/UiKitV3/UX029/CombatModal11/modal-pill-selected",
+      "selectedPressed": "Delivery/UiKitV3/UX029/CombatModal11/modal-pill-selected-pressed",
+      "selectedFocus": "Delivery/UiKitV3/UX029/CombatModal11/modal-pill-selected-focus"
+    },
+    {
+      "id": "int076-modal-menu-play",
+      "resource": "Delivery/UiKitV3/UX029/CombatModal11/menu-play",
+      "width": 48,
+      "height": 57
+    },
+    {
+      "id": "int076-modal-menu-restart",
+      "resource": "Delivery/UiKitV3/UX029/CombatModal11/menu-restart",
+      "width": 56,
+      "height": 57
+    },
+    {
+      "id": "int076-modal-menu-flag",
+      "resource": "Delivery/UiKitV3/UX029/CombatModal11/menu-flag",
+      "width": 53,
+      "height": 57
+    },
+    {
+      "id": "int076-modal-menu-book",
+      "resource": "Delivery/UiKitV3/UX029/CombatModal11/menu-book",
+      "width": 65,
+      "height": 47
+    },
+    {
+      "id": "int076-modal-menu-back",
+      "resource": "Delivery/UiKitV3/UX029/CombatModal11/menu-back",
+      "width": 65,
+      "height": 55
+    }
+  ]
+}

@@ -1,0 +1,2 @@
+# Execution compatibility hashes use the original Unity JSON resource text.
+Huntbound/Assets/**/*.json -text

@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "warehouse-badges-v1",
+  "mainActivityId": "warehouse-main",
+  "gridActivityId": "accessory-grid",
+  "mainMapId": "warehouse-main",
+  "gridMapId": "warehouse",
+  "mainMapVersion": 1,
+  "gridMapVersion": 1,
+  "encounterVersion": 1,
+  "rewardTableVersion": 1,
+  "unlockId": "REM_WAREHOUSE_GRID_UNLOCKED",
+  "rewards": [
+    { "itemId": "REM_BADGE_SEAL", "label": "봉인 배지", "weight": 1 },
+    { "itemId": "REM_BADGE_FINISH", "label": "완주 배지", "weight": 1 }
+  ]
+}

@@ -1,0 +1,52 @@
+{
+  "portraits": [
+    {
+      "sourceSilhouetteId": "Delivery/Art/recovery-patrol-idle",
+      "sourceKind": "dash",
+      "resource": "Delivery/EnemyMotion/patrol/character-v1/idle/frame-00",
+      "label": "순찰기",
+      "rectTopLeft": {
+        "x": 382,
+        "y": 192,
+        "width": 150,
+        "height": 138
+      }
+    },
+    {
+      "sourceSilhouetteId": "Delivery/Art/sealing-machine-idle",
+      "sourceKind": "projectile",
+      "resource": "Delivery/EnemyMotion/sealer/character-v1/idle/frame-00",
+      "label": "봉인기",
+      "rectTopLeft": {
+        "x": 310,
+        "y": 124,
+        "width": 165,
+        "height": 158
+      }
+    },
+    {
+      "sourceSilhouetteId": "Delivery/Art/warehouse-supervisor-idle",
+      "sourceKind": "dash",
+      "resource": "Delivery/EnemyMotion/supervisor/character-v1/idle/frame-00",
+      "label": "감독기",
+      "rectTopLeft": {
+        "x": 346,
+        "y": 62,
+        "width": 161,
+        "height": 169
+      }
+    },
+    {
+      "sourceSilhouetteId": "Delivery/EnemyMotion/int077-pressure-mailer/idle/frame-00",
+      "sourceKind": "projectile",
+      "resource": "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/idle/frame-00",
+      "label": "압송 우편기",
+      "rectTopLeft": {
+        "x": 326,
+        "y": 97,
+        "width": 179,
+        "height": 195
+      }
+    }
+  ]
+}

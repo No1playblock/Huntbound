@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "warehouse-no-badges-v2",
+  "mainActivityId": "warehouse-main",
+  "gridActivityId": "warehouse-grid",
+  "mainMapId": "warehouse-main",
+  "gridMapId": "warehouse",
+  "mainMapVersion": 1,
+  "gridMapVersion": 1,
+  "encounterVersion": 1,
+  "rewardTableVersion": 2,
+  "unlockId": "REM_WAREHOUSE_GRID_UNLOCKED",
+  "rewards": []
+}

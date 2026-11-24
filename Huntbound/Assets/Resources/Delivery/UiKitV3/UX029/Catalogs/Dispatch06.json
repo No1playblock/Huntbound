@@ -1,0 +1,238 @@
+{
+  "assets": [
+    {
+      "id": "int076-story-wall",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/story-wall",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "int076-branch-wall",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/branch-wall",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "int076-story-mission-paper",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch086/story-mission-paper",
+      "width": 539,
+      "height": 747,
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    {
+      "id": "int076-branch-mission-paper",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/branch-mission-paper",
+      "width": 575,
+      "height": 787
+    },
+    {
+      "id": "int076-branch-hero-frame",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/branch-hero-frame",
+      "width": 980,
+      "height": 762
+    },
+    {
+      "id": "int078-branch-seal-hero-frame",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/branch-seal-hero-frame",
+      "width": 811,
+      "height": 710
+    },
+    {
+      "id": "int076-progress-arrow",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/progress-arrow",
+      "width": 46,
+      "height": 39
+    },
+    {
+      "id": "int076-scroll-horizontal-track",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/scroll-horizontal-track",
+      "width": 973,
+      "height": 20
+    },
+    {
+      "id": "int076-scroll-horizontal-thumb",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/scroll-horizontal-thumb",
+      "width": 148,
+      "height": 18
+    },
+    {
+      "id": "int076-reward-line",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/reward-line",
+      "width": 440,
+      "height": 89
+    },
+    {
+      "id": "int076-locked-plaque",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/locked-plaque",
+      "width": 450,
+      "height": 81
+    },
+    {
+      "id": "int076-chapter-chip",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/chapter-chip",
+      "width": 143,
+      "height": 47
+    },
+    {
+      "id": "int076-story-progress-chip",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/chapter-chip",
+      "width": 143,
+      "height": 47,
+      "left": 18,
+      "right": 56,
+      "top": 13,
+      "bottom": 13
+    },
+    {
+      "id": "int076-scroll-vertical-track",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/scroll-vertical-track",
+      "width": 15,
+      "height": 514
+    },
+    {
+      "id": "int076-scroll-vertical-thumb",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/scroll-vertical-thumb",
+      "width": 15,
+      "height": 72
+    },
+    {
+      "id": "int076-stage-art-1-1",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/stage-art-1-1",
+      "width": 238,
+      "height": 161
+    },
+    {
+      "id": "int076-stage-art-1-2",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/stage-art-1-2",
+      "width": 238,
+      "height": 161
+    },
+    {
+      "id": "int076-stage-art-1-3",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/stage-art-1-3",
+      "width": 238,
+      "height": 161
+    },
+    {
+      "id": "int076-stage-art-1-4",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/stage-art-1-4",
+      "width": 238,
+      "height": 161
+    },
+    {
+      "id": "int076-stage-art-1-5",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/stage-art-1-5",
+      "width": 238,
+      "height": 161
+    },
+    {
+      "id": "int076-stage-art-1-6",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/stage-art-1-6",
+      "width": 238,
+      "height": 161
+    },
+    {
+      "id": "int076-mission-art-1-2",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/mission-art-1-2",
+      "width": 446,
+      "height": 224
+    },
+    {
+      "id": "int076-branch-art-recovery",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/branch-art-recovery",
+      "width": 920,
+      "height": 488
+    },
+    {
+      "id": "int076-branch-art-seal",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/branch-art-seal",
+      "width": 920,
+      "height": 488
+    },
+    {
+      "id": "int076-material-part",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/material-part",
+      "width": 88,
+      "height": 80
+    },
+    {
+      "id": "int076-material-postmark-alloy",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/material-postmark-alloy",
+      "width": 94,
+      "height": 42
+    },
+    {
+      "id": "int076-material-reinforcement-fabric",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/material-reinforcement-fabric",
+      "width": 84,
+      "height": 80
+    },
+    {
+      "id": "int076-material-seal-residue",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/material-seal-residue",
+      "width": 79,
+      "height": 80
+    },
+    {
+      "id": "int076-icon-lock",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/icon-lock",
+      "width": 53,
+      "height": 66
+    },
+    {
+      "id": "int076-icon-envelope",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/icon-envelope",
+      "width": 108,
+      "height": 73
+    },
+    {
+      "id": "int076-icon-check",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/icon-check",
+      "width": 37,
+      "height": 28
+    },
+    {
+      "id": "int076-icon-back",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/icon-back",
+      "width": 17,
+      "height": 31
+    },
+    {
+      "id": "int076-stage-card",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/stage-card-normal",
+      "width": 260,
+      "height": 268,
+      "selected": "Delivery/UiKitV3/UX029/Dispatch06/stage-card-selected",
+      "focus": "Delivery/UiKitV3/UX029/Dispatch06/stage-card-focus",
+      "selectedFocus": "Delivery/UiKitV3/UX029/Dispatch06/stage-card-selected-focus",
+      "pressed": "Delivery/UiKitV3/UX029/Dispatch06/stage-card-pressed",
+      "selectedPressed": "Delivery/UiKitV3/UX029/Dispatch06/stage-card-selected-pressed",
+      "disabled": "Delivery/UiKitV3/UX029/Dispatch06/stage-card-disabled"
+    },
+    {
+      "id": "int076-dispatch",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/dispatch-normal",
+      "width": 462,
+      "height": 99,
+      "left": 47,
+      "right": 47,
+      "top": 31,
+      "bottom": 31,
+      "focus": "Delivery/UiKitV3/UX029/Dispatch06/dispatch-focus",
+      "pressed": "Delivery/UiKitV3/UX029/Dispatch06/dispatch-pressed",
+      "disabled": "Delivery/UiKitV3/UX029/Dispatch06/dispatch-disabled"
+    },
+    {
+      "id": "int076-back",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/back-normal",
+      "width": 188,
+      "height": 68,
+      "focus": "Delivery/UiKitV3/UX029/Dispatch06/back-focus",
+      "pressed": "Delivery/UiKitV3/UX029/Dispatch06/back-pressed",
+      "disabled": "Delivery/UiKitV3/UX029/Dispatch06/back-disabled"
+    }
+  ]
+}

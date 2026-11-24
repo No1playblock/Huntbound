@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "placements": [
+    {"id": "dike-pump-house", "resource": "Delivery/Environment/BakeryAlley103/west-relay-block", "surface": "upright", "position": {"x": -7.0, "y": 0, "z": 7.25}, "scale": {"x": 0.83, "y": 0.75, "z": 1}, "sortingOrder": 82},
+    {"id": "dike-warehouse", "resource": "Delivery/Environment/BakeryAlley103/east-workshop-block", "surface": "upright", "position": {"x": 4.4, "y": 0, "z": 7.45}, "scale": {"x": 0.88, "y": 0.71, "z": 1}, "sortingOrder": 84},
+    {"id": "dike-quay-sluice", "resource": "Delivery/Environment/floodgate-sluice", "surface": "upright", "position": {"x": -1.02, "y": 0, "z": 6.94}, "scale": {"x": 0.64, "y": 0.56, "z": 1}, "sortingOrder": 89},
+    {"id": "dike-outer-gauge", "resource": "Delivery/Environment/warehouse-water-level-gauge", "surface": "upright", "position": {"x": 7.57, "y": -0.29, "z": 2.92}, "scale": {"x": 0.43, "y": 0.52, "z": 1}, "sortingOrder": 88},
+    {"id": "dike-south-grate", "resource": "Delivery/Environment/BakeryAlley073/drain-grate", "surface": "ground", "position": {"x": 2.75, "y": 0.012, "z": -3.46}, "scale": {"x": 0.32, "y": 0.32, "z": 1}, "sortingOrder": -86},
+    {"id": "dike-near-post", "resource": "Delivery/Environment/BakeryAlley073/low-bollard", "surface": "upright", "position": {"x": -4.55, "y": 0, "z": -3.63}, "scale": {"x": 0.23, "y": 0.23, "z": 1}, "sortingOrder": 90}
+  ]
+}

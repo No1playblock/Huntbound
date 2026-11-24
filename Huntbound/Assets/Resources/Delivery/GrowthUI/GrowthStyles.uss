@@ -1,0 +1,48 @@
+.growth-overlay {
+    position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+    background-color: #142127; align-items: center; justify-content: center;
+    -unity-font: url("project://database/Assets/Resources/HuntExpansion/Fonts/NanumGothic-Regular.ttf");
+    color: #f1dfb7; font-size: 18px;
+}
+.growth-panel {
+    width: 92%; max-width: 1144px; height: 91%; max-height: 656px;
+    padding: 24px 28px; background-color: #202b30;
+    background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/panel-metal.png");
+    -unity-slice-left: 32; -unity-slice-right: 32; -unity-slice-top: 32; -unity-slice-bottom: 32;
+}
+.growth-eyebrow { color: #d3b67b; font-size: 13px; margin-bottom: 8px; }
+.growth-title { font-size: 30px; -unity-font-style: bold; margin-bottom: 12px; }
+.growth-tabs, .growth-actions, .growth-columns, .growth-item, .growth-stat { flex-direction: row; }
+.growth-body { flex-grow: 1; min-height: 0; }
+.growth-tabs { margin-bottom: 10px; }
+.growth-column { flex-grow: 1; flex-basis: 0; min-width: 0; margin-right: 12px; padding: 14px; border-width: 1px; border-color: #637477; background-color: #1c2b31; }
+.growth-columns { flex-grow: 1; }
+.growth-slot { width: 190px; flex-basis: 190px; flex-grow: 0; flex-shrink: 0; }
+.growth-heading { font-size: 23px; -unity-font-style: bold; margin-bottom: 14px; white-space: normal; }
+.growth-copy { white-space: normal; margin-bottom: 10px; }
+.growth-muted { color: #bcbaaa; font-size: 16px; white-space: normal; margin-top: 8px; }
+.growth-number { font-size: 28px; color: #f2ce80; margin-top: 8px; margin-bottom: 12px; }
+.growth-status { white-space: normal; min-height: 56px; padding: 10px 12px; margin-top: 10px; background-color: #2c3d45; border-left-width: 4px; border-left-color: #bba16d; }
+.growth-actions { justify-content: flex-end; margin-top: 10px; flex-shrink: 0; }
+.growth-button {
+    min-height: 64px; min-width: 164px; padding: 8px 16px; margin-left: 8px;
+    border-width: 0; background-color: #2e3e45; color: #17282e; font-size: 18px; white-space: normal;
+    background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/button-normal.png");
+    -unity-slice-left: 16; -unity-slice-right: 16; -unity-slice-top: 16; -unity-slice-bottom: 16;
+}
+.growth-button:focus { background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/button-focus.png"); }
+.growth-button:active { background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/button-pressed.png"); }
+.growth-button:disabled { color: #9d9f97; background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/button-disabled.png"); }
+.growth-primary { background-color: #d2b77c; color: #15252c; -unity-font-style: bold; }
+.growth-tab { min-height: 52px; margin-left: 0; margin-right: 8px; color: #f1dfb7; background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/tab-normal.png"); }
+.growth-tab:focus { background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/tab-focus.png"); }
+.growth-selected { background-color: #d1b67a; color: #18262b; background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/tab-selected.png"); }
+.growth-item { align-items: center; margin-bottom: 14px; }
+.growth-icon { width: 86px; height: 86px; margin-right: 18px; flex-shrink: 0; -unity-background-scale-mode: scale-to-fit; }
+.growth-postmark { background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/equipment-retrieval-pole.png"); }
+.growth-part { background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/item-maintenance-part.png"); }
+.growth-arrow { width: 40px; height: 30px; background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/comparison-arrow.png"); -unity-background-scale-mode: scale-to-fit; }
+.growth-stat { justify-content: space-between; min-height: 38px; align-items: center; }
+.growth-row { padding: 12px; margin-bottom: 10px; border-width: 1px; border-color: #5b6b6e; }
+.growth-success { color: #c4dfba; }
+.growth-hidden { display: none; }

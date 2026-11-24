@@ -2,6 +2,10 @@
 /Builds/
 /evidence/
 /docs/archive/
+/.codex-attachments/
+/.codex-remote-attachments/
+/Library/
+/error.log
 
 /Huntbound/[Ll]ibrary/
 /Huntbound/[Tt]emp/
@@ -11,6 +15,8 @@
 /Huntbound/[Ll]ogs/
 /Huntbound/[Uu]ser[Ss]ettings/
 /Huntbound/.utmp/
+/Huntbound/Assets/_Recovery/
+/Huntbound/Assets/_Recovery.meta
 
 .vs/
 .idea/

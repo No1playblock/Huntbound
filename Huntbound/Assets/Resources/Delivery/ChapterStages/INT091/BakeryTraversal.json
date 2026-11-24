@@ -1,0 +1,68 @@
+{
+  "schema": 1,
+  "definitionId": "bakery-tutorial",
+  "forwardLabel": "다음 방 {0}",
+  "returnLabel": "이전 방 {0}",
+  "rooms": [
+    {
+      "roomId": "BAK_T01",
+      "walkFootprint": "Delivery/ChapterStages/INT091/Footprint-BAK_T01"
+    },
+    {
+      "roomId": "BAK_T02",
+      "walkFootprint": "Delivery/ChapterStages/INT091/Footprint-BAK_T02"
+    },
+    {
+      "roomId": "BAK_T03",
+      "walkFootprint": "Delivery/ChapterStages/INT091/Footprint-BAK_T03"
+    }
+  ],
+  "doors": [
+    {
+      "id": "BAK_D01",
+      "a": "BAK_T01",
+      "b": "BAK_T02",
+      "sideA": "E",
+      "sideB": "W",
+      "exitA": {
+        "x": 3.5,
+        "y": 0
+      },
+      "exitB": {
+        "x": -3.5,
+        "y": 0
+      },
+      "arrivalA": {
+        "x": 3.5,
+        "y": 0
+      },
+      "arrivalB": {
+        "x": -3.5,
+        "y": 0
+      }
+    },
+    {
+      "id": "BAK_D02",
+      "a": "BAK_T02",
+      "b": "BAK_T03",
+      "sideA": "E",
+      "sideB": "W",
+      "exitA": {
+        "x": 3.5,
+        "y": 0
+      },
+      "exitB": {
+        "x": -3.5,
+        "y": 0
+      },
+      "arrivalA": {
+        "x": 3.5,
+        "y": 0
+      },
+      "arrivalB": {
+        "x": -3.5,
+        "y": 0
+      }
+    }
+  ]
+}

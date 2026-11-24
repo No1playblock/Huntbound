@@ -1,0 +1,568 @@
+{
+  "entries": [
+    {
+      "key": "currentEquipment",
+      "value": "현재 장착"
+    },
+    {
+      "key": "selectedEquipment",
+      "value": "선택 장비"
+    },
+    {
+      "key": "workbenchResultTitle",
+      "value": "강화 완료"
+    },
+    {
+      "key": "workbenchTarget",
+      "value": "대상 장비 · {0}"
+    },
+    {
+      "key": "workbenchConfirmCost",
+      "value": "{0} {1:N0} / {2:N0} (보유 / 필요)"
+    },
+    {
+      "key": "comparisonTitle",
+      "value": "장비 비교"
+    },
+    {
+      "key": "comparisonSameItem",
+      "value": "현재 장비와 동일"
+    },
+    {
+      "key": "comparisonNoCandidate",
+      "value": "비교할 장비가 없습니다"
+    },
+    {
+      "key": "comparisonSameNotice",
+      "value": "다른 장비를 보유하면 비교할 수 있습니다"
+    },
+    {
+      "key": "comparisonPreview",
+      "value": "현재 → 장착 후 · 손 부위 강화 단계 유지"
+    },
+    {
+      "key": "unequippedShort",
+      "value": "미장착"
+    },
+    {
+      "key": "displaySlotEquipped",
+      "value": "장착 중"
+    },
+    {
+      "key": "displaySlotUnavailable",
+      "value": "준비 중"
+    },
+    {
+      "key": "fixedPortrait",
+      "value": "캐릭터는 고정 초상입니다."
+    },
+    {
+      "key": "appearancePending",
+      "value": "외형 표시 · 준비 중"
+    },
+    {
+      "key": "swapEquipment",
+      "value": "장비 교체"
+    },
+    {
+      "key": "receiptNext",
+      "value": "다음 행동"
+    },
+    {
+      "key": "receiptIssued",
+      "value": "지급 완료"
+    },
+    {
+      "key": "receiptRecorded",
+      "value": "기록 확정"
+    },
+    {
+      "key": "receiptFirstRoute",
+      "value": "1-1 · 첫 배달"
+    },
+    {
+      "key": "receiptRewards",
+      "value": "완료 보상"
+    },
+    {
+      "key": "receiptNoNewItems",
+      "value": "추가 지급 내역 없음"
+    },
+    {
+      "key": "ownedMaterials",
+      "value": "보유 재료"
+    },
+    {
+      "key": "materialsTitle",
+      "value": "인벤토리 · 재료"
+    },
+    {
+      "key": "materialsDrawerTitle",
+      "value": "보유 재료"
+    },
+    {
+      "key": "materialUsageHeading",
+      "value": "사용처"
+    },
+    {
+      "key": "materialUsageMaintenance",
+      "value": "무기·조끼·장갑을 강화할 때 공통으로 씁니다."
+    },
+    {
+      "key": "materialUsageUnassigned",
+      "value": "현재 사용하는 기능이 없습니다."
+    },
+    {
+      "key": "materialsSourceHeading",
+      "value": "획득처"
+    },
+    {
+      "key": "upgradeNoMoreLevels",
+      "value": "추가 강화 단계 없음"
+    },
+    {
+      "key": "upgradeWorkbench",
+      "value": "장비 강화 작업대"
+    },
+    {
+      "key": "upgradeCosts",
+      "value": "필요 재료"
+    },
+    {
+      "key": "upgradeCurrentBalance",
+      "value": "현재 보유량"
+    },
+    {
+      "key": "statArrow",
+      "value": "→"
+    },
+    {
+      "key": "sameStat",
+      "value": "동일"
+    },
+    {
+      "key": "sharedWalletDomain",
+      "value": "가방과 강화는 같은 확정 잔액을 표시합니다. 지급은 각 출정 정산에서 한 번만 반영됩니다."
+    },
+    {
+      "key": "walletSuccess",
+      "value": "강화 완료 · +{0} → +{1}\n정비 부품 {2}개 보유"
+    },
+    {
+      "key": "settlement",
+      "value": "첫 배달 결과"
+    },
+    {
+      "key": "inventory",
+      "value": "인벤토리 · 장비"
+    },
+    {
+      "key": "maintenance",
+      "value": "장비 · 부위 강화"
+    },
+    {
+      "key": "confirm",
+      "value": "강화 확인"
+    },
+    {
+      "key": "equipment",
+      "value": "장비"
+    },
+    {
+      "key": "materials",
+      "value": "재료"
+    },
+    {
+      "key": "postmark",
+      "value": "회수봉"
+    },
+    {
+      "key": "part",
+      "value": "정비 부품"
+    },
+    {
+      "key": "hand",
+      "value": "손 슬롯"
+    },
+    {
+      "key": "empty",
+      "value": "아직 소유한 장비가 없습니다."
+    },
+    {
+      "key": "equipped",
+      "value": "✓ 손에 장착 중"
+    },
+    {
+      "key": "unequipped",
+      "value": "미장착 · 기본 공격은 사용 가능"
+    },
+    {
+      "key": "owned",
+      "value": "현재 보유 {0}개"
+    },
+    {
+      "key": "level",
+      "value": "손 부위 강화 +{0}"
+    },
+    {
+      "key": "firstReward",
+      "value": "최초 배달 보상 · 지급 완료"
+    },
+    {
+      "key": "repeatReward",
+      "value": "배달 완료 · 이번 추가 지급 없음"
+    },
+    {
+      "key": "rewardGear",
+      "value": "{0} ×{1} · 지급 당시 0 → {1}"
+    },
+    {
+      "key": "rewardParts",
+      "value": "{0} +{1} · 지급 당시 {2} → {3}"
+    },
+    {
+      "key": "viewInventory",
+      "value": "인벤토리에서 확인"
+    },
+    {
+      "key": "close",
+      "value": "닫기"
+    },
+    {
+      "key": "back",
+      "value": "뒤로"
+    },
+    {
+      "key": "toInventory",
+      "value": "인벤토리로"
+    },
+    {
+      "key": "equip",
+      "value": "장착"
+    },
+    {
+      "key": "unequip",
+      "value": "손 장착 해제"
+    },
+    {
+      "key": "preview",
+      "value": "강화"
+    },
+    {
+      "key": "confirmAction",
+      "value": "강화 확정"
+    },
+    {
+      "key": "cancel",
+      "value": "취소"
+    },
+    {
+      "key": "complete",
+      "value": "배달 완료 확정"
+    },
+    {
+      "key": "eligible",
+      "value": "전달 확인을 마치면 실제 보상을 저장합니다."
+    },
+    {
+      "key": "unknown",
+      "value": "저장 결과를 확인하지 못했습니다. 새 요청을 만들지 말고 같은 요청을 확인하세요."
+    },
+    {
+      "key": "recover",
+      "value": "같은 요청 결과 확인"
+    },
+    {
+      "key": "waitHeading",
+      "value": "저장 결과 확인 중"
+    },
+    {
+      "key": "unknownHeading",
+      "value": "저장 결과 재확인"
+    },
+    {
+      "key": "readErrorHeading",
+      "value": "저장 읽기 실패"
+    },
+    {
+      "key": "readError",
+      "value": "저장을 읽지 못했습니다. 미보유로 판단하지 않고 재조회합니다."
+    },
+    {
+      "key": "refresh",
+      "value": "다시 읽기"
+    },
+    {
+      "key": "saved",
+      "value": "저장된 결과를 확인했습니다."
+    },
+    {
+      "key": "conflict",
+      "value": "현재 상태와 승인이 달라 실행하지 않았습니다. 최신 내용을 확인한 뒤 다시 승인하세요."
+    },
+    {
+      "key": "source",
+      "value": "획득처: 첫 배달 최초 완료 1회 · 반복 지급 없음"
+    },
+    {
+      "key": "cost",
+      "value": "보유 {0} / 필요 {1} / 부족 {2} / 완료 후 {3}"
+    },
+    {
+      "key": "max",
+      "value": "최대 +5 강화 완료"
+    },
+    {
+      "key": "needEquip",
+      "value": "선택한 장비를 해당 부위에 먼저 장착하세요."
+    },
+    {
+      "key": "shortage",
+      "value": "재료가 부족합니다. 최초 지급 내역과 현재 잔액을 확인하세요."
+    },
+    {
+      "key": "effect",
+      "value": "기본 1·2타 HP 피해에 적용 · 흡수·회피·가드·재발송 유지"
+    },
+    {
+      "key": "nextRun",
+      "value": "장착한 장비의 부위 강화는 다음 새 출정에 적용됩니다."
+    },
+    {
+      "key": "bonus",
+      "value": "손 부위 강화 HP 피해 보너스 +{0} → +{1}"
+    },
+    {
+      "key": "inventoryBasicAttack",
+      "value": "기본 공격력"
+    },
+    {
+      "key": "inventoryGuardDepletion",
+      "value": "방어 게이지 피해"
+    },
+    {
+      "key": "inventoryResendAttack",
+      "value": "재발송 공격력"
+    },
+    {
+      "key": "hpDamage",
+      "value": "기본 HP 피해"
+    },
+    {
+      "key": "guardDamage",
+      "value": "가드 피해"
+    },
+    {
+      "key": "resendDamage",
+      "value": "재발송 HP 피해"
+    },
+    {
+      "key": "missingCombat",
+      "value": "전투 상세는 호출자의 현재 전투 데이터가 제공될 때 표시합니다."
+    },
+    {
+      "key": "success",
+      "value": "강화 기록 · 손 +{0} → +{1} · 부품 {2} → {3}"
+    },
+    {
+      "key": "waiting",
+      "value": "같은 요청을 저장·확인 중입니다. 다른 행동은 잠시 기다려 주세요."
+    },
+    {
+      "key": "noReward",
+      "value": "이번 출정의 확정 지급 내역이 없습니다."
+    },
+    {
+      "key": "pendingCompletion",
+      "value": "배달 완료 저장 결과를 확인하고 있습니다. 지급 수량은 확정된 영수증에서 표시합니다."
+    },
+    {
+      "key": "approvedCost",
+      "value": "원래 승인한 정비 비용: 부품 {0}개 · 현재 잔액/성공은 확인 뒤 표시"
+    },
+    {
+      "key": "navigationUnavailable",
+      "value": "이 화면에서는 획득처 연결을 열 수 없습니다. 기존 목록에서 확인하세요."
+    },
+    {
+      "key": "unavailableBalance",
+      "value": "보유량 확인 불가 · 미보유로 판단하지 않습니다"
+    },
+    {
+      "key": "firstWalletDomain",
+      "value": "첫 배달에서 받은 지급 내역"
+    },
+    {
+      "key": "separateWalletDomain",
+      "value": "획득처에서 이 재료를 얻을 수 있는 활동을 확인하세요"
+    },
+    {
+      "key": "materialSource",
+      "value": "획득처 보기"
+    },
+    {
+      "key": "pageSingle",
+      "value": "1 / 1"
+    },
+    {
+      "key": "thisReceipt",
+      "value": "이번 획득 · 확정된 한 목록"
+    },
+    {
+      "key": "storyMap",
+      "value": "출정 지도"
+    },
+    {
+      "key": "ownedEquipment",
+      "value": "보유 장비"
+    },
+    {
+      "key": "supportedHandOnly",
+      "value": "현재 손 슬롯만 장착·강화 지원 · 조끼/장갑/장신구는 미지원"
+    },
+    {
+      "key": "appearanceUnsupported",
+      "value": "외형 표시 전환은 현재 지원하지 않습니다"
+    },
+    {
+      "key": "currentAndCandidate",
+      "value": "현재 장착 → 선택 후보 · 같은 손 부위 단계 기준"
+    },
+    {
+      "key": "equippedAction",
+      "value": "장착 중"
+    },
+    {
+      "key": "noUpgradeTarget",
+      "value": "강화 대상 없음"
+    },
+    {
+      "key": "noUpgradeCost",
+      "value": "대상 선택 전 비용과 예상 효과를 표시하지 않습니다."
+    },
+    {
+      "key": "selectRealTarget",
+      "value": "실제 보유 장비를 선택하세요. 장비를 자동 생성하거나 강화하지 않습니다."
+    },
+    {
+      "key": "selectCandidate",
+      "value": "보유 장비 선택"
+    },
+    {
+      "key": "beforeUpgrade",
+      "value": "강화 전"
+    },
+    {
+      "key": "afterUpgrade",
+      "value": "강화 후"
+    },
+    {
+      "key": "upgradeOwned",
+      "value": "보유"
+    },
+    {
+      "key": "upgradeRequired",
+      "value": "필요"
+    },
+    {
+      "key": "upgradeNoRecipe",
+      "value": "이 부위는 강화 대상이 아닙니다. 무기·조끼·장갑을 선택하세요."
+    },
+    {
+      "key": "upgradeEquipmentChanged",
+      "value": "장착 상태가 바뀌었습니다. 장비를 다시 장착하고 강화하세요."
+    },
+    {
+      "key": "upgradeShortBy",
+      "value": "정비 부품이 {0}개 부족합니다."
+    },
+    {
+      "key": "upgradeEquipAndShort",
+      "value": "회수봉을 장착해야 합니다. 정비 부품도 {0}개 부족합니다."
+    },
+    {
+      "key": "readyUpgrade",
+      "value": "대상과 비용을 확인한 뒤 강화 확정을 누르세요."
+    },
+    {
+      "key": "approvedIdentity",
+      "value": "원래 승인한 요청의 결과를 확인합니다."
+    },
+    {
+      "key": "sameRequestOnly",
+      "value": "새 확정 요청을 만들지 않습니다. 결과 확인 전에는 다른 행동을 할 수 없습니다."
+    },
+    {
+      "key": "upgradeAction",
+      "value": "{0} +{1} 강화"
+    },
+    {
+      "key": "maximumHealth",
+      "value": "최대 체력"
+    },
+    {
+      "key": "equipmentNextRun",
+      "value": "장비 효과는 다음 출정에 적용됩니다"
+    },
+    {
+      "key": "slotUnequip",
+      "value": "장착 해제"
+    },
+    {
+      "key": "currentEquipmentMissing",
+      "value": "현재 장착 없음"
+    },
+    {
+      "key": "equipmentComparisonPreview",
+      "value": "현재 → 장착 후 · 다른 부위 유지"
+    },
+    {
+      "key": "materialUsageWeaponUpgrade",
+      "value": "무기 부위 강화에 정비 부품과 함께 씁니다. 기존 최초 회수봉 +1에는 필요하지 않습니다."
+    },
+    {
+      "key": "materialUsageArmorUpgrade",
+      "value": "조끼·장갑 부위 강화에 정비 부품과 함께 씁니다."
+    },
+    {
+      "key": "alloy",
+      "value": "소인 합금"
+    },
+    {
+      "key": "fabric",
+      "value": "보강 원단"
+    },
+    {
+      "key": "upgradeSuccessCertain",
+      "value": "강화 성공 100%"
+    },
+    {
+      "key": "upgradeMaterialNumbers",
+      "value": "{0:N0} / {1:N0} · 부족 {2:N0} · 후 {3:N0}"
+    },
+    {
+      "key": "upgradeMaterialShort",
+      "value": "부품 {0:N0}개 · {1} {2:N0}개 부족"
+    },
+    {
+      "key": "equipmentWalletSuccess",
+      "value": "+{0} → +{1} · 부품 {2:N0} · {3} {4:N0}"
+    },
+    {
+      "key": "upgradeConfirmMaterial",
+      "value": "{0} {1:N0}/{2:N0}"
+    },
+    {
+      "key": "inventoryPage",
+      "value": "{0} / {1}"
+    },
+    {
+      "key": "previousPage",
+      "value": "이전"
+    },
+    {
+      "key": "nextPage",
+      "value": "다음"
+    }
+  ]
+}

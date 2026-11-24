@@ -1,0 +1,7 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <ui:VisualElement name="recoveryProductOverlay" class="b-overlay" picking-mode="Ignore">
+    <ui:VisualElement name="recoveryProductMap" class="b-map" picking-mode="Ignore" />
+    <ui:Label name="recoveryProductState" class="b-state" picking-mode="Ignore" />
+    <ui:VisualElement name="recoveryProductMenu" class="b-menu" />
+  </ui:VisualElement>
+</ui:UXML>

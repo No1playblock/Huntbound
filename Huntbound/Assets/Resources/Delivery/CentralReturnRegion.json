@@ -1,0 +1,46 @@
+{
+  "id": "central-return",
+  "version": 1,
+  "progression": "linear",
+  "startRoomId": "RET_ENTRY",
+  "bossRoomId": "RET_CONTROL",
+  "bossUnlockRoomId": "RET_SORT",
+  "retryPolicy": "NewRun",
+  "supplyRounding": "floor",
+  "supplyFraction": 0.3,
+  "doorWidth": 1.2,
+  "triggerDepth": 0.4,
+  "arena": { "x": 6, "y": 4 },
+  "startPosition": { "x": -3, "y": 0 },
+  "startFacing": { "x": 1, "y": 0 },
+  "rooms": [
+    {
+      "id": "RET_ENTRY", "title": "중앙 반송국 · 접수 입구", "kind": "safe",
+      "x": 0, "y": 0, "encounterId": "", "enemyCount": 0, "bossHealth": 0, "bossGuard": 0,
+      "objective": "수령 기록 전달 경로를 확인하세요 · 저장/지급 없는 검수",
+      "clearedObjective": "동쪽 접수실로 이동하세요 · 저장/지급 없는 검수"
+    },
+    {
+      "id": "RET_SORT", "title": "반송 접수실", "kind": "combat",
+      "x": 1, "y": 0, "encounterId": "RET_SORT_ENCOUNTER", "enemyCount": 3, "bossHealth": 0, "bossGuard": 0,
+      "objective": "두 봉인기의 사선과 순찰기 돌진을 피해 적을 모두 제압하세요.",
+      "clearedObjective": "접수실 제압 완료 · 동쪽 반송 설비실로 이동하세요."
+    },
+    {
+      "id": "RET_CONTROL", "title": "반송 설비실 · 임시 경비전", "kind": "boss",
+      "x": 2, "y": 0, "encounterId": "RET_CONTROL_ENCOUNTER", "enemyCount": 1, "bossHealth": 120, "bossGuard": 48,
+      "objective": "임시 감독기를 제압하세요 · 보라 돌진 흡수 / 빨간 충격파 회피",
+      "clearedObjective": "감독기 정지 · 기록 전달 확인으로 검수를 마치세요 · 저장/지급 없음"
+    }
+  ],
+  "doors": [
+    {
+      "id": "RET_D01", "a": "RET_ENTRY", "b": "RET_SORT", "sideA": "E", "sideB": "W",
+      "anchorA": { "x": 5, "y": 0 }, "anchorB": { "x": -5, "y": 0 }, "requiresClear": ""
+    },
+    {
+      "id": "RET_D02", "a": "RET_SORT", "b": "RET_CONTROL", "sideA": "E", "sideB": "W",
+      "anchorA": { "x": 5, "y": 0 }, "anchorB": { "x": -5, "y": 0 }, "requiresClear": "RET_SORT"
+    }
+  ]
+}

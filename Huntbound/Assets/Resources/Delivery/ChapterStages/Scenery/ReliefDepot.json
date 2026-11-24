@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "placements": [
+    {"id": "relief-brick-depot", "resource": "Delivery/Environment/BakeryAlley103/west-relay-block", "surface": "upright", "position": {"x": -4.1, "y": 0, "z": 7.05}, "scale": {"x": 0.75, "y": 0.69, "z": 1}, "sortingOrder": 84},
+    {"id": "relief-handling-shed", "resource": "Delivery/Environment/BakeryAlley103/east-workshop-block", "surface": "upright", "position": {"x": 5.8, "y": 0, "z": 7.53}, "scale": {"x": 0.71, "y": 0.6, "z": 1}, "sortingOrder": 83},
+    {"id": "relief-depot-crates", "resource": "Delivery/Environment/BakeryAlley073/mail-crate", "surface": "upright", "position": {"x": -3.75, "y": 0, "z": 3.53}, "scale": {"x": 0.3, "y": 0.27, "z": 1}, "sortingOrder": 91},
+    {"id": "relief-depot-sacks", "resource": "Delivery/Environment/bakery-sandbags", "surface": "upright", "position": {"x": 4.72, "y": 0, "z": 3.7}, "scale": {"x": 0.37, "y": 0.35, "z": 1}, "sortingOrder": 90},
+    {"id": "relief-depot-lamp", "resource": "Delivery/Environment/warehouse-worklight", "surface": "upright", "position": {"x": 1.1, "y": 0, "z": 6.68}, "scale": {"x": 0.37, "y": 0.39, "z": 1}, "sortingOrder": 91},
+    {"id": "relief-grate", "resource": "Delivery/Environment/BakeryAlley073/drain-grate", "surface": "ground", "position": {"x": -4.18, "y": 0.012, "z": -3.27}, "scale": {"x": 0.32, "y": 0.29, "z": 1}, "sortingOrder": -86}
+  ]
+}

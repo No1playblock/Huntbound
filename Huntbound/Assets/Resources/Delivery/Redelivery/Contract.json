@@ -1,0 +1,70 @@
+{
+  "roles": [
+    {
+      "id": "REM_MAINTENANCE_PART",
+      "role": 0
+    },
+    {
+      "id": "REM_POSTMARK_ALLOY",
+      "role": 1
+    }
+  ],
+  "domain": 1,
+  "ledger": {
+    "recipes": [],
+    "equipmentIds": [
+      "REM_REDELIVERY_UNISSUED_EQUIPMENT"
+    ],
+    "tiers": [
+      1
+    ],
+    "schemaVersion": 2,
+    "slotIds": [
+      "REM_REDELIVERY_UNISSUED_SLOT"
+    ],
+    "rarityIds": [
+      "REM_COMMON"
+    ],
+    "materialIds": [
+      "REM_MAINTENANCE_PART",
+      "REM_POSTMARK_ALLOY"
+    ],
+    "id": "REM_REDELIVERY_REWARD_LEDGER_V1",
+    "contracts": [
+      {
+        "claimKey": "",
+        "id": "REM_REDELIVERY_T1_REWARD",
+        "activityId": "REM_REDELIVERY_T1",
+        "version": 1,
+        "requiresCompletions": [],
+        "materials": [
+          {
+            "amount": 3,
+            "itemId": "REM_MAINTENANCE_PART"
+          },
+          {
+            "amount": 2,
+            "itemId": "REM_POSTMARK_ALLOY"
+          }
+        ],
+        "tier": 1,
+        "completionId": "REM_REDELIVERY_T1_COMPLETED",
+        "equipment": []
+      }
+    ]
+  },
+  "schemaVersion": 1,
+  "activities": [
+    {
+      "id": "REM_REDELIVERY_T1",
+      "kind": 0,
+      "contractId": "REM_REDELIVERY_T1_REWARD",
+      "executionHash": "f3a16e8d97aa7b0f6020b98b443de281f964d612c3890c860e309f481006e226",
+      "contractVersion": 1,
+      "gateId": "REDELIVERY_T1",
+      "tier": 1,
+      "executionId": "REM_REDELIVERY_T1_EXECUTION"
+    }
+  ],
+  "id": "REM_REDELIVERY_PRODUCT_V1"
+}

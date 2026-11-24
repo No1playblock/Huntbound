@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "roomIds": [],
+  "arena": {
+    "x": 6,
+    "y": 4
+  },
+  "depthSortUnits": 10,
+  "placements": [
+    {
+      "id": "floor",
+      "resource": "Delivery/Environment/warehouse-floor-slate",
+      "surface": "ground",
+      "position": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "tiled": true,
+      "size": {
+        "x": 12,
+        "y": 8
+      },
+      "sortingOrder": -99
+    },
+    {
+      "id": "handcart",
+      "resource": "Delivery/Environment/warehouse-handcart",
+      "surface": "upright",
+      "position": {
+        "x": 2.6,
+        "y": 0,
+        "z": 2.7
+      },
+      "scale": {
+        "x": 0.55,
+        "y": 0.55,
+        "z": 0.55
+      },
+      "tiled": false,
+      "sortingOrder": 100
+    },
+    {
+      "id": "worklight",
+      "resource": "Delivery/Environment/warehouse-worklight",
+      "surface": "upright",
+      "position": {
+        "x": -4.8,
+        "y": 0,
+        "z": 2.8
+      },
+      "scale": {
+        "x": 0.55,
+        "y": 0.55,
+        "z": 0.55
+      },
+      "tiled": false,
+      "sortingOrder": 100
+    }
+  ],
+  "rootName": "DES069 D66_15_R1 environment",
+  "standalone": true,
+  "hideDefaultLaneEdges": true,
+  "uprightPitch": 30,
+  "sceneryLayers": [
+    "Delivery/ChapterStages/Scenery/CanalAndQuay",
+    "Delivery/ChapterStages/Scenery/RecordsAnnex",
+    "Delivery/ChapterStages/Scenery/EastPassage"
+  ]
+}

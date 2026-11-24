@@ -1,0 +1,255 @@
+{
+  "id": "warehouse",
+  "version": 1,
+  "startRoomId": "WH_ENTRY",
+  "bossRoomId": "WH_BOSS",
+  "bossUnlockRoomId": "WH_INSPECT",
+  "retryPolicy": "NewRun",
+  "supplyRounding": "floor",
+  "supplyFraction": 0.3,
+  "doorWidth": 1.2,
+  "triggerDepth": 0.4,
+  "arena": {
+    "x": 6,
+    "y": 4
+  },
+  "startPosition": {
+    "x": -3,
+    "y": 0
+  },
+  "startFacing": {
+    "x": 1,
+    "y": 0
+  },
+  "rooms": [
+    {
+      "id": "WH_ENTRY",
+      "title": "입구",
+      "kind": "safe",
+      "x": -1,
+      "y": 0,
+      "enemyCount": 0,
+      "encounterId": ""
+    },
+    {
+      "id": "WH_FORK",
+      "title": "분기점",
+      "kind": "safe",
+      "x": 0,
+      "y": 0,
+      "enemyCount": 0,
+      "encounterId": ""
+    },
+    {
+      "id": "WH_UPPER",
+      "title": "상부 통로",
+      "kind": "combat",
+      "x": 0,
+      "y": 1,
+      "enemyCount": 2,
+      "encounterId": "WH_UPPER_ENCOUNTER"
+    },
+    {
+      "id": "WH_SHELF",
+      "title": "봉인기 선반",
+      "kind": "combat",
+      "x": 1,
+      "y": 1,
+      "enemyCount": 2,
+      "encounterId": "WH_SHELF_ENCOUNTER"
+    },
+    {
+      "id": "WH_SUPPLY",
+      "title": "보급",
+      "kind": "supply",
+      "x": 1,
+      "y": 2,
+      "enemyCount": 0,
+      "encounterId": ""
+    },
+    {
+      "id": "WH_LOWER",
+      "title": "하역 통로",
+      "kind": "combat",
+      "x": 0,
+      "y": -1,
+      "enemyCount": 2,
+      "encounterId": "WH_LOWER_ENCOUNTER"
+    },
+    {
+      "id": "WH_YARD",
+      "title": "순찰기 적재장",
+      "kind": "combat",
+      "x": 1,
+      "y": -1,
+      "enemyCount": 3,
+      "encounterId": "WH_YARD_ENCOUNTER"
+    },
+    {
+      "id": "WH_INSPECT",
+      "title": "검수실",
+      "kind": "combat",
+      "x": 1,
+      "y": 0,
+      "enemyCount": 3,
+      "encounterId": "WH_INSPECT_ENCOUNTER"
+    },
+    {
+      "id": "WH_BOSS",
+      "title": "감독기 방",
+      "kind": "boss",
+      "x": 2,
+      "y": 0,
+      "enemyCount": 1,
+      "encounterId": "WH_BOSS_ENCOUNTER",
+      "bossHealth": 120,
+      "bossGuard": 48
+    }
+  ],
+  "doors": [
+    {
+      "id": "WH_D01",
+      "a": "WH_ENTRY",
+      "b": "WH_FORK",
+      "sideA": "E",
+      "sideB": "W",
+      "anchorA": {
+        "x": 5,
+        "y": 0
+      },
+      "anchorB": {
+        "x": -5,
+        "y": 0
+      },
+      "requiresClear": ""
+    },
+    {
+      "id": "WH_D02",
+      "a": "WH_FORK",
+      "b": "WH_UPPER",
+      "sideA": "N",
+      "sideB": "S",
+      "anchorA": {
+        "x": 0,
+        "y": 3
+      },
+      "anchorB": {
+        "x": 0,
+        "y": -3
+      },
+      "requiresClear": ""
+    },
+    {
+      "id": "WH_D03",
+      "a": "WH_UPPER",
+      "b": "WH_SHELF",
+      "sideA": "E",
+      "sideB": "W",
+      "anchorA": {
+        "x": 5,
+        "y": 0
+      },
+      "anchorB": {
+        "x": -5,
+        "y": 0
+      },
+      "requiresClear": ""
+    },
+    {
+      "id": "WH_D04",
+      "a": "WH_SHELF",
+      "b": "WH_SUPPLY",
+      "sideA": "N",
+      "sideB": "S",
+      "anchorA": {
+        "x": 0,
+        "y": 3
+      },
+      "anchorB": {
+        "x": 0,
+        "y": -3
+      },
+      "requiresClear": ""
+    },
+    {
+      "id": "WH_D05",
+      "a": "WH_SHELF",
+      "b": "WH_INSPECT",
+      "sideA": "S",
+      "sideB": "N",
+      "anchorA": {
+        "x": 0,
+        "y": -3
+      },
+      "anchorB": {
+        "x": 0,
+        "y": 3
+      },
+      "requiresClear": ""
+    },
+    {
+      "id": "WH_D06",
+      "a": "WH_FORK",
+      "b": "WH_LOWER",
+      "sideA": "S",
+      "sideB": "N",
+      "anchorA": {
+        "x": 0,
+        "y": -3
+      },
+      "anchorB": {
+        "x": 0,
+        "y": 3
+      },
+      "requiresClear": ""
+    },
+    {
+      "id": "WH_D07",
+      "a": "WH_LOWER",
+      "b": "WH_YARD",
+      "sideA": "E",
+      "sideB": "W",
+      "anchorA": {
+        "x": 5,
+        "y": 0
+      },
+      "anchorB": {
+        "x": -5,
+        "y": 0
+      },
+      "requiresClear": ""
+    },
+    {
+      "id": "WH_D08",
+      "a": "WH_YARD",
+      "b": "WH_INSPECT",
+      "sideA": "N",
+      "sideB": "S",
+      "anchorA": {
+        "x": 0,
+        "y": 3
+      },
+      "anchorB": {
+        "x": 0,
+        "y": -3
+      },
+      "requiresClear": ""
+    },
+    {
+      "id": "WH_D09",
+      "a": "WH_INSPECT",
+      "b": "WH_BOSS",
+      "sideA": "E",
+      "sideB": "W",
+      "anchorA": {
+        "x": 5,
+        "y": 0
+      },
+      "anchorB": {
+        "x": -5,
+        "y": 0
+      },
+      "requiresClear": "WH_INSPECT"
+    }
+  ]
+}

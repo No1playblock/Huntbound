@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "enabled": true,
+  "recoveryResource": "Delivery/EnemyMotion/B-INT077",
+  "mainStages": [
+    {
+      "stageId": "MAIN_1_2",
+      "resource": "Delivery/ChapterStages/INT095/Stage12"
+    },
+    {
+      "stageId": "MAIN_1_3",
+      "resource": "Delivery/ChapterStages/INT095/Stage13"
+    },
+    {
+      "stageId": "MAIN_1_4",
+      "resource": "Delivery/ChapterStages/INT095/Stage14"
+    },
+    {
+      "stageId": "MAIN_1_5",
+      "resource": "Delivery/ChapterStages/INT095/Stage15"
+    },
+    {
+      "stageId": "MAIN_1_6",
+      "resource": "Delivery/ChapterStages/INT095/Stage16"
+    }
+  ],
+  "bakeryTraversalResource": "Delivery/ChapterStages/INT095/BakeryTraversal"
+}

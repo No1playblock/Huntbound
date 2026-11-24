@@ -1,0 +1,78 @@
+.hud08-canvas { position: absolute; left: 0; top: 0; transform-origin: 0 0; }
+.hud08-canvas .approved-vitals { left: 35px; top: 35px; width: 483px; height: 101px; padding: 0; }
+.hud08-canvas .approved-portrait { left: 16px; top: 3px; width: 104px; height: 94px; }
+.hud08-canvas .approved-health {
+    left: 142px; right: 34px; top: 12px; height: 46px; margin: 0;
+    color: #ff9995; font-size: 30px; -unity-font-style: bold; -unity-text-align: middle-left;
+}
+.hud08-canvas .approved-health-track { left: 140px; right: 34px; top: 58px; height: 20px; padding: 3px 7px; }
+.hud08-canvas .approved-health-track .delivery-health-fill {
+    height: 100%; background-image: none; background-color: #dc424b; border-radius: 3px;
+}
+.hud08-canvas .hud08-portrait-backing {
+    position: absolute; left: 8px; right: 8px; top: 8px; bottom: 8px;
+    border-radius: 50%; background-color: #192d3a;
+}
+.hud08-canvas .approved-objective { left: 40px; top: 158px; width: 470px; min-height: 87px; padding: 12px 19px 14px 108px; }
+.hud08-canvas .hud08-objective-marker { position: absolute; left: 34px; top: 19px; width: 62px; height: 45px; }
+.hud08-canvas .approved-objective #deliveryObjective,
+.hud08-canvas .approved-objective #deliveryMessage {
+    margin: 0; padding: 0; white-space: normal; -unity-text-align: middle-left;
+}
+.hud08-canvas .approved-objective #deliveryObjective { font-size: 28px; color: #f7eac6; }
+.hud08-canvas .approved-objective #deliveryMessage { font-size: 18px; margin-top: 5px; color: #d6e5e2; }
+.hud08-canvas .approved-held {
+    top: 30px; left: 50%; margin: 0 0 0 -278px; padding: 0; width: 556px; height: 82px;
+}
+.hud08-canvas .approved-held-ring { left: 24px; top: 8px; width: 66px; height: 66px; }
+.hud08-canvas .approved-held-image { left: 32px; top: 17px; width: 50px; height: 48px; }
+.hud08-canvas #approvedCombatHeldTitle {
+    position: absolute; left: 109px; right: 25px; top: 4px; height: 33px; margin: 0; padding: 0;
+    color: #f3dfb2; font-size: 23px; -unity-font-style: bold; -unity-text-align: middle-left;
+}
+.hud08-canvas .approved-held #deliveryEnvelope {
+    position: absolute; top: 36px; bottom: 8px; left: 109px; right: 27px;
+    margin: 0; padding: 0; max-width: none; color: #eee9db; font-size: 19px; white-space: normal;
+}
+.hud08-canvas .approved-pause { right: 36px; top: 29px; width: 89px; height: 89px; margin: 0; padding: 22px; }
+.hud08-canvas .delivery-controls { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.hud08-canvas #deliveryStick { position: absolute; left: 59px; bottom: 96px; width: 266px; height: 266px; }
+.hud08-canvas .approved-stick-thumb { left: 88px; top: 88px; width: 90px; height: 90px; }
+.hud08-canvas .delivery-actions {
+    position: absolute; right: 62px; bottom: 100px; width: 472px; height: 459px;
+}
+.hud08-canvas .delivery-actions Button {
+    margin: 0; border-width: 0; color: #f7eac6; font-size: 24px; white-space: normal;
+    -unity-background-image-tint-color: white; -unity-text-align: middle-center;
+}
+.hud08-canvas .delivery-actions #deliveryAttack {
+    left: auto; right: 9px; bottom: 0; width: 274px; height: 274px; padding: 145px 26px 34px; font-size: 33px;
+}
+.hud08-canvas .delivery-actions #deliveryDodge {
+    left: auto; right: 312px; bottom: 4px; width: 159px; height: 159px; padding: 70px 18px 18px;
+}
+.hud08-canvas .delivery-actions #deliverySpecial {
+    left: auto; right: 0; bottom: 294px; width: 165px; height: 165px; padding: 65px 24px 15px; font-size: 21px;
+}
+.hud08-canvas .approved-action-icon { left: 22%; right: 22%; top: 16%; height: 40%; }
+.hud08-canvas #deliveryAttack .approved-action-icon { left: 27%; right: 27%; top: 12%; height: 47%; }
+.hud08-canvas #deliverySpecial .approved-action-icon { left: 24%; right: 24%; top: 12%; height: 39%; }
+.hud08-canvas #deliveryPhase {
+    left: 50%; right: auto; top: 150px; bottom: auto; width: 647px; min-height: 58px; margin: 0 0 0 -323px;
+    padding: 8px 34px; font-size: 23px; -unity-text-align: middle-center;
+}
+.hud08-canvas #deliveryPhase.ux29-has-warning-icon { padding-left: 100px; }
+.hud08-canvas .ux29-warning-icon { left: 33px; top: 11px; width: 52px; height: 34px; }
+
+.approved-art.approved-variant-art.int076-hud-attack-round { background-image: resource("Delivery/UiKitV3/UX029/Combat08/attack-round-normal"); }
+.approved-art.approved-variant-art.int076-hud-attack-round:focus { background-image: resource("Delivery/UiKitV3/UX029/Combat08/attack-round-focus"); }
+.approved-art.approved-variant-art.int076-hud-attack-round.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Combat08/attack-round-pressed"); }
+.approved-art.approved-variant-art.int076-hud-attack-round:disabled { background-image: resource("Delivery/UiKitV3/UX029/Combat08/attack-round-disabled"); }
+.approved-art.approved-variant-art.int076-hud-secondary-round { background-image: resource("Delivery/UiKitV3/UX029/Combat08/secondary-round-normal"); }
+.approved-art.approved-variant-art.int076-hud-secondary-round:focus { background-image: resource("Delivery/UiKitV3/UX029/Combat08/secondary-round-focus"); }
+.approved-art.approved-variant-art.int076-hud-secondary-round.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Combat08/secondary-round-pressed"); }
+.approved-art.approved-variant-art.int076-hud-secondary-round:disabled { background-image: resource("Delivery/UiKitV3/UX029/Combat08/secondary-round-disabled"); }
+.approved-art.approved-variant-art.int076-hud-pause-shell { background-image: resource("Delivery/UiKitV3/UX029/Combat08/pause-shell-normal"); }
+.approved-art.approved-variant-art.int076-hud-pause-shell:focus { background-image: resource("Delivery/UiKitV3/UX029/Combat08/pause-shell-focus"); }
+.approved-art.approved-variant-art.int076-hud-pause-shell.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Combat08/pause-shell-pressed"); }
+.approved-art.approved-variant-art.int076-hud-pause-shell:disabled { background-image: resource("Delivery/UiKitV3/UX029/Combat08/pause-shell-disabled"); }

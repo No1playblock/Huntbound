@@ -1,0 +1,58 @@
+{
+  "assets": [
+    {
+      "id": "int076-receipt-street",
+      "resource": "Delivery/UiKitV3/UX029/Receipt04/street",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "int076-receipt-depot",
+      "resource": "Delivery/UiKitV3/UX029/Receipt04/depot",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "int076-receipt-postal-emblem",
+      "resource": "Delivery/UiKitV3/UX029/Receipt04/postal-emblem",
+      "width": 111,
+      "height": 52,
+      "fixedAspect": true
+    },
+    {
+      "id": "int076-receipt-reward-card",
+      "resource": "Delivery/UiKitV3/UX029/Receipt04/reward-card",
+      "width": 508,
+      "height": 228
+    },
+    {
+      "id": "int078-receipt-count-chip",
+      "resource": "Delivery/UiKitV3/UX029/Receipt04/count-chip",
+      "width": 178,
+      "height": 56
+    },
+    {
+      "id": "int076-receipt-caption-chip",
+      "resource": "Delivery/UiKitV3/UX029/Dispatch06/chapter-chip",
+      "width": 143,
+      "height": 47,
+      "left": 18,
+      "right": 56,
+      "top": 13,
+      "bottom": 13
+    },
+    {
+      "id": "int076-receipt-receipt-laurels",
+      "resource": "Delivery/UiKitV3/UX029/Receipt04/receipt-laurels",
+      "width": 332,
+      "height": 87,
+      "fixedAspect": true
+    },
+    {
+      "id": "int076-receipt-receipt-tools",
+      "resource": "Delivery/UiKitV3/UX029/Receipt04/receipt-tools",
+      "width": 55,
+      "height": 50
+    }
+  ]
+}

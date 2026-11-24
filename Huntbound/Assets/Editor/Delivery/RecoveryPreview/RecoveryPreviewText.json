@@ -1,0 +1,19 @@
+{
+  "title": "반송품 회수 B · 개발 검수",
+  "notice": "검수 전용 · 저체력 적 · 평면 표시 · 제품 난도/보상 아님 · 진행은 저장되지 않습니다.",
+  "start": "새 판 시작", "pause": "일시정지 / 재개", "abandon": "포기",
+  "attack": "공격", "dodge": "회피", "special": "흡수 / 재발송",
+  "safe": "안전 · 먼저 보급", "risk": "위험 · 먼저 추가 전투",
+  "advance": "다음 방", "supply": "보급 사용", "skip": "건너뛰기",
+  "eligible": "최종 제압 확인 · 검수 종료 (지급 없음)", "failed": "전투 실패 · 새 판을 시작하세요.",
+  "abandoned": "출정을 포기했습니다. 임시 강화와 보관 공격을 비웠습니다.",
+  "chooseBuff": "이번 판에만 적용할 강화를 하나 선택하세요.", "chooseRoute": "안전 / 위험 중 한 경로를 선택하세요.",
+  "fighting": "보라 예고는 닿기 직전 흡수. 버튼을 놓은 뒤 다시 누르면 재발송합니다.",
+  "keys": "WASD 이동 · J 공격 · K 회피 · L 흡수/재발송(누름/놓음) · 전장 클릭으로 조준 · 방향 버튼도 지원",
+  "statusFormat": "{0}  |  HP {1}/{2}  |  보관 {3}  |  남은 적 {4}  |  강화 {5}",
+  "empty": "없음", "held": "한 통", "player": "렘",
+  "moveKeys": ["W", "A", "S", "D"], "attackKey": "J", "dodgeKey": "K", "specialKey": "L",
+  "buffIds": ["B_TEMP_BASIC", "B_TEMP_GUARD", "B_TEMP_RESEND", "B_TEMP_HEALTH"],
+  "buffNames": ["기본 HP피해 +20%", "기본 가드피해 +25%", "재발송 HP피해 +20%", "최대 HP +20%"],
+  "initialSprite": "Delivery/Art/lem-attack-01-01", "defaultSeed": 0
+}

@@ -1,0 +1,109 @@
+{
+  "stages": [
+    {
+      "completionId": "REM_MAIN_1_1_COMPLETED",
+      "id": "MAIN_1_1",
+      "contractVersion": 1,
+      "contractId": "REM_FIRST_DELIVERY_READ_ONLY",
+      "sourceId": "new-main",
+      "requires": []
+    },
+    {
+      "completionId": "REM_MAIN_1_2_COMPLETED",
+      "id": "MAIN_1_2",
+      "contractVersion": 1,
+      "contractId": "REM_MAIN_1_2_COMPLETION",
+      "sourceId": "new-main",
+      "requires": [
+        "MAIN_1_1"
+      ]
+    },
+    {
+      "completionId": "REM_MAIN_1_3_COMPLETED",
+      "id": "MAIN_1_3",
+      "contractVersion": 1,
+      "contractId": "REM_MAIN_1_3_COMPLETION",
+      "sourceId": "new-main",
+      "requires": [
+        "MAIN_1_1",
+        "MAIN_1_2"
+      ]
+    },
+    {
+      "completionId": "REM_MAIN_1_4_COMPLETED",
+      "id": "MAIN_1_4",
+      "contractVersion": 1,
+      "contractId": "REM_MAIN_1_4_COMPLETION",
+      "sourceId": "new-main",
+      "requires": [
+        "MAIN_1_1",
+        "MAIN_1_2",
+        "MAIN_1_3"
+      ]
+    },
+    {
+      "completionId": "REM_MAIN_1_5_COMPLETED",
+      "id": "MAIN_1_5",
+      "contractVersion": 1,
+      "contractId": "REM_MAIN_1_5_COMPLETION",
+      "sourceId": "new-main",
+      "requires": [
+        "MAIN_1_1",
+        "MAIN_1_2",
+        "MAIN_1_3",
+        "MAIN_1_4"
+      ]
+    },
+    {
+      "completionId": "REM_MAIN_1_6_COMPLETED",
+      "id": "MAIN_1_6",
+      "contractVersion": 1,
+      "contractId": "REM_MAIN_1_6_COMPLETION",
+      "sourceId": "new-main",
+      "requires": [
+        "MAIN_1_1",
+        "MAIN_1_2",
+        "MAIN_1_3",
+        "MAIN_1_4",
+        "MAIN_1_5"
+      ]
+    }
+  ],
+  "legacyMappings": [
+    {
+      "sourceCompletionId": "REM_TUTORIAL_FIRST_DELIVERY",
+      "approvalId": "INT055_CODE099_SAME_FIRST_DELIVERY",
+      "targetStageId": "MAIN_1_1",
+      "sourceId": "old-growth"
+    }
+  ],
+  "id": "REM_CHAPTER1_ACCESS_V1",
+  "access": [
+    {
+      "requires": [
+        "MAIN_1_1",
+        "MAIN_1_2"
+      ],
+      "id": "REDELIVERY_T1"
+    },
+    {
+      "requires": [
+        "MAIN_1_1",
+        "MAIN_1_2",
+        "MAIN_1_3"
+      ],
+      "id": "B_T1"
+    },
+    {
+      "requires": [
+        "MAIN_1_1",
+        "MAIN_1_2",
+        "MAIN_1_3",
+        "MAIN_1_4"
+      ],
+      "id": "C_T1"
+    }
+  ],
+  "schemaVersion": 1,
+  "version": 1
+}

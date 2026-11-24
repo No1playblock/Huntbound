@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "placements": [
+    {"id": "records-west-depot", "resource": "Delivery/Environment/BakeryAlley103/west-relay-block", "surface": "upright", "position": {"x": -3.75, "y": 0, "z": 7.25}, "scale": {"x": 0.9, "y": 0.72, "z": 1}, "sortingOrder": 87},
+    {"id": "records-east-depot", "resource": "Delivery/Environment/BakeryAlley103/east-workshop-block", "surface": "upright", "position": {"x": 6.75, "y": 0, "z": 8.46}, "scale": {"x": 0.72, "y": 0.65, "z": 1}, "sortingOrder": 82},
+    {"id": "records-quay-ledgers", "resource": "Delivery/Environment/central-ledger", "surface": "upright", "position": {"x": 6.52, "y": 0, "z": 7.01}, "scale": {"x": 0.46, "y": 0.43, "z": 1}, "sortingOrder": 89},
+    {"id": "records-quay-conduit", "resource": "Delivery/Environment/BakeryAlley103/wall-pipes", "surface": "upright", "position": {"x": -5.12, "y": 0, "z": 6.82}, "scale": {"x": 0.27, "y": 0.32, "z": 1}, "sortingOrder": 90},
+    {"id": "records-yard-crate", "resource": "Delivery/Environment/BakeryAlley073/mail-crate", "surface": "upright", "position": {"x": 1.68, "y": 0, "z": 3.63}, "scale": {"x": 0.26, "y": 0.25, "z": 1}, "sortingOrder": 95},
+    {"id": "records-yard-post", "resource": "Delivery/Environment/BakeryAlley073/low-bollard", "surface": "upright", "position": {"x": 4.18, "y": 0, "z": -3.45}, "scale": {"x": 0.24, "y": 0.22, "z": 1}, "sortingOrder": 85}
+  ]
+}

@@ -1,0 +1,38 @@
+{
+  "heading": "DEAD LETTER SHIFT",
+  "note": "비에 젖은 편지, 아직 끝나지 않은 배달.",
+  "main": "메인 스토리",
+  "mainDetail": "배달 경로를 고르고 이야기를 이어가세요.",
+  "activities": "별도 콘텐츠",
+  "inventory": "인벤토리",
+  "inventoryDetail": "회수한 물품을 살펴보고 다음 배달을 준비하세요.",
+  "recovery": "이전 저장 요청 확인",
+  "entries": [
+    {
+      "name": "playerRedeliveryOpen",
+      "label": "1-2 다시 도전",
+      "offerId": "REDELIVERY_T1",
+      "icon": "Delivery/UiKitV3/nav-story"
+    },
+    {
+      "name": "playerRecoveryOpen",
+      "label": "반송품 회수",
+      "offerId": "B_T1",
+      "icon": "Delivery/UiKitV3/nav-recovery"
+    },
+    {
+      "name": "playerSealOpen",
+      "label": "반송국 진압",
+      "offerId": "C_T1",
+      "icon": "Delivery/UiKitV3/nav-seal"
+    }
+  ],
+  "upgrade": "강화",
+  "mainIcon": "Delivery/UiKitV3/nav-story",
+  "inventoryIcon": "Delivery/UiKitV3/nav-inventory",
+  "upgradeIcon": "Delivery/UiKitV3/nav-upgrade",
+  "lockedDetails": "출정 잠김 · 상세 확인 가능",
+  "recoveryRequired": "이전 기록 확인 후 이용",
+  "stageNumber": "{0}-{1}",
+  "stageRequirements": "필요: {0}"
+}

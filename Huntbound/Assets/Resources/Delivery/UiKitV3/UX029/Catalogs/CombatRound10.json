@@ -1,0 +1,17 @@
+{
+  "assets": [
+    {
+      "id": "int076-round-harbor",
+      "resource": "Delivery/UiKitV3/UX029/CombatRound10/round-harbor",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "int076-round-badge",
+      "resource": "Delivery/UiKitV3/UX029/CombatRound10/round-badge",
+      "width": 521,
+      "height": 221,
+      "fixedAspect": true
+    }
+  ]
+}

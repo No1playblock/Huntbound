@@ -1,0 +1,21 @@
+.material-tooltip {
+    position: absolute;
+    justify-content: center;
+    padding-top: 10px;
+    padding-bottom: 10px;
+}
+.material-tooltip.material-tooltip-tail-left { padding-left: 37px; padding-right: 18px; }
+.material-tooltip.material-tooltip-tail-right { padding-left: 18px; padding-right: 37px; }
+
+.material-tooltip-name, .material-tooltip-quantity {
+    margin: 0;
+    padding: 0;
+    color: #302119;
+    white-space: normal;
+    -unity-text-align: middle-center;
+}
+.material-tooltip-name {
+    font-size: 28px;
+    -unity-font-style: bold;
+}
+.material-tooltip-quantity { font-size: 24px; }

@@ -1,0 +1,13 @@
+{
+ "attackLabel":"공격", "pause":"일시정지", "paused":"배달 잠시 멈춤", "pauseBody":"현재 출정으로 돌아가거나\n출정을 종료할 수 있습니다.",
+ "resume":"계속하기", "restart":"다시 출정", "abandon":"출정 포기", "abandonBody":"현재 출정을 종료하고 출정 화면으로 돌아갑니다.\n미확정 완료 보상은 지급되지 않습니다.",
+ "confirmAbandon":"출정 포기 확정", "cancel":"돌아가기", "failed":"배달 실패", "failedBody":"이번 출정은 종료되었습니다.\n확정된 보유품과 강화는 유지됩니다.", "returnTitle":"출정 화면으로",
+ "checking":"저장 결과 확인 중", "checkingBody":"같은 요청의 확정 결과를 먼저 확인합니다. 결과가 확인되기 전에는 새 출정이나 중복 정산을 요청하지 않습니다.", "readResult":"같은 요청 결과 확인",
+ "nextRound":"다음 라운드", "nextRoundBody":"{0}/{1} 라운드 제압 완료 · 다음 라운드로 진행합니다.\n중간 라운드는 최종 보상 정산이 아닙니다.",
+ "health":"HP {0} / {1}", "heldTitle":"보관함", "emptyHeld":"비어 있음", "selected":"선택", "confirmSelection":"선택 확정", "routeTitle":"이동 경로 선택", "buffTitle":"이번 출정 임시 효과",
+ "buffs":[{"id":"REM_B_TEMP_BASIC","ink":"ux29-combat-icon-attack-ink","title":"기본 공격 강화"},{"id":"REM_B_TEMP_GUARD","ink":"ux29-combat-icon-buff-basic-guard-ink","title":"가드 피해 강화"},{"id":"REM_B_TEMP_RESEND","ink":"ux29-combat-icon-buff-resend-hp-ink","title":"돌진 재발송 강화"},{"id":"REM_B_TEMP_HEALTH","ink":"ux29-combat-icon-buff-max-health-ink","title":"최대 HP 증가"}],
+ "receiptArts":[{"id":"parts","asset":"item-maintenance-part"},{"id":"fabric","asset":"material-reinforcement-fabric"},{"id":"residue","asset":"material-seal-residue"},{"id":"accessory","asset":"slot-type-accessory"},{"id":"","asset":"slot-type-vest"}],
+ "receiptTitle":"이번 배달 보상", "receiptComplete":"지급 완료 · 확정된 이번 획득 목록", "supplyResolved":"HP 보급 결과 {0} → {1} · 이번 노드 처리 완료",
+ "supplyBeforeLabel":"보급 전", "supplyAfterLabel":"보급 후",
+ "roundCount":"{0} / {1}", "releaseWait":"손을 떼면 조작을 재개합니다.", "returnDispatchDetails":"출정 상세"
+}

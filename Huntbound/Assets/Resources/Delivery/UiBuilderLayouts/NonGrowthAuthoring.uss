@@ -1,0 +1,30 @@
+/* The authored rectangle is also the painted rectangle for these empty plates.
+   The source-specific slices are declared on each UXML element. */
+.preview-art.preview-frame {
+    background-size: 100% 100%;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.preview-art.preview-icon,
+.preview-icon {
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.preview-cover {
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+/* Parent height follows wrapped copy; controls keep their authored dimensions. */
+.int085-flow {
+    flex-shrink: 0;
+}
+.int085-route-row {
+    flex-direction: row;
+    align-items: stretch;
+}
+.int085-pause-actions {
+    flex-direction: column;
+}

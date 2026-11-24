@@ -1,0 +1,121 @@
+{
+  "schema": 1,
+  "placements": [
+    {
+      "id": "r1-distant-frontage-0",
+      "resource": "Delivery/Environment/BakeryAlley103/west-relay-block",
+      "surface": "upright",
+      "position": {
+        "x": -8,
+        "y": -0.4,
+        "z": 6.05
+      },
+      "scale": {
+        "x": 0.92,
+        "y": 0.6,
+        "z": 1
+      },
+      "sortingOrder": -90,
+      "cropSource": true,
+      "sourceRectTopLeft": {
+        "x": 400,
+        "y": 210,
+        "width": 928,
+        "height": 280
+      },
+      "tint": {
+        "r": 0.32,
+        "g": 0.45,
+        "b": 0.46,
+        "a": 1
+      }
+    },
+    {
+      "id": "r1-distant-frontage-1",
+      "resource": "Delivery/Environment/BakeryAlley103/west-relay-block",
+      "surface": "upright",
+      "position": {
+        "x": -1.5,
+        "y": -0.4,
+        "z": 6.05
+      },
+      "scale": {
+        "x": 0.92,
+        "y": 0.6,
+        "z": 1
+      },
+      "sortingOrder": -90,
+      "cropSource": true,
+      "sourceRectTopLeft": {
+        "x": 400,
+        "y": 210,
+        "width": 928,
+        "height": 280
+      },
+      "tint": {
+        "r": 0.32,
+        "g": 0.45,
+        "b": 0.46,
+        "a": 1
+      }
+    },
+    {
+      "id": "r1-distant-frontage-2",
+      "resource": "Delivery/Environment/BakeryAlley103/west-relay-block",
+      "surface": "upright",
+      "position": {
+        "x": 5,
+        "y": -0.4,
+        "z": 6.05
+      },
+      "scale": {
+        "x": 0.92,
+        "y": 0.6,
+        "z": 1
+      },
+      "sortingOrder": -90,
+      "cropSource": true,
+      "sourceRectTopLeft": {
+        "x": 400,
+        "y": 210,
+        "width": 928,
+        "height": 280
+      },
+      "tint": {
+        "r": 0.32,
+        "g": 0.45,
+        "b": 0.46,
+        "a": 1
+      }
+    },
+    {
+      "id": "r1-distant-frontage-3",
+      "resource": "Delivery/Environment/BakeryAlley103/west-relay-block",
+      "surface": "upright",
+      "position": {
+        "x": 11.5,
+        "y": -0.4,
+        "z": 6.05
+      },
+      "scale": {
+        "x": 0.92,
+        "y": 0.6,
+        "z": 1
+      },
+      "sortingOrder": -90,
+      "cropSource": true,
+      "sourceRectTopLeft": {
+        "x": 400,
+        "y": 210,
+        "width": 928,
+        "height": 280
+      },
+      "tint": {
+        "r": 0.32,
+        "g": 0.45,
+        "b": 0.46,
+        "a": 1
+      }
+    }
+  ]
+}

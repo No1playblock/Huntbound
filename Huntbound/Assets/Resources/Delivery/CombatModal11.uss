@@ -1,0 +1,80 @@
+.round10-perimeter { position: absolute; left: 5px; right: 5px; top: 5px; bottom: 5px; }
+.round10-emblem { position: absolute; }
+
+.approved-combat-modal-panel.ux29-pause-modal,
+.approved-combat-modal-panel.ux29-abandon-modal,
+.approved-combat-modal-panel.ux29-defeat-modal,
+.approved-combat-modal-panel.ux29-round-modal {
+    position: relative; padding: 0; flex-shrink: 0; max-width: none; min-height: 0; transform-origin: 50% 50%;
+}
+.approved-combat-modal-panel.ux29-pause-modal { width: 780px; height: 625px; }
+.approved-combat-modal-panel.ux29-abandon-modal { width: 924px; height: 599px; }
+.approved-combat-modal-panel.ux29-defeat-modal { width: 980px; height: 600px; }
+.approved-combat-modal-panel.ux29-round-modal { width: 1000px; height: 620px; }
+
+.ux29-pause-modal .approved-modal-title,
+.ux29-abandon-modal .approved-modal-title,
+.ux29-defeat-modal .approved-modal-title,
+.ux29-round-modal .approved-modal-title,
+.ux29-pause-modal .approved-modal-copy,
+.ux29-abandon-modal .approved-modal-copy,
+.ux29-defeat-modal .approved-modal-copy,
+.ux29-round-modal .approved-modal-copy {
+    position: absolute; margin: 0; padding: 0; white-space: normal; overflow: hidden;
+    -unity-text-align: middle-center;
+}
+.ux29-pause-modal .approved-modal-state-icon { position: absolute; left: 328px; top: 4px; width: 123px; height: 126px; margin: 0; }
+.ux29-pause-modal .approved-modal-title { left: 125px; right: 125px; top: 105px; height: 73px; font-size: 50px; }
+.ux29-pause-modal .approved-modal-copy { left: 118px; right: 118px; top: 177px; height: 77px; font-size: 28px; }
+.ux29-pause-modal .approved-modal-actions { position: absolute; left: 127px; right: 125px; top: 254px; }
+.ux29-pause-modal .approved-modal-button { height: 92px; margin: 0 0 21px; }
+
+.ux29-abandon-modal .approved-modal-state-icon { left: 396px; top: 146px; width: 132px; height: 132px; margin: 0; }
+.ux29-abandon-modal .approved-modal-title { left: 90px; right: 90px; top: 278px; height: 67px; font-size: 47px; color: #41291e; }
+.ux29-abandon-modal .approved-modal-copy { left: 77px; right: 77px; top: 346px; height: 84px; font-size: 28px; color: #7b3027; }
+.ux29-abandon-modal .approved-modal-actions { position: absolute; left: 72px; right: 69px; top: 436px; height: 92px; flex-direction: row; }
+.ux29-abandon-modal .approved-modal-button { height: 92px; margin: 0; flex-grow: 0; flex-shrink: 0; flex-basis: auto; }
+.ux29-abandon-modal #approvedAbandonCancel { width: 365px; margin-right: 21px; }
+.ux29-abandon-modal #approvedAbandonConfirm { width: 397px; }
+
+.ux29-defeat-modal .approved-modal-title {
+    left: 36px; top: 3px; width: 915px; height: 231px; min-height: 0; padding: 30px 152px 72px;
+    font-size: 66px; color: #fff0cf;
+}
+.ux29-defeat-modal .approved-modal-state-icon { position: absolute; left: 431px; top: 233px; width: 118px; height: 65px; margin: 0; }
+.ux29-defeat-modal .approved-modal-copy { left: 145px; right: 145px; top: 307px; height: 100px; font-size: 27px; color: #fbebc9; }
+.ux29-defeat-modal .approved-modal-actions {
+    position: absolute; left: 0; right: 0; top: 496px; height: 102px; flex-direction: row; justify-content: space-between;
+}
+.ux29-defeat-modal .approved-modal-button { width: 455px; height: 102px; margin: 0; flex-shrink: 0; }
+
+.ux29-round-modal .approved-modal-title { left: 284px; top: 5px; width: 432px; height: 81px; padding: 3px 48px; font-size: 54px; }
+.ux29-round-modal .ux29-round-badge {
+    position: absolute; left: 229px; top: 57px; width: 542px; height: 180px; margin: 0; padding: 10px 147px 0; font-size: 64px;
+}
+.ux29-round-modal .approved-modal-copy {
+    top: 279px; left: 63px; right: 63px; height: 108px; padding: 10px 23px;
+    font-size: 28px; color: #fff3d5; -unity-font-style: bold;
+    background-color: rgba(10, 23, 34, 0.86); border-radius: 10px;
+}
+.ux29-round-modal .approved-modal-actions { position: absolute; left: 203px; top: 500px; width: 594px; height: 103px; }
+.ux29-round-modal .approved-modal-button { height: 103px; margin: 0; font-size: 40px; }
+
+.ux29-pause-modal .approved-modal-button,
+.ux29-abandon-modal .approved-modal-button,
+.ux29-defeat-modal .approved-modal-button {
+    position: relative; padding: 0 34px 0 110px; color: #ffffe7; font-size: 33px;
+    -unity-text-align: middle-center; white-space: normal;
+}
+.modal11-button-icon {
+    position: absolute; left: 40px; top: 21px; width: 53px; height: 50px;
+}
+.approved-art.approved-variant-art.int076-modal-pill { background-image: resource("Delivery/UiKitV3/UX029/CombatModal11/modal-pill-normal"); }
+.approved-art.approved-variant-art.int076-modal-pill:focus { background-image: resource("Delivery/UiKitV3/UX029/CombatModal11/modal-pill-focus"); }
+.approved-art.approved-variant-art.int076-modal-pill.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/CombatModal11/modal-pill-pressed"); }
+.approved-art.approved-variant-art.int076-modal-pill.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/CombatModal11/modal-pill-selected"); }
+.approved-art.approved-variant-art.int076-modal-pill.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/CombatModal11/modal-pill-selected-focus"); }
+.approved-art.approved-variant-art.int076-modal-pill.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/CombatModal11/modal-pill-selected-pressed"); }
+.approved-art.approved-variant-art.int076-modal-pill:disabled { background-image: resource("Delivery/UiKitV3/UX029/CombatModal11/modal-pill-disabled"); }
+.ux29-round-modal #approvedNextRound.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-swap-pressed"); }
+.ux29-round-modal #approvedNextRound.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-swap-selected-pressed"); }

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "items": [
+    {
+      "id": "REM_MAINTENANCE_PART", "name": "정비 부품", "icon": "parts",
+      "detail": "메인 스테이지·재배달·반송품 회수·반송국 진압에서 확정 지급된 공통 재료. 무기·조끼·장갑의 +5 정비에 전용 재료와 함께 사용합니다. 최초 회수봉 +1은 부품 3개만 사용합니다.",
+      "aliases": ["REM_REDELIVERY_WALLET_PART", "REM_B_WALLET_PART", "REM_SEAL_WALLET_PART"],
+      "offerIds": ["REDELIVERY_T1", "B_T1", "C_T1"]
+    },
+    {
+      "id": "REM_POSTMARK_ALLOY", "name": "소인 합금", "icon": "alloy",
+      "detail": "1-2 구호품 회수길의 재배달 보상으로 지급됩니다. 무기 정비에 사용하며 목표 +n 단계마다 부품 3n개와 합금 n개가 필요합니다. 최초 회수봉 +1에는 필요하지 않습니다.",
+      "aliases": ["REM_REDELIVERY_WALLET_ALLOY"], "offerIds": ["REDELIVERY_T1"]
+    },
+    {
+      "id": "REM_REINFORCEMENT_FABRIC", "name": "보강 원단", "icon": "fabric",
+      "detail": "반송품 회수 정산에서 지급됩니다. 조끼·장갑 정비에 사용하며 목표 +n 단계마다 부품 3n개와 원단 n개가 필요합니다. 최대 +5까지 정비할 수 있습니다.",
+      "aliases": ["REM_B_WALLET_FABRIC"], "offerIds": ["B_T1"]
+    },
+    {
+      "id": "REM_SEAL_RESIDUE", "name": "봉인 잔재", "icon": "residue",
+      "detail": "반송국 진압 정산에서 지급됩니다. 현재 연결된 소비 정비는 없습니다.",
+      "aliases": ["REM_SEAL_WALLET_RESIDUE"], "offerIds": ["C_T1"]
+    }
+  ]
+}

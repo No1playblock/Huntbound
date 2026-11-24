@@ -1,0 +1,165 @@
+{
+  "schema": 1,
+  "placements": [
+    {
+      "id": "r1-lamp-west-rear",
+      "resource": "Delivery/Environment/warehouse-worklight",
+      "surface": "upright",
+      "position": {
+        "x": -7.05,
+        "y": -0.3,
+        "z": 3.8
+      },
+      "scale": {
+        "x": 0.45,
+        "y": 0.45,
+        "z": 1
+      },
+      "sortingOrder": 85
+    },
+    {
+      "id": "r1-lamp-west-front",
+      "resource": "Delivery/Environment/warehouse-worklight",
+      "surface": "upright",
+      "position": {
+        "x": -7.2,
+        "y": -0.35,
+        "z": -2.6
+      },
+      "scale": {
+        "x": 0.58,
+        "y": 0.58,
+        "z": 1
+      },
+      "sortingOrder": 105
+    },
+    {
+      "id": "r1-telegraph",
+      "resource": "Delivery/Environment/BakeryAlley103/telegraph-pole",
+      "surface": "upright",
+      "position": {
+        "x": -5.9,
+        "y": -0.22,
+        "z": 6.2
+      },
+      "scale": {
+        "x": 0.52,
+        "y": 0.52,
+        "z": 1
+      },
+      "sortingOrder": 74
+    },
+    {
+      "id": "r1-near-pipe",
+      "resource": "Delivery/Environment/BakeryAlley103/wall-pipes",
+      "surface": "upright",
+      "position": {
+        "x": 7.15,
+        "y": -0.3,
+        "z": -4.55
+      },
+      "scale": {
+        "x": 0.58,
+        "y": 0.58,
+        "z": 1
+      },
+      "sortingOrder": 160
+    },
+    {
+      "id": "r1-cargo-0",
+      "resource": "Delivery/Environment/BakeryAlley073/mail-crate",
+      "surface": "upright",
+      "position": {
+        "x": -5.1,
+        "y": 0,
+        "z": 1.6
+      },
+      "scale": {
+        "x": 0.27,
+        "y": 0.27,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "r1-cargo-1",
+      "resource": "Delivery/Environment/BakeryAlley073/mail-sack",
+      "surface": "upright",
+      "position": {
+        "x": -4.95,
+        "y": 0,
+        "z": 0.85
+      },
+      "scale": {
+        "x": 0.24,
+        "y": 0.24,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "r1-cargo-2",
+      "resource": "Delivery/Environment/BakeryAlley073/mail-sack",
+      "surface": "upright",
+      "position": {
+        "x": -0.6,
+        "y": 0,
+        "z": 3.2
+      },
+      "scale": {
+        "x": 0.25,
+        "y": 0.25,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "r1-cargo-3",
+      "resource": "Delivery/Environment/BakeryAlley073/mail-sack",
+      "surface": "upright",
+      "position": {
+        "x": 0.1,
+        "y": 0,
+        "z": 3.1
+      },
+      "scale": {
+        "x": 0.24,
+        "y": 0.24,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "r1-cargo-4",
+      "resource": "Delivery/Environment/BakeryAlley073/mail-crate",
+      "surface": "upright",
+      "position": {
+        "x": 0.8,
+        "y": 0,
+        "z": 3.1
+      },
+      "scale": {
+        "x": 0.26,
+        "y": 0.26,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "r1-cargo-5",
+      "resource": "Delivery/Environment/BakeryAlley073/mail-crate",
+      "surface": "upright",
+      "position": {
+        "x": 4.85,
+        "y": 0,
+        "z": 2.9
+      },
+      "scale": {
+        "x": 0.29,
+        "y": 0.29,
+        "z": 1
+      },
+      "sortingOrder": 100
+    }
+  ]
+}

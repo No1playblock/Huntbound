@@ -1,0 +1,12 @@
+{
+  "title":"봉인 해제전 C · 개발 검수", "notice":"검수 전용 · 저체력 적 · 같은 평면 전장 2라운드 · 제품 난도/보상 아님 · 저장 없음",
+  "start":"처음부터 재도전", "pause":"일시정지 / 재개", "closeRun":"도전 포기", "attack":"공격", "dodge":"회피", "special":"흡수 / 재발송",
+  "confirm":"도전 완료 확인 · 지급 없음", "completed":"검수 도전 완료 · 보상/해금은 기록하지 않습니다.",
+  "failed":"실패 · 체력과 보관 공격을 초기화하고 처음부터 재도전하세요.", "closed":"도전을 포기했습니다.",
+  "preparing":"다음 감독기 전투 준비 {0:0.0}초 · HP/미사용 보관 유지 · 준비 중 전투 입력 없음",
+  "fighting":"보라 예고가 닿기 직전 흡수. 버튼을 놓고 다시 누르면 보관 공격을 재발송합니다.", "eligible":"두 전투를 제압했습니다. 완료를 명시 확인하세요.",
+  "statusFormat":"{0} / {1}라운드  |  {2}  |  HP {3}/{4}  |  보관 {5}  |  남은 적 {6}",
+  "roundNames":["정예 순찰기", "창고 감독기"], "empty":"없음", "held":"한 통", "player":"렘",
+  "keys":"WASD 이동 · J 공격 · K 회피 · L 흡수/재발송(누름/놓음) · 전장 클릭 조준 · 방향 버튼 지원",
+  "moveKeys":["W","A","S","D"], "attackKey":"J", "dodgeKey":"K", "specialKey":"L", "initialSprite":"Delivery/Art/lem-attack-01-01"
+}

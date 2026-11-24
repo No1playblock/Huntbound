@@ -1,0 +1,361 @@
+{
+  "walk": {
+    "sprites": ["Delivery/Art/lem-walk-01", "Delivery/Art/lem-walk-02", "Delivery/Art/lem-walk-03", "Delivery/Art/lem-walk-04", "Delivery/Art/lem-walk-05", "Delivery/Art/lem-walk-06", "Delivery/Art/lem-walk-07", "Delivery/Art/lem-walk-08"],
+    "starts": [0, 0.05, 0.10, 0.15, 0.20, 0.25, 0.30, 0.35], "duration": 0.40, "minimumDistance": 0.00001
+  },
+  "contactFx": {
+    "sprite": "Delivery/Art/lem-postmark-contact", "worldSize": 0.36, "lifetime": 0.08,
+    "heightFraction": 0.5, "surfaceInsetRatio": 0.04, "surfaceAlphaThreshold": 0.1, "depthOffset": 0.01, "sortingOffset": 1,
+    "alphaTimes": [0, 0.02, 0.05, 0.08], "alphas": [1, 0.75, 0.4, 0]
+  },
+  "markedSymbol": "[봉투]",
+  "dangerSymbol": "/// [위험]",
+  "candidateSymbol": "> <",
+  "absorbReadyAction": "지금 흡수",
+  "enemyCountFormat": "남은 적 {0}",
+  "attacks": [
+    {
+      "id": "patrol-marked",
+      "kind": "dash",
+      "absorbable": true,
+      "resendId": "patrol-dash",
+      "signalStyleId": "absorbable",
+      "warningSeconds": 0.8,
+      "duration": 0.35,
+      "distance": 3.5,
+      "width": 0.4,
+      "damage": 18
+    },
+    {
+      "id": "patrol-ordinary",
+      "kind": "dash",
+      "absorbable": false,
+      "resendId": "",
+      "signalStyleId": "danger",
+      "warningSeconds": 0.8,
+      "duration": 0.35,
+      "distance": 3.5,
+      "width": 0.4,
+      "damage": 18
+    }
+  ],
+  "resends": [
+    {
+      "id": "patrol-dash",
+      "kind": "dash",
+      "duration": 0.28,
+      "distance": 3,
+      "width": 0.6,
+      "damage": 24,
+      "guardDamage": 24
+    }
+  ],
+  "enemyPattern": [
+    "patrol-marked",
+    "patrol-ordinary"
+  ],
+  "titleHeading": "미배달국",
+  "titleSubtitle": "DEAD LETTER SHIFT",
+  "startLabel": "첫 배달 시작",
+  "absorbArt": {
+    "poseSprites": [
+      "Delivery/Art/Absorption/lem-guard",
+      "Delivery/Art/Absorption/lem-flip-01",
+      "Delivery/Art/Absorption/lem-flip-02",
+      "Delivery/Art/Absorption/lem-flip-03",
+      "Delivery/Art/Absorption/lem-flip-04",
+      "Delivery/Art/Absorption/lem-flip-05",
+      "Delivery/Art/Absorption/lem-flip-06",
+      "Delivery/Art/Absorption/lem-flip-07",
+      "Delivery/Art/Absorption/lem-flip-08",
+      "Delivery/Art/Absorption/lem-guard"
+    ],
+    "poseStarts": [
+      0.0,
+      0.02,
+      0.055,
+      0.095,
+      0.145,
+      0.195,
+      0.245,
+      0.3,
+      0.35,
+      0.39
+    ],
+    "slotAnchors": [
+      {
+            "x": 0.5748460492642354,
+            "y": 0.5594739683301343
+      },
+      {
+            "x": 0.5727603971634526,
+            "y": 0.49514252948885973
+      },
+      {
+            "x": 0.48745156053623795,
+            "y": 0.684558284457478
+      },
+      {
+            "x": 0.43949091406042934,
+            "y": 0.737436224489796
+      },
+      {
+            "x": 0.4173354237528345,
+            "y": 0.5381556919642857
+      },
+      {
+            "x": 0.5635224948875256,
+            "y": 0.6427722392638037
+      },
+      {
+            "x": 0.5662694099378882,
+            "y": 0.6402989130434783
+      },
+      {
+            "x": 0.6027553829515288,
+            "y": 0.49434252408809365
+      },
+      {
+            "x": 0.5483635909393738,
+            "y": 0.5791399483677548
+      },
+      {
+            "x": 0.5748460492642354,
+            "y": 0.5594739683301343
+      }
+],
+    "heightBaked": true,
+    "intakeSprites": [
+      "Delivery/Art/Absorption/lem-intake-01",
+      "Delivery/Art/Absorption/lem-intake-02",
+      "Delivery/Art/Absorption/lem-intake-03",
+      "Delivery/Art/Absorption/lem-intake-04",
+      "Delivery/Art/Absorption/lem-intake-05",
+      "Delivery/Art/Absorption/lem-intake-06"
+    ],
+    "intakeStarts": [
+      0.0,
+      0.024,
+      0.048,
+      0.072,
+      0.096,
+      0.12
+    ],
+    "intakeScale": 0.3,
+    "intakeDuration": 0.144
+  },
+  "absorbLeadSeconds": 0.19,
+  "absorbRetrySeconds": 0,
+  "absorbFlipSeconds": 0.42,
+  "absorbRetreatSeconds": 0.3,
+  "absorbRetreatDistance": 0.8,
+  "absorbOtherInvulnSeconds": 0.18,
+  "absorbHeight": 0.9,
+  "absorbMailSeconds": 0.18,
+  "absorbMailHeight": 1.2,
+  "absorbMailSize": {
+    "x": 0.3,
+    "y": 0.18
+  },
+  "absorbReady": "지금 흡수 · 특수 버튼",
+  "absorbBusy": "흡수 중 · 착지 뒤 새로 누르세요",
+  "absorbedHeld": "돌진 한 통 확보 · 착지 중",
+  "releaseSpecial": "보관 완료 · 버튼을 놓고 새로 누르세요",
+  "absorbLockedAction": "착지 중",
+  "releaseSpecialAction": "버튼 놓기",
+  "absorbMailColor": {
+    "r": 1,
+    "g": 0.85,
+    "b": 0.35,
+    "a": 1
+  },
+  "absorbEarly": "너무 일러요 · 돌진이 닿기 직전에",
+  "absorbLate": "늦었어요 · 다음 돌진을 보세요",
+  "absorbMiss": "닿지 않는 돌진 · 방향을 확인하세요",
+  "absorbOrdinary": "일반 돌진 · 회피하세요",
+  "absorbRetry": "다시 누를 준비 중",
+  "hit": "명중",
+  "patrolName": "회수 순찰기",
+  "entry": "첫 배달 · 렘 2타 테스트",
+  "empty": "보관함 비어 있음",
+  "followFrom": 0.08,
+  "reinforcedBonus": 2,
+  "received": "받았다. 이제 돌려보내면 돼.",
+  "guardDamage": 12,
+  "enemySpawn": {
+    "x": 1.75,
+    "y": 0
+  },
+  "clips": [
+    {
+      "impactFrame": 5,
+      "sprites": [
+        "Delivery/Art/lem-attack-01-01",
+        "Delivery/Art/lem-attack-01-02",
+        "Delivery/Art/lem-attack-01-03",
+        "Delivery/Art/lem-attack-01-04",
+        "Delivery/Art/lem-attack-01-05",
+        "Delivery/Art/lem-attack-01-06",
+        "Delivery/Art/lem-attack-01-07",
+        "Delivery/Art/lem-attack-01-08",
+        "Delivery/Art/lem-attack-01-09",
+        "Delivery/Art/lem-attack-01-10",
+        "Delivery/Art/lem-attack-01-11"
+      ],
+      "duration": 0.43,
+      "starts": [
+        0,
+        0.035,
+        0.07,
+        0.1,
+        0.13,
+        0.165,
+        0.2,
+        0.24,
+        0.28,
+        0.335,
+        0.385
+      ]
+    },
+    {
+      "impactFrame": 4,
+      "sprites": [
+        "Delivery/Art/lem-attack-02-01",
+        "Delivery/Art/lem-attack-02-02",
+        "Delivery/Art/lem-attack-02-03",
+        "Delivery/Art/lem-attack-02-04",
+        "Delivery/Art/lem-attack-02-05",
+        "Delivery/Art/lem-attack-02-06",
+        "Delivery/Art/lem-attack-02-07",
+        "Delivery/Art/lem-attack-02-08",
+        "Delivery/Art/lem-attack-02-09",
+        "Delivery/Art/lem-attack-02-10"
+      ],
+      "duration": 0.395,
+      "starts": [
+        0,
+        0.035,
+        0.065,
+        0.095,
+        0.13,
+        0.165,
+        0.205,
+        0.25,
+        0.295,
+        0.35
+      ]
+    }
+  ],
+  "enemySprite": "Delivery/Art/recovery-patrol-idle",
+  "recoveryText": "돌진 회수 · 반격 기회",
+  "speedScale": 0.8,
+  "speed": 3,
+  "intercept": "흡수",
+  "exit": "타이틀",
+  "continueLabel": "미루에게 배달",
+  "miss": "빗맞음",
+  "initialForward": {
+    "x": 1,
+    "y": 0
+  },
+  "defeat": "배달 중단 · 다시 도전하세요",
+  "instructions": "이동 · 회수봉 두 번 · 회피 · 돌진 직전 흡수",
+  "dodgeSpeed": 7,
+  "attackDamage": 12,
+  "markedWarning": "흡수 가능한 돌진 · 닿기 직전 흡수",
+  "failed": "가로채기 실패 · 돌진을 피하세요",
+  "followUntil": 0.24,
+  "dodge": "회피",
+  "cameraDistance": 9,
+  "fieldOfView": 48,
+  "arcDegrees": 120,
+  "normalWarning": "일반 돌진 · 회피하세요",
+  "attack": "회수봉",
+  "resend": "재발송",
+  "victory": "미루에게 답장을 배달했습니다",
+  "held": "돌진 한 통 보관 · 재발송 가능",
+  "dodgeCooldown": 0.7,
+  "blocked": "지금은 특수 행동을 쓸 수 없습니다",
+  "font": "HuntExpansion/Fonts/NanumGothic-Regular",
+  "arena": {
+    "x": 4.5,
+    "y": 3
+  },
+  "dodgeDuration": 0.24,
+  "cameraPitch": 60,
+  "statusFormat": "HP {0}/{1}   {2} {3}/{4}   가드 {5}",
+  "linkAt": 0.24,
+  "enemyRest": 1.1,
+  "playerSpawn": {
+    "x": -0.65,
+    "y": 0
+  },
+  "enemyScale": 0.3,
+  "enemyGuard": 24,
+  "playerScale": 0.3,
+  "enemyHealth": 72,
+  "restart": "다시 시작",
+  "health": 100,
+  "title": "제빵소 앞 · 회수 순찰기를 제압하세요",
+  "range": 1.5,
+  "attackMoveScale": 0.35,
+  "resendPreview": "재발송 방향 · 이동 스틱으로 조준",
+  "backgroundColor": {
+    "b": 0.12,
+    "a": 1,
+    "r": 0.075,
+    "g": 0.09
+  },
+  "floorColor": {
+    "b": 0.34,
+    "a": 1,
+    "r": 0.32,
+    "g": 0.36
+  },
+  "ordinaryColor": {
+    "b": 0.2,
+    "a": 1,
+    "r": 0.95,
+    "g": 0.2
+  },
+  "markedColor": {
+    "b": 1,
+    "a": 1,
+    "r": 0.7,
+    "g": 0.3
+  },
+  "previewColor": {
+    "b": 1,
+    "a": 0.3,
+    "r": 0.2,
+    "g": 0.75
+  },
+  "shadowColor": {
+    "b": 0.04,
+    "a": 0.5,
+    "r": 0.03,
+    "g": 0.025
+  },
+  "envelopeIcon": "Delivery/Art/Markers/absorb-envelope",
+  "dangerIcon": "Delivery/Art/Markers/danger-triangle",
+  "absorbCueIcon": "Delivery/Art/Markers/absorb-brackets-closed",
+  "signalHeight": 28,
+  "cueHeight": 48,
+  "signalLift": 1.1,
+  "cueLift": 0,
+  "warningPixelsPerUnit": 128,
+  "warningLineWidth": 0.035,
+  "warningBackingWidth": 0.018,
+  "warningStripeSpacing": 0.25,
+  "enemyShadowSize": {
+    "x": 1.22,
+    "y": 0.48
+  },
+  "warningBackingColor": {
+    "r": 0.05,
+    "g": 0.035,
+    "b": 0.08,
+    "a": 1
+  },
+  "warningPurpleLineWidth": 0.07
+}

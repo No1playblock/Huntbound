@@ -1,0 +1,598 @@
+{
+  "schema": 1,
+  "framesFrozen": true,
+  "maxInstances": 48,
+  "maxTrackedEvents": 4096,
+  "sortingOffset": -2,
+  "terminalMaxDelta": 0.05,
+  "projectiles": [
+    {
+      "id": "seal-red",
+      "incomingAttackId": "sealer-shot",
+      "outgoingResendId": null,
+      "sourceSilhouetteId": null,
+      "resource": "Delivery/Art/INT096/Projectiles/seal-red",
+      "sha256": "409919a62387b353cf6eda0ebc6fb70ca525c940dbb59643ef02ef65c7e54de3",
+      "originalSourceSha256": "7f96f4c5ce14a3391a247f1c29068425036d432ba424d12b42c3457c70ce53a5",
+      "fullCanvasWorldWidth": 0.38667,
+      "pixelsPerUnit": 128,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "seal-purple",
+      "incomingAttackId": "sealer-purple-shot",
+      "outgoingResendId": null,
+      "sourceSilhouetteId": null,
+      "resource": "Delivery/Art/INT096/Projectiles/seal-purple",
+      "sha256": "cae2a31e8d08283a9748542f31baffb36472d96c83af8128f0d5fc4adac27476",
+      "originalSourceSha256": "0fd8698912deeaf12068157ed81ea680507181b9b92b0591315c0b4434c07d5e",
+      "fullCanvasWorldWidth": 0.36,
+      "pixelsPerUnit": 128,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "pressure-purple",
+      "incomingAttackId": "int077-pressure-shot",
+      "outgoingResendId": null,
+      "sourceSilhouetteId": null,
+      "resource": "Delivery/Art/INT096/Projectiles/pressure-purple",
+      "sha256": "76b4c0f54c1ec2df00be99f2b0ef69899bcf887feece9777c5ac5764fad82ab3",
+      "originalSourceSha256": "16d284b74e53567effa311e5cc3e656500e8eaa9f8ba77647318bdba2b6e85a1",
+      "fullCanvasWorldWidth": 0.45333,
+      "pixelsPerUnit": 128,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "return-seal",
+      "incomingAttackId": null,
+      "outgoingResendId": "seal-return",
+      "sourceSilhouetteId": "Delivery/Art/sealing-machine-idle",
+      "resource": "Delivery/Art/INT096/Projectiles/return-seal",
+      "sha256": "ad27c5e1b3783298980b28b184e7ae2828f2f0ab1f9a0acfc6cb416991b52d40",
+      "originalSourceSha256": "7579507e3939548de21b5888329d30ece2c1f36c6b540140c8c007b779541ae5",
+      "fullCanvasWorldWidth": 0.46667,
+      "pixelsPerUnit": 128,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    },
+    {
+      "id": "return-pressure",
+      "incomingAttackId": null,
+      "outgoingResendId": "seal-return",
+      "sourceSilhouetteId": "Delivery/EnemyMotion/int077-pressure-mailer/idle/frame-00",
+      "resource": "Delivery/Art/INT096/Projectiles/return-pressure",
+      "sha256": "300d6589d1c9f22be7b30436e099d3e30b52225759ea40d60a6828d608fc6f07",
+      "originalSourceSha256": "770dcc8ed849037e09b13be4aaa2dd1e9989411a1b44bb0ece50cad89d6d943a",
+      "fullCanvasWorldWidth": 0.48,
+      "pixelsPerUnit": 128,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      }
+    }
+  ],
+  "clips": [
+    {
+      "id": "lem-sweep-01",
+      "plane": "billboard",
+      "sprites": [
+        "Delivery/CombatVfx/INT096/lem-sweep-01/frame-00",
+        "Delivery/CombatVfx/INT096/lem-sweep-01/frame-01",
+        "Delivery/CombatVfx/INT096/lem-sweep-01/frame-02",
+        "Delivery/CombatVfx/INT096/lem-sweep-01/frame-03"
+      ],
+      "sha256": [
+        "c064fd3a93550eb3e52f6a6a1118a45a179368eb8c8049106f0097114a6cb1c5",
+        "44e39048072ac5f03f994641fe46f14f8b0f23c2518f8aed0b272e4d6c58fc52",
+        "ec7913b87ec0c692e5127e2e2f2c85e46167fa45ef6f5933e36f8e63e10f28c1",
+        "b45a51b3604a9d1d9cd82f7e0ddf454cf074a021e1c3004abde0ef943deb181e"
+      ],
+      "starts": [
+        0.0,
+        0.02,
+        0.04,
+        0.07
+      ],
+      "duration": 0.1,
+      "fullCanvasWorldWidth": 1.35,
+      "pixelsPerUnit": 100,
+      "pivot": {
+        "x": 0.75,
+        "y": 0.5833333333333333
+      },
+      "mirrorForLeft": true,
+      "authoredGroundCompression": 1.0,
+      "bodyAnchors": [
+        {
+          "directionId": "horizontal",
+          "sprite": "Delivery/Art/lem-attack-01-05",
+          "sha256": "33680df6d81acfecf712344acee1ae96e8bd4939f7d06f116acd769059f51087",
+          "gripPx": {
+            "x": 587,
+            "y": 357
+          },
+          "hookPx": {
+            "x": 820,
+            "y": 344
+          },
+          "referenceCanvas": {
+            "x": 896,
+            "y": 640
+          }
+        },
+        {
+          "directionId": "far",
+          "sprite": "Delivery/Art/HookDiagonal/far-hit1",
+          "sha256": "4fbcd32023ae511291c7c86c54552b2962ce556331995208333789233deb33f5",
+          "gripPx": {
+            "x": 616,
+            "y": 350
+          },
+          "hookPx": {
+            "x": 773,
+            "y": 287
+          },
+          "referenceCanvas": {
+            "x": 896,
+            "y": 640
+          }
+        },
+        {
+          "directionId": "near",
+          "sprite": "Delivery/Art/HookDiagonal/near-hit1",
+          "sha256": "4861a7a5dc59baa32f92b694c3e070e49697bf827ce19e2df53c323e2e0c4598",
+          "gripPx": {
+            "x": 561,
+            "y": 420
+          },
+          "hookPx": {
+            "x": 802,
+            "y": 473
+          },
+          "referenceCanvas": {
+            "x": 896,
+            "y": 640
+          }
+        },
+        {
+          "directionId": "horizontal-right",
+          "sprite": "Delivery/LemApproved/attack-right/frame02",
+          "sha256": "8e456214da00e56ff0761145f38edd722ea182b0a6485c7aae0b30aa55d287f1",
+          "gripPx": {
+            "x": 489,
+            "y": 445
+          },
+          "hookPx": {
+            "x": 594,
+            "y": 499
+          },
+          "referenceCanvas": {
+            "x": 896,
+            "y": 640
+          }
+        },
+        {
+          "directionId": "horizontal-left",
+          "sprite": "Delivery/LemApproved/attack-left/frame02",
+          "sha256": "c3f8c16f07afc55bd56149a22122b359449495827d3efb8b56e5fde344ebdd10",
+          "gripPx": {
+            "x": 418,
+            "y": 442
+          },
+          "hookPx": {
+            "x": 266,
+            "y": 499
+          },
+          "referenceCanvas": {
+            "x": 896,
+            "y": 640
+          }
+        }
+      ]
+    },
+    {
+      "id": "lem-sweep-02",
+      "plane": "billboard",
+      "sprites": [
+        "Delivery/CombatVfx/INT096/lem-sweep-02/frame-00",
+        "Delivery/CombatVfx/INT096/lem-sweep-02/frame-01",
+        "Delivery/CombatVfx/INT096/lem-sweep-02/frame-02",
+        "Delivery/CombatVfx/INT096/lem-sweep-02/frame-03"
+      ],
+      "sha256": [
+        "d9d666bf0ca1b0bb2839c160a6bdfacc0efd33e60cddd56fea6e3a078ab46ee1",
+        "3fb19d1da6bafb94ebf5dc27a70a92ef770f91d05d7565319695a64513fe0035",
+        "905456a1288c52bc5bd53f4fb5d8359be8071f0521b4c0d0931ad6d4e81618fc",
+        "54afe2f2ec7b39a42f39bb2687ceaf40388aabe4791c110537e6927681661b5f"
+      ],
+      "starts": [
+        0.0,
+        0.02,
+        0.04,
+        0.07
+      ],
+      "duration": 0.1,
+      "fullCanvasWorldWidth": 1.24,
+      "pixelsPerUnit": 100,
+      "pivot": {
+        "x": 0.75,
+        "y": 0.23958333333333337
+      },
+      "mirrorForLeft": true,
+      "authoredGroundCompression": 1.0,
+      "bodyAnchors": [
+        {
+          "directionId": "horizontal",
+          "sprite": "Delivery/Art/lem-attack-02-04",
+          "sha256": "fd9303773884a8330295d7e8383fc5d662a3864c2a8428f8d0515cb2b203ae24",
+          "gripPx": {
+            "x": 404,
+            "y": 351
+          },
+          "hookPx": {
+            "x": 725,
+            "y": 335
+          },
+          "referenceCanvas": {
+            "x": 896,
+            "y": 640
+          }
+        },
+        {
+          "directionId": "far",
+          "sprite": "Delivery/Art/HookDiagonal/far-hit2",
+          "sha256": "0c013efb10b152ab2b2dbd576a30d8bb383710fa1a8b79b17d418804916a6356",
+          "gripPx": {
+            "x": 513,
+            "y": 377
+          },
+          "hookPx": {
+            "x": 787,
+            "y": 304
+          },
+          "referenceCanvas": {
+            "x": 896,
+            "y": 640
+          }
+        },
+        {
+          "directionId": "near",
+          "sprite": "Delivery/Art/HookDiagonal/near-hit2",
+          "sha256": "bd255ab4504c3992dcd2fb4a6b8260c562f7013d6a49b57fb84ffacffb4cf444",
+          "gripPx": {
+            "x": 504,
+            "y": 397
+          },
+          "hookPx": {
+            "x": 781,
+            "y": 452
+          },
+          "referenceCanvas": {
+            "x": 896,
+            "y": 640
+          }
+        },
+        {
+          "directionId": "horizontal-right",
+          "sprite": "Delivery/LemApproved/attack-right/frame06",
+          "sha256": "9f8de970e07a71a17e11bf05772e788776373926d2c2a89f442b4d9be3e4ff14",
+          "gripPx": {
+            "x": 369,
+            "y": 445
+          },
+          "hookPx": {
+            "x": 284,
+            "y": 532
+          },
+          "referenceCanvas": {
+            "x": 896,
+            "y": 640
+          }
+        },
+        {
+          "directionId": "horizontal-left",
+          "sprite": "Delivery/LemApproved/attack-left/frame06",
+          "sha256": "d55769532386066620eefbb32b9cf5f3651d449416fe26c1fad19b0e0d4773b8",
+          "gripPx": {
+            "x": 539,
+            "y": 431
+          },
+          "hookPx": {
+            "x": 630,
+            "y": 499
+          },
+          "referenceCanvas": {
+            "x": 896,
+            "y": 640
+          }
+        }
+      ]
+    },
+    {
+      "id": "drive-kick",
+      "plane": "billboard",
+      "sprites": [
+        "Delivery/CombatVfx/INT096/drive-kick/frame-00",
+        "Delivery/CombatVfx/INT096/drive-kick/frame-01",
+        "Delivery/CombatVfx/INT096/drive-kick/frame-02",
+        "Delivery/CombatVfx/INT096/drive-kick/frame-03"
+      ],
+      "sha256": [
+        "27742320f13b249dac6be716a9babc171ac8eaceff2dc81807fa2e04edccee55",
+        "aa94cd915cd679273e1aa2b593dd29e91687d2c7a8ef487496e86486f40b5fc9",
+        "98ba95a21a522a4c0274f6b9f8f9891073775cbe279370cd03115eb09d0a412a",
+        "5a9b1672a49d0514c95e06d0e7ed24dbe219ceb2053caeb889789ee4f1a60eab"
+      ],
+      "starts": [
+        0.0,
+        0.03,
+        0.07,
+        0.12
+      ],
+      "duration": 0.18,
+      "fullCanvasWorldWidth": 1.15,
+      "pixelsPerUnit": 100,
+      "pivot": {
+        "x": 0.8489583333333334,
+        "y": 0.26041666666666663
+      },
+      "mirrorForLeft": true,
+      "authoredGroundCompression": 1.0,
+      "bodyAnchors": []
+    },
+    {
+      "id": "drive-brake",
+      "plane": "billboard",
+      "sprites": [
+        "Delivery/CombatVfx/INT096/drive-brake/frame-00",
+        "Delivery/CombatVfx/INT096/drive-brake/frame-01",
+        "Delivery/CombatVfx/INT096/drive-brake/frame-02",
+        "Delivery/CombatVfx/INT096/drive-brake/frame-03"
+      ],
+      "sha256": [
+        "ee9e5a64e9fa882db751922673ea940ecd0ed3de754105f43b21c51b6e91032a",
+        "d832e3d0a873e7cc295e4adb182fc1c87d78568ac5a12f51de54c1435b1a6442",
+        "7e29bc1ef388f5016b90f8d665c93e8cee8222460b0d068d054fb49e34d5f298",
+        "18410e1ffee2e62bb946171798e7b384206d68f985701664f5aa029d2b0b4aee"
+      ],
+      "starts": [
+        0.0,
+        0.03,
+        0.07,
+        0.12
+      ],
+      "duration": 0.19,
+      "fullCanvasWorldWidth": 1.2,
+      "pixelsPerUnit": 100,
+      "pivot": {
+        "x": 0.8489583333333334,
+        "y": 0.26041666666666663
+      },
+      "mirrorForLeft": true,
+      "authoredGroundCompression": 1.0,
+      "bodyAnchors": []
+    },
+    {
+      "id": "pressure-ring",
+      "plane": "groundEllipse",
+      "sprites": [
+        "Delivery/CombatVfx/INT096/pressure-ring/frame-00",
+        "Delivery/CombatVfx/INT096/pressure-ring/frame-01",
+        "Delivery/CombatVfx/INT096/pressure-ring/frame-02",
+        "Delivery/CombatVfx/INT096/pressure-ring/frame-03"
+      ],
+      "sha256": [
+        "cd2af5e06937ed8cec83793a88fc8404e6b7d4c6be012c0c8d8cae16d14dcccb",
+        "9db3108e428a5f3d7adbbfa53878d79a89b1facabfdc498b7813d3066f26bfbc",
+        "9a753a781e41a901249ea8b8189cbe298db77c4e4647965eecf8be242746157b",
+        "76970c1fa421480443ce40a10269001f78bcde980518598d6c6cd60c42c3e312"
+      ],
+      "starts": [
+        0.0,
+        0.02,
+        0.05,
+        0.09
+      ],
+      "duration": 0.14,
+      "fullCanvasWorldWidth": 3.2,
+      "pixelsPerUnit": 100,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "mirrorForLeft": false,
+      "authoredGroundCompression": 0.3798449612403101,
+      "bodyAnchors": []
+    },
+    {
+      "id": "pressure-chips",
+      "plane": "groundEllipse",
+      "sprites": [
+        "Delivery/CombatVfx/INT096/pressure-chips/frame-00",
+        "Delivery/CombatVfx/INT096/pressure-chips/frame-01",
+        "Delivery/CombatVfx/INT096/pressure-chips/frame-02",
+        "Delivery/CombatVfx/INT096/pressure-chips/frame-03"
+      ],
+      "sha256": [
+        "4a90019585015a185a737bacc3ff853a22ad52abfc5e2ab2e9878b5979aa0fd7",
+        "624dab068ce464220fe42771483e83086a8c54c05c12b4520be39d09d90ee086",
+        "00436fff90c8d7f589efc348f3efd5650ab5212bae4406fde705ab68f9eb4775",
+        "1738212b4a4852244a8c6320c1c03abe9fc5837ab700b5c604627d2b2968c943"
+      ],
+      "starts": [
+        0.0,
+        0.02,
+        0.06,
+        0.11
+      ],
+      "duration": 0.17,
+      "fullCanvasWorldWidth": 1.1,
+      "pixelsPerUnit": 100,
+      "pivot": {
+        "x": 0.5,
+        "y": 0.5
+      },
+      "mirrorForLeft": false,
+      "authoredGroundCompression": 0.42071197411003236,
+      "bodyAnchors": []
+    }
+  ],
+  "basic": [
+    {
+      "attackNumber": 1,
+      "cues": [
+        {
+          "clipId": "lem-sweep-01",
+          "widthMultiplier": 1,
+          "fullCanvasWorldWidthOverride": 0
+        }
+      ]
+    },
+    {
+      "attackNumber": 2,
+      "cues": [
+        {
+          "clipId": "lem-sweep-02",
+          "widthMultiplier": 1,
+          "fullCanvasWorldWidthOverride": 0
+        }
+      ]
+    }
+  ],
+  "enemies": [
+    {
+      "attackDefinitionId": "patrol-marked",
+      "referenceRadius": 0,
+      "active": [
+        {
+          "clipId": "drive-kick",
+          "widthMultiplier": 1,
+          "fullCanvasWorldWidthOverride": 0
+        }
+      ],
+      "complete": [
+        {
+          "clipId": "drive-brake",
+          "widthMultiplier": 1,
+          "fullCanvasWorldWidthOverride": 0
+        }
+      ]
+    },
+    {
+      "attackDefinitionId": "patrol-ordinary",
+      "referenceRadius": 0,
+      "active": [
+        {
+          "clipId": "drive-kick",
+          "widthMultiplier": 1,
+          "fullCanvasWorldWidthOverride": 0
+        }
+      ],
+      "complete": [
+        {
+          "clipId": "drive-brake",
+          "widthMultiplier": 1,
+          "fullCanvasWorldWidthOverride": 0
+        }
+      ]
+    },
+    {
+      "attackDefinitionId": "supervisor-dash",
+      "referenceRadius": 0,
+      "active": [
+        {
+          "clipId": "drive-kick",
+          "widthMultiplier": 1.4,
+          "fullCanvasWorldWidthOverride": 0
+        }
+      ],
+      "complete": [
+        {
+          "clipId": "drive-brake",
+          "widthMultiplier": 1.4,
+          "fullCanvasWorldWidthOverride": 0
+        }
+      ]
+    },
+    {
+      "attackDefinitionId": "int077-rotor-lateral",
+      "referenceRadius": 0,
+      "active": [
+        {
+          "clipId": "drive-kick",
+          "widthMultiplier": 0.72,
+          "fullCanvasWorldWidthOverride": 0
+        }
+      ],
+      "complete": [
+        {
+          "clipId": "drive-brake",
+          "widthMultiplier": 0.72,
+          "fullCanvasWorldWidthOverride": 0
+        }
+      ]
+    },
+    {
+      "attackDefinitionId": "supervisor-pulse",
+      "referenceRadius": 2,
+      "active": [
+        {
+          "clipId": "pressure-ring",
+          "widthMultiplier": 1,
+          "fullCanvasWorldWidthOverride": 3.591
+        },
+        {
+          "clipId": "pressure-chips",
+          "widthMultiplier": 1,
+          "fullCanvasWorldWidthOverride": 1.3
+        }
+      ],
+      "complete": []
+    },
+    {
+      "attackDefinitionId": "int077-clamp-pulse",
+      "referenceRadius": 1.25,
+      "active": [
+        {
+          "clipId": "pressure-ring",
+          "widthMultiplier": 1,
+          "fullCanvasWorldWidthOverride": 2.244
+        },
+        {
+          "clipId": "pressure-chips",
+          "widthMultiplier": 1,
+          "fullCanvasWorldWidthOverride": 0.93
+        }
+      ],
+      "complete": []
+    },
+    {
+      "attackDefinitionId": "int077-rotor-pulse",
+      "referenceRadius": 1.5,
+      "active": [
+        {
+          "clipId": "pressure-ring",
+          "widthMultiplier": 1,
+          "fullCanvasWorldWidthOverride": 2.693
+        },
+        {
+          "clipId": "pressure-chips",
+          "widthMultiplier": 1,
+          "fullCanvasWorldWidthOverride": 1.0
+        }
+      ],
+      "complete": []
+    }
+  ]
+}

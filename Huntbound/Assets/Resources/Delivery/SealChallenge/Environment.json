@@ -1,0 +1,145 @@
+{
+  "layout": {
+    "schema": 1,
+    "rootName": "Seal C warehouse supervisor room",
+    "roomIds": [],
+    "arena": {
+      "x": 6,
+      "y": 4
+    },
+    "depthSortUnits": 10,
+    "placements": [
+      {
+        "id": "floor",
+        "resource": "Delivery/Environment/warehouse-floor-slate",
+        "surface": "ground",
+        "position": {
+          "x": 0,
+          "y": 0.004,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "tiled": true,
+        "size": {
+          "x": 12,
+          "y": 8
+        },
+        "sortingOrder": -99
+      },
+      {
+        "id": "water",
+        "resource": "Delivery/Environment/warehouse-canal-water",
+        "surface": "ground",
+        "position": {
+          "x": 0,
+          "y": -0.35,
+          "z": 0
+        },
+        "scale": {
+          "x": 1,
+          "y": 1,
+          "z": 1
+        },
+        "tiled": true,
+        "size": {
+          "x": 20,
+          "y": 16
+        },
+        "sortingOrder": -120
+      },
+      {
+        "id": "front",
+        "resource": "Delivery/Environment/warehouse-front-cut-face",
+        "surface": "front",
+        "position": {
+          "x": 0,
+          "y": 0,
+          "z": -4.01
+        },
+        "scale": {
+          "x": 1.5,
+          "y": 1,
+          "z": 1
+        },
+        "tiled": false,
+        "sortingOrder": -85
+      },
+      {
+        "id": "floodgate-sluice",
+        "resource": "Delivery/Environment/floodgate-sluice",
+        "surface": "upright",
+        "position": {
+          "x": -1.6,
+          "z": 4.02,
+          "y": 0
+        },
+        "scale": {
+          "z": 1,
+          "x": 0.35,
+          "y": 0.35
+        },
+        "tiled": false,
+        "sortingOrder": 100
+      },
+      {
+        "id": "floodgate-railing",
+        "resource": "Delivery/Environment/floodgate-railing",
+        "surface": "upright",
+        "position": {
+          "x": 2.9,
+          "z": 3.2,
+          "y": 0
+        },
+        "scale": {
+          "x": 0.5,
+          "z": 1,
+          "y": 0.5
+        },
+        "tiled": false,
+        "sortingOrder": 100
+      },
+      {
+        "id": "post-left",
+        "resource": "Delivery/Environment/warehouse-mooring-post",
+        "surface": "upright",
+        "position": {
+          "x": -6.6,
+          "y": -0.35,
+          "z": -4.5
+        },
+        "scale": {
+          "x": 0.8,
+          "y": 0.8,
+          "z": 0.8
+        },
+        "tiled": false,
+        "sortingOrder": 100
+      },
+      {
+        "id": "post-right",
+        "resource": "Delivery/Environment/warehouse-mooring-post",
+        "surface": "upright",
+        "position": {
+          "x": 6.6,
+          "y": -0.35,
+          "z": -4.5
+        },
+        "scale": {
+          "x": 0.8,
+          "y": 0.8,
+          "z": 0.8
+        },
+        "tiled": false,
+        "sortingOrder": 100
+      }
+    ],
+    "standalone": true,
+    "keepBaseFloor": false
+  },
+  "schemaVersion": 1,
+  "sourceLayout": "Delivery/Environment/WarehouseBoss"
+}

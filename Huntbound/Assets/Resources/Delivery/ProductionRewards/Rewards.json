@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "id": "REM_FORMAL_EQUIPMENT_REWARDS_V1",
+  "saveDirectory": "DeliveryProductionRewards/v1",
+  "tiers": [1, 2, 3],
+  "weaponPreview": "무기 1개 확정 · {0}종 균등 · {1}",
+  "armorPreview": "방어구 1개 확정 · {0}종 균등 · {1}",
+  "receiptFormat": "{0} 1개 · {1}등급 · {2}",
+  "pools": [
+    {"kind": 0, "definitionIds": ["REM_POSTMARK_STANDARD", "REM_WEAPON_RIVET", "REM_WEAPON_WEDGE", "REM_WEAPON_TWIN_RING", "REM_WEAPON_BRACED", "REM_WEAPON_CONDUCTOR"]},
+    {"kind": 1, "definitionIds": ["REM_VEST_WATERPROOF", "REM_VEST_PADDED", "REM_VEST_WORK", "REM_VEST_CIRCUIT", "REM_GLOVES_GRIP", "REM_GLOVES_COURIER", "REM_GLOVES_RELAY", "REM_GLOVES_PADDED"]}
+  ]
+}

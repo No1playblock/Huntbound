@@ -1,0 +1,296 @@
+{
+  "assets": [
+    {
+      "id": "ux29-inventory-background",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/background",
+      "width": 1672,
+      "height": 734
+    },
+    {
+      "id": "ux29-inventory-panel-equipment-main",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/panel-equipment-main",
+      "width": 1614,
+      "height": 644,
+      "left": 44,
+      "right": 44,
+      "top": 46,
+      "bottom": 40
+    },
+    {
+      "id": "ux29-inventory-panel-character-blueprint",
+      "resource": "Delivery/UiKitV3/UX029/Inventory086/panel-character-blueprint",
+      "width": 641,
+      "height": 735,
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    {
+      "id": "ux29-inventory-panel-owned-equipment",
+      "resource": "Delivery/UiKitV3/UX029/Inventory086/panel-owned-equipment",
+      "width": 699,
+      "height": 732,
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    {
+      "id": "ux29-inventory-panel-equipment-detail",
+      "resource": "Delivery/UiKitV3/UX029/Inventory086/panel-equipment-detail",
+      "width": 538,
+      "height": 789,
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    {
+      "id": "ux29-inventory-panel-equipment-material-tabs",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/panel-equipment-material-tabs",
+      "width": 519,
+      "height": 42
+    },
+    {
+      "id": "ux29-inventory-character-ram-portrait",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/character-ram-portrait",
+      "width": 161,
+      "height": 256
+    },
+    {
+      "id": "ux29-inventory-panel-owned-equipment-nameplate",
+      "resource": "Delivery/UiKitV3/UX029/Inventory086/panel-owned-equipment-nameplate",
+      "width": 351,
+      "height": 76,
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    {
+      "id": "ux29-inventory-panel-equipment-image",
+      "resource": "Delivery/UiKitV3/UX029/Inventory086/panel-equipment-image",
+      "width": 172,
+      "height": 183,
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    {
+      "id": "ux29-inventory-panel-equipped-status-on",
+      "resource": "Delivery/UiKitV3/UX029/Inventory086/panel-equipped-status-on",
+      "width": 206,
+      "height": 58,
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    {
+      "id": "ux29-inventory-panel-equipped-status-off",
+      "resource": "Delivery/UiKitV3/UX029/Inventory086/panel-equipped-status-off",
+      "width": 206,
+      "height": 58,
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    {
+      "id": "ux29-inventory-panel-stat-table",
+      "resource": "Delivery/UiKitV3/UX029/Inventory086/panel-stat-table",
+      "width": 462,
+      "height": 201,
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    {
+      "id": "ux29-inventory-icon-checkbox-unchecked",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/icon-checkbox-unchecked",
+      "width": 22,
+      "height": 22
+    },
+    {
+      "id": "ux29-inventory-icon-check",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/icon-check",
+      "width": 26,
+      "height": 21
+    },
+    {
+      "id": "ux29-inventory-icon-stat-basic-hp",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/icon-stat-basic-hp",
+      "width": 27,
+      "height": 28
+    },
+    {
+      "id": "ux29-inventory-icon-stat-guard",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/icon-stat-guard",
+      "width": 24,
+      "height": 28
+    },
+    {
+      "id": "ux29-inventory-icon-stat-resend-hp",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/icon-stat-resend-hp",
+      "width": 28,
+      "height": 24
+    },
+    {
+      "id": "ux29-inventory-icon-nav-back",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/icon-nav-back",
+      "width": 14,
+      "height": 19
+    },
+    {
+      "id": "ux29-inventory-icon-nav-swap",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/icon-nav-swap",
+      "width": 25,
+      "height": 22
+    },
+    {
+      "id": "ux29-inventory-icon-slot-selection-connector",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/icon-slot-selection-connector",
+      "width": 37,
+      "height": 39
+    },
+    {
+      "id": "ux29-inventory-icon-equipment-weapon",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon",
+      "width": 226,
+      "height": 256
+    },
+    {
+      "id": "ux29-inventory-icon-equipment-weapon-empty",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon-empty",
+      "width": 226,
+      "height": 256
+    },
+    {
+      "id": "ux29-inventory-icon-equipment-vest-empty",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/icon-equipment-vest-empty",
+      "width": 203,
+      "height": 256
+    },
+    {
+      "id": "ux29-inventory-icon-equipment-gloves-empty",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/icon-equipment-gloves-empty",
+      "width": 228,
+      "height": 256
+    },
+    {
+      "id": "ux29-inventory-icon-equipment-accessory-empty",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/icon-equipment-accessory-empty",
+      "width": 213,
+      "height": 256
+    },
+    {
+      "id": "ux29-inventory-button-appearance-disabled",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/button-appearance-disabled",
+      "width": 283,
+      "height": 45
+    },
+    {
+      "id": "ux29-inventory-tab-equipment",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/tab-equipment-normal",
+      "width": 235,
+      "height": 51,
+      "pressed": "Delivery/UiKitV3/UX029/Inventory/tab-equipment-pressed",
+      "focus": "Delivery/UiKitV3/UX029/Inventory/tab-equipment-focus",
+      "selected": "Delivery/UiKitV3/UX029/Inventory/tab-equipment-selected",
+      "selectedPressed": "Delivery/UiKitV3/UX029/Inventory/tab-equipment-selected-pressed",
+      "selectedFocus": "Delivery/UiKitV3/UX029/Inventory/tab-equipment-selected-focus",
+      "disabled": "Delivery/UiKitV3/UX029/Inventory/tab-equipment-disabled"
+    },
+    {
+      "id": "ux29-inventory-tab-materials",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/tab-materials-normal",
+      "width": 235,
+      "height": 51,
+      "pressed": "Delivery/UiKitV3/UX029/Inventory/tab-materials-pressed",
+      "focus": "Delivery/UiKitV3/UX029/Inventory/tab-materials-focus",
+      "selected": "Delivery/UiKitV3/UX029/Inventory/tab-materials-selected",
+      "selectedPressed": "Delivery/UiKitV3/UX029/Inventory/tab-materials-selected-pressed",
+      "selectedFocus": "Delivery/UiKitV3/UX029/Inventory/tab-materials-selected-focus",
+      "disabled": "Delivery/UiKitV3/UX029/Inventory/tab-materials-disabled"
+    },
+    {
+      "id": "ux29-inventory-slot-character",
+      "resource": "Delivery/UiKitV3/UX029/Inventory086/slot-character-normal",
+      "width": 160,
+      "height": 212,
+      "pressed": "Delivery/UiKitV3/UX029/Inventory086/slot-character-pressed",
+      "focus": "Delivery/UiKitV3/UX029/Inventory086/slot-character-focus",
+      "selected": "Delivery/UiKitV3/UX029/Inventory086/slot-character-selected",
+      "selectedPressed": "Delivery/UiKitV3/UX029/Inventory086/slot-character-selected-pressed",
+      "selectedFocus": "Delivery/UiKitV3/UX029/Inventory086/slot-character-selected-focus",
+      "disabled": "Delivery/UiKitV3/UX029/Inventory086/slot-character-disabled",
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    {
+      "id": "ux29-inventory-cell-inventory",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/cell-inventory-normal",
+      "width": 83,
+      "height": 85,
+      "pressed": "Delivery/UiKitV3/UX029/Inventory/cell-inventory-pressed",
+      "focus": "Delivery/UiKitV3/UX029/Inventory/cell-inventory-focus",
+      "selected": "Delivery/UiKitV3/UX029/Inventory/cell-inventory-selected",
+      "selectedPressed": "Delivery/UiKitV3/UX029/Inventory/cell-inventory-selected-pressed",
+      "selectedFocus": "Delivery/UiKitV3/UX029/Inventory/cell-inventory-selected-focus",
+      "disabled": "Delivery/UiKitV3/UX029/Inventory/cell-inventory-disabled"
+    },
+    {
+      "id": "ux29-inventory-button-back",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/button-back-normal",
+      "width": 182,
+      "height": 50,
+      "pressed": "Delivery/UiKitV3/UX029/Inventory/button-back-pressed",
+      "focus": "Delivery/UiKitV3/UX029/Inventory/button-back-focus",
+      "selected": "Delivery/UiKitV3/UX029/Inventory/button-back-selected",
+      "selectedPressed": "Delivery/UiKitV3/UX029/Inventory/button-back-selected-pressed",
+      "selectedFocus": "Delivery/UiKitV3/UX029/Inventory/button-back-selected-focus",
+      "disabled": "Delivery/UiKitV3/UX029/Inventory/button-back-disabled"
+    },
+    {
+      "id": "ux29-inventory-button-swap",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/button-swap-normal",
+      "width": 230,
+      "height": 50,
+      "pressed": "Delivery/UiKitV3/UX029/Inventory/button-swap-pressed",
+      "focus": "Delivery/UiKitV3/UX029/Inventory/button-swap-focus",
+      "selected": "Delivery/UiKitV3/UX029/Inventory/button-swap-selected",
+      "selectedPressed": "Delivery/UiKitV3/UX029/Inventory/button-swap-selected-pressed",
+      "selectedFocus": "Delivery/UiKitV3/UX029/Inventory/button-swap-selected-focus",
+      "disabled": "Delivery/UiKitV3/UX029/Inventory/button-swap-disabled"
+    },
+    {
+      "id": "ux29-inventory-button-unequip",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/button-unequip-normal",
+      "width": 179,
+      "height": 58,
+      "pressed": "Delivery/UiKitV3/UX029/Inventory/button-unequip-pressed",
+      "focus": "Delivery/UiKitV3/UX029/Inventory/button-unequip-focus",
+      "selected": "Delivery/UiKitV3/UX029/Inventory/button-unequip-selected",
+      "selectedPressed": "Delivery/UiKitV3/UX029/Inventory/button-unequip-selected-pressed",
+      "selectedFocus": "Delivery/UiKitV3/UX029/Inventory/button-unequip-selected-focus",
+      "disabled": "Delivery/UiKitV3/UX029/Inventory/button-unequip-disabled"
+    },
+    {
+      "id": "ux29-inventory-button-upgrade",
+      "resource": "Delivery/UiKitV3/UX029/Inventory/button-upgrade-normal",
+      "width": 161,
+      "height": 58,
+      "pressed": "Delivery/UiKitV3/UX029/Inventory/button-upgrade-pressed",
+      "focus": "Delivery/UiKitV3/UX029/Inventory/button-upgrade-focus",
+      "selected": "Delivery/UiKitV3/UX029/Inventory/button-upgrade-selected",
+      "selectedPressed": "Delivery/UiKitV3/UX029/Inventory/button-upgrade-selected-pressed",
+      "selectedFocus": "Delivery/UiKitV3/UX029/Inventory/button-upgrade-selected-focus",
+      "disabled": "Delivery/UiKitV3/UX029/Inventory/button-upgrade-disabled"
+    }
+  ]
+}

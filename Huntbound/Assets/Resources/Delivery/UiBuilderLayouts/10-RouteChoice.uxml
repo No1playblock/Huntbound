@@ -1,0 +1,29 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <Style src="PreviewCommon.uss" />
+  <Style src="../RecoveryExpedition/Product/RunChoice10.uss" />
+  <Style src="../GrowthUI/CompactInventory.uss" />
+  <Style src="NonGrowthAuthoring.uss" />
+  <ui:VisualElement name="recoveryRouteLayout" class="preview-canvas" picking-mode="Ignore">
+    <ui:VisualElement name="background" picking-mode="Ignore" class="preview-art preview-cover" style="position: absolute; left: 0px; top: 0px; width: 1920px; height: 1080px; background-image: resource('Delivery/UiKitV3/UX029/Route086/route-warehouse');" />
+    <ui:VisualElement name="frame" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; left: 0px; top: 0px; width: 1920px; height: 1080px; background-image: resource('Delivery/UiKitV3/UX029/RunChoice10/run-perimeter'); background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1;" />
+    <ui:Label name="routeTitle" picking-mode="Ignore" class="preview-title" style="position: absolute; left: 581px; top: 111px; right: auto; bottom: auto; width: 758px; height: 83px; font-size: 53px;" text="경로 선택" />
+    <ui:Label name="routeInstruction" picking-mode="Ignore" class="preview-text" text="다음으로 이동할 경로를 선택하세요." style="position: absolute; left: 600px; top: 198px; width: 720px; height: 48px; font-size: 27px;" />
+    <ui:VisualElement name="routeChoiceBody" class="int085-flow" picking-mode="Ignore" style="position: absolute; top: 286px; height: auto; width: 1068px; left: 435px;">
+      <ui:VisualElement name="routeCardsPanel" class="int085-route-row int085-flow" picking-mode="Ignore" style="width: 1068px; height: auto; min-height: 525px;">
+        <ui:Button name="bProductSafe" class="preview-button preview-art preview-frame route-choice-card approved-export-selected" style="position: relative; left: auto; top: auto; right: auto; bottom: auto; height: auto; background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1; align-items: center; flex-shrink: 0; margin-left: 0; min-height: 525px; width: 518px; padding: 295px 0 40px;">
+          <ui:VisualElement name="safeIllustration" picking-mode="Ignore" class="preview-art preview-icon" style="position: absolute; right: auto; bottom: auto; background-image: resource('Delivery/UiKitV3/UX029/RunChoice10/route-illustration-safe'); background-size: contain; width: 421px; top: 33px; height: 255px; left: 42px;" />
+          <ui:VisualElement name="safeRouteStamp" picking-mode="Ignore" class="preview-art preview-icon" style="top: 225px; width: 153px; left: 331px; background-image: resource('Delivery/UiKitV3/UX029/Dispatch086/mission-paper-postmark'); position: absolute; height: 65px;" />
+          <ui:Label name="safeTitle" picking-mode="Ignore" class="preview-ink int085-flow" style="position: relative; left: auto; top: auto; right: auto; bottom: auto; width: 451px; height: auto; font-size: 43px; min-height: 73px; white-space: normal; flex-shrink: 0;" text="안전 경로" />
+          <ui:Label name="safeReward" picking-mode="Ignore" class="preview-ink int085-flow" style="position: relative; left: auto; top: auto; right: auto; bottom: auto; width: 448px; height: auto; font-size: 27px; min-height: 72px; margin-top: 38px; white-space: normal; flex-shrink: 0;" text="HP 30% 회복" />
+        </ui:Button>
+        <ui:Button name="bProductRisk" class="preview-button preview-art preview-frame route-choice-card" style="position: relative; left: auto; top: auto; right: auto; bottom: auto; height: auto; background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1; align-items: center; flex-shrink: 0; min-height: 525px; width: 518px; padding: 295px 0 40px; margin-left: 31px;">
+          <ui:VisualElement name="riskIllustration" picking-mode="Ignore" class="preview-art preview-icon" style="position: absolute; right: auto; bottom: auto; background-image: resource('Delivery/UiKitV3/UX029/RunChoice10/route-illustration-risk'); background-size: contain; width: 421px; top: 33px; height: 255px; left: 42px;" />
+          <ui:VisualElement name="riskRouteStamp" picking-mode="Ignore" class="preview-art preview-icon" style="top: 225px; width: 153px; left: 331px; background-image: resource('Delivery/UiKitV3/UX029/Dispatch086/mission-paper-postmark'); position: absolute; height: 65px;" />
+          <ui:Label name="riskTitle" picking-mode="Ignore" class="preview-ink int085-flow" style="position: relative; left: auto; top: auto; right: auto; bottom: auto; width: 451px; height: auto; font-size: 43px; min-height: 73px; white-space: normal; flex-shrink: 0;" text="위험 경로" />
+          <ui:Label name="riskReward" picking-mode="Ignore" class="preview-ink int085-flow" style="position: relative; left: auto; top: auto; right: auto; bottom: auto; width: 448px; height: auto; font-size: 27px; min-height: 72px; margin-top: 38px; white-space: normal; flex-shrink: 0;" text="전투 후 HP 10% 회복" />
+        </ui:Button>
+      </ui:VisualElement>
+      <ui:Button name="bProductRouteConfirm" class="preview-button preview-art preview-frame route-choice-confirm" style="position: relative; left: auto; top: auto; right: auto; bottom: auto; width: 459px; height: 96px; font-size: 38px; background-size: 100% 100%; -unity-slice-left: 44; -unity-slice-top: 16; -unity-slice-right: 44; -unity-slice-bottom: 16; -unity-slice-scale: 1; align-self: center; flex-shrink: 0; margin-left: 56px; margin-top: 48px;" text="경로 확정" />
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>

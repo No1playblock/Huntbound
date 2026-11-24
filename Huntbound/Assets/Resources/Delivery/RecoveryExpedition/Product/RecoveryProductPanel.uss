@@ -1,0 +1,16 @@
+.b-overlay { position: absolute; left: 0; right: 0; top: 0; bottom: 0; color: #f2e5c7; }
+.b-map { position: absolute; left: 37px; top: 267px; width: 276px; height: 168px; background-color: rgba(9, 22, 26, 0.94); }
+.b-map-cell {
+    position: absolute; width: 40px; height: 40px; margin: 0; padding: 0;
+    border-width: 2px; border-color: #879394; background-color: #27383e;
+    -unity-text-align: middle-center; -unity-font-style: bold; font-size: 24px;
+}
+.b-map-cell.b-map-visited { background-color: #48777a; border-color: #aed2d0; }
+.b-map-cell.b-map-current { background-color: #d6a444; border-color: #ffe3a7; }
+.b-map-cell.b-map-excluded { color: #f4aaa0; background-color: #302326; border-color: #af7167; }
+.b-state { position: absolute; left: 37px; top: 441px; width: 276px; white-space: normal; font-size: 16px; }
+.b-menu { position: absolute; left: 50%; top: 23%; width: 520px; margin-left: -260px; padding: 16px; background-color: rgba(12, 27, 31, 0.98); }
+.b-choice { min-height: 54px; margin-top: 6px; white-space: normal; font-size: 19px; color: #f2e5c7; background-color: #243a42; border-width: 2px; border-color: #a68d5e; }
+.b-choice:disabled { color: #adb4b4; background-color: #263034; }
+.b-choice:focus { border-color: #f1d189; }
+.b-copy { white-space: normal; font-size: 18px; margin-bottom: 10px; }

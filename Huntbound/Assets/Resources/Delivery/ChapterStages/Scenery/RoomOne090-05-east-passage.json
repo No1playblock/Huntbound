@@ -1,0 +1,234 @@
+{
+  "schema": 1,
+  "placements": [
+    {
+      "id": "r1-east-stone-lane",
+      "resource": "Delivery/Environment/warehouse-floor-slate",
+      "surface": "ground",
+      "position": {
+        "x": 6.65,
+        "y": 0.006,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 1
+      },
+      "sortingOrder": -88,
+      "tiled": true,
+      "size": {
+        "x": 8.6,
+        "y": 3
+      },
+      "tint": {
+        "r": 0.86,
+        "g": 0.91,
+        "b": 0.91,
+        "a": 1
+      },
+      "alphaFadeShader": "Delivery/ChapterStages/Scenery/RoomOne090PassageFade",
+      "fadeWorldX": {
+        "x": 7,
+        "y": 8.8
+      }
+    },
+    {
+      "id": "r1-gate-post-north",
+      "resource": "Delivery/Environment/BakeryAlley073/low-bollard",
+      "surface": "upright",
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": 0.92
+      },
+      "scale": {
+        "x": 0.22,
+        "y": 0.22,
+        "z": 1
+      },
+      "sortingOrder": 115
+    },
+    {
+      "id": "r1-gate-lamp-north",
+      "resource": "Delivery/Environment/BakeryAlley073/exit-lantern",
+      "surface": "upright",
+      "position": {
+        "x": 5,
+        "y": 0.62,
+        "z": 0.92
+      },
+      "scale": {
+        "x": 0.18,
+        "y": 0.18,
+        "z": 1
+      },
+      "sortingOrder": 120
+    },
+    {
+      "id": "r1-gate-light-north",
+      "resource": "Delivery/Environment/INT090RoomOne/low-fog",
+      "surface": "ground",
+      "position": {
+        "x": 5,
+        "y": 0.013,
+        "z": 0.92
+      },
+      "scale": {
+        "x": 0.16992,
+        "y": 0.1593,
+        "z": 1
+      },
+      "sortingOrder": -76,
+      "tint": {
+        "r": 0.75,
+        "g": 0.4,
+        "b": 0.08,
+        "a": 0.18
+      }
+    },
+    {
+      "id": "r1-gate-post-south",
+      "resource": "Delivery/Environment/BakeryAlley073/low-bollard",
+      "surface": "upright",
+      "position": {
+        "x": 5,
+        "y": 0,
+        "z": -0.92
+      },
+      "scale": {
+        "x": 0.22,
+        "y": 0.22,
+        "z": 1
+      },
+      "sortingOrder": 115
+    },
+    {
+      "id": "r1-gate-lamp-south",
+      "resource": "Delivery/Environment/BakeryAlley073/exit-lantern",
+      "surface": "upright",
+      "position": {
+        "x": 5,
+        "y": 0.62,
+        "z": -0.92
+      },
+      "scale": {
+        "x": 0.18,
+        "y": 0.18,
+        "z": 1
+      },
+      "sortingOrder": 120
+    },
+    {
+      "id": "r1-gate-light-south",
+      "resource": "Delivery/Environment/INT090RoomOne/low-fog",
+      "surface": "ground",
+      "position": {
+        "x": 5,
+        "y": 0.013,
+        "z": -0.92
+      },
+      "scale": {
+        "x": 0.16992,
+        "y": 0.1593,
+        "z": 1
+      },
+      "sortingOrder": -76,
+      "tint": {
+        "r": 0.75,
+        "g": 0.4,
+        "b": 0.08,
+        "a": 0.18
+      }
+    },
+    {
+      "id": "r1-path-fade",
+      "resource": "Delivery/Environment/INT090RoomOne/low-fog",
+      "surface": "ground",
+      "position": {
+        "x": 8.7,
+        "y": 0.013,
+        "z": 0.45
+      },
+      "scale": {
+        "x": 0.3068,
+        "y": 0.6372,
+        "z": 1
+      },
+      "sortingOrder": 221,
+      "tint": {
+        "r": 0.035,
+        "g": 0.1,
+        "b": 0.125,
+        "a": 0.98
+      }
+    },
+    {
+      "id": "r1-path-haze",
+      "resource": "Delivery/Environment/INT090RoomOne/low-fog",
+      "surface": "ground",
+      "position": {
+        "x": 8.65,
+        "y": 0.013,
+        "z": 0.4
+      },
+      "scale": {
+        "x": 0.354,
+        "y": 0.6726,
+        "z": 1
+      },
+      "sortingOrder": 222,
+      "tint": {
+        "r": 0.2,
+        "g": 0.37,
+        "b": 0.41,
+        "a": 0.85
+      }
+    },
+    {
+      "id": "r1-path-fade-reverse",
+      "resource": "Delivery/Environment/INT090RoomOne/low-fog",
+      "surface": "ground",
+      "position": {
+        "x": 8.7,
+        "y": 0.013,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.3068,
+        "y": 0.6372,
+        "z": 1
+      },
+      "sortingOrder": 223,
+      "tint": {
+        "r": 0.035,
+        "g": 0.1,
+        "b": 0.125,
+        "a": 0.98
+      },
+      "yaw": 180
+    },
+    {
+      "id": "r1-path-fade-south",
+      "resource": "Delivery/Environment/INT090RoomOne/low-fog",
+      "surface": "ground",
+      "position": {
+        "x": 8.85,
+        "y": 0.013,
+        "z": -0.65
+      },
+      "scale": {
+        "x": 0.3776,
+        "y": 0.885,
+        "z": 1
+      },
+      "sortingOrder": 224,
+      "tint": {
+        "r": 0.035,
+        "g": 0.1,
+        "b": 0.125,
+        "a": 0.98
+      }
+    }
+  ]
+}

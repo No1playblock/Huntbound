@@ -1,0 +1,318 @@
+@import url("../Typography.uss");
+
+.approved-art.approved-variant-art.int076-stage-card { background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/stage-card-normal"); }
+.approved-art.approved-variant-art.int076-stage-card.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/stage-card-selected"); }
+.approved-art.approved-variant-art.int076-stage-card:focus { background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/stage-card-focus"); }
+.approved-art.approved-variant-art.int076-stage-card.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/stage-card-selected-focus"); }
+.approved-art.approved-variant-art.int076-stage-card.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/stage-card-pressed"); }
+.approved-art.approved-variant-art.int076-stage-card.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/stage-card-selected-pressed"); }
+.approved-art.approved-variant-art.int076-stage-card:disabled, .approved-art.approved-variant-art.int076-stage-card.approved-export-selected:disabled { background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/stage-card-disabled"); }
+.approved-art.approved-variant-art.int076-dispatch { background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/dispatch-normal"); }
+.approved-art.approved-variant-art.int076-dispatch:focus { background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/dispatch-focus"); }
+.approved-art.approved-variant-art.int076-dispatch.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/dispatch-pressed"); }
+.approved-art.approved-variant-art.int076-dispatch:disabled { background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/dispatch-disabled"); }
+.approved-art.approved-variant-art.int076-back { background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/back-normal"); }
+.approved-art.approved-variant-art.int076-back:focus { background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/back-focus"); }
+.approved-art.approved-variant-art.int076-back.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/back-pressed"); }
+.approved-art.approved-variant-art.int076-back:disabled { background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/back-disabled"); }
+
+.dispatch06-envelope { display: none; }
+.chapter-overlay.ux29-dispatch.dispatch06 .chapter-panel {
+    position: relative;
+    flex-shrink: 0;
+    max-width: none;
+    max-height: none;
+    padding: 0;
+    transform-origin: 50% 50%;
+}
+.chapter-overlay.ux29-dispatch.dispatch06 .chapter-title {
+    position: absolute; left: 180px; top: 35px; width: 650px; height: 76px;
+    margin: 0; padding: 0;
+    font-size: 43px; -unity-text-align: middle-left;
+    -unity-text-outline-width: 1px; -unity-text-outline-color: #14202a;
+}
+.dispatch06 .dispatch06-envelope {
+    position: absolute; left: 72px; top: 30px; width: 108px; height: 73px; display: flex;
+}
+.chapter-overlay.ux29-dispatch.dispatch06 .chapter-columns {
+    position: absolute; left: 0; top: 0; right: 0; bottom: 0;
+}
+.chapter-overlay.ux29-dispatch.dispatch06 .chapter-journey-column {
+    position: absolute; left: 135px; top: 420px; width: 1210px; height: 282px;
+    min-width: 0; margin: 0; padding: 0;
+}
+.chapter-overlay.ux29-dispatch.dispatch06 .chapter-offers {
+    position: absolute; left: 0; top: 0; right: 0; bottom: 0; width: auto; height: auto;
+    margin: 0; padding: 0; border-width: 0; background-color: transparent;
+}
+.dispatch06-stage-row { flex-direction: row; align-items: center; height: 282px; }
+.dispatch06 .chapter-offers .dispatch06-stage {
+    position: relative; flex-shrink: 0; width: 260px; height: 268px;
+    min-width: 0; min-height: 0; margin: 0; padding: 0; border-width: 0;
+}
+.dispatch06-stage-title, .dispatch06-stage-state {
+    position: absolute; left: 22px; right: 22px; margin: 0; padding: 0;
+    color: #35291c; white-space: normal; -unity-text-align: middle-center;
+}
+.dispatch06-stage-title { left: 16px; right: 16px; top: 18px; height: 49px; font-size: 21px; -unity-font-style: bold; }
+.dispatch06-stage-state { top: 68px; height: 28px; font-size: 16px; }
+.dispatch06-stage-status-icon { position: absolute; right: 15px; top: 71px; width: 20px; height: 20px; }
+.dispatch06-stage-image { position: absolute; left: 11px; top: 101px; width: 238px; height: 161px; }
+.dispatch06-stage-arrow {
+    width: 46px; height: 39px; flex-shrink: 0; margin: 0 20px;
+    background-image: resource("Delivery/UiKitV3/UX029/Hub05/hub-icon-chevron");
+    background-size: 20px 32px; background-position: center; background-repeat: no-repeat;
+}
+.dispatch06 #chapterStoryProgress {
+    position: absolute; left: 105px; top: -187px; width: 285px; height: 50px;
+    margin: 0; padding: 0 14px; color: #4c321d; font-size: 18px;
+    white-space: normal; -unity-text-align: middle-center;
+}
+.dispatch06 #chapterMapHint {
+    position: absolute; top: 347px; left: 100px; right: 100px; height: 34px;
+    color: #f7e5bc; font-size: 18px; -unity-text-align: middle-center;
+}
+.dispatch06-track-vertical { position: absolute; right: 19px; top: 170px; width: 15px; height: 514px; }
+.dispatch06-thumb-vertical { position: absolute; left: 0; width: 15px; height: 72px; }
+
+.chapter-overlay.ux29-dispatch.dispatch06 .chapter-detail-card {
+    position: absolute; left: 1356px; top: 158px; width: 548px; height: 755px; min-width: 0;
+    margin: 0; padding: 0; background-color: transparent; border-width: 0;
+}
+.dispatch06 .ux29-chapter-mission-paper { left: 0; top: 0; right: 0; bottom: 0; }
+.dispatch06-unselected .ux29-chapter-mission-paper { display: none; }
+.dispatch06-mission-close { display: none; }
+.dispatch06-main .dispatch06-mission-close {
+    display: flex; position: absolute; left: 1776px; top: 215px; width: 82px; height: 78px;
+    min-width: 0; min-height: 0; margin: 0; padding: 0; border-width: 0;
+    background-image: none; background-color: transparent; color: transparent;
+    -unity-text-outline-width: 0;
+}
+.dispatch06-main.dispatch06-unselected .dispatch06-mission-close { display: none; }
+.dispatch06-mission-close-art {
+    position: absolute; left: 16px; top: 14px; width: 50px; height: 50px;
+    background-image: resource("Delivery/UiKitV3/UX029/Dispatch086/story-close-brass-normal");
+    background-size: contain; background-position: center; background-repeat: no-repeat;
+}
+.dispatch06-mission-close.dispatch06-mission-close-pressed > .dispatch06-mission-close-art {
+    background-image: resource("Delivery/UiKitV3/UX029/Dispatch086/story-close-brass-pressed");
+}
+.dispatch06-mission-header { position: absolute; left: 52px; right: 49px; top: 75px; height: 90px; }
+.dispatch06 .dispatch06-paper-kicker, .dispatch06 #chapterOfferTitle {
+    margin: 0; padding: 0; color: #392b1e; white-space: normal;
+}
+.dispatch06 .dispatch06-paper-kicker { font-size: 24px; }
+.dispatch06 #chapterOfferTitle { font-size: 30px; -unity-font-style: bold; }
+.chapter-overlay.ux29-dispatch.dispatch06 .chapter-body {
+    position: absolute; left: 48px; right: 43px; top: 167px; bottom: 63px; width: auto;
+    margin: 0; padding: 0 2px; background-color: transparent; border-width: 0;
+}
+.dispatch06-unselected .chapter-body { display: none; }
+.dispatch06 .dispatch06-image-lock-label {
+    position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+    margin: 0; padding: 0; color: #fff0ca;
+    font-size: 35px; -unity-font-style: bold; -unity-text-align: middle-center;
+    -unity-text-outline-color: #211810; -unity-text-outline-width: 2px;
+}
+.dispatch06 .ux29-offer-photo { height: 224px; min-height: 224px; margin: 8px 0 18px; }
+.dispatch06 .chapter-body .chapter-copy,
+.dispatch06 .chapter-body .story-reward-copy,
+.dispatch06 .chapter-body .story-reward-heading,
+.dispatch06 .chapter-body .chapter-lock-reason {
+    color: #30251c; font-size: 28px; margin: 3px 0 9px; white-space: normal;
+}
+.dispatch06 .chapter-body .story-reward-heading { font-size: 30px; }
+.dispatch06 .chapter-body .story-reward-row {
+    min-height: 96px; flex-shrink: 0; margin: 9px 0; padding: 10px 17px; border-width: 0;
+}
+.dispatch06 .chapter-body .story-reward-icon { width: 36px; height: 34px; }
+.dispatch06 .chapter-body .chapter-lock-reason { min-height: 60px; padding: 13px 47px; font-size: 28px; }
+.dispatch06 .chapter-body .story-reward-items { flex-wrap: wrap; }
+.dispatch06 .chapter-body .story-reward-tile { min-height: 40px; flex-wrap: wrap; }
+
+.chapter-overlay.ux29-dispatch.dispatch06 .chapter-actions {
+    position: absolute; left: 50px; top: 767px; width: 462px; height: 142px;
+    margin: 0; padding: 0; align-items: flex-start;
+}
+.chapter-overlay.ux29-dispatch.dispatch06 .chapter-actions #chapterDispatch {
+    position: absolute; left: 0; right: 0; top: 0; height: 99px;
+    margin: 0; padding: 11px 25px; font-size: 34px; -unity-font-style: bold; -unity-text-align: middle-center;
+}
+.chapter-overlay.ux29-dispatch.dispatch06 .chapter-actions .chapter-button {
+    min-height: 39px; margin: 102px 5px 0; font-size: 17px; white-space: normal;
+}
+.chapter-overlay.ux29-dispatch.dispatch06 .chapter-header-return {
+    position: absolute; left: 28px; top: 975px; bottom: auto; width: 188px; height: 68px;
+    min-height: 0; min-width: 0; margin: 0; padding: 0; font-size: 24px;
+    justify-content: center; align-items: center;
+}
+.dispatch06-back-content { flex-direction: row; align-items: center; }
+.dispatch06-back-icon { width: 17px; height: 31px; flex-shrink: 0; margin-right: 10px; }
+.dispatch06-back-label {
+    margin: 0; padding: 0; -unity-text-align: middle-center; white-space: nowrap;
+}
+.dispatch06-main .dispatch06-back-label { translate: 0 -3px; }
+.chapter-overlay.ux29-dispatch.dispatch06 .chapter-status {
+    position: absolute; left: 520px; right: 520px; top: 108px; min-height: 34px; height: auto;
+    margin: 0; padding: 4px 10px; font-size: 18px; -unity-text-align: middle-center;
+    background-color: rgba(18, 35, 47, 0.94);
+}
+
+.chapter-overlay.ux29-dispatch.dispatch06-recovery .chapter-journey-column {
+    left: 90px; top: 152px; width: 980px; height: 762px;
+}
+.chapter-overlay.ux29-dispatch.dispatch06-seal .chapter-journey-column {
+    left: 140px; top: 181px; width: 811px; height: 710px;
+}
+.dispatch06 .chapter-offers .dispatch06-activity-board {
+    position: relative; width: 100%; height: 100%; margin: 0; padding: 0;
+    border-width: 0; background-color: transparent;
+}
+.dispatch06 .chapter-offers .dispatch06-activity-board:focus .dispatch06-hero-title { color: #78491b; }
+.dispatch06-recovery .chapter-offers .dispatch06-activity-board { height: 762px; min-height: 762px; }
+.dispatch06-seal .chapter-offers .dispatch06-activity-board { height: 710px; min-height: 710px; }
+.dispatch06-hero-frame { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.dispatch06-hero-image { position: absolute; left: 3.2%; right: 3.2%; top: 13%; height: 59%; }
+.dispatch06-hero-title, .dispatch06-hero-copy {
+    position: absolute; left: 55px; right: 55px; margin: 0; padding: 0;
+    color: #392b1f; white-space: normal; -unity-text-align: middle-left;
+}
+.dispatch06-hero-title { top: 75%; height: 50px; font-size: 36px; -unity-font-style: bold; }
+.dispatch06-hero-copy { top: 83%; bottom: 30px; font-size: 28px; }
+.chapter-overlay.ux29-dispatch.dispatch06-recovery .chapter-detail-card {
+    left: 1255px; top: 137px; width: 575px; height: 787px;
+}
+.chapter-overlay.ux29-dispatch.dispatch06-seal .chapter-detail-card {
+    left: 1202px; top: 144px; width: 608px; height: 790px;
+}
+.dispatch06-recovery .dispatch06-mission-header .dispatch06-paper-kicker,
+.dispatch06-seal .dispatch06-mission-header .dispatch06-paper-kicker {
+    position: absolute; top: -69px; left: 8px; width: 186px; height: 52px;
+    font-size: 22px; -unity-font-style: bold; -unity-text-align: middle-center;
+}
+.dispatch06-recovery .dispatch06-mission-header #chapterOfferTitle,
+.dispatch06-seal .dispatch06-mission-header #chapterOfferTitle { position: absolute; top: 30px; left: 0; right: 0; }
+.chapter-overlay.ux29-dispatch.dispatch06-recovery .chapter-actions,
+.chapter-overlay.ux29-dispatch.dispatch06-seal .chapter-actions {
+    top: 816px; left: 27px; right: 25px; width: auto;
+}
+.chapter-overlay.ux29-dispatch.dispatch06-recovery .chapter-actions #chapterDispatch,
+.chapter-overlay.ux29-dispatch.dispatch06-seal .chapter-actions #chapterDispatch { height: 84px; }
+.chapter-overlay.ux29-dispatch.dispatch06-recovery .chapter-actions .chapter-button,
+.chapter-overlay.ux29-dispatch.dispatch06-seal .chapter-actions .chapter-button { margin-top: 85px; min-height: 33px; }
+.chapter-overlay.ux29-dispatch.dispatch06-seal .chapter-actions { top: 808px; }
+.dispatch06-recovery .ux29-offer-photo, .dispatch06-seal .ux29-offer-photo { height: 158px; min-height: 158px; }
+
+/* Main-story placement authored with 06-MainStory.uxml on the reference canvas. */
+.chapter-overlay.ux29-dispatch.dispatch06 .chapter-panel { width: 1920px; height: 1080px; }
+.chapter-overlay.ux29-dispatch.dispatch06-main {
+    background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/story-wall");
+    background-size: cover;
+}
+.chapter-overlay.ux29-dispatch.dispatch06-main .chapter-title {
+    left: 635px; top: 25px; width: 650px; height: 74px;
+    font-size: 47px; -unity-text-align: middle-center;
+}
+.chapter-overlay.ux29-dispatch.dispatch06-main .chapter-journey-column {
+    left: 135px; right: 76px; width: auto; height: 302px;
+}
+.dispatch06-main .dispatch06-stage-row { align-items: flex-start; height: 302px; padding: 8px 0 0 4px; }
+.dispatch06-main .chapter-offers .dispatch06-stage { width: 280px; height: 286px; }
+.dispatch06-main .dispatch06-stage-title { left: 22px; right: 22px; top: 11px; height: 51px; font-size: 34px; }
+.dispatch06-main .dispatch06-stage-state { left: 20px; right: 33px; top: 58px; height: 26px; font-size: 18px; }
+.dispatch06-main .dispatch06-stage-status-icon { right: 16px; top: 61px; }
+.dispatch06-main .dispatch06-stage-image { left: 16px; top: 90px; width: 248px; height: 181px; }
+.dispatch06-main .dispatch06-stage-arrow { width: 50px; height: 50px; margin: 118px 8px 0; }
+.dispatch06-journey-heading {
+    position: absolute; left: 153px; top: -269px; width: 325px; height: 67px;
+    color: #f7e5bc; font-size: 39px; -unity-font-style: bold; -unity-text-align: middle-left;
+}
+.dispatch06-main #chapterStoryProgress {
+    display: none;
+}
+.story086-accent, .story086-paper-decor { display: none; }
+.dispatch06.dispatch06-main .dispatch06-envelope { display: none; }
+.dispatch06-main .story086-accent, .dispatch06-main .story086-paper-decor { display: flex; }
+.dispatch06-main.dispatch06-unselected .story086-paper-decor { display: none; }
+.dispatch06-main .ux29-chapter-mission-paper {
+    left: 0; top: 0; right: 0; bottom: 0;
+}
+.dispatch06-main .dispatch06-track-vertical {
+    top: 138px; right: 26px; height: 575px;
+    background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/scroll-vertical-track");
+    background-size: 100% 100%;
+}
+.dispatch06-main .dispatch06-thumb-vertical {
+    top: 0;
+    background-image: resource("Delivery/UiKitV3/UX029/Dispatch06/scroll-vertical-thumb");
+    background-size: 100% 100%;
+}
+.chapter-overlay.ux29-dispatch.dispatch06-main .chapter-detail-card {
+    left: 1253px; top: 171px; width: 651px; height: 760px;
+}
+.dispatch06-main .dispatch06-mission-header { left: 43px; right: 55px; top: 50px; }
+.dispatch06-main .dispatch06-mission-header .dispatch06-paper-kicker { -unity-text-align: middle-center; }
+.dispatch06-main .dispatch06-mission-header #chapterOfferTitle { font-size: 37px; }
+.chapter-overlay.ux29-dispatch.dispatch06-main .chapter-body {
+    left: 43px; right: 65px; top: 138px; bottom: 46px; padding: 0;
+}
+.dispatch06-main .chapter-body .ux29-offer-photo { height: 202px; min-height: 202px; margin: 8px 0 16px; }
+.dispatch06-main .chapter-body #chapterObjectiveHeading { font-size: 24px; margin: 0 4px 3px; }
+.dispatch06-main .chapter-body #chapterObjective,
+.dispatch06-main .chapter-body .story-objective-sample { font-size: 22px; margin: 0 4px 13px; }
+.dispatch06-main .chapter-body .story-reward-row.story-first-clear-panel,
+.dispatch06-main .chapter-body .story-reward-row.story-repeat-clear-panel {
+    width: 100%; flex-shrink: 0; margin: 0; border-width: 0;
+    padding: 15px 21px 16px; background-size: 100% 100%; -unity-slice-scale: 1;
+}
+.dispatch06-main .chapter-body .story-reward-row.story-first-clear-panel {
+    min-height: 99px; margin-bottom: 13px;
+    background-image: resource("Delivery/UiKitV3/UX029/Dispatch086/story-first-clear-reward-panel");
+    -unity-slice-left: 35; -unity-slice-right: 35; -unity-slice-top: 29; -unity-slice-bottom: 29;
+}
+.dispatch06-main .chapter-body .story-reward-row.story-repeat-clear-panel {
+    min-height: 151px; padding-bottom: 18px;
+    background-image: resource("Delivery/UiKitV3/UX029/Dispatch086/story-repeat-clear-reward-panel");
+    -unity-slice-left: 46; -unity-slice-right: 46; -unity-slice-top: 39; -unity-slice-bottom: 39;
+}
+.dispatch06-main .story-reward-header { flex-direction: row; justify-content: space-between; align-items: center; min-height: 30px; }
+.dispatch06-main .chapter-body .story-reward-header > .story-reward-heading {
+    font-size: 24px; margin: 0 8px 0 0; -unity-font-style: bold;
+}
+.dispatch06-main .story-reward-condition, .dispatch06-main .story-reward-badge {
+    color: #634824; font-size: 17px; margin: 0; padding: 0;
+}
+.dispatch06-main .story-reward-badge {
+    background-color: rgba(167, 121, 63, 0.22); border-width: 1px; border-color: #a68353;
+    border-radius: 5px; padding: 1px 12px; -unity-font-style: bold;
+}
+.dispatch06-main .story-reward-rule { height: 1px; margin: 7px 0 9px; background-color: #a58960; }
+.dispatch06-main .chapter-body .story-reward-row .story-reward-copy { font-size: 21px; margin: 0; }
+.dispatch06-main .story-first-clear-panel .story-reward-items { margin-top: 5px; }
+.dispatch06-main .chapter-body .story-reward-row .story-reward-tile {
+    width: 50%; min-height: 55px; margin: 0; padding: 0 9px; flex-wrap: nowrap;
+}
+.dispatch06-main .chapter-body .story-reward-row .story-reward-tile-divider { border-left-width: 1px; border-left-color: #a58960; }
+.dispatch06-main .chapter-body .story-reward-row .story-reward-icon { width: 50px; height: 46px; margin-right: 5px; flex-shrink: 0; }
+.dispatch06-main .chapter-body .story-reward-tile .story-reward-copy { flex-grow: 1; flex-shrink: 1; }
+.dispatch06-main .story-reward-quantity { color: #392b1e; font-size: 25px; margin: 0 0 0 5px; -unity-font-style: bold; }
+.chapter-overlay.ux29-dispatch.dispatch06-main .chapter-actions { left: 81px; top: 756px; width: 490px; }
+.chapter-overlay.ux29-dispatch.dispatch06-main .chapter-actions .chapter-button { margin-top: 106px; min-height: 34px; }
+.chapter-overlay.ux29-dispatch.dispatch06-main .chapter-actions #chapterDispatch {
+    height: 102px; font-size: 41px; margin: 0; min-height: 0;
+}
+.chapter-overlay.ux29-dispatch.dispatch06-main.dispatch06-unselected .chapter-actions #chapterDispatch {
+    font-size: 30px; padding: 5px 24px;
+}
+.chapter-overlay.ux29-dispatch.dispatch06-main .chapter-header-return {
+    left: 33px; top: 964px; width: 210px; height: 76px; font-size: 30px;
+}
+
+
+/* INT-098: reserve the selected mission paper when computing native story scroll range. */
+.chapter-overlay.ux29-dispatch.dispatch06-main .chapter-journey-column .chapter-offers { right: 607px; }
+.chapter-overlay.ux29-dispatch.dispatch06-main.dispatch06-unselected .chapter-journey-column .chapter-offers { right: 0; }
+
+/* Keep the legacy no-retro note inside the first panel without clipping repeat rewards. */
+.dispatch06-main .chapter-body .story-legacy-first-panel { padding-top: 10px; padding-bottom: 8px; }
+.dispatch06-main .chapter-body .story-legacy-first-note { font-size: 15px; height: 18px; min-height: 18px; margin-top: 0; margin-bottom: 0; white-space: nowrap; }

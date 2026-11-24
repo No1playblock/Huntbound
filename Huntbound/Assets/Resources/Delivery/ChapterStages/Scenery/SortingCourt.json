@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "placements": [
+    {"id": "sorting-court-hall", "resource": "Delivery/Environment/BakeryAlley103/east-workshop-block", "surface": "upright", "position": {"x": -0.55, "y": 0, "z": 8.01}, "scale": {"x": 0.91, "y": 0.76, "z": 1}, "sortingOrder": 88},
+    {"id": "sorting-court-annex", "resource": "Delivery/Environment/BakeryAlley103/west-relay-block", "surface": "upright", "position": {"x": -9.15, "y": 0, "z": 7.15}, "scale": {"x": 0.72, "y": 0.6, "z": 1}, "sortingOrder": 84},
+    {"id": "sorting-court-machine", "resource": "Delivery/Environment/central-sorter", "surface": "upright", "position": {"x": 6.05, "y": 0, "z": 7.0}, "scale": {"x": 0.58, "y": 0.5, "z": 1}, "sortingOrder": 90},
+    {"id": "sorting-court-conduit", "resource": "Delivery/Environment/BakeryAlley103/duct-vent", "surface": "upright", "position": {"x": -3.5, "y": 0, "z": 6.65}, "scale": {"x": 0.28, "y": 0.31, "z": 1}, "sortingOrder": 93},
+    {"id": "sorting-court-supply-crate", "resource": "Delivery/Environment/BakeryAlley073/mail-crate", "surface": "upright", "position": {"x": -4.62, "y": 0, "z": 3.64}, "scale": {"x": 0.25, "y": 0.26, "z": 1}, "sortingOrder": 94},
+    {"id": "sorting-court-floor-joint", "resource": "Delivery/Environment/BakeryAlley073/paving-transition", "surface": "ground", "position": {"x": -0.78, "y": 0.012, "z": -3.46}, "scale": {"x": 0.8, "y": 0.28, "z": 1}, "sortingOrder": -85}
+  ]
+}

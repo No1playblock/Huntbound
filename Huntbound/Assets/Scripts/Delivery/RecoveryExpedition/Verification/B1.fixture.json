@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1, "contentVersion": 1, "generatorVersion": 1,
+  "id": "CODE082-TEST-ONLY-B1", "offerCount": 3,
+  "startNode": "B1_START", "bossNode": "B1_BOSS",
+  "nodes": [
+    {"id":"B1_START","kind":0,"encounter":"TEST_PATROL_1","healBasisPoints":0},
+    {"id":"B1_REST_EARLY","kind":1,"encounter":"","healBasisPoints":3000},
+    {"id":"B1_RISK_EARLY","kind":0,"encounter":"TEST_PATROL_2_SEALER_1","healBasisPoints":0},
+    {"id":"B1_FIGHT_AFTER_REST","kind":0,"encounter":"TEST_PATROL_1_SEALER_1","healBasisPoints":0},
+    {"id":"B1_REST_LATE","kind":1,"encounter":"","healBasisPoints":1000},
+    {"id":"B1_APPROACH_P","kind":0,"encounter":"TEST_PATROL_2","healBasisPoints":0},
+    {"id":"B1_APPROACH_M","kind":0,"encounter":"TEST_PATROL_1_SEALER_1","healBasisPoints":0},
+    {"id":"B1_APPROACH_S","kind":0,"encounter":"TEST_SEALER_2","healBasisPoints":0},
+    {"id":"B1_BOSS","kind":2,"encounter":"TEST_SUPERVISOR_1","healBasisPoints":0}
+  ],
+  "branches": [
+    {"id":"safe","nodes":["B1_REST_EARLY","B1_FIGHT_AFTER_REST"]},
+    {"id":"risk","nodes":["B1_RISK_EARLY","B1_REST_LATE"]}
+  ],
+  "approaches": ["B1_APPROACH_P","B1_APPROACH_M","B1_APPROACH_S"],
+  "buffs": [
+    {"id":"B_TEMP_BASIC","effect":0,"basisPoints":2000},
+    {"id":"B_TEMP_GUARD","effect":1,"basisPoints":2500},
+    {"id":"B_TEMP_RESEND","effect":2,"basisPoints":2000},
+    {"id":"B_TEMP_HEALTH","effect":3,"basisPoints":2000}
+  ],
+  "storedActions": ["patrol-dash"]
+}

@@ -1,0 +1,120 @@
+{
+  "assets": [
+    {
+      "id": "int076-run-choice-route-warehouse",
+      "resource": "Delivery/UiKitV3/UX029/RunChoice10/route-warehouse",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "int076-run-choice-route-illustration-safe",
+      "resource": "Delivery/UiKitV3/UX029/RunChoice10/route-illustration-safe",
+      "width": 446,
+      "height": 256
+    },
+    {
+      "id": "int076-run-choice-route-illustration-risk",
+      "resource": "Delivery/UiKitV3/UX029/RunChoice10/route-illustration-risk",
+      "width": 446,
+      "height": 256
+    },
+    {
+      "id": "int076-run-choice-boon-warehouse",
+      "resource": "Delivery/UiKitV3/UX029/RunChoice10/boon-warehouse",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "int076-run-choice-supply-warehouse",
+      "resource": "Delivery/UiKitV3/UX029/RunChoice10/supply-warehouse",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "int076-run-choice-route-card",
+      "resource": "Delivery/UiKitV3/UX029/Route086/route-card-normal",
+      "width": 518,
+      "height": 525,
+      "selectedPressed": "Delivery/UiKitV3/UX029/Route086/route-card-selected-pressed",
+      "focus": "Delivery/UiKitV3/UX029/Route086/route-card-focus",
+      "selected": "Delivery/UiKitV3/UX029/Route086/route-card-selected",
+      "pressed": "Delivery/UiKitV3/UX029/Route086/route-card-pressed",
+      "disabled": "Delivery/UiKitV3/UX029/Route086/route-card-disabled",
+      "selectedFocus": "Delivery/UiKitV3/UX029/Route086/route-card-selected-focus",
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    {
+      "id": "int076-run-choice-run-effect-card",
+      "resource": "Delivery/UiKitV3/UX029/RunChoice10/run-effect-card-normal",
+      "width": 350,
+      "height": 496,
+      "left": 55,
+      "top": 60,
+      "right": 55,
+      "bottom": 58,
+      "selectedPressed": "Delivery/UiKitV3/UX029/RunChoice10/run-effect-card-selected-pressed",
+      "focus": "Delivery/UiKitV3/UX029/RunChoice10/run-effect-card-focus",
+      "selected": "Delivery/UiKitV3/UX029/RunChoice10/run-effect-card-selected",
+      "pressed": "Delivery/UiKitV3/UX029/RunChoice10/run-effect-card-pressed",
+      "disabled": "Delivery/UiKitV3/UX029/RunChoice10/run-effect-card-disabled",
+      "selectedFocus": "Delivery/UiKitV3/UX029/RunChoice10/run-effect-card-selected-focus"
+    },
+    {
+      "id": "int076-run-choice-supply-chest",
+      "resource": "Delivery/UiKitV3/UX029/RunChoice10/supply-chest",
+      "width": 480,
+      "height": 508
+    },
+    {
+      "id": "int076-run-choice-supply-ledger",
+      "resource": "Delivery/UiKitV3/UX029/RunChoice10/supply-ledger",
+      "width": 796,
+      "height": 322
+    },
+    {
+      "id": "int076-run-choice-icon-buff-basic-guard-ink",
+      "resource": "Delivery/UiKitV3/UX029/RunChoice10/icon-buff-basic-guard-ink",
+      "width": 92,
+      "height": 107
+    },
+    {
+      "id": "int076-run-choice-icon-buff-max-health-ink",
+      "resource": "Delivery/UiKitV3/UX029/RunChoice10/icon-buff-max-health-ink",
+      "width": 100,
+      "height": 92
+    },
+    {
+      "id": "int076-run-choice-icon-buff-resend-hp-ink",
+      "resource": "Delivery/UiKitV3/UX029/RunChoice10/icon-buff-resend-hp-ink",
+      "width": 111,
+      "height": 71
+    },
+    {
+      "id": "int076-run-choice-icon-attack-ink",
+      "resource": "Delivery/UiKitV3/UX029/RunChoice10/icon-attack-ink",
+      "width": 92,
+      "height": 98
+    },
+    {
+      "id": "int076-run-choice-icon-supply-ink",
+      "resource": "Delivery/UiKitV3/UX029/RunChoice10/icon-supply-ink",
+      "width": 94,
+      "height": 94
+    },
+    {
+      "id": "int076-run-choice-icon-check",
+      "resource": "Delivery/UiKitV3/UX029/RunChoice10/icon-check",
+      "width": 90,
+      "height": 67
+    },
+    {
+      "id": "int076-run-perimeter",
+      "resource": "Delivery/UiKitV3/UX029/RunChoice10/run-perimeter",
+      "width": 1918,
+      "height": 1076
+    }
+  ]
+}

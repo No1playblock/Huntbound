@@ -1,0 +1,14 @@
+{
+  "effects": [
+    {
+      "itemId": "REM_BADGE_SEAL",
+      "maxHealthBonus": 0,
+      "resendHpBonus": 0
+    },
+    {
+      "itemId": "REM_BADGE_FINISH",
+      "maxHealthBonus": 0,
+      "resendHpBonus": 0
+    }
+  ]
+}

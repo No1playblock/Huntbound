@@ -1,0 +1,136 @@
+{
+  "schemaVersion": 1,
+  "id": "MAIN_1_3",
+  "title": "1-3 · 제방 접근로",
+  "arena": {
+    "x": 6,
+    "y": 4
+  },
+  "start": {
+    "x": -3,
+    "y": 0
+  },
+  "facing": {
+    "x": 1,
+    "y": 0
+  },
+  "doorWidth": 1.2,
+  "triggerDepth": 0.4,
+  "rooms": [
+    {
+      "id": "D66_13_R1",
+      "kind": "combat",
+      "title": "제방 입구",
+      "objective": "접근로 초입 확보",
+      "environment": "Delivery/ChapterStages/Environment-D66_13_R1",
+      "enemies": [
+        {
+          "role": "patrol",
+          "position": {
+            "x": -0.3,
+            "y": 1.4
+          },
+          "health": 48,
+          "guard": 12,
+          "delay": 1.6
+        },
+        {
+          "role": "patrol",
+          "position": {
+            "x": 2.4,
+            "y": -1.2
+          },
+          "health": 48,
+          "guard": 12,
+          "delay": 2.9
+        }
+      ]
+    },
+    {
+      "id": "D66_13_R2",
+      "kind": "combat",
+      "title": "하역 우회로",
+      "objective": "반송품 반입표 확인",
+      "environment": "Delivery/ChapterStages/Environment-D66_13_R2",
+      "enemies": [
+        {
+          "role": "patrol",
+          "position": {
+            "x": -0.5,
+            "y": 0.8
+          },
+          "health": 48,
+          "guard": 12,
+          "delay": 1.6
+        },
+        {
+          "role": "purple",
+          "position": {
+            "x": 2.9,
+            "y": -0.6
+          },
+          "health": 36,
+          "guard": 0,
+          "delay": 3.2
+        }
+      ]
+    },
+    {
+      "id": "D66_13_R3",
+      "kind": "combat",
+      "title": "접근로 출구",
+      "objective": "반송품 접근 경로 확정",
+      "environment": "Delivery/ChapterStages/Environment-D66_13_R3",
+      "enemies": [
+        {
+          "role": "patrol",
+          "position": {
+            "x": -0.3,
+            "y": -0.9
+          },
+          "health": 48,
+          "guard": 12,
+          "delay": 1.8
+        },
+        {
+          "role": "red",
+          "position": {
+            "x": 3.0,
+            "y": 1.0
+          },
+          "health": 36,
+          "guard": 0,
+          "delay": 3.4
+        }
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "id": "D69_13_D1",
+      "from": "D66_13_R1",
+      "to": "D66_13_R2",
+      "exit": {
+        "x": 5,
+        "y": 0
+      },
+      "arrival": {
+        "x": -5,
+        "y": 0
+      }
+    },
+    {
+      "id": "D69_13_D2",
+      "from": "D66_13_R2",
+      "to": "D66_13_R3",
+      "exit": {
+        "x": 5,
+        "y": 0
+      },
+      "arrival": {
+        "x": -5,
+        "y": 0
+      }
+    }
+  ]
+}

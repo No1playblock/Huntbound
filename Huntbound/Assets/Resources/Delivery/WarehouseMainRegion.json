@@ -1,0 +1,158 @@
+{
+  "id": "warehouse-main",
+  "version": 1,
+  "progression": "linear",
+  "startRoomId": "MAIN_WH_ENTRY",
+  "bossRoomId": "MAIN_WH_BOSS",
+  "bossUnlockRoomId": "MAIN_WH_INSPECT",
+  "retryPolicy": "NewRun",
+  "supplyRounding": "floor",
+  "supplyFraction": 0.3,
+  "doorWidth": 1.2,
+  "triggerDepth": 0.4,
+  "arena": {
+    "x": 6,
+    "y": 4
+  },
+  "startPosition": {
+    "x": -3,
+    "y": 0
+  },
+  "startFacing": {
+    "x": 1,
+    "y": 0
+  },
+  "rooms": [
+    {
+      "id": "MAIN_WH_ENTRY",
+      "title": "창고 입구",
+      "kind": "safe",
+      "x": 0,
+      "y": 0,
+      "encounterId": "",
+      "enemyCount": 0,
+      "bossHealth": 0,
+      "bossGuard": 0,
+      "objective": "수령 기록을 찾으러 하역 통로로 가세요.",
+      "clearedObjective": "하역 통로로 이동하세요."
+    },
+    {
+      "id": "MAIN_WH_MELEE",
+      "title": "하역 통로",
+      "kind": "combat",
+      "x": 1,
+      "y": 0,
+      "encounterId": "MAIN_WH_MELEE_ENCOUNTER",
+      "enemyCount": 2,
+      "bossHealth": 0,
+      "bossGuard": 0,
+      "objective": "하역 통로의 회수 기계를 제압하세요.",
+      "clearedObjective": "하역 통로 제압 완료 · 검수실 앞으로 이동하세요."
+    },
+    {
+      "id": "MAIN_WH_MIX",
+      "title": "검수실 앞",
+      "kind": "combat",
+      "x": 2,
+      "y": 0,
+      "encounterId": "MAIN_WH_MIX_ENCOUNTER",
+      "enemyCount": 2,
+      "bossHealth": 0,
+      "bossGuard": 0,
+      "objective": "검수실 앞의 회수 기계를 제압하세요.",
+      "clearedObjective": "회수 기계 제압 완료 · 검수실로 이동하세요."
+    },
+    {
+      "id": "MAIN_WH_INSPECT",
+      "title": "검수실",
+      "kind": "combat",
+      "x": 3,
+      "y": 0,
+      "encounterId": "MAIN_WH_INSPECT_ENCOUNTER",
+      "enemyCount": 3,
+      "bossHealth": 0,
+      "bossGuard": 0,
+      "objective": "검수실의 적을 제압하고 수령 기록을 확인하세요.",
+      "clearedObjective": "수령 기록 확인 완료 · 감독기실로 이동하세요."
+    },
+    {
+      "id": "MAIN_WH_BOSS",
+      "title": "감독기실",
+      "kind": "boss",
+      "x": 4,
+      "y": 0,
+      "encounterId": "MAIN_WH_BOSS_ENCOUNTER",
+      "enemyCount": 1,
+      "bossHealth": 120,
+      "bossGuard": 48,
+      "objective": "감독기를 멈추고 배달을 확정하세요.",
+      "clearedObjective": "감독기 정지 · 배달을 확정하세요."
+    }
+  ],
+  "doors": [
+    {
+      "id": "MAIN_WH_D01",
+      "a": "MAIN_WH_ENTRY",
+      "b": "MAIN_WH_MELEE",
+      "sideA": "E",
+      "sideB": "W",
+      "anchorA": {
+        "x": 5,
+        "y": 0
+      },
+      "anchorB": {
+        "x": -5,
+        "y": 0
+      },
+      "requiresClear": ""
+    },
+    {
+      "id": "MAIN_WH_D02",
+      "a": "MAIN_WH_MELEE",
+      "b": "MAIN_WH_MIX",
+      "sideA": "E",
+      "sideB": "W",
+      "anchorA": {
+        "x": 5,
+        "y": 0
+      },
+      "anchorB": {
+        "x": -5,
+        "y": 0
+      },
+      "requiresClear": ""
+    },
+    {
+      "id": "MAIN_WH_D03",
+      "a": "MAIN_WH_MIX",
+      "b": "MAIN_WH_INSPECT",
+      "sideA": "E",
+      "sideB": "W",
+      "anchorA": {
+        "x": 5,
+        "y": 0
+      },
+      "anchorB": {
+        "x": -5,
+        "y": 0
+      },
+      "requiresClear": ""
+    },
+    {
+      "id": "MAIN_WH_D04",
+      "a": "MAIN_WH_INSPECT",
+      "b": "MAIN_WH_BOSS",
+      "sideA": "E",
+      "sideB": "W",
+      "anchorA": {
+        "x": 5,
+        "y": 0
+      },
+      "anchorB": {
+        "x": -5,
+        "y": 0
+      },
+      "requiresClear": "MAIN_WH_INSPECT"
+    }
+  ]
+}

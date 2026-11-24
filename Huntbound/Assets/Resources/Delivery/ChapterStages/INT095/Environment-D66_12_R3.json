@@ -1,0 +1,940 @@
+{
+  "schema": 1,
+  "rootName": "INT095 D66_12_R3 environment",
+  "standalone": true,
+  "roomIds": [],
+  "arena": {
+    "x": 6,
+    "y": 4
+  },
+  "depthSortUnits": 10,
+  "hideDefaultLaneEdges": true,
+  "uprightPitch": 30,
+  "playerVisualScale": 1,
+  "backdropColor": {
+    "r": 0.012,
+    "g": 0.035,
+    "b": 0.045,
+    "a": 1
+  },
+  "floorResource": "Delivery/Environment/INT091/terrain/wet-slate-tile",
+  "floorShader": "Delivery/ChapterStages/INT094/FloorMixEdge",
+  "floorTileWorld": {
+    "x": 4,
+    "y": 4
+  },
+  "floorTint": {
+    "r": 0.78,
+    "g": 0.88,
+    "b": 0.9,
+    "a": 1
+  },
+  "passageFadeLength": 1.1,
+  "placements": [
+    {
+      "id": "lamp-0",
+      "resource": "Delivery/Environment/warehouse-worklight",
+      "surface": "upright",
+      "position": {
+        "x": -6.4,
+        "y": -0.2,
+        "z": 2.3
+      },
+      "scale": {
+        "x": 0.36,
+        "y": 0.36,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "lamp-1",
+      "resource": "Delivery/Environment/warehouse-worklight",
+      "surface": "upright",
+      "position": {
+        "x": -6.2,
+        "y": -0.2,
+        "z": -2.5
+      },
+      "scale": {
+        "x": 0.44,
+        "y": 0.44,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "lamp-2",
+      "resource": "Delivery/Environment/warehouse-worklight",
+      "surface": "upright",
+      "position": {
+        "x": 6.5,
+        "y": -0.2,
+        "z": 2.7
+      },
+      "scale": {
+        "x": 0.35,
+        "y": 0.35,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "loading-cart",
+      "resource": "Delivery/Environment/warehouse-handcart",
+      "surface": "upright",
+      "position": {
+        "x": 1.5,
+        "y": 0,
+        "z": 3.2
+      },
+      "scale": {
+        "x": 0.35,
+        "y": 0.35,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "cargo-0",
+      "resource": "Delivery/Environment/BakeryAlley073/mail-crate",
+      "surface": "upright",
+      "position": {
+        "x": -3.6,
+        "y": 0,
+        "z": 1.8
+      },
+      "scale": {
+        "x": 0.22,
+        "y": 0.22,
+        "z": 1
+      },
+      "sortingOrder": 100,
+      "breakKind": "crate"
+    },
+    {
+      "id": "cargo-1",
+      "resource": "Delivery/Environment/BakeryAlley073/mail-sack",
+      "surface": "upright",
+      "position": {
+        "x": -3.1,
+        "y": 0,
+        "z": 2
+      },
+      "scale": {
+        "x": 0.22,
+        "y": 0.22,
+        "z": 1
+      },
+      "sortingOrder": 100,
+      "breakKind": "sack"
+    },
+    {
+      "id": "cargo-2",
+      "resource": "Delivery/Environment/BakeryAlley073/mail-sack",
+      "surface": "upright",
+      "position": {
+        "x": 1.6,
+        "y": 0,
+        "z": 2.6
+      },
+      "scale": {
+        "x": 0.22,
+        "y": 0.22,
+        "z": 1
+      },
+      "sortingOrder": 100,
+      "breakKind": "sack"
+    },
+    {
+      "id": "cargo-3",
+      "resource": "Delivery/Environment/BakeryAlley073/mail-crate",
+      "surface": "upright",
+      "position": {
+        "x": 2.3,
+        "y": 0,
+        "z": 2.6
+      },
+      "scale": {
+        "x": 0.22,
+        "y": 0.22,
+        "z": 1
+      },
+      "sortingOrder": 100,
+      "breakKind": "crate"
+    },
+    {
+      "id": "rear-facade",
+      "resource": "Delivery/Environment/INT091/facades/rear-relief-depot",
+      "surface": "upright",
+      "position": {
+        "x": 0,
+        "y": -0.6,
+        "z": 5
+      },
+      "scale": {
+        "x": 0.65,
+        "y": 0.65,
+        "z": 1
+      },
+      "sortingOrder": -90
+    },
+    {
+      "id": "int091-relief-pallet",
+      "resource": "Delivery/Environment/INT091/props/relief-pallet",
+      "surface": "upright",
+      "position": {
+        "x": 2.3,
+        "y": 0,
+        "z": 2.3
+      },
+      "scale": {
+        "x": 0.64,
+        "y": 0.64,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "int095-outer-01-foreground",
+      "resource": "Delivery/Environment/INT093/structure/bakery-outer-iron-offset-rung",
+      "surface": "upright",
+      "position": {
+        "x": -8.387,
+        "y": -0.32,
+        "z": -3.333
+      },
+      "scale": {
+        "x": 1.084746,
+        "y": 1.084746,
+        "z": 1
+      },
+      "sortingOrder": 116,
+      "tint": {
+        "r": 0.5,
+        "g": 0.59,
+        "b": 0.62,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-02-foreground",
+      "resource": "Delivery/Environment/INT093/structure/bakery-outer-brick-sawtooth-window",
+      "surface": "upright",
+      "position": {
+        "x": -7.355,
+        "y": -0.32,
+        "z": -4.035
+      },
+      "scale": {
+        "x": 0.835294,
+        "y": 0.835294,
+        "z": 1
+      },
+      "sortingOrder": 116,
+      "tint": {
+        "r": 0.5,
+        "g": 0.59,
+        "b": 0.62,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-03-foreground",
+      "resource": "Delivery/Environment/INT093/foliage/bakery-outer-reed-crown",
+      "surface": "upright",
+      "position": {
+        "x": -5.928,
+        "y": -0.32,
+        "z": -4.686
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 1
+      },
+      "sortingOrder": 116,
+      "tint": {
+        "r": 0.5,
+        "g": 0.59,
+        "b": 0.62,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-04-foreground",
+      "resource": "Delivery/Environment/INT093/foliage/bakery-outer-ivy-on-pier",
+      "surface": "upright",
+      "position": {
+        "x": 6.265,
+        "y": -0.32,
+        "z": -4.175
+      },
+      "scale": {
+        "x": 0.516853,
+        "y": 0.516853,
+        "z": 1
+      },
+      "sortingOrder": 116,
+      "tint": {
+        "r": 0.5,
+        "g": 0.59,
+        "b": 0.62,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-05-foreground",
+      "resource": "Delivery/Environment/INT093/upright/frontage-vent-slice",
+      "surface": "upright",
+      "position": {
+        "x": 7.202,
+        "y": -0.32,
+        "z": -2.966
+      },
+      "scale": {
+        "x": 1.014286,
+        "y": 1.014286,
+        "z": 1
+      },
+      "sortingOrder": 116,
+      "tint": {
+        "r": 0.5,
+        "g": 0.59,
+        "b": 0.62,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-06-foreground",
+      "resource": "Delivery/Environment/INT093/structure/bakery-outer-iron-tapered-gantry",
+      "surface": "upright",
+      "position": {
+        "x": 8.554,
+        "y": -0.32,
+        "z": -3.686
+      },
+      "scale": {
+        "x": 0.393241,
+        "y": 0.393241,
+        "z": 1
+      },
+      "sortingOrder": 116,
+      "tint": {
+        "r": 0.5,
+        "g": 0.59,
+        "b": 0.62,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-07-midground",
+      "resource": "Delivery/Environment/INT093/upright/frontage-window-stack",
+      "surface": "upright",
+      "position": {
+        "x": -9.335,
+        "y": -0.28,
+        "z": 1.531
+      },
+      "scale": {
+        "x": 0.482353,
+        "y": 0.482353,
+        "z": 1
+      },
+      "sortingOrder": 72,
+      "tint": {
+        "r": 0.39,
+        "g": 0.49,
+        "b": 0.54,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-08-midground",
+      "resource": "Delivery/Environment/INT093/structure/bakery-outer-iron-fork-head",
+      "surface": "upright",
+      "position": {
+        "x": -7.754,
+        "y": -0.28,
+        "z": 2.422
+      },
+      "scale": {
+        "x": 0.455556,
+        "y": 0.455556,
+        "z": 1
+      },
+      "sortingOrder": 72,
+      "tint": {
+        "r": 0.39,
+        "g": 0.49,
+        "b": 0.54,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-09-midground",
+      "resource": "Delivery/Environment/INT093/structure/bakery-outer-brick-arched-twin",
+      "surface": "upright",
+      "position": {
+        "x": -6.745,
+        "y": -0.28,
+        "z": 2.946
+      },
+      "scale": {
+        "x": 0.546667,
+        "y": 0.546667,
+        "z": 1
+      },
+      "sortingOrder": 72,
+      "tint": {
+        "r": 0.39,
+        "g": 0.49,
+        "b": 0.54,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-10-midground",
+      "resource": "Delivery/Environment/INT093/foliage/bakery-outer-hops-on-rod",
+      "surface": "upright",
+      "position": {
+        "x": -6.315,
+        "y": -0.28,
+        "z": 4.248
+      },
+      "scale": {
+        "x": 0.279893,
+        "y": 0.279893,
+        "z": 1
+      },
+      "sortingOrder": 72,
+      "tint": {
+        "r": 0.39,
+        "g": 0.49,
+        "b": 0.54,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-11-midground",
+      "resource": "Delivery/Environment/INT093/upright/pole-fork",
+      "surface": "upright",
+      "position": {
+        "x": 6.439,
+        "y": -0.28,
+        "z": 4.27
+      },
+      "scale": {
+        "x": 0.5125,
+        "y": 0.5125,
+        "z": 1
+      },
+      "sortingOrder": 72,
+      "tint": {
+        "r": 0.39,
+        "g": 0.49,
+        "b": 0.54,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-12-midground",
+      "resource": "Delivery/Environment/INT093/upright/frontage-blind-arch",
+      "surface": "upright",
+      "position": {
+        "x": 7.238,
+        "y": -0.28,
+        "z": 2.885
+      },
+      "scale": {
+        "x": 0.5125,
+        "y": 0.5125,
+        "z": 1
+      },
+      "sortingOrder": 72,
+      "tint": {
+        "r": 0.39,
+        "g": 0.49,
+        "b": 0.54,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-13-midground",
+      "resource": "Delivery/Environment/INT093/structure/bakery-outer-iron-offset-rung",
+      "surface": "upright",
+      "position": {
+        "x": 8.177,
+        "y": -0.28,
+        "z": 1.942
+      },
+      "scale": {
+        "x": 0.630769,
+        "y": 0.630769,
+        "z": 1
+      },
+      "sortingOrder": 72,
+      "tint": {
+        "r": 0.39,
+        "g": 0.49,
+        "b": 0.54,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-14-midground",
+      "resource": "Delivery/Environment/INT093/structure/bakery-outer-brick-sawtooth-window",
+      "surface": "upright",
+      "position": {
+        "x": 9.147,
+        "y": -0.28,
+        "z": 1.168
+      },
+      "scale": {
+        "x": 0.482353,
+        "y": 0.482353,
+        "z": 1
+      },
+      "sortingOrder": 72,
+      "tint": {
+        "r": 0.39,
+        "g": 0.49,
+        "b": 0.54,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-15-background",
+      "resource": "Delivery/Environment/INT093/foliage/bakery-outer-reed-crown",
+      "surface": "upright",
+      "position": {
+        "x": -8.643,
+        "y": -0.44,
+        "z": 5.005
+      },
+      "scale": {
+        "x": 0.258612,
+        "y": 0.258612,
+        "z": 1
+      },
+      "sortingOrder": 48,
+      "tint": {
+        "r": 0.28,
+        "g": 0.38,
+        "b": 0.44,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-16-background",
+      "resource": "Delivery/Environment/INT093/pipes/bakery-outer-triple-arch-header",
+      "surface": "upright",
+      "position": {
+        "x": -7.423,
+        "y": -0.44,
+        "z": 6.395
+      },
+      "scale": {
+        "x": 0.495775,
+        "y": 0.495775,
+        "z": 1
+      },
+      "sortingOrder": 48,
+      "tint": {
+        "r": 0.28,
+        "g": 0.38,
+        "b": 0.44,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-17-background",
+      "resource": "Delivery/Environment/INT093/upright/pole-hanger",
+      "surface": "upright",
+      "position": {
+        "x": -5.788,
+        "y": -0.44,
+        "z": 6.67
+      },
+      "scale": {
+        "x": 0.552,
+        "y": 0.552,
+        "z": 1
+      },
+      "sortingOrder": 48,
+      "tint": {
+        "r": 0.28,
+        "g": 0.38,
+        "b": 0.44,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-18-background",
+      "resource": "Delivery/Environment/INT093/upright/frontage-cornice-bay",
+      "surface": "upright",
+      "position": {
+        "x": -3.371,
+        "y": -0.44,
+        "z": 6.989
+      },
+      "scale": {
+        "x": 0.44,
+        "y": 0.44,
+        "z": 1
+      },
+      "sortingOrder": 48,
+      "tint": {
+        "r": 0.28,
+        "g": 0.38,
+        "b": 0.44,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-19-background",
+      "resource": "Delivery/Environment/INT093/structure/bakery-outer-brick-split-flue",
+      "surface": "upright",
+      "position": {
+        "x": 3.726,
+        "y": -0.44,
+        "z": 6.815
+      },
+      "scale": {
+        "x": 0.4125,
+        "y": 0.4125,
+        "z": 1
+      },
+      "sortingOrder": 48,
+      "tint": {
+        "r": 0.28,
+        "g": 0.38,
+        "b": 0.44,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-20-background",
+      "resource": "Delivery/Environment/INT093/foliage/bakery-outer-ivy-on-pier",
+      "surface": "upright",
+      "position": {
+        "x": 6.037,
+        "y": -0.44,
+        "z": 6.324
+      },
+      "scale": {
+        "x": 0.240227,
+        "y": 0.240227,
+        "z": 1
+      },
+      "sortingOrder": 48,
+      "tint": {
+        "r": 0.28,
+        "g": 0.38,
+        "b": 0.44,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-21-background",
+      "resource": "Delivery/Environment/INT093/pipes/bakery-outer-zigzag-expansion-coil",
+      "surface": "upright",
+      "position": {
+        "x": 7.518,
+        "y": -0.44,
+        "z": 6.054
+      },
+      "scale": {
+        "x": 0.559631,
+        "y": 0.559631,
+        "z": 1
+      },
+      "sortingOrder": 48,
+      "tint": {
+        "r": 0.28,
+        "g": 0.38,
+        "b": 0.44,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-22-background",
+      "resource": "Delivery/Environment/INT093/upright/pole-breakaway",
+      "surface": "upright",
+      "position": {
+        "x": 9.02,
+        "y": -0.44,
+        "z": 5.724
+      },
+      "scale": {
+        "x": 0.44,
+        "y": 0.44,
+        "z": 1
+      },
+      "sortingOrder": 48,
+      "tint": {
+        "r": 0.28,
+        "g": 0.38,
+        "b": 0.44,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-23-foreground",
+      "resource": "Delivery/Environment/INT093/pipes/bakery-outer-split-riser",
+      "surface": "upright",
+      "position": {
+        "x": -7.66,
+        "y": -0.32,
+        "z": -4.135643
+      },
+      "scale": {
+        "x": 0.944649,
+        "y": 0.944649,
+        "z": 1
+      },
+      "sortingOrder": 116,
+      "tint": {
+        "r": 0.5,
+        "g": 0.59,
+        "b": 0.62,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-24-foreground",
+      "resource": "Delivery/Environment/INT093/structure/bakery-outer-iron-fork-head",
+      "surface": "upright",
+      "position": {
+        "x": 8.21,
+        "y": -0.32,
+        "z": -4.575643
+      },
+      "scale": {
+        "x": 0.788889,
+        "y": 0.788889,
+        "z": 1
+      },
+      "sortingOrder": 116,
+      "tint": {
+        "r": 0.5,
+        "g": 0.59,
+        "b": 0.62,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-25-midground",
+      "resource": "Delivery/Environment/INT093/upright/pole-hanger",
+      "surface": "upright",
+      "position": {
+        "x": -8.76,
+        "y": -0.32,
+        "z": 1.816934
+      },
+      "scale": {
+        "x": 0.596364,
+        "y": 0.596364,
+        "z": 1
+      },
+      "sortingOrder": 72,
+      "tint": {
+        "r": 0.39,
+        "g": 0.49,
+        "b": 0.54,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-26-midground",
+      "resource": "Delivery/Environment/INT093/structure/bakery-outer-brick-sawtooth-window",
+      "surface": "upright",
+      "position": {
+        "x": 7.66,
+        "y": -0.32,
+        "z": 1.926934
+      },
+      "scale": {
+        "x": 0.482353,
+        "y": 0.482353,
+        "z": 1
+      },
+      "sortingOrder": 72,
+      "tint": {
+        "r": 0.39,
+        "g": 0.49,
+        "b": 0.54,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-27-background",
+      "resource": "Delivery/Environment/INT095/stage-12/relief-yard-cargo-derrick",
+      "surface": "upright",
+      "position": {
+        "x": -8.21,
+        "y": -0.44,
+        "z": 5.815643
+      },
+      "scale": {
+        "x": 0.393241,
+        "y": 0.393241,
+        "z": 1
+      },
+      "sortingOrder": 48,
+      "tint": {
+        "r": 0.28,
+        "g": 0.38,
+        "b": 0.44,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-28-background",
+      "resource": "Delivery/Environment/INT093/structure/bakery-outer-iron-fork-head",
+      "surface": "upright",
+      "position": {
+        "x": 8.76,
+        "y": -0.44,
+        "z": 6.325643
+      },
+      "scale": {
+        "x": 0.366667,
+        "y": 0.366667,
+        "z": 1
+      },
+      "sortingOrder": 48,
+      "tint": {
+        "r": 0.28,
+        "g": 0.38,
+        "b": 0.44,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-29-background",
+      "resource": "Delivery/Environment/INT093/upright/pole-hanger",
+      "surface": "upright",
+      "position": {
+        "x": -7.66,
+        "y": -0.44,
+        "z": 5.085643
+      },
+      "scale": {
+        "x": 0.48,
+        "y": 0.48,
+        "z": 1
+      },
+      "sortingOrder": 48,
+      "tint": {
+        "r": 0.28,
+        "g": 0.38,
+        "b": 0.44,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-outer-30-background",
+      "resource": "Delivery/Environment/INT093/structure/bakery-outer-brick-sawtooth-window",
+      "surface": "upright",
+      "position": {
+        "x": 8.21,
+        "y": -0.44,
+        "z": 5.595643
+      },
+      "scale": {
+        "x": 0.388235,
+        "y": 0.388235,
+        "z": 1
+      },
+      "sortingOrder": 48,
+      "tint": {
+        "r": 0.28,
+        "g": 0.38,
+        "b": 0.44,
+        "a": 1
+      }
+    },
+    {
+      "id": "int095-stage-relief-yard-loading-straps",
+      "resource": "Delivery/Environment/INT095/stage-12/relief-yard-loading-straps",
+      "surface": "ground",
+      "position": {
+        "x": -2.1,
+        "y": 0.012,
+        "z": 2.35
+      },
+      "scale": {
+        "x": 0.45,
+        "y": 0.45,
+        "z": 1
+      },
+      "sortingOrder": -81
+    },
+    {
+      "id": "int095-break-cart-1",
+      "resource": "Delivery/Environment/INT092/props/bakery-flatbed-cart",
+      "breakKind": "cart",
+      "surface": "upright",
+      "position": {
+        "x": 2.1,
+        "y": 0,
+        "z": -2.4
+      },
+      "scale": {
+        "x": 0.29,
+        "y": 0.29,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "int095-break-cargo-1",
+      "resource": "Delivery/Environment/INT092/props/bakery-parcel-stack",
+      "breakKind": "cargo",
+      "surface": "upright",
+      "position": {
+        "x": 3.25,
+        "y": 0,
+        "z": 1.95
+      },
+      "scale": {
+        "x": 0.31,
+        "y": 0.31,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "int095-break-cargo-2",
+      "resource": "Delivery/Environment/INT092/props/bakery-parcel-stack",
+      "breakKind": "cargo",
+      "surface": "upright",
+      "position": {
+        "x": -3.38,
+        "y": 0,
+        "z": -1.98
+      },
+      "scale": {
+        "x": 0.31,
+        "y": 0.31,
+        "z": 1
+      },
+      "sortingOrder": 100
+    }
+  ],
+  "doorLampResource": "Delivery/Environment/INT091/terrain/threshold-lamp",
+  "doorLampScale": 1.15,
+  "doorLampOffset": 0.1,
+  "heightFogResource": "Delivery/ChapterStages/INT093/HeightFog",
+  "breakCatalog": "Delivery/Environment/INT094/BreakCatalog",
+  "floorMixSharpness": 2.5,
+  "floorBlendScale": 1.35,
+  "floorVariants": [
+    "Delivery/Environment/warehouse-floor-slate",
+    "Delivery/Environment/bakery-floor-wet-brick",
+    "Delivery/Environment/INT091/terrain/wet-slate-tile",
+    "Delivery/Environment/INT091/terrain/archive-slate-tile"
+  ],
+  "floorSeed": 9622
+}

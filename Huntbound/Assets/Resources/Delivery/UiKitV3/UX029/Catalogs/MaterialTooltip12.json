@@ -1,0 +1,16 @@
+{
+  "assets": [
+    {
+      "id": "int076-material-tooltip-left",
+      "resource": "Delivery/UiKitV3/UX029/MaterialTooltip12/tooltip-left",
+      "width": 251,
+      "height": 141
+    },
+    {
+      "id": "int076-material-tooltip-right",
+      "resource": "Delivery/UiKitV3/UX029/MaterialTooltip12/tooltip-right",
+      "width": 251,
+      "height": 141
+    }
+  ]
+}

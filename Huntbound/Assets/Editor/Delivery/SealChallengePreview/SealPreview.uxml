@@ -1,0 +1,16 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <ui:VisualElement name="page" class="page">
+    <ui:Label name="title" class="title" />
+    <ui:Label name="notice" class="notice" />
+    <ui:VisualElement class="toolbar"><ui:Button name="start" /><ui:Button name="pause" /><ui:Button name="closeRun" /></ui:VisualElement>
+    <ui:Label name="status" class="status" />
+    <ui:VisualElement name="field" class="field" focusable="true" />
+    <ui:Label name="hint" class="hint" />
+    <ui:VisualElement name="choices" class="choices" />
+    <ui:VisualElement class="toolbar">
+      <ui:Button name="up" text="↑" /><ui:Button name="left" text="←" /><ui:Button name="down" text="↓" /><ui:Button name="right" text="→" />
+      <ui:Button name="attack" /><ui:Button name="dodge" /><ui:Button name="special" />
+    </ui:VisualElement>
+    <ui:Label name="keys" class="notice" />
+  </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,9 @@
+.combat-audio-controls { position: absolute; left: 122px; top: 260px; width: 540px; height: 84px; }
+.combat-audio-row { height: 50px; flex-direction: row; align-items: center; margin-bottom: 8px; }
+.combat-audio-slider { flex-grow: 1; min-width: 0; height: 48px; margin: 0; padding: 0; }
+.combat-audio-slider > .unity-base-field__label { width: 158px; min-width: 158px; margin: 0; padding: 0; font-size: 23px; color: #f0e1bd; -unity-text-align: middle-left; }
+.combat-audio-slider .unity-base-slider__tracker { height: 10px; background-color: #334b56; border-width: 1px; border-color: #ba945e; border-radius: 5px; }
+.combat-audio-slider .unity-base-slider__dragger { width: 26px; height: 26px; border-radius: 13px; border-width: 2px; border-color: #e2c28b; background-color: #6ecbc6; }
+.combat-audio-slider:focus .unity-base-slider__dragger { background-color: #b4f0df; border-color: #fff0cd; }
+.combat-audio-value { width: 76px; min-width: 76px; margin: 0 0 0 12px; padding: 0; font-size: 23px; color: #f0e1bd; -unity-text-align: middle-right; }
+.combat-audio-status { margin: 0; padding: 0; height: 26px; font-size: 17px; color: #f0cd91; -unity-text-align: middle-center; }

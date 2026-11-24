@@ -1,0 +1,109 @@
+{
+  "assets": [
+    {
+      "id": "int076-hub-perimeter-frame",
+      "resource": "Delivery/UiKitV3/UX029/Hub05/hub-perimeter-frame",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "int076-hub-icon-emblem",
+      "resource": "Delivery/UiKitV3/UX029/Hub05/hub-icon-emblem",
+      "width": 111,
+      "height": 52
+    },
+    {
+      "id": "int076-hub-secondary-pipe",
+      "resource": "Delivery/UiKitV3/UX029/Hub05/hub-secondary-pipe",
+      "width": 847,
+      "height": 38
+    },
+    {
+      "id": "int076-hub-vignette-story",
+      "resource": "Delivery/UiKitV3/UX029/Hub05/hub-vignette-story",
+      "width": 358,
+      "height": 166
+    },
+    {
+      "id": "int076-hub-medal-story",
+      "resource": "Delivery/UiKitV3/UX029/Hub05/hub-medal-story",
+      "width": 90,
+      "height": 90
+    },
+    {
+      "id": "int076-hub-card-laurels",
+      "resource": "Delivery/UiKitV3/UX029/Hub05/hub-card-laurels",
+      "width": 332,
+      "height": 87
+    },
+    {
+      "id": "int076-hub-icon-chevron",
+      "resource": "Delivery/UiKitV3/UX029/Hub05/hub-icon-chevron",
+      "width": 29,
+      "height": 48
+    },
+    {
+      "id": "int076-hub-vignette-recovery",
+      "resource": "Delivery/UiKitV3/UX029/Hub05/hub-vignette-recovery",
+      "width": 358,
+      "height": 166
+    },
+    {
+      "id": "int076-hub-medal-recovery",
+      "resource": "Delivery/UiKitV3/UX029/Hub05/hub-medal-recovery",
+      "width": 90,
+      "height": 90
+    },
+    {
+      "id": "int076-hub-icon-lock",
+      "resource": "Delivery/UiKitV3/UX029/Hub05/hub-icon-lock",
+      "width": 28,
+      "height": 34
+    },
+    {
+      "id": "int076-hub-vignette-seal",
+      "resource": "Delivery/UiKitV3/UX029/Hub05/hub-vignette-seal",
+      "width": 358,
+      "height": 166
+    },
+    {
+      "id": "int076-hub-medal-seal",
+      "resource": "Delivery/UiKitV3/UX029/Hub05/hub-medal-seal",
+      "width": 89,
+      "height": 90
+    },
+    {
+      "id": "int076-hub-icon-inventory",
+      "resource": "Delivery/UiKitV3/UX029/Hub05/hub-icon-inventory",
+      "width": 65,
+      "height": 49
+    },
+    {
+      "id": "int076-hub-icon-upgrade",
+      "resource": "Delivery/UiKitV3/UX029/Hub05/hub-icon-upgrade",
+      "width": 55,
+      "height": 50
+    },
+    {
+      "id": "int076-hub-activity-card",
+      "resource": "Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-normal",
+      "width": 842,
+      "height": 197,
+      "pressed": "Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-pressed",
+      "focus": "Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-focus",
+      "selected": "Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-selected",
+      "selectedPressed": "Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-selected-pressed",
+      "selectedFocus": "Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-selected-focus",
+      "disabled": "Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-disabled"
+    },
+    {
+      "id": "int076-hub-secondary-button",
+      "resource": "Delivery/UiKitV3/UX029/Hub05/hub-secondary-button-normal",
+      "width": 343,
+      "height": 78,
+      "pressed": "Delivery/UiKitV3/UX029/Hub05/hub-secondary-button-pressed",
+      "focus": "Delivery/UiKitV3/UX029/Hub05/hub-secondary-button-focus",
+      "disabled": "Delivery/UiKitV3/UX029/Hub05/hub-secondary-button-disabled"
+    }
+  ]
+}

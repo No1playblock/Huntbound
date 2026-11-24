@@ -1,0 +1,27 @@
+{
+  "character": "character-ram-portrait",
+  "item": "icon-equipment-weapon",
+  "emptyWeapon": "icon-equipment-weapon-empty",
+  "equippedTitle": "장비 착용",
+  "bagTitle": "보유 장비",
+  "emptyHand": "미장착",
+  "displaySlots": [
+    {
+      "label": "장갑",
+      "icon": "icon-equipment-gloves-empty"
+    },
+    {
+      "label": "조끼",
+      "icon": "icon-equipment-vest-empty"
+    },
+    {
+      "label": "장신구",
+      "icon": "icon-equipment-accessory-empty"
+    }
+  ],
+  "visibleCells": 24,
+  "comparisonVisibleCells": 25,
+  "width": 1920,
+  "height": 1080,
+  "viewportInset": 0
+}

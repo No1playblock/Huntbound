@@ -1,0 +1,98 @@
+.chapter-overlay {
+ position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+ background-color: #122028; align-items: center; justify-content: center;
+ color: #f1dfb7; font-size: 18px;
+ -unity-font: url("project://database/Assets/Resources/HuntExpansion/Fonts/NanumGothic-Regular.ttf");
+}
+.chapter-panel { width: 94%; height: 92%; padding: 22px 28px; background-color: #202b30; }
+.chapter-title { font-size: 30px; -unity-font-style: bold; margin-bottom: 10px; flex-shrink: 0; }
+.chapter-actions, .chapter-columns, .chapter-item { flex-direction: row; }
+.chapter-columns { flex-grow: 1; min-height: 0; }
+.chapter-offers { width: 23%; margin-right: 14px; }
+.chapter-body { flex-grow: 1; flex-basis: 0; min-width: 0; margin-right: 14px; padding: 10px; background-color: #18272e; }
+.chapter-materials { width: 25%; padding: 10px; background-color: #1c3036; }
+.chapter-copy { white-space: normal; margin-bottom: 14px; flex-shrink: 0; }
+.chapter-heading { font-size: 24px; -unity-font-style: bold; margin-bottom: 14px; white-space: normal; flex-shrink: 0; }
+.chapter-button {
+ min-height: 64px; padding: 8px 12px; margin-right: 8px; border-width: 0;
+ background-color: transparent; color: #18262b; font-size: 18px; white-space: normal; flex-shrink: 0;
+ background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/button-normal.png");
+ -unity-slice-left: 16; -unity-slice-right: 16; -unity-slice-top: 16; -unity-slice-bottom: 16;
+}
+.chapter-button:focus { background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/button-focus.png"); }
+.chapter-button:active { background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/button-pressed.png"); }
+.chapter-button:disabled { background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/button-disabled.png"); color: #afb4a9; }
+.chapter-tab { min-width: 148px; min-height: 52px; color: #eddfbc; background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/tab-normal.png"); }
+.chapter-tab:focus { background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/tab-focus.png"); }
+.chapter-selected { background-image: url("project://database/Assets/Resources/Delivery/GrowthUI/Art/tab-selected.png"); color: #14252a; }
+.chapter-offer { margin-bottom: 12px; min-height: 84px; }
+.chapter-offer-selected { border-width: 0; }
+.chapter-item { align-items: center; margin-bottom: 12px; flex-shrink: 0; }
+.chapter-icon { width: 56px; height: 56px; margin-right: 10px; flex-shrink: 0; }
+.chapter-item-copy { flex-grow: 1; flex-basis: 0; white-space: normal; }
+.chapter-status { white-space: normal; padding: 8px; margin-top: 10px; min-height: 40px; flex-shrink: 0; background-color: #2c4048; }
+.chapter-actions { margin-top: 10px; flex-shrink: 0; }
+.chapter-actions .chapter-button { min-width: 160px; }
+
+/* Journey map layout. Existing receipt and navigation element names are retained. */
+.chapter-journey-column { width: 28%; min-width: 0; margin-right: 18px; }
+.chapter-story .chapter-journey-column { width: 64%; }
+.chapter-offers { width: 100%; flex-grow: 1; margin-right: 0; min-height: 0; }
+.chapter-story .chapter-offers { background-color: #172d39; border-radius: 12px; }
+.chapter-story .chapter-offers > .unity-scroll-view__content-viewport { flex-grow: 1; }
+.chapter-detail-card { flex-grow: 1; flex-basis: 0; min-width: 0; background-color: #18272e; padding: 16px; border-color: #8a9b99; border-width: 1px; border-radius: 12px; }
+.chapter-body { margin-right: 0; padding: 0; }
+.chapter-materials { display: none; width: 100%; height: 180px; min-height: 0; flex-shrink: 0; padding: 8px; }
+.chapter-wallet-open .chapter-materials { display: flex; }
+.chapter-wallet-toggle { min-height: 44px; margin-top: 10px; margin-right: 0; }
+.chapter-actions { flex-wrap: wrap; }
+.chapter-actions .chapter-button { min-width: 120px; min-height: 56px; margin-bottom: 6px; }
+.chapter-story-canvas { position: relative; flex-shrink: 0; width: 100%; min-height: 300px; }
+.chapter-map-node { position: absolute; padding: 0; margin: 0; align-items: center; justify-content: center; background-image: none; background-color: transparent; border-width: 0; border-radius: 32px; }
+.chapter-map-node:focus, .chapter-map-node:active, .chapter-map-node:hover { background-image: none; background-color: #254659; }
+.chapter-map-node.chapter-offer-selected { border-width: 0; }
+.chapter-map-dot { width: 28px; height: 28px; border-radius: 14px; background-color: #4eb9ef; border-color: #8dd6ff; border-width: 3px; }
+.chapter-map-node.chapter-offer-selected .chapter-map-dot { width: 36px; height: 36px; border-radius: 18px; border-color: #fff1c9; border-width: 4px; }
+.chapter-map-label { position: absolute; font-size: 16px; color: #e4eaf0; white-space: normal; -unity-text-align: upper-center; }
+.chapter-map-completed .chapter-map-dot { background-color: #237ba8; }
+.chapter-current-location { position: absolute; background-color: #060a0e; border-radius: 12px; align-items: center; justify-content: center; }
+.chapter-current-copy { color: #ffffff; font-size: 16px; }
+.chapter-current-index { color: #ffffff; font-size: 22px; -unity-font-style: bold; }
+.chapter-current-pointer { position: absolute; width: 14px; height: 14px; left: 53px; bottom: -7px; rotate: 45deg; background-color: #060a0e; }
+.chapter-map-hint { position: absolute; left: 18px; right: 18px; bottom: 16px; font-size: 16px; color: #bad6e8; }
+.chapter-activities { flex-direction: row; flex-wrap: wrap; align-items: center; padding-top: 10px; flex-shrink: 0; }
+.chapter-activity { min-height: 48px; margin-left: 10px; }
+.chapter-map-selected-heading { font-size: 16px; color: #93cde9; margin-bottom: 8px; }
+
+.chapter-wallet-open .chapter-body { display: none; }
+.chapter-wallet-open .chapter-materials { height: auto; flex-grow: 1; flex-shrink: 1; }
+
+.chapter-lock-reason { white-space: normal; color: #e6d6ad; background-color: #263c45; padding: 10px; margin-bottom: 12px; flex-shrink: 0; }
+
+.chapter-compact .chapter-detail-card { padding: 12px; }
+.chapter-compact .chapter-heading { font-size: 22px; margin-bottom: 8px; }
+.chapter-compact .chapter-body .chapter-copy { font-size: 16px; margin-bottom: 8px; }
+.chapter-compact .chapter-map-selected-heading { font-size: 14px; margin-bottom: 4px; }
+.chapter-compact .chapter-wallet-toggle { min-height: 36px; padding: 6px; margin-top: 6px; }
+.chapter-compact .chapter-actions { margin-top: 6px; }
+.chapter-compact .chapter-actions .chapter-button { min-height: 44px; min-width: 110px; padding: 6px; margin-bottom: 4px; }
+.chapter-compact .chapter-lock-reason { font-size: 16px; padding: 8px; margin-bottom: 8px; }
+.chapter-compact .chapter-story-canvas { min-height: 248px; }
+.chapter-compact .chapter-map-label { font-size: 14px; }
+
+.chapter-compact .chapter-map-hint { display: none; }
+
+
+/* UX-028: identical header/footer anchors in Main, Recovery and Challenge. */
+.chapter-panel { position: relative; width: 96%; height: 96%; padding: 20px 22px; }
+.chapter-title, .chapter-cards .chapter-title { font-size: 26px; min-height: 34px; margin: 0 0 8px; padding: 0; flex-shrink: 0; }
+.chapter-button { -unity-text-align: middle-center; flex-shrink: 0; }
+.chapter-selected { color: #ecede0; }
+.chapter-detail-card { padding: 28px 24px 20px; border-width: 0; border-radius: 0; }
+.chapter-body Label { min-width: 0; white-space: normal; }
+.chapter-actions { align-items: stretch; flex-wrap: wrap; margin-top: 12px; }
+.chapter-actions .chapter-button { min-height: 48px; min-width: 132px; flex-basis: 132px; flex-grow: 1; margin: 4px 4px 0 0; padding: 8px 12px; font-size: 15px; }
+.chapter-header-return { position: absolute; top: auto; bottom: 20px; left: 22px; right: auto; width: 144px; min-height: 44px; height: 44px; padding: 8px 16px; margin: 0; font-size: 16px; }
+.chapter-wallet-toggle, .chapter-cards .chapter-wallet-toggle { right: 22px; top: 20px; width: 184px; min-height: 44px; height: 44px; padding: 8px 16px; margin: 0; font-size: 16px; }
+.chapter-status, .chapter-cards .chapter-status { min-height: 44px; margin: 10px 0 0 160px; padding: 10px 12px; font-size: 14px; }
+.chapter-offers .chapter-offer { min-width: 0; min-height: 84px; padding: 16px 20px; font-size: 16px; }

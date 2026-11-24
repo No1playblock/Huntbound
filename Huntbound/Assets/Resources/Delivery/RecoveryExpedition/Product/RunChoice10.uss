@@ -1,0 +1,250 @@
+#recoveryProductMenu.run-choice-canvas {
+    position: absolute;
+    width: 1920px;
+    height: 1080px;
+    margin: 0;
+    padding: 0;
+    border-width: 0;
+    transform-origin: 50% 50%;
+}
+
+.run-choice-perimeter {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 100%;
+    height: 100%;
+}
+
+.run-choice-emblem {
+    position: absolute;
+    left: 45px;
+    top: 30px;
+    width: 102px;
+    height: 60px;
+}
+
+#recoveryProductMenu .run-choice-heading {
+    position: absolute;
+    left: 510px;
+    top: 117px;
+    width: 900px;
+    height: 118px;
+    margin: 0;
+    font-size: 55px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: #172833;
+    color: #fff0ce;
+}
+
+#recoveryProductMenu .run-choice-routes,
+#recoveryProductMenu .run-choice-buffs {
+    position: absolute;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+
+#recoveryProductMenu .run-choice-routes {
+    left: 436px;
+    top: 289px;
+    width: 1066px;
+    height: 520px;
+}
+
+#recoveryProductMenu .run-choice-buffs {
+    left: 337px;
+    top: 301px;
+    width: 1246px;
+    height: 488px;
+}
+
+#recoveryProductMenu .run-choice-route,
+#recoveryProductMenu .run-choice-buff {
+    position: relative;
+    padding: 0;
+    border-width: 0;
+    overflow: hidden;
+    flex-shrink: 1;
+    min-width: 0;
+    color: #30281e;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+}
+
+#recoveryProductMenu .run-choice-route {
+    width: 518px;
+    height: 520px;
+    margin: 0;
+}
+
+#recoveryProductMenu #bProductRisk { margin-left: 30px; }
+
+.run-choice-route-picture {
+    position: absolute;
+    left: 29px;
+    top: 26px;
+    width: 446px;
+    height: 256px;
+}
+
+.run-choice-route-stamp {
+    position: absolute;
+    right: 53px;
+    top: 219px;
+    width: 159px;
+    height: 84px;
+}
+
+.run-choice-route-title,
+.run-choice-route-effect {
+    position: absolute;
+    margin: 0;
+    color: #30281e;
+    -unity-text-align: middle-center;
+    white-space: normal;
+    -unity-font-style: bold;
+}
+
+.run-choice-route-title {
+    left: 55px;
+    top: 299px;
+    width: 408px;
+    height: 70px;
+    font-size: 42px;
+}
+
+.run-choice-route-effect {
+    left: 59px;
+    top: 388px;
+    width: 387px;
+    height: 65px;
+    padding: 0 21px;
+    font-size: 24px;
+}
+
+#recoveryProductMenu .run-choice-buff {
+    width: 408px;
+    height: 488px;
+    margin: 0 5px;
+    padding: 228px 31px 35px;
+    font-size: 43px;
+    white-space: normal;
+}
+
+.run-choice-buff-icon {
+    position: absolute;
+    top: 52px;
+    left: 27%;
+    width: 46%;
+    height: 175px;
+}
+.run-choice-buff-title, .run-choice-buff-effect {
+    position: absolute;
+    left: 52px;
+    right: 52px;
+    margin: 0;
+    padding: 0;
+    color: #2b2118;
+    white-space: normal;
+    -unity-text-align: middle-center;
+}
+.run-choice-buff-title { top: 250px; height: 53px; font-size: 32px; -unity-font-style: bold; }
+.run-choice-buff-effect { top: 313px; height: 123px; font-size: 28px; }
+
+#recoveryProductMenu .run-choice-action {
+    position: absolute;
+    padding: 2px 28px;
+    margin: 0;
+    border-width: 0;
+    white-space: normal;
+    font-size: 34px;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    color: #fff0cf;
+}
+
+#recoveryProductMenu .run-choice-action:disabled { color: #c1c7c5; }
+#recoveryProductMenu #bProductRouteConfirm { left: 769px; top: 857px; width: 466px; height: 100px; }
+#recoveryProductMenu #bProductBuffConfirm { left: 739px; top: 845px; width: 445px; height: 105px; }
+#recoveryProductMenu #bProductBuffNone { left: 1337px; top: 858px; width: 343px; height: 73px; font-size: 27px; }
+#recoveryProductMenu #bProductSupply { left: 893px; top: 730px; width: 399px; height: 108px; }
+#recoveryProductMenu #bProductSkip { left: 1338px; top: 730px; width: 390px; height: 108px; }
+#recoveryProductMenu.run-choice-canvas #bProductNext { left: 1090px; top: 730px; width: 399px; height: 108px; }
+
+.run-choice-supply-chest {
+    position: absolute;
+    left: 166px;
+    top: 303px;
+    width: 662px;
+    height: 577px;
+}
+
+.run-choice-supply-ledger {
+    position: absolute;
+    left: 852px;
+    top: 335px;
+    width: 873px;
+    height: 356px;
+}
+
+.run-choice-supply-symbol {
+    position: absolute;
+    left: 91px;
+    top: 48px;
+    width: 56px;
+    height: 52px;
+}
+
+.run-choice-supply-arrow {
+    position: absolute;
+    left: 396px;
+    top: 162px;
+    width: 72px;
+    height: 61px;
+}
+
+.run-choice-supply-value,
+.run-choice-supply-caption,
+.run-choice-supply-copy {
+    position: absolute;
+    margin: 0;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    color: #30281e;
+}
+
+.run-choice-supply-value { top: 140px; width: 216px; height: 95px; font-size: 70px; }
+.run-choice-supply-caption { top: 82px; width: 216px; height: 48px; font-size: 28px; }
+.run-choice-supply-before { left: 137px; }
+.run-choice-supply-after { right: 143px; }
+.run-choice-supply-improved { color: #0d6268; }
+.run-choice-supply-copy { left: 48px; right: 48px; top: 240px; height: 72px; font-size: 29px; white-space: normal; }
+
+#recoveryRouteLayout .route-choice-card,
+#recoveryRouteLayout .route-choice-confirm { background-color: transparent; border-width: 0; }
+#recoveryRouteLayout .route-choice-confirm { background-image: resource("Delivery/UiKitV3/UX029/Common/button-primary"); }
+#recoveryRouteLayout .route-choice-confirm:focus { background-image: resource("Delivery/UiKitV3/UX029/Common/button-primary-focus"); }
+#recoveryRouteLayout .route-choice-confirm.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Common/button-primary-pressed"); }
+#recoveryRouteLayout .route-choice-confirm:disabled { background-image: resource("Delivery/UiKitV3/UX029/Common/button-disabled"); background-color: transparent; }
+#recoveryRouteLayout .route-choice-card { background-image: resource("Delivery/UiKitV3/UX029/Route086/route-card-normal"); }
+#recoveryRouteLayout .route-choice-card:focus { background-image: resource("Delivery/UiKitV3/UX029/Route086/route-card-focus"); }
+#recoveryRouteLayout .route-choice-card.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Route086/route-card-pressed"); }
+#recoveryRouteLayout .route-choice-card.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Route086/route-card-selected"); }
+#recoveryRouteLayout .route-choice-card.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Route086/route-card-selected-focus"); }
+#recoveryRouteLayout .route-choice-card.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Route086/route-card-selected-pressed"); }
+#recoveryRouteLayout .route-choice-card:disabled,
+#recoveryRouteLayout .route-choice-card.approved-export-selected:disabled { background-image: resource("Delivery/UiKitV3/UX029/Route086/route-card-disabled"); }
+.approved-art.approved-variant-art.int076-run-choice-run-effect-card { background-image: resource("Delivery/UiKitV3/UX029/RunChoice10/run-effect-card-normal"); }
+.approved-art.approved-variant-art.int076-run-choice-run-effect-card:focus { background-image: resource("Delivery/UiKitV3/UX029/RunChoice10/run-effect-card-focus"); }
+.approved-art.approved-variant-art.int076-run-choice-run-effect-card.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/RunChoice10/run-effect-card-pressed"); }
+.approved-art.approved-variant-art.int076-run-choice-run-effect-card.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/RunChoice10/run-effect-card-selected"); }
+.approved-art.approved-variant-art.int076-run-choice-run-effect-card.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/RunChoice10/run-effect-card-selected-focus"); }
+.approved-art.approved-variant-art.int076-run-choice-run-effect-card.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/RunChoice10/run-effect-card-selected-pressed"); }
+.approved-art.approved-variant-art.int076-run-choice-run-effect-card:disabled,
+.approved-art.approved-variant-art.int076-run-choice-run-effect-card.approved-export-selected:disabled { background-image: resource("Delivery/UiKitV3/UX029/RunChoice10/run-effect-card-disabled"); }
+.run-choice-canvas .ux29-inventory-button-back.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-back-pressed"); }
+.run-choice-canvas .ux29-inventory-button-back.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-back-selected-pressed"); }
+.run-choice-canvas .ux29-inventory-button-swap.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-swap-pressed"); }

@@ -1,0 +1,98 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/Resources/Delivery/GrowthUI/GrowthV3.uss?fileID=7433441132597879392&amp;guid=95695306558041028c0b0eb63ccac059&amp;type=3#GrowthV3"/>
+    <Style src="project://database/Assets/Resources/Delivery/GrowthUI/Materials03.uss?fileID=7433441132597879392&amp;guid=2f5af4081038452ea21d47e5a611cae8&amp;type=3#Materials03"/>
+    <Style src="project://database/Assets/Resources/Delivery/UiBuilderLayouts/PreviewCommon.uss?fileID=7433441132597879392&amp;guid=28fada79a8914060b4f6f11350e46fb7&amp;type=3#PreviewCommon"/>
+    <ui:VisualElement name="canvas1920x1080" class="preview-canvas materials-086">
+        <ui:VisualElement name="background" class="preview-art" style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Inventory/background&quot;);"/>
+        <ui:Label name="materialsTitle" text="인벤토리 · 재료" class="preview-title" style="position: absolute; left: 777px; top: 10px; width: 366px; height: 68px; font-size: 43px;"/>
+        <ui:VisualElement name="inventoryHeaderRule" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; left: 52px; top: 131px; width: 1856px; height: 5px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Inventory086/header-rule&quot;); background-size: 100% 100%;"/>
+        <ui:VisualElement name="inventoryTitleLeft" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; left: 483px; top: 38px; width: 295px; height: 14px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Inventory086/title-rule-left&quot;); background-size: 100% 100%;"/>
+        <ui:VisualElement name="inventoryTitleRight" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; left: 1141px; top: 38px; width: 278px; height: 14px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Inventory086/title-rule-right&quot;); background-size: 100% 100%;"/>
+        <ui:VisualElement name="inventoryTabRail" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; left: 507px; top: 110px; width: 905px; height: 45px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Inventory086/tab-rail&quot;); background-size: 100% 100%;"/>
+        <ui:VisualElement name="inventoryCompass" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; left: 0; top: 10px; width: 83px; height: 367px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Inventory086/compass&quot;); background-size: 100% 100%;"/>
+        <ui:VisualElement name="inventoryPostmark" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; left: 1721px; top: 21px; width: 193px; height: 86px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Inventory086/postmark&quot;); background-size: 100% 100%;"/>
+        <ui:VisualElement name="inventoryBrand" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; left: 62px; top: 35px; width: 103px; height: 66px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Hub05/hub-icon-emblem&quot;); background-size: contain;"/>
+        <ui:VisualElement name="materialPanels" picking-mode="Ignore" style="position: absolute; left: 72.5px; top: 139px; width: 1775px; height: 841px; scale: 0.87 0.87;">
+            <ui:VisualElement name="materialDrawer" class="preview-art preview-frame" style="position: absolute; left: 0; top: 10px; width: 1160px; height: 831px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Materials086/material-drawer&quot;);">
+                <ui:VisualElement name="growthMaterialDrawerNameplate" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; left: 394px; top: 33px; width: 414px; height: 68px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Materials086/material-drawer-nameplate&quot;);">
+                    <ui:Label name="ownedMaterials" picking-mode="Ignore" text="보유 재료" class="preview-title" style="position: absolute; left: 53px; right: 53px; top: 8px; height: 52px; font-size: 30px;"/>
+                </ui:VisualElement>
+                <ui:ScrollView name="growthMaterialDrawerScroll" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto" style="position: absolute; top: 119px; left: 79px; width: 1004px; bottom: 77px;">
+                    <ui:VisualElement name="growthMaterialGrid" picking-mode="Ignore" class="materials03-grid">
+                        <ui:Button name="slot-1" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell approved-export-selected">
+                            <ui:Image name="materialCellIcon" picking-mode="Ignore" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Materials03/material-part.png?fileID=2800000&amp;guid=ce81b4c59554497d9854cd2a186cc509&amp;type=3#material-part" scale-mode="ScaleToFit" class="materials03-cell-icon"/>
+                            <ui:Label name="materialCellAmount" picking-mode="Ignore" text="13" class="materials03-cell-amount"/>
+                        </ui:Button>
+                        <ui:Button name="slot-2" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-3" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-4" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-5" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-6" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-7" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-8" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-9" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-10" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-11" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-12" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-13" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-14" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-15" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-16" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-17" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-18" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-19" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-20" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-21" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-22" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-23" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-24" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-25" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-26" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-27" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-28" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-29" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-30" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-31" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-32" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-33" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-34" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-35" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-36" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-37" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-38" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-39" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-40" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-41" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-42" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-43" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-44" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-45" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-46" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-47" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                        <ui:Button name="slot-48" class="preview-button preview-art preview-frame preview-inventory-cell approved-art approved-variant-art ux29-inventory-cell-inventory materials086-cell"/>
+                    </ui:VisualElement>
+                </ui:ScrollView>
+            </ui:VisualElement>
+            <ui:VisualElement name="materialDetail" class="preview-art preview-frame" style="position: absolute; left: 1160px; top: 0; width: 615px; height: 841px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Materials086/material-detail-tag&quot;);">
+                <ui:VisualElement name="detailIconPlate" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; left: 34px; top: 153px; width: 136px; height: 136px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Common/cell-normal&quot;);">
+                    <ui:VisualElement name="detailIcon" picking-mode="Ignore" class="preview-art preview-icon" style="position: absolute; left: 12px; right: 12px; top: 12px; bottom: 12px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Materials03/material-part&quot;);"/>
+                </ui:VisualElement>
+                <ui:Label name="materialName" text="정비 부품" class="preview-ink" style="position: absolute; left: 188px; right: 30px; top: 192px; height: 59px; font-size: 36px; -unity-text-align: middle-left; white-space: nowrap; overflow: hidden; text-overflow: ellipsis;"/>
+                <ui:Label name="materialUsageHeading" picking-mode="Ignore" text="사용처" class="preview-ink" style="position: absolute; left: 39px; right: 39px; top: 301px; height: 48px; font-size: 30px; -unity-text-align: middle-left;"/>
+                <ui:ScrollView name="materialInfoScroll" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto" style="position: absolute; left: 39px; right: 39px; top: 352px; bottom: 48px;">
+                    <ui:Label name="materialInfo" text="작업대에서 회수봉을 강화할 때 씁니다." class="preview-ink" style="width: 100%; padding-right: 12px; font-size: 27px; -unity-text-align: upper-left; white-space: normal;"/>
+                </ui:ScrollView>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:VisualElement name="inventoryTabRow" class="preview-inventory-tabs">
+            <ui:Button name="equipmentTab" text="장비" class="preview-button preview-art preview-frame preview-inventory-tab approved-art approved-variant-art ux29-inventory-tab-equipment" style="position: relative; flex-shrink: 0; width: 340px; height: 74px; font-size: 39px;"/>
+            <ui:Button name="materialsTab" text="재료" class="preview-button preview-art preview-frame preview-inventory-tab approved-art approved-variant-art ux29-inventory-tab-materials approved-export-selected" style="position: relative; flex-shrink: 0; width: 340px; height: 74px; font-size: 39px;"/>
+        </ui:VisualElement>
+        <ui:Button name="back" class="preview-button preview-art mockup-button-normal" style="position: absolute; left: 31px; top: 972px; width: 280px; height: 77px; font-size: 31px;">
+            <ui:VisualElement name="inventoryBackContent" picking-mode="Ignore" class="inventory-back-content">
+                <ui:VisualElement name="inventoryBackIcon" picking-mode="Ignore" class="preview-art preview-icon inventory-back-icon" style="background-image: resource(&quot;Delivery/UiKitV3/UX029/Inventory/icon-nav-back&quot;);"/>
+                <ui:Label name="inventoryBackLabel" picking-mode="Ignore" text="뒤로" class="preview-button inventory-back-caption"/>
+            </ui:VisualElement>
+        </ui:Button>
+    </ui:VisualElement>
+</ui:UXML>

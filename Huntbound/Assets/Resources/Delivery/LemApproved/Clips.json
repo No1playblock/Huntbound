@@ -1,0 +1,363 @@
+{
+  "schema": 1,
+  "walkDuration": 0.88,
+  "runSpeedFraction": 0.9,
+  "facings": [
+    {
+      "id": "right",
+      "walkSprites": [
+        "Delivery/LemApproved/walk-right/frame01",
+        "Delivery/LemApproved/walk-right/frame02",
+        "Delivery/LemApproved/walk-right/frame03",
+        "Delivery/LemApproved/walk-right/frame04",
+        "Delivery/LemApproved/walk-right/frame05",
+        "Delivery/LemApproved/walk-right/frame06",
+        "Delivery/LemApproved/walk-right/frame07",
+        "Delivery/LemApproved/walk-right/frame08",
+        "Delivery/LemApproved/walk-right/frame09",
+        "Delivery/LemApproved/walk-right/frame10",
+        "Delivery/LemApproved/walk-right/frame11"
+      ],
+      "walkStarts": [
+        0.0,
+        0.12,
+        0.23,
+        0.28,
+        0.31,
+        0.33,
+        0.44,
+        0.56,
+        0.67,
+        0.72,
+        0.77
+      ],
+      "attacks": [
+        {
+          "sprites": [
+            "Delivery/LemApproved/attack-right/frame01",
+            "Delivery/LemApproved/attack-right/frame02",
+            "Delivery/LemApproved/attack-right/frame03",
+            "Delivery/LemApproved/attack-right/frame04"
+          ],
+          "starts": [
+            0.0,
+            0.09,
+            0.13,
+            0.18
+          ],
+          "duration": 0.28,
+          "contactFrame": 1,
+          "foregroundMin": {
+            "x": 559,
+            "y": 462
+          },
+          "foregroundMax": {
+            "x": 630,
+            "y": 534
+          },
+          "foregroundPolygon": [
+            {
+              "x": 559,
+              "y": 534
+            },
+            {
+              "x": 630,
+              "y": 534
+            },
+            {
+              "x": 630,
+              "y": 462
+            },
+            {
+              "x": 559,
+              "y": 462
+            }
+          ]
+        },
+        {
+          "sprites": [
+            "Delivery/LemApproved/attack-right/frame05",
+            "Delivery/LemApproved/attack-right/frame06",
+            "Delivery/LemApproved/attack-right/frame07",
+            "Delivery/LemApproved/attack-right/frame08"
+          ],
+          "starts": [
+            0.0,
+            0.08,
+            0.12,
+            0.17
+          ],
+          "duration": 0.27,
+          "contactFrame": 1,
+          "foregroundMin": {
+            "x": 254,
+            "y": 500
+          },
+          "foregroundMax": {
+            "x": 314,
+            "y": 563
+          },
+          "foregroundPolygon": [
+            {
+              "x": 254,
+              "y": 563
+            },
+            {
+              "x": 314,
+              "y": 563
+            },
+            {
+              "x": 314,
+              "y": 500
+            },
+            {
+              "x": 254,
+              "y": 500
+            }
+          ]
+        }
+      ],
+      "run": {
+        "sprites": [
+          "Delivery/LemApproved/run-right/frame01",
+          "Delivery/LemApproved/run-right/frame02",
+          "Delivery/LemApproved/run-right/frame03",
+          "Delivery/LemApproved/run-right/frame04",
+          "Delivery/LemApproved/run-right/frame05",
+          "Delivery/LemApproved/run-right/frame06",
+          "Delivery/LemApproved/run-right/frame07",
+          "Delivery/LemApproved/run-right/frame08",
+          "Delivery/LemApproved/run-right/frame09",
+          "Delivery/LemApproved/run-right/frame10"
+        ],
+        "starts": [
+          0.0,
+          0.05,
+          0.09,
+          0.14,
+          0.19,
+          0.22,
+          0.27,
+          0.31,
+          0.36,
+          0.41
+        ],
+        "duration": 0.44
+      },
+      "idle": {
+        "sprites": [
+          "Delivery/LemApproved/idle-right/frame01",
+          "Delivery/LemApproved/idle-right/frame02",
+          "Delivery/LemApproved/idle-right/frame03",
+          "Delivery/LemApproved/idle-right/frame04"
+        ],
+        "starts": [
+          0.0,
+          0.36,
+          0.58,
+          0.84
+        ],
+        "duration": 1.12
+      },
+      "dodge": {
+        "sprites": [
+          "Delivery/LemApproved/dodge-right/frame-01",
+          "Delivery/LemApproved/dodge-right/frame-02",
+          "Delivery/LemApproved/dodge-right/frame-03",
+          "Delivery/LemApproved/dodge-right/frame-04",
+          "Delivery/LemApproved/dodge-right/frame-05",
+          "Delivery/LemApproved/dodge-right/frame-06"
+        ],
+        "starts": [
+          0.0,
+          0.04,
+          0.1,
+          0.14,
+          0.19,
+          0.25
+        ],
+        "duration": 0.34
+      }
+    },
+    {
+      "id": "left",
+      "walkSprites": [
+        "Delivery/LemApproved/walk-left/frame01",
+        "Delivery/LemApproved/walk-left/frame02",
+        "Delivery/LemApproved/walk-left/frame03",
+        "Delivery/LemApproved/walk-left/frame04",
+        "Delivery/LemApproved/walk-left/frame05",
+        "Delivery/LemApproved/walk-left/frame06",
+        "Delivery/LemApproved/walk-left/frame07",
+        "Delivery/LemApproved/walk-left/frame08",
+        "Delivery/LemApproved/walk-left/frame09",
+        "Delivery/LemApproved/walk-left/frame10",
+        "Delivery/LemApproved/walk-left/frame11"
+      ],
+      "walkStarts": [
+        0.0,
+        0.12,
+        0.23,
+        0.28,
+        0.31,
+        0.33,
+        0.44,
+        0.56,
+        0.67,
+        0.72,
+        0.77
+      ],
+      "attacks": [
+        {
+          "sprites": [
+            "Delivery/LemApproved/attack-left/frame01",
+            "Delivery/LemApproved/attack-left/frame02",
+            "Delivery/LemApproved/attack-left/frame03",
+            "Delivery/LemApproved/attack-left/frame04"
+          ],
+          "starts": [
+            0.0,
+            0.09,
+            0.13,
+            0.18
+          ],
+          "duration": 0.28,
+          "contactFrame": 1,
+          "foregroundMin": {
+            "x": 232,
+            "y": 463
+          },
+          "foregroundMax": {
+            "x": 298,
+            "y": 532
+          },
+          "foregroundPolygon": [
+            {
+              "x": 232,
+              "y": 532
+            },
+            {
+              "x": 278,
+              "y": 532
+            },
+            {
+              "x": 298,
+              "y": 514
+            },
+            {
+              "x": 298,
+              "y": 463
+            },
+            {
+              "x": 232,
+              "y": 463
+            }
+          ]
+        },
+        {
+          "sprites": [
+            "Delivery/LemApproved/attack-left/frame05",
+            "Delivery/LemApproved/attack-left/frame06",
+            "Delivery/LemApproved/attack-left/frame07",
+            "Delivery/LemApproved/attack-left/frame08"
+          ],
+          "starts": [
+            0.0,
+            0.08,
+            0.12,
+            0.17
+          ],
+          "duration": 0.27,
+          "contactFrame": 1,
+          "foregroundMin": {
+            "x": 595,
+            "y": 464
+          },
+          "foregroundMax": {
+            "x": 666,
+            "y": 534
+          },
+          "foregroundPolygon": [
+            {
+              "x": 595,
+              "y": 534
+            },
+            {
+              "x": 666,
+              "y": 534
+            },
+            {
+              "x": 666,
+              "y": 464
+            },
+            {
+              "x": 595,
+              "y": 464
+            }
+          ]
+        }
+      ],
+      "run": {
+        "sprites": [
+          "Delivery/LemApproved/run-left/frame01",
+          "Delivery/LemApproved/run-left/frame02",
+          "Delivery/LemApproved/run-left/frame03",
+          "Delivery/LemApproved/run-left/frame04",
+          "Delivery/LemApproved/run-left/frame05",
+          "Delivery/LemApproved/run-left/frame06",
+          "Delivery/LemApproved/run-left/frame07",
+          "Delivery/LemApproved/run-left/frame08",
+          "Delivery/LemApproved/run-left/frame09",
+          "Delivery/LemApproved/run-left/frame10"
+        ],
+        "starts": [
+          0.0,
+          0.05,
+          0.09,
+          0.14,
+          0.19,
+          0.22,
+          0.27,
+          0.31,
+          0.36,
+          0.41
+        ],
+        "duration": 0.44
+      },
+      "idle": {
+        "sprites": [
+          "Delivery/LemApproved/idle-left/frame01",
+          "Delivery/LemApproved/idle-left/frame02",
+          "Delivery/LemApproved/idle-left/frame03",
+          "Delivery/LemApproved/idle-left/frame04"
+        ],
+        "starts": [
+          0.0,
+          0.36,
+          0.58,
+          0.84
+        ],
+        "duration": 1.12
+      },
+      "dodge": {
+        "sprites": [
+          "Delivery/LemApproved/dodge-left/frame-01",
+          "Delivery/LemApproved/dodge-left/frame-02",
+          "Delivery/LemApproved/dodge-left/frame-03",
+          "Delivery/LemApproved/dodge-left/frame-04",
+          "Delivery/LemApproved/dodge-left/frame-05",
+          "Delivery/LemApproved/dodge-left/frame-06"
+        ],
+        "starts": [
+          0.0,
+          0.04,
+          0.1,
+          0.14,
+          0.19,
+          0.25
+        ],
+        "duration": 0.34
+      }
+    }
+  ]
+}

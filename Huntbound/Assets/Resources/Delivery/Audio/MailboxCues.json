@@ -1,0 +1,7 @@
+{
+  "schemaVersion": 1,
+  "absorbSuccessResource": "Delivery/Audio/mailbox-capture-c",
+  "resendLaunchResource": "Delivery/Audio/resend-a",
+  "absorbVolume": 1.0,
+  "resendVolume": 1.0
+}

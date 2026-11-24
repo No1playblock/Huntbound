@@ -1,0 +1,117 @@
+{
+  "schemaVersion": 1,
+  "id": "MAIN_1_2",
+  "title": "1-2 · 구호품 회수길",
+  "arena": {
+    "x": 6,
+    "y": 4
+  },
+  "start": {
+    "x": -3,
+    "y": 0
+  },
+  "facing": {
+    "x": 1,
+    "y": 0
+  },
+  "doorWidth": 1.2,
+  "triggerDepth": 0.4,
+  "rooms": [
+    {
+      "id": "D66_12_R1",
+      "title": "구호품 적재로",
+      "objective": "보라 봉인탄은 접촉 직전 흡수하거나 옆으로 피한 뒤 봉인기를 제압",
+      "environment": "Delivery/ChapterStages/INT091/Environment-D66_12_R1",
+      "enemies": [
+        {
+          "role": "purple",
+          "position": {
+            "x": 1.8,
+            "y": 0
+          },
+          "health": 36,
+          "guard": 0,
+          "delay": 2.5
+        }
+      ],
+      "walkFootprint": "Delivery/ChapterStages/INT091/Footprint-D66_12_R1"
+    },
+    {
+      "id": "D66_12_R2",
+      "title": "수로 옆 회수길",
+      "objective": "빨간 봉인탄은 흡수 불가 · 옆으로 피하거나 보관한 공격으로 봉인기 제압",
+      "environment": "Delivery/ChapterStages/INT091/Environment-D66_12_R2",
+      "enemies": [
+        {
+          "role": "red",
+          "position": {
+            "x": 2.4,
+            "y": 0.6
+          },
+          "health": 36,
+          "guard": 0,
+          "delay": 2.5
+        }
+      ],
+      "walkFootprint": "Delivery/ChapterStages/INT091/Footprint-D66_12_R2"
+    },
+    {
+      "id": "D66_12_R3",
+      "title": "구호품 인계 지점",
+      "objective": "순찰기와 보라 봉인기를 순서에 관계없이 모두 제압",
+      "environment": "Delivery/ChapterStages/INT091/Environment-D66_12_R3",
+      "enemies": [
+        {
+          "role": "patrol",
+          "position": {
+            "x": -0.2,
+            "y": 1
+          },
+          "health": 48,
+          "guard": 12,
+          "delay": 1.6
+        },
+        {
+          "role": "purple",
+          "position": {
+            "x": 2.7,
+            "y": -0.6
+          },
+          "health": 36,
+          "guard": 0,
+          "delay": 3.2
+        }
+      ],
+      "walkFootprint": "Delivery/ChapterStages/INT091/Footprint-D66_12_R3"
+    }
+  ],
+  "doors": [
+    {
+      "id": "D66_12_D1",
+      "from": "D66_12_R1",
+      "to": "D66_12_R2",
+      "exit": {
+        "x": 5,
+        "y": 0
+      },
+      "arrival": {
+        "x": -5,
+        "y": 0
+      }
+    },
+    {
+      "id": "D66_12_D2",
+      "from": "D66_12_R2",
+      "to": "D66_12_R3",
+      "exit": {
+        "x": 5,
+        "y": 0
+      },
+      "arrival": {
+        "x": -5,
+        "y": 0
+      }
+    }
+  ],
+  "bidirectional": true
+}

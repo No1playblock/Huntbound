@@ -1,0 +1,62 @@
+{
+  "schemaVersion": 1,
+  "voiceBudget": 8,
+  "cues": [
+    {
+      "id": "swing-1",
+      "trigger": "basic",
+      "comboStep": 1,
+      "resource": "Delivery/Audio/INT096/int096-staff-swing-1",
+      "volume": 0.75
+    },
+    {
+      "id": "swing-2",
+      "trigger": "basic",
+      "comboStep": 2,
+      "resource": "Delivery/Audio/INT096/int096-staff-swing-2",
+      "volume": 0.75
+    },
+    {
+      "id": "sealer-launch",
+      "trigger": "projectile",
+      "attackIds": [
+        "sealer-shot",
+        "sealer-purple-shot"
+      ],
+      "resource": "Delivery/Audio/INT096/int096-sealer-launch",
+      "volume": 0.75
+    },
+    {
+      "id": "pressure-launch",
+      "trigger": "projectile",
+      "attackIds": [
+        "int077-pressure-shot"
+      ],
+      "resource": "Delivery/Audio/INT096/int096-pressure-launch",
+      "volume": 0.75
+    },
+    {
+      "id": "pulse-active",
+      "trigger": "pulse",
+      "attackIds": [
+        "supervisor-pulse",
+        "int077-clamp-pulse",
+        "int077-rotor-pulse"
+      ],
+      "resource": "Delivery/Audio/INT096/int096-pulse-active",
+      "volume": 0.65
+    },
+    {
+      "id": "motor-active",
+      "trigger": "motor",
+      "attackIds": [
+        "patrol-marked",
+        "patrol-ordinary",
+        "supervisor-dash",
+        "int077-rotor-lateral"
+      ],
+      "resource": "Delivery/Audio/INT096/int096-motor-active",
+      "volume": 0.7
+    }
+  ]
+}

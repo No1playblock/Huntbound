@@ -1,0 +1,36 @@
+{
+  "schema": 1,
+  "depthShader": "Delivery/ChapterStages/INT093/HeightFogDepth",
+  "volumeShader": "Delivery/ChapterStages/INT093/HeightFogVolume",
+  "boundsMin": {
+    "x": -16,
+    "y": -0.55,
+    "z": -12
+  },
+  "boundsMax": {
+    "x": 16,
+    "y": 0.8,
+    "z": 15
+  },
+  "color": {
+    "r": 0.044,
+    "g": 0.046,
+    "b": 0.05,
+    "a": 1
+  },
+  "density": 6.1,
+  "heightFalloff": 1.6,
+  "noiseScale": 1.15,
+  "noiseStrength": 0.65,
+  "drift": {
+    "x": 0.035,
+    "y": 0.018
+  },
+  "steps": 24,
+  "downsample": 2,
+  "maskResolution": 256,
+  "maxOpacity": 0.98,
+  "edgeClearance": 0,
+  "edgeSoftness": 0.18,
+  "alphaClip": 0.1
+}

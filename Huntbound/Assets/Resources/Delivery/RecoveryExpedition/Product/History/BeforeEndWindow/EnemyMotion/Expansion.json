@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "enemies": [
+    {
+      "id": "int077-load-clamp",
+      "health": 60,
+      "guard": 12,
+      "placeholder": false,
+      "profile": {
+        "id": "int077-load-clamp",
+        "sprite": "Delivery/EnemyMotion/int077-load-clamp/idle/frame-00",
+        "displayName": "하역 집게기",
+        "warningText": "원형 내려찍기 · 회피 또는 범위 이탈",
+        "scale": 0.3,
+        "signalLift": 1.5,
+        "shadowSize": {
+          "x": 0.8,
+          "y": 0.35
+        },
+        "pattern": [
+          "int077-clamp-pulse"
+        ]
+      },
+      "attacks": [
+        {
+          "id": "int077-clamp-pulse",
+          "kind": "pulse",
+          "absorbable": false,
+          "resendId": "",
+          "signalStyleId": "danger",
+          "warningSeconds": 1.0,
+          "duration": 0.05,
+          "radius": 1.25,
+          "damage": 18,
+          "recoverySeconds": 1.5
+        }
+      ]
+    },
+    {
+      "id": "int077-pressure-mailer",
+      "health": 48,
+      "guard": 0,
+      "placeholder": false,
+      "profile": {
+        "id": "int077-pressure-mailer",
+        "sprite": "Delivery/EnemyMotion/int077-pressure-mailer/idle/frame-00",
+        "displayName": "압송 우편기",
+        "warningText": "느린 보라 우편탄 · 접촉 직전 흡수 가능",
+        "scale": 0.3,
+        "signalLift": 1.5,
+        "shadowSize": {
+          "x": 0.75,
+          "y": 0.32
+        },
+        "pattern": [
+          "int077-pressure-shot"
+        ]
+      },
+      "attacks": [
+        {
+          "id": "int077-pressure-shot",
+          "kind": "projectile",
+          "absorbable": true,
+          "resendId": "seal-return",
+          "signalStyleId": "absorbable",
+          "sourceSilhouetteId": "Delivery/EnemyMotion/int077-pressure-mailer/idle/frame-00",
+          "warningSeconds": 1.1,
+          "duration": 0.05,
+          "width": 0.18,
+          "speed": 3.5,
+          "lifetime": 2,
+          "recoverySeconds": 1.7,
+          "aimLockSeconds": 0,
+          "damage": 18
+        }
+      ]
+    },
+    {
+      "id": "int077-sorting-rotor",
+      "health": 72,
+      "guard": 12,
+      "placeholder": false,
+      "profile": {
+        "id": "int077-sorting-rotor",
+        "sprite": "Delivery/EnemyMotion/int077-sorting-rotor/idle/frame-00",
+        "displayName": "분류 회전기",
+        "warningText": "측면 이동은 무피해 · 정지 뒤 빨간 회전 충격파 회피",
+        "scale": 0.3,
+        "signalLift": 1.9,
+        "shadowSize": {
+          "x": 1.2,
+          "y": 0.45
+        },
+        "pattern": [
+          "int077-rotor-lateral",
+          "int077-rotor-pulse"
+        ]
+      },
+      "attacks": [
+        {
+          "id": "int077-rotor-lateral",
+          "kind": "lateral",
+          "absorbable": false,
+          "resendId": "",
+          "signalStyleId": "movement",
+          "warningSeconds": 0.7,
+          "duration": 0.4,
+          "distance": 2,
+          "damage": 0,
+          "recoverySeconds": 0.2
+        },
+        {
+          "id": "int077-rotor-pulse",
+          "kind": "pulse",
+          "absorbable": false,
+          "resendId": "",
+          "signalStyleId": "danger",
+          "warningSeconds": 0.9,
+          "duration": 0.05,
+          "radius": 1.5,
+          "damage": 18,
+          "recoverySeconds": 1.6
+        }
+      ]
+    }
+  ]
+}

@@ -1,0 +1,67 @@
+.approved-vitals { position: absolute; left: 20px; top: 18px; width: 280px; height: 82px; padding: 8px; }
+.approved-portrait { position: absolute; left: 8px; top: 8px; width: 58px; height: 58px; }
+.approved-health { position: absolute; left: 76px; top: 12px; right: 12px; color: #e9f0e6; font-size: 17px; }
+.approved-health-track { position: absolute; left: 76px; right: 12px; top: 43px; height: 17px; padding: 4px 5px; }
+.approved-health-track .delivery-health-fill { height: 100%; }
+.approved-objective { position: absolute; left: 20px; top: 108px; width: 320px; min-height: 64px; padding: 10px 13px; }
+.approved-objective #deliveryObjective { font-size: 17px; color: #e9eed9; white-space: normal; }
+.approved-objective #deliveryMessage { font-size: 14px; color: #b9d5da; white-space: normal; margin-top: 5px; }
+.approved-objective #deliveryObjective { margin-left: 22px; }
+.ux29-objective-marker { position: absolute; left: 12px; top: 12px; width: 15px; height: 15px; }
+.approved-held { position: absolute; left: 50%; top: 18px; margin-left: -140px; width: 280px; height: 82px; padding: 10px; justify-content: center; }
+.approved-held-ring { position: absolute; left: 10px; top: 10px; width: 62px; height: 62px; }
+.approved-held-image { position: absolute; left: 19px; top: 19px; width: 44px; height: 44px; }
+.approved-held #deliveryEnvelope { position: relative; margin: 0 0 0 62px; padding: 4px; max-width: 180px; font-size: 14px; border-width: 0; background-image: none; background-color: transparent; white-space: normal; -unity-text-align: middle-left; }
+.approved-pause { position: absolute; right: 22px; top: 18px; width: 68px; height: 68px; font-size: 0; padding: 14px; }
+.approved-pause > Image { width: 100%; height: 100%; }
+.approved-combat-ui #deliveryStick { background-color: transparent; border-width: 0; }
+.approved-stick-thumb { position: absolute; left: 30%; top: 30%; width: 40%; height: 40%; }
+.approved-combat-ui #deliveryAttack,.approved-combat-ui #deliveryDodge,.approved-combat-ui #deliverySpecial { background-color: transparent; }
+.approved-action-icon { position: absolute; left: 22%; right: 22%; top: 15%; height: 44%; }
+.approved-combat-ui .delivery-actions Button:disabled { opacity: 1; }
+.approved-combat-ui #deliverySpecial { -unity-background-image-tint-color: white; }
+.approved-combat-ui .delivery-first-guide.ux29-has-warning-icon { padding-left: 40px; }
+.ux29-warning-icon { position: absolute; left: 12px; top: 12px; width: 20px; height: 20px; }
+.ux29-enemy-name { position: absolute; left: 0; right: 0; bottom: 100%; margin: 0; height: 21px; padding: 1px 4px; font-size: 12px; color: #f0e9d4; -unity-text-align: middle-center; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.approved-combat-modal { position: absolute; left: 0; right: 0; top: 0; bottom: 0; align-items: center; justify-content: center; background-color: rgba(0,0,0,0.6); }
+.approved-combat-modal-panel { width: 660px; max-width: 88%; padding: 52px 76px 46px; align-items: stretch; justify-content: center; }
+.approved-modal-title { font-size: 28px; color: #f4e6c6; margin: 0 0 16px; white-space: normal; -unity-text-align: middle-center; -unity-font-style: bold; }
+.approved-modal-copy { font-size: 18px; color: #e0e2d6; margin: 0 0 18px; white-space: normal; }
+.approved-modal-actions { flex-direction: column; }
+.approved-modal-state-icon { width: 42px; height: 42px; margin-bottom: 8px; align-self: center; }
+.ux29-pause-modal { width: 570px; min-height: 385px; padding: 64px 75px 40px; }
+.ux29-pause-modal .approved-modal-copy { -unity-text-align: middle-center; }
+.ux29-abandon-modal { min-height: 400px; padding: 122px 68px 48px; }
+.ux29-abandon-modal .approved-modal-state-icon { position: absolute; width: 64px; height: 64px; top: 43px; }
+.ux29-abandon-modal .approved-modal-title,.ux29-abandon-modal .approved-modal-copy { color: #352d27; }
+.ux29-abandon-modal .approved-modal-actions { flex-direction: row-reverse; }
+.ux29-abandon-modal .approved-modal-button { flex-basis: 0; flex-grow: 1; margin: 7px 4px 0; }
+.ux29-defeat-modal .approved-modal-title { min-height: 105px; padding: 14px 38px; }
+.ux29-round-badge { width: 220px; height: 89px; align-self: center; margin-bottom: 10px; font-size: 27px; color: #f4e6c6; -unity-text-align: middle-center; -unity-font-style: bold; }
+.ux29-save-modal { min-height: 335px; }
+.ux29-save-modal .approved-modal-state-icon { position: absolute; top: 104px; }
+.ux29-save-modal .approved-modal-title { margin-bottom: 66px; }
+.ux29-save-modal .approved-modal-copy { -unity-text-align: middle-center; }
+.ux29-resume-wait { position: absolute; left: 25%; right: 25%; bottom: 22%; min-height: 60px; padding: 12px 18px; color: #eedfc0; font-size: 19px; white-space: normal; -unity-text-align: middle-center; }
+.ux29-intro-portrait { position: absolute; padding: 7px; }
+.ux29-intro-portrait > Image { flex-grow: 1; width: 100%; }
+.approved-buff-icon { position: absolute; left: 10px; top: 7px; width: 36px; height: 36px; }
+.approved-receipt-row { flex-direction: row; margin: 5px 0; align-items: center; }
+.approved-receipt-icon { width: 42px; height: 42px; margin-right: 10px; flex-shrink: 0; }
+.approved-receipt-copy { white-space: normal; font-size: 16px; color: #d8e6db; flex-shrink: 1; }
+.approved-modal-button { min-height: 54px; margin-top: 7px; padding: 8px 14px; color: #edf0df; font-size: 19px; white-space: normal; }
+.approved-combat-ui #recoveryProductMenu { width: 60%; left: 20%; margin-left: 0; top: 22%; padding: 20px; }
+.approved-combat-ui .b-choice { min-height: 50px; margin-top: 6px; padding: 9px 12px; color: #e7efde; font-size: 17px; background-color: transparent; border-width: 1px; border-color: transparent; }
+.approved-recovery-menu .b-menu > .b-copy { font-size: 23px; color: #e7efde; margin-bottom: 12px; white-space: normal; }
+.ux29-recovery-cards { flex-direction: row; align-items: stretch; }
+.approved-combat-ui .ux29-recovery-cards > .b-choice { margin: 5px 6px; flex-basis: 0; flex-grow: 1; min-width: 0; color: #293537; -unity-font-style: bold; }
+.approved-combat-ui .ux29-recovery-cards > .ux29-route-card { min-height: 110px; padding: 18px 22px 18px 65px; }
+.approved-combat-ui .ux29-recovery-cards > .ux29-buff-card { min-height: 155px; padding: 63px 15px 14px; }
+.ux29-route-card > .approved-buff-icon { left: 23px; top: 34px; }
+.ux29-buff-card > .approved-buff-icon { left: 50%; margin-left: -20px; top: 23px; width: 40px; height: 40px; }
+.ux29-supply-row { flex-direction: row; align-items: center; margin: 0 0 12px; min-height: 160px; }
+.ux29-supply-chest { flex-basis: 0; flex-grow: 1; height: 166px; margin-right: 14px; }
+.ux29-supply-ledger { flex-basis: 0; flex-grow: 2; min-height: 125px; padding: 23px; justify-content: center; }
+.ux29-supply-ledger > .b-copy { color: #293537; font-size: 21px; -unity-text-align: middle-center; margin: 0; }
+.approved-recovery-menu .b-map { top: 105px; left: 18px; width: 270px; height: 180px; background-color: rgba(10,22,30,0.8); }
+.approved-recovery-menu .b-state { top: 300px; width: 240px; font-size: 15px; }

@@ -1,0 +1,111 @@
+{
+  "schemaVersion": 1,
+  "id": "MAIN_1_6",
+  "title": "1-6 · 제방 창고 감독기",
+  "arena": {
+    "x": 6,
+    "y": 4
+  },
+  "start": {
+    "x": -3,
+    "y": 0
+  },
+  "facing": {
+    "x": 1,
+    "y": 0
+  },
+  "doorWidth": 1.2,
+  "triggerDepth": 0.4,
+  "rooms": [
+    {
+      "id": "D66_16_R1",
+      "kind": "safe",
+      "title": "감독기실 앞 준비",
+      "objective": "진입 방향 확인",
+      "environment": "Delivery/ChapterStages/INT091/Environment-D66_16_R1",
+      "enemies": [],
+      "walkFootprint": "Delivery/ChapterStages/INT091/Footprint-D66_16_R1"
+    },
+    {
+      "id": "D66_16_R2",
+      "kind": "combat",
+      "title": "최종 검수 통로",
+      "objective": "감독기실 통로 확보",
+      "environment": "Delivery/ChapterStages/INT091/Environment-D66_16_R2",
+      "enemies": [
+        {
+          "role": "patrol",
+          "position": {
+            "x": -0.3,
+            "y": 0.9
+          },
+          "health": 48,
+          "guard": 12,
+          "delay": 1.6
+        },
+        {
+          "role": "purple",
+          "position": {
+            "x": 2.8,
+            "y": -0.8
+          },
+          "health": 36,
+          "guard": 0,
+          "delay": 3.3
+        }
+      ],
+      "walkFootprint": "Delivery/ChapterStages/INT091/Footprint-D66_16_R2"
+    },
+    {
+      "id": "D66_16_R3",
+      "kind": "boss",
+      "title": "창고 감독기실",
+      "objective": "1장 최종 수령 기록 확정",
+      "environment": "Delivery/ChapterStages/INT091/Environment-D66_16_R3",
+      "enemies": [
+        {
+          "role": "supervisor",
+          "position": {
+            "x": 0.8,
+            "y": 0.0
+          },
+          "health": 120,
+          "guard": 48,
+          "delay": 2.4
+        }
+      ],
+      "walkFootprint": "Delivery/ChapterStages/INT091/Footprint-D66_16_R3"
+    }
+  ],
+  "doors": [
+    {
+      "id": "D69_16_D1",
+      "from": "D66_16_R1",
+      "to": "D66_16_R2",
+      "exit": {
+        "x": 5,
+        "y": 0
+      },
+      "arrival": {
+        "x": -5,
+        "y": 0
+      }
+    },
+    {
+      "id": "D69_16_D2",
+      "from": "D66_16_R2",
+      "to": "D66_16_R3",
+      "exit": {
+        "x": 5,
+        "y": 0
+      },
+      "arrival": {
+        "x": -5,
+        "y": 0
+      }
+    }
+  ],
+  "completedTitle": "1장 완료",
+  "completedMessage": "1장 최종 수령 기록 저장됨 · 다음 장·등급은 아직 연결되지 않았습니다\n신규 장비·재료 지급 없음",
+  "bidirectional": true
+}

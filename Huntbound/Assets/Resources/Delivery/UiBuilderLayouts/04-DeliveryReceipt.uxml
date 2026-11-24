@@ -1,0 +1,46 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <Style src="../GrowthUI/Receipt04.uss" />
+  <Style src="PreviewCommon.uss" />
+  <ui:VisualElement name="canvas1920x1080" class="preview-canvas">
+    <ui:VisualElement name="background" class="preview-art" style="position: absolute; left: 0px; top: 0px; width: 1920px; height: 1080px;background-image: resource('Delivery/UiKitV3/UX029/Receipt04/street');" />
+    <ui:VisualElement name="receiptPerimeter" picking-mode="Ignore" class="preview-art preview-frame" style="top: 8px; width: 1904px; left: 8px; background-image: resource('Delivery/UiKitV3/UX029/Receipt04/receipt-perimeter'); position: absolute; height: 1064px;" />
+    <ui:Label name="receiptTitle" class="preview-title" style="position: absolute; left: 600px; top: 55px; right: auto; bottom: auto; width: 720px; height: 99px; font-size: 70px;" text="배달 완료" />
+    <ui:Label name="receiptSubtitle" text="1-1 제빵소 첫 배달" class="preview-ink preview-art preview-frame" style="position: absolute; left: 718px; top: 164px; width: 470px; height: 49px; background-color: #dbc08d; font-size: 28px; background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1;" />
+    <ui:VisualElement name="receiptPaper" class="preview-art preview-frame" style="position: absolute; right: auto; bottom: auto; background-image: resource('Delivery/UiKitV3/UX029/Receipt04/receipt-paper'); background-size: 100% 100%; -unity-slice-left: 32; -unity-slice-top: 53; -unity-slice-right: 242; -unity-slice-bottom: 216; -unity-slice-scale: 1; width: 1256px; top: 255px; height: 729px; left: 332px;">
+      <ui:VisualElement name="receiptLeftClip" picking-mode="Ignore" class="preview-art preview-icon" style="top: -69px; width: 89px; left: 161px; background-image: resource('Delivery/UiKitV3/UX029/Receipt04/receipt-clip'); position: absolute; height: 100px;" />
+      <ui:VisualElement name="receiptRightClip" picking-mode="Ignore" class="preview-art preview-icon" style="top: -69px; width: 89px; left: 1013px; background-image: resource('Delivery/UiKitV3/UX029/Receipt04/receipt-clip'); position: absolute; height: 100px;" />
+      <ui:VisualElement name="receiptPostmark" picking-mode="Ignore" class="preview-art preview-icon" style="top: 54px; width: 269px; left: 160px; background-image: resource('Delivery/UiKitV3/UX029/Receipt04/postmark-ink'); position: absolute; height: 123px;" />
+      <ui:VisualElement name="receiptBakeryInk" picking-mode="Ignore" class="preview-art preview-icon receipt04-first-only" style="top: 57px; width: 259px; left: 803px; background-image: resource('Delivery/UiKitV3/UX029/Receipt04/bakery-ink'); position: absolute; height: 126px;" />
+      <ui:VisualElement name="receiptLaurels" picking-mode="Ignore" class="preview-art preview-frame" style="top: 170px; width: 557px; left: 345px; background-image: resource('Delivery/UiKitV3/UX029/Receipt04/receipt-laurels'); position: absolute; height: 94px;" />
+      <ui:VisualElement name="paidStamp" class="preview-art preview-icon" style="position: absolute; right: auto; bottom: auto; width: 398px; height: 157px; background-image: resource('Delivery/UiKitV3/UX029/Receipt04/paid-stamp-outline'); top: 21px; left: 429px;">
+        <ui:Label name="growthPaidStatus" style="left: 0; top: 0; width: 100%; height: 100%; color: #873a27; rotate: -8deg; font-size: 43px;" class="preview-ink" picking-mode="Ignore" text="지급 완료" />
+      </ui:VisualElement>
+      <ui:Label name="receiptHeading" class="preview-ink" style="position: absolute; right: auto; bottom: auto; width: 604px; font-size: 43px; top: 173px; height: 72px; left: 326px;" text="최초 완료 보상" />
+      <ui:Button name="showDispatch" class="preview-button preview-art mockup-button-normal preview-frame" style="position: absolute; right: auto; bottom: auto; font-size: 38px; background-size: 100% 100%; -unity-slice-left: 44; -unity-slice-top: 16; -unity-slice-right: 44; -unity-slice-bottom: 16; -unity-slice-scale: 1; width: 448px; top: 537px; height: 113px; left: 145px;" text="출정 지도">
+        <ui:Image name="actionIcon" class="preview-icon receipt04-markup-action-icon" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Receipt04/icon-route-truck.png?fileID=2800000&amp;guid=29aac1431871415fb23e46a22d589221&amp;type=3#icon-route-truck" />
+      </ui:Button>
+      <ui:Button name="showUpgrade" class="preview-button preview-art mockup-button-primary preview-frame" style="position: absolute; right: auto; bottom: auto; font-size: 38px; background-size: 100% 100%; -unity-slice-left: 44; -unity-slice-top: 16; -unity-slice-right: 44; -unity-slice-bottom: 16; -unity-slice-scale: 1; width: 480px; top: 537px; height: 113px; left: 644px;" text="강화로 이동">
+        <ui:Image name="actionIcon" class="preview-icon receipt04-markup-action-icon" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Receipt04/receipt-tools.png?fileID=2800000&amp;guid=aab16faaed344bddb24f097259af6ae4&amp;type=3#receipt-tools" />
+      </ui:Button>
+      <ui:ScrollView name="receiptScroll" style="position: absolute; top: 274px; right: 66px; height: 244px; left: 66px;" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden">
+        <ui:VisualElement name="growthReceiptItems" class="receipt04-authored-rewards">
+          <ui:Button name="weaponReward" style="background-image: resource(&quot;Delivery/UiKitV3/UX029/Receipt04/reward-card&quot;); background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1;" class="preview-art preview-button preview-frame receipt04-authored-reward">
+            <ui:VisualElement name="weaponRewardIcon" class="preview-art preview-icon receipt04-authored-icon" style="background-image: resource('Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon');" />
+            <ui:VisualElement name="weaponRewardCopy" class="receipt04-authored-copy" picking-mode="Ignore">
+              <ui:Label name="weaponRewardName" class="preview-text receipt04-authored-name" text="회수봉" />
+              <ui:Label name="weaponRewardAmount" class="preview-text receipt04-authored-quantity" text="×1" />
+            </ui:VisualElement>
+          </ui:Button>
+          <ui:Button name="partReward" style="background-image: resource(&quot;Delivery/UiKitV3/UX029/Receipt04/reward-card&quot;); background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1;" class="preview-art preview-button preview-frame receipt04-authored-reward">
+            <ui:VisualElement name="partRewardIcon" class="preview-art preview-icon receipt04-authored-icon" style="background-image: resource('Delivery/UiKitV3/UX029/Materials03/material-part');" />
+            <ui:VisualElement name="partRewardCopy" class="receipt04-authored-copy" picking-mode="Ignore">
+              <ui:Label name="partRewardName" class="preview-text receipt04-authored-name" text="정비 부품" />
+              <ui:Label name="partRewardAmount" class="preview-text receipt04-authored-quantity" text="×4" />
+            </ui:VisualElement>
+          </ui:Button>
+        </ui:VisualElement>
+      </ui:ScrollView>
+      <ui:Button name="receiptClose" style="position: absolute; width: 170px; height: 50px; font-size: 24px; background-size: 100% 100%; -unity-slice-left: 44; -unity-slice-top: 16; -unity-slice-right: 44; -unity-slice-bottom: 16; -unity-slice-scale: 1; left: 1055px; top: 661px;" class="preview-art preview-button preview-frame receipt04-authored-close mockup-button-normal" text="닫기" />
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>

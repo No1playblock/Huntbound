@@ -1,0 +1,48 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <Style src="PreviewCommon.uss" />
+  <Style src="../CombatModal11.uss" />
+  <Style src="NonGrowthAuthoring.uss" />
+  <Style src="../Audio/CombatAudioControls.uss" />
+  <ui:VisualElement name="combatPauseCanvas" class="preview-canvas" picking-mode="Ignore" style="position: absolute; transform-origin: 0 0;">
+    <ui:VisualElement name="previewWorld" picking-mode="Ignore" style="position: absolute; left: 0; right: 0; top: 0; bottom: 0;">
+      <ui:VisualElement name="brickFloor" class="preview-art preview-floor preview-cover" style="position: absolute; left: 0px; top: 306px; right: auto; bottom: auto; width: 1920px; height: 774px; background-image: resource('Delivery/Environment/bakery-floor-wet-brick');" />
+      <ui:VisualElement name="bakeryFacade" class="preview-art preview-icon" style="position: absolute; left: 539px; top: -61px; right: auto; bottom: auto; width: 1215px; height: 476px; background-image: resource('Delivery/Environment/bakery-front-facade'); background-size: contain;" />
+      <ui:VisualElement name="sandbags" class="preview-art preview-icon" style="position: absolute; left: 1117px; top: 301px; right: auto; bottom: auto; width: 290px; height: 119px; background-image: resource('Delivery/Environment/bakery-sandbags'); background-size: contain;" />
+      <ui:VisualElement name="lem" class="preview-art preview-icon" style="position: absolute; left: 758px; top: 475px; right: auto; bottom: auto; width: 158px; height: 201px; background-image: resource('Delivery/UiKitV3/UX029/Inventory/character-ram-portrait'); background-size: contain;" />
+      <ui:VisualElement name="patrol" class="preview-art preview-icon" style="position: absolute; left: 1441px; top: 501px; right: auto; bottom: auto; width: 209px; height: 178px; background-image: resource('Delivery/Art/recovery-patrol-idle'); background-size: contain;" />
+      <ui:VisualElement name="pauseVitals" class="preview-art preview-frame" style="position: absolute; left: 34px; top: 68px; width: 488px; height: 119px; background-image: resource('Delivery/UiKitV3/UX029/Combat08/vitals-back'); background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1;">
+        <ui:VisualElement name="pausePortrait" class="preview-icon" style="position: absolute; left: 18px; top: 13px; width: 92px; height: 92px; background-image: resource('Delivery/UiKitV3/UX029/Combat08/hud-lem-portrait'); background-size: contain;" />
+        <ui:Label name="pauseHp" class="preview-text" text="HP 100 / 100" style="position: absolute; left: 134px; top: 19px; width: 246px; height: 36px; font-size: 27px; -unity-text-align: middle-left;" />
+        <ui:VisualElement name="pauseHpFill" style="position: absolute; left: 131px; top: 68px; width: 324px; height: 16px; background-color: #72ddd8;" />
+      </ui:VisualElement>
+      <ui:Button name="pauseIcon" class="preview-button preview-art preview-frame" style="position: absolute; left: 1774px; top: 71px; width: 91px; height: 91px; background-image: resource('Delivery/UiKitV3/UX029/Combat08/pause-shell-normal'); background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1;">
+        <ui:VisualElement name="pauseIconGlyph" class="preview-icon" style="position: absolute; left: 23px; top: 23px; width: 45px; height: 45px; background-image: resource('Delivery/UiKitV3/UX029/Combat08/icon-pause'); background-size: contain;" />
+      </ui:Button>
+      <ui:VisualElement name="combatDimmer" style="position: absolute; left: 0px; top: 0px; width: 1920px; height: 1080px;background-color: rgba(5, 11, 16, 0.65);" />
+    </ui:VisualElement>
+    <ui:VisualElement name="approvedCombatModalPanel" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; right: auto; bottom: auto; background-size: 100% 100%; -unity-slice-scale: 1; align-items: center; min-height: 760px; -unity-slice-right: 90; top: 160px; background-image: resource('Delivery/UiKitV3/UX029/Combat086/pause-panel'); -unity-slice-top: 195; left: 569px; -unity-slice-left: 90; -unity-slice-bottom: 85; padding: 0; height: 760px; width: 782px;">
+      <ui:VisualElement name="pauseWaxSeal" picking-mode="Ignore" class="preview-art preview-icon" style="top: -5px; width: 132px; left: 325px; background-image: resource('Delivery/UiKitV3/UX029/Common12/wax-seal'); position: absolute; height: 132px;" />
+      <ui:VisualElement name="pauseDivider" picking-mode="Ignore" class="preview-art preview-frame" style="top: 200px; width: 473px; left: 154px; background-image: resource('Delivery/UiKitV3/UX029/Inventory086/header-rule'); position: absolute; height: 3px;" />
+      <ui:Label name="pauseTitle" picking-mode="Ignore" class="preview-title int085-flow" style="right: auto; bottom: auto; flex-shrink: 0; font-size: 49px; top: 126px; width: 564px; left: 109px; position: absolute; height: 80px;" text="일시 정지" />
+      <ui:Label name="pauseMessage" picking-mode="Ignore" class="preview-text int085-flow" style="right: auto; bottom: auto; white-space: normal; flex-shrink: 0; font-size: 19px; top: 207px; width: 646px; left: 68px; position: absolute; min-height: 49px; height: 49px;" text="잠시 멈췄어요. 계속하기를 눌러 배달을 이어가세요." />
+      <ui:VisualElement name="combatAudioControls" class="combat-audio-controls">
+        <ui:VisualElement class="combat-audio-row">
+          <ui:Slider name="combatBackgroundVolume" class="combat-audio-slider" label="배경음" low-value="0" high-value="100" value="100" />
+          <ui:Label name="combatBackgroundVolumeValue" class="combat-audio-value" text="100%" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:Label name="combatAudioStatus" class="combat-audio-status" text="" picking-mode="Ignore" />
+      </ui:VisualElement>
+      <ui:VisualElement name="pauseActions" picking-mode="Ignore" style="right: auto; bottom: auto; height: auto; position: absolute; margin-top: 0; top: 354px; width: 540px; left: 122px;" class="int085-pause-actions int085-flow">
+        <ui:Button name="approvedResume" class="preview-button preview-art preview-frame" style="position: relative; left: auto; top: auto; right: auto; bottom: auto; font-size: 36px; padding: 0 34px 0 110px; background-image: resource('Delivery/UiKitV3/UX029/CombatModal11/modal-pill-selected'); background-size: 100% 100%; -unity-slice-left: 54; -unity-slice-top: 37; -unity-slice-right: 54; -unity-slice-bottom: 37; -unity-slice-scale: 1; flex-shrink: 0; width: 540px; height: 88px; margin-bottom: 22px;" text="계속하기">
+          <ui:VisualElement name="approvedResumeIcon" class="preview-icon modal11-button-icon" picking-mode="Ignore" style="top: 16px; background-image: resource('Delivery/UiKitV3/UX029/CombatModal11/menu-play'); background-size: contain;" />
+        </ui:Button>
+        <ui:Button name="approvedRestart" class="preview-button preview-art preview-frame" style="position: relative; left: auto; top: auto; right: auto; bottom: auto; font-size: 36px; padding: 0 34px 0 110px; background-image: resource('Delivery/UiKitV3/UX029/CombatModal11/modal-pill-normal'); background-size: 100% 100%; -unity-slice-left: 54; -unity-slice-top: 37; -unity-slice-right: 54; -unity-slice-bottom: 37; -unity-slice-scale: 1; flex-shrink: 0; width: 540px; height: 86px; margin-bottom: 26px;" text="다시 출정">
+          <ui:VisualElement name="approvedRestartIcon" class="preview-icon modal11-button-icon" picking-mode="Ignore" style="top: 16px; background-image: resource('Delivery/UiKitV3/UX029/CombatModal11/menu-restart'); background-size: contain;" />
+        </ui:Button>
+        <ui:Button name="approvedAbandon" class="preview-button preview-art preview-frame" style="position: relative; left: auto; top: auto; right: auto; bottom: auto; font-size: 36px; padding: 0 34px 0 110px; background-image: resource('Delivery/UiKitV3/UX029/CombatModal11/modal-pill-normal'); background-size: 100% 100%; -unity-slice-left: 54; -unity-slice-top: 37; -unity-slice-right: 54; -unity-slice-bottom: 37; -unity-slice-scale: 1; flex-shrink: 0; margin-bottom: 0; width: 540px; height: 86px;" text="출정 포기">
+          <ui:VisualElement name="approvedAbandonIcon" class="preview-icon modal11-button-icon" picking-mode="Ignore" style="top: 16px; background-image: resource('Delivery/UiKitV3/UX029/CombatModal11/menu-flag'); background-size: contain;" />
+        </ui:Button>
+      </ui:VisualElement>
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "REM_EQUIPMENT_TEST_CATALOG_V1",
+  "seedId": "REM_EXPLICIT_EQUIPMENT_TEST_SET_V1",
+  "allowExplicitTestGrant": true,
+  "slots": [
+    {"id":"REM_HAND","name":"무기"},
+    {"id":"REM_VEST","name":"조끼"},
+    {"id":"REM_GLOVES","name":"장갑"},
+    {"id":"REM_ACCESSORY","name":"장신구"}
+  ],
+  "legacyDefinition": {"id":"REM_POSTMARK_STANDARD","name":"회수봉","slotId":"REM_HAND","slotName":"무기","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon","testMarker":"","health":0,"basicHp":0,"guardHp":0,"resendHp":0},
+  "legacyDefinitionAliases": [],
+  "definitions": [
+    {"id":"REM_TEST_HAND_A","name":"시험 회수봉 A","slotId":"REM_HAND","slotName":"무기","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon","testMarker":"테스트 장비","health":0,"basicHp":2,"guardHp":0,"resendHp":0},
+    {"id":"REM_TEST_HAND_B","name":"시험 회수봉 B","slotId":"REM_HAND","slotName":"무기","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon","testMarker":"테스트 장비","health":0,"basicHp":4,"guardHp":0,"resendHp":0},
+    {"id":"REM_TEST_VEST_A","name":"시험 조끼 A","slotId":"REM_VEST","slotName":"조끼","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-vest-empty","testMarker":"테스트 종류 기호","health":10,"basicHp":0,"guardHp":0,"resendHp":0},
+    {"id":"REM_TEST_VEST_B","name":"시험 조끼 B","slotId":"REM_VEST","slotName":"조끼","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-vest-empty","testMarker":"테스트 종류 기호","health":20,"basicHp":0,"guardHp":0,"resendHp":0},
+    {"id":"REM_TEST_GLOVES_A","name":"시험 장갑 A","slotId":"REM_GLOVES","slotName":"장갑","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-gloves-empty","testMarker":"테스트 종류 기호","health":0,"basicHp":0,"guardHp":2,"resendHp":0},
+    {"id":"REM_TEST_GLOVES_B","name":"시험 장갑 B","slotId":"REM_GLOVES","slotName":"장갑","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-gloves-empty","testMarker":"테스트 종류 기호","health":0,"basicHp":0,"guardHp":4,"resendHp":0},
+    {"id":"REM_TEST_ACCESSORY_A","name":"시험 장신구 A","slotId":"REM_ACCESSORY","slotName":"장신구","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-accessory-empty","testMarker":"테스트 종류 기호","health":0,"basicHp":0,"guardHp":0,"resendHp":2},
+    {"id":"REM_TEST_ACCESSORY_B","name":"시험 장신구 B","slotId":"REM_ACCESSORY","slotName":"장신구","iconResource":"Delivery/UiKitV3/UX029/Inventory/icon-equipment-accessory-empty","testMarker":"테스트 종류 기호","health":0,"basicHp":0,"guardHp":0,"resendHp":4}
+  ]
+}

@@ -1,0 +1,458 @@
+/* Inventory state exports. Buttons keep the same layout box in every state. */
+.approved-art.approved-variant-art.ux29-inventory-tab-equipment { background-image: resource("Delivery/UiKitV3/UX029/Inventory/tab-equipment-normal"); }
+.approved-art.approved-variant-art.ux29-inventory-tab-equipment.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Inventory/tab-equipment-selected"); }
+.approved-art.approved-variant-art.ux29-inventory-tab-equipment:focus { background-image: resource("Delivery/UiKitV3/UX029/Inventory/tab-equipment-focus"); }
+.approved-art.approved-variant-art.ux29-inventory-tab-equipment.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Inventory/tab-equipment-selected-focus"); }
+.approved-art.approved-variant-art.ux29-inventory-tab-equipment.inventory-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/tab-equipment-pressed"); }
+.approved-art.approved-variant-art.ux29-inventory-tab-equipment.approved-export-selected.inventory-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/tab-equipment-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-inventory-tab-equipment:disabled, .approved-art.approved-variant-art.ux29-inventory-tab-equipment.approved-export-selected:disabled { background-image: resource("Delivery/UiKitV3/UX029/Inventory/tab-equipment-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-inventory-tab-materials { background-image: resource("Delivery/UiKitV3/UX029/Inventory/tab-materials-normal"); }
+.approved-art.approved-variant-art.ux29-inventory-tab-materials.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Inventory/tab-materials-selected"); }
+.approved-art.approved-variant-art.ux29-inventory-tab-materials:focus { background-image: resource("Delivery/UiKitV3/UX029/Inventory/tab-materials-focus"); }
+.approved-art.approved-variant-art.ux29-inventory-tab-materials.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Inventory/tab-materials-selected-focus"); }
+.approved-art.approved-variant-art.ux29-inventory-tab-materials.inventory-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/tab-materials-pressed"); }
+.approved-art.approved-variant-art.ux29-inventory-tab-materials.approved-export-selected.inventory-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/tab-materials-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-inventory-tab-materials:disabled, .approved-art.approved-variant-art.ux29-inventory-tab-materials.approved-export-selected:disabled { background-image: resource("Delivery/UiKitV3/UX029/Inventory/tab-materials-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-inventory-slot-character { background-image: resource("Delivery/UiKitV3/UX029/Inventory086/slot-character-normal"); }
+.approved-art.approved-variant-art.ux29-inventory-slot-character.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Inventory086/slot-character-selected"); }
+.approved-art.approved-variant-art.ux29-inventory-slot-character:focus { background-image: resource("Delivery/UiKitV3/UX029/Inventory086/slot-character-focus"); }
+.approved-art.approved-variant-art.ux29-inventory-slot-character.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Inventory086/slot-character-selected-focus"); }
+.approved-art.approved-variant-art.ux29-inventory-slot-character.inventory-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory086/slot-character-pressed"); }
+.approved-art.approved-variant-art.ux29-inventory-slot-character.approved-export-selected.inventory-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory086/slot-character-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-inventory-slot-character:disabled, .approved-art.approved-variant-art.ux29-inventory-slot-character.approved-export-selected:disabled { background-image: resource("Delivery/UiKitV3/UX029/Inventory086/slot-character-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-inventory-cell-inventory { background-image: resource("Delivery/UiKitV3/UX029/Inventory/cell-inventory-normal"); }
+.approved-art.approved-variant-art.ux29-inventory-cell-inventory.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Inventory/cell-inventory-selected"); }
+.approved-art.approved-variant-art.ux29-inventory-cell-inventory:focus { background-image: resource("Delivery/UiKitV3/UX029/Inventory/cell-inventory-focus"); }
+.approved-art.approved-variant-art.ux29-inventory-cell-inventory.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Inventory/cell-inventory-selected-focus"); }
+.approved-art.approved-variant-art.ux29-inventory-cell-inventory.inventory-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/cell-inventory-pressed"); }
+.approved-art.approved-variant-art.ux29-inventory-cell-inventory.approved-export-selected.inventory-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/cell-inventory-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-inventory-cell-inventory:disabled, .approved-art.approved-variant-art.ux29-inventory-cell-inventory.approved-export-selected:disabled { background-image: resource("Delivery/UiKitV3/UX029/Inventory/cell-inventory-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-inventory-button-back { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-back-normal"); }
+.approved-art.approved-variant-art.ux29-inventory-button-back.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-back-selected"); }
+.approved-art.approved-variant-art.ux29-inventory-button-back:focus { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-back-focus"); }
+.approved-art.approved-variant-art.ux29-inventory-button-back.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-back-selected-focus"); }
+.approved-art.approved-variant-art.ux29-inventory-button-back.inventory-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-back-pressed"); }
+.approved-art.approved-variant-art.ux29-inventory-button-back.approved-export-selected.inventory-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-back-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-inventory-button-back:disabled, .approved-art.approved-variant-art.ux29-inventory-button-back.approved-export-selected:disabled { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-back-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-inventory-button-swap { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-swap-normal"); }
+.approved-art.approved-variant-art.ux29-inventory-button-swap.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-swap-selected"); }
+.approved-art.approved-variant-art.ux29-inventory-button-swap:focus { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-swap-focus"); }
+.approved-art.approved-variant-art.ux29-inventory-button-swap.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-swap-selected-focus"); }
+.approved-art.approved-variant-art.ux29-inventory-button-swap.inventory-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-swap-pressed"); }
+.approved-art.approved-variant-art.ux29-inventory-button-swap.approved-export-selected.inventory-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-swap-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-inventory-button-swap:disabled, .approved-art.approved-variant-art.ux29-inventory-button-swap.approved-export-selected:disabled { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-swap-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-inventory-button-unequip { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-unequip-normal"); }
+.approved-art.approved-variant-art.ux29-inventory-button-unequip.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-unequip-selected"); }
+.approved-art.approved-variant-art.ux29-inventory-button-unequip:focus { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-unequip-focus"); }
+.approved-art.approved-variant-art.ux29-inventory-button-unequip.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-unequip-selected-focus"); }
+.approved-art.approved-variant-art.ux29-inventory-button-unequip.inventory-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-unequip-pressed"); }
+.approved-art.approved-variant-art.ux29-inventory-button-unequip.approved-export-selected.inventory-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-unequip-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-inventory-button-unequip:disabled, .approved-art.approved-variant-art.ux29-inventory-button-unequip.approved-export-selected:disabled { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-unequip-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-inventory-button-upgrade { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-upgrade-normal"); }
+.approved-art.approved-variant-art.ux29-inventory-button-upgrade.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-upgrade-selected"); }
+.approved-art.approved-variant-art.ux29-inventory-button-upgrade:focus { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-upgrade-focus"); }
+.approved-art.approved-variant-art.ux29-inventory-button-upgrade.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-upgrade-selected-focus"); }
+.approved-art.approved-variant-art.ux29-inventory-button-upgrade.inventory-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-upgrade-pressed"); }
+.approved-art.approved-variant-art.ux29-inventory-button-upgrade.approved-export-selected.inventory-pressed { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-upgrade-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-inventory-button-upgrade:disabled, .approved-art.approved-variant-art.ux29-inventory-button-upgrade.approved-export-selected:disabled { background-image: resource("Delivery/UiKitV3/UX029/Inventory/button-upgrade-disabled"); -unity-background-image-tint-color: white; }
+
+/* The panel is fitted as one canvas by FitInventoryCanvas. Offsets are local to each parent. */
+.inventory-086 .inventory-conflict {
+    position: absolute; left: 32px; right: 32px; top: 717px; height: 55px;
+    font-size: 18px; white-space: normal; -unity-text-align: middle-center;
+}
+
+.growth-inventory-markup .inventory-tabs-frame,
+.growth-inventory-markup .growth-body,
+.growth-inventory-markup .growth-status,
+.growth-inventory-markup .growth-actions { visibility: hidden; }
+
+.inventory-reference.growth-v3 .growth-panel,
+.growth-materials-03.growth-v3 .growth-panel {
+    position: relative;
+    flex-shrink: 0;
+    max-width: none;
+    max-height: none;
+    padding: 0;
+    border-width: 0;
+    background-image: none;
+    background-color: transparent;
+    transform-origin: 50% 50%;
+}
+.inventory-backdrop { position: absolute; left: 0; top: 0; right: 0; bottom: 0; }
+.inventory-frame {
+    position: absolute; left: 0; top: 0; right: 0; bottom: 0;
+}
+.inventory-reference-tabs.growth-v3 .growth-eyebrow { display: none; }
+.inventory-reference-tabs.growth-v3 .growth-title {
+    position: absolute; left: 300px; right: 300px; top: 21px; height: 70px;
+    margin: 0; padding: 0; color: #f5e8c8;
+    font-size: 54px; -unity-text-align: middle-center;
+    -unity-text-outline-width: 1px; -unity-text-outline-color: #101c26;
+}
+.inventory-tabs-frame { position: absolute; transform-origin: 50% 50%; }
+.inventory-materials-tabs-space {
+    height: 122px; flex-shrink: 0;
+}
+.inventory-reference-tabs.growth-v3 .growth-tabs {
+    position: absolute; left: 496px; top: 102px; width: 904px; height: 63px; margin: 0;
+}
+.inventory-tab-strip {
+    position: relative; width: 904px; height: 63px; padding-left: 24px;
+    align-self: center; flex-direction: row; justify-content: center; align-items: center;
+}
+.inventory-tab-strip .inventory-control {
+    width: 335px; height: 78px; font-size: 27px;
+}
+
+.inventory-reference.growth-v3 .growth-body {
+    position: absolute; left: 0; right: 0; top: 142px; height: 793px;
+    margin: 0; padding: 0;
+}
+.growth-materials-03.growth-v3 .growth-body {
+    position: absolute; left: 0; right: 0; top: 146px; height: 840px;
+    margin: 0; padding: 0;
+}
+.inventory-columns {
+    position: relative; width: 100%; height: 793px;
+}
+.inventory-worn, .inventory-bag, .inventory-detail {
+    position: absolute; overflow: hidden;
+}
+.inventory-worn {
+    left: 13px; top: 52px; width: 650px; height: 736px;
+}
+.inventory-bag {
+    left: 665px; top: 50px; width: 708px; height: 742px;
+}
+.inventory-detail { left: 1372px; top: 0; width: 535px; height: 783px; color: #29231c; }
+
+.inventory-control {
+    position: relative;
+    flex-shrink: 0; flex-direction: row; align-items: center; justify-content: center;
+    overflow: hidden; min-width: 0; min-height: 0; margin: 0; padding: 0; border-width: 0;
+    background-color: transparent; color: #f5e9cb; font-size: 20px;
+}
+.inventory-control:disabled { color: #c1bbae; }
+.inventory-control-label {
+    min-width: 0; flex-shrink: 1; margin: 0 8px; padding: 0;
+    white-space: nowrap; -unity-text-align: middle-center;
+}
+.inventory-control-icon { width: 20px; height: 22px; flex-shrink: 0; }
+.inventory-worn-title, .inventory-portrait-note, .inventory-bag-title, .inventory-owned-count, .inventory-slot-label {
+    margin: 0; padding: 0; color: #f5e9cb; -unity-text-align: middle-center;
+}
+.inventory-worn-title {
+    position: absolute; top: 65px; left: 139px; right: 139px; height: 44px;
+    font-size: 29px; -unity-font-style: bold;
+}
+.inventory-portrait {
+    position: absolute; left: 216px; top: 146px; width: 264px; height: 421px;
+}
+.inventory-slot-connector {
+    position: absolute; left: 207px; top: 268px; width: 49px; height: 44px;
+}
+.inventory-portrait-note {
+    position: absolute; left: 170px; right: 170px; top: 622px;
+    min-height: 32px; font-size: 20px; white-space: normal;
+}
+.inventory-worn .inventory-character-slot {
+    position: absolute; width: 158px; height: 210px; top: 141px; left: 58px;
+}
+.inventory-worn #growthDisplaySlot-0 {
+    left: 47px; top: 397px; width: 156px; height: 215px;
+}
+.inventory-worn #growthDisplaySlot-1 {
+    left: 489px; width: 142px;
+}
+.inventory-worn #growthDisplaySlot-2 {
+    left: 500px; top: 397px; width: 141px; height: 215px;
+}
+.inventory-slot-label {
+    position: absolute; left: 20px; right: 20px; top: 18px; height: 31px;
+    font-size: 19px; white-space: normal;
+}
+.inventory-slot-item {
+    position: absolute; left: 22px; right: 22px; top: 62px; bottom: 19px;
+}
+.inventory-nameplate {
+    position: absolute; left: 170px; top: 42px; width: 337px; height: 73px; justify-content: center;
+}
+.inventory-bag-title {
+    flex-shrink: 0; margin: 0 52px; font-size: 24px; white-space: normal;
+}
+.inventory-owned-count {
+    flex-shrink: 0; font-size: 16px;
+}
+.inventory-bag-scroll {
+    position: absolute; left: 29px; top: 153px; width: 636px; height: 528px;
+}
+.inventory-grid {
+    width: 636px; flex-direction: row; flex-wrap: wrap;
+}
+.inventory-grid .inventory-grid-cell {
+    width: 100px; height: 125px; flex-shrink: 0; margin: 0 5px 7px 0; overflow: hidden;
+}
+.inventory-grid-item {
+    position: absolute; left: 13px; right: 13px; top: 14px; bottom: 20px;
+}
+.inventory-grid-check {
+    position: absolute; right: 7px; bottom: 5px; width: 29px; height: 22px;
+}
+.inventory-grid-level {
+    position: absolute; left: 6px; bottom: 4px; margin: 0; padding: 0 2px;
+    color: #f5edcc; background-color: #162b33; font-size: 14px;
+}
+
+.inventory-detail-image {
+    position: absolute; left: 37px; top: 161px; width: 167px; height: 178px;
+}
+.inventory-detail-item { position: absolute; left: 14px; right: 14px; top: 13px; bottom: 13px; }
+.inventory-summary {
+    position: absolute; left: 233px; right: 43px; top: 175px; bottom: 313px;
+    justify-content: flex-start;
+}
+.inventory-item-name, .inventory-item-level {
+    margin: 0 0 5px; padding: 0; white-space: normal; -unity-text-align: middle-left;
+}
+.inventory-item-name {
+    font-size: 31px; -unity-font-style: bold;
+}
+.inventory-item-level { font-size: 23px; }
+.inventory-equip-badge {
+    width: 205px; height: 49px; flex-shrink: 0;
+    flex-direction: row; align-items: center; justify-content: center;
+    color: #f5ecd2; overflow: hidden;
+}
+.inventory-badge-check { width: 22px; height: 19px; flex-shrink: 0; }
+.inventory-badge-label {
+    margin: 0 6px; padding: 0; font-size: 21px; -unity-text-align: middle-center;
+}
+.inventory-stat-table {
+    position: absolute; left: 33px; top: 374px; width: 463px; height: 199px;
+    padding: 5px 22px;
+}
+.inventory-stat-row {
+    flex-grow: 1; flex-basis: 0; min-height: 0; flex-direction: row; align-items: center;
+}
+.inventory-stat-icon { width: 27px; height: 28px; margin-right: 10px; flex-shrink: 0; }
+.inventory-stat-name, .inventory-stat-value { margin: 0; padding: 0; font-size: 24px; }
+.inventory-stat-name { flex-grow: 1; min-width: 0; font-size: 30px; white-space: normal; -unity-text-align: middle-left; }
+.inventory-stat-value {
+    min-width: 82px; flex-shrink: 0; color: #2b2118; font-size: 34px;
+    -unity-text-align: middle-right; -unity-font-style: bold;
+}
+.inventory-stat-note, .inventory-source, .inventory-empty-label, .inventory-unavailable {
+    margin: 0; padding: 0; white-space: normal;
+}
+.inventory-stat-note {
+    position: absolute; top: 346px; left: 33px; right: 43px;
+    font-size: 17px; -unity-text-align: middle-right;
+}
+.inventory-source {
+    position: absolute; top: 579px; left: 33px; right: 43px;
+    font-size: 21px; -unity-text-align: middle-left;
+}
+.inventory-empty-label {
+    position: absolute; top: 260px; left: 48px; right: 48px;
+    font-size: 23px; -unity-text-align: middle-center;
+}
+.inventory-unavailable { -unity-text-align: middle-center; }
+.inventory-detail-actions {
+    position: absolute; top: 628px; left: 28px; width: 490px; height: 87px;
+    flex-direction: row; justify-content: space-between;
+}
+.inventory-detail-actions .inventory-control {
+    width: 243px; height: 87px; font-size: 30px; -unity-font-style: bold;
+}
+.inventory-detail-actions #growthPrimary {
+    width: 232px; font-size: 34px;
+}
+
+.inventory-reference.growth-v3 .growth-status {
+    position: absolute; left: 320px; right: 663px; top: 1000px; height: 36px;
+    min-height: 0; margin: 0; padding: 0; font-size: 19px;
+    color: #f5e9cb; -unity-text-align: middle-center;
+}
+.inventory-reference.growth-v3 .growth-actions {
+    position: absolute; left: 28px; right: 37px; top: 968px; height: 80px;
+    min-height: 0; margin: 0; padding: 0; align-items: center;
+}
+.inventory-reference.growth-v3 .growth-actions .inventory-control {
+    height: 80px; width: 240px; font-size: 30px; -unity-font-style: bold;
+}
+.inventory-reference.growth-v3 .growth-actions #growthBack {
+    position: absolute; left: 0; top: 0; width: 278px; min-width: 0;
+}
+.inventory-reference.growth-v3 .growth-actions #growthSwap {
+    width: 343px; height: 78px; margin-left: 12px;
+}
+.inventory-reference.growth-v3 .growth-actions #growthClose {
+    margin-right: 12px;
+}
+.inventory-reference #growthSwap .inventory-control-icon { width: 25px; height: 22px; }
+
+
+/* INT-076 07 uses the same scaled parent and input bindings as inventory. */
+.inventory-reference-tabs.growth-v3.inventory-comparison .growth-tabs {
+    left: 557px; top: 129px; width: 778px; height: 55px;
+}
+.inventory-reference.growth-v3.inventory-comparison .growth-title { display: none; }
+.inventory-comparison .inventory-tab-strip { width: 778px; height: 55px; padding-left: 35px; }
+.inventory-comparison .inventory-tab-strip .inventory-control { width: 278px; height: 66px; }
+.inventory-comparison .inventory-worn { left: 23px; top: 84px; width: 626px; height: 656px; }
+.inventory-comparison .inventory-worn-title { top: 57px; }
+.inventory-comparison .inventory-portrait { left: 209px; top: 134px; width: 256px; height: 380px; }
+.inventory-comparison .inventory-portrait-note { top: 521px; }
+.inventory-comparison .inventory-slot-connector { left: 204px; top: 235px; width: 39px; height: 42px; }
+.inventory-comparison .inventory-worn .inventory-character-slot {
+    left: 70px; top: 150px; width: 147px; height: 168px;
+}
+.inventory-comparison .inventory-worn #growthDisplaySlot-0 { left: 76px; top: 372px; width: 146px; height: 154px; }
+.inventory-comparison .inventory-worn #growthDisplaySlot-1 { left: 483px; top: 150px; width: 119px; height: 167px; }
+.inventory-comparison .inventory-worn #growthDisplaySlot-2 { left: 489px; top: 372px; width: 115px; height: 152px; }
+.inventory-comparison .inventory-slot-label { top: 11px; }
+.inventory-comparison .inventory-slot-item { top: 50px; bottom: 13px; }
+.inventory-comparison .inventory-appearance {
+    position: absolute; left: 139px; top: 563px; width: 400px; height: 57px;
+    flex-direction: row; justify-content: center; align-items: center;
+    color: #d3cdc0; font-size: 20px;
+}
+
+.inventory-comparison .inventory-bag { left: 659px; top: 76px; width: 534px; height: 678px; }
+.inventory-comparison .inventory-nameplate { left: 114px; top: 43px; width: 309px; height: 59px; }
+.inventory-comparison .inventory-bag-scroll { left: 34px; top: 162px; width: 480px; height: 475px; }
+.inventory-comparison .inventory-grid { width: 480px; }
+.inventory-comparison .inventory-grid .inventory-grid-cell { width: 89px; height: 90px; margin: 0 6px 5px 0; }
+.inventory-comparison .inventory-grid-item { left: 10px; right: 10px; top: 8px; bottom: 12px; }
+.inventory-comparison .inventory-grid-check { width: 24px; height: 19px; }
+
+.inventory-086 .approved-art.approved-variant-art.ux29-inventory-slot-character,
+.preview-comparison .approved-art.approved-variant-art.ux29-inventory-slot-character {
+    background-image: resource("Delivery/UiKitV3/UX029/Inventory086/slot-character-normal");
+}
+.inventory-086 .approved-art.approved-variant-art.ux29-inventory-slot-character.approved-export-selected,
+.preview-comparison .approved-art.approved-variant-art.ux29-inventory-slot-character.approved-export-selected {
+    background-image: resource("Delivery/UiKitV3/UX029/Inventory086/slot-character-selected");
+}
+.inventory-086 .approved-art.approved-variant-art.ux29-inventory-slot-character:focus,
+.preview-comparison .approved-art.approved-variant-art.ux29-inventory-slot-character:focus {
+    background-image: resource("Delivery/UiKitV3/UX029/Inventory086/slot-character-focus");
+}
+.inventory-086 .approved-art.approved-variant-art.ux29-inventory-slot-character.approved-export-selected:focus,
+.preview-comparison .approved-art.approved-variant-art.ux29-inventory-slot-character.approved-export-selected:focus {
+    background-image: resource("Delivery/UiKitV3/UX029/Inventory086/slot-character-selected-focus");
+}
+.inventory-086 .approved-art.approved-variant-art.ux29-inventory-slot-character.inventory-pressed,
+.preview-comparison .approved-art.approved-variant-art.ux29-inventory-slot-character.inventory-pressed {
+    background-image: resource("Delivery/UiKitV3/UX029/Inventory086/slot-character-pressed");
+}
+.inventory-086 .approved-art.approved-variant-art.ux29-inventory-slot-character.approved-export-selected.inventory-pressed,
+.preview-comparison .approved-art.approved-variant-art.ux29-inventory-slot-character.approved-export-selected.inventory-pressed {
+    background-image: resource("Delivery/UiKitV3/UX029/Inventory086/slot-character-selected-pressed");
+}
+.inventory-086 .approved-art.approved-variant-art.ux29-inventory-slot-character:disabled,
+.preview-comparison .approved-art.approved-variant-art.ux29-inventory-slot-character:disabled,
+.inventory-086 .approved-art.approved-variant-art.ux29-inventory-slot-character.approved-export-selected:disabled,
+.preview-comparison .approved-art.approved-variant-art.ux29-inventory-slot-character.approved-export-selected:disabled {
+    background-image: resource("Delivery/UiKitV3/UX029/Inventory086/slot-character-disabled");
+}
+.inventory-086 .inventory-grid-level {
+    left: auto;
+    bottom: auto;
+    right: 7px;
+    top: 5px;
+    font-size: 16px;
+}
+.inventory-back-content {
+    width: 100%;
+    height: 100%;
+    flex-direction: row;
+    justify-content: center;
+    align-items: center;
+}
+.inventory-086 .inventory-detail-action:active,
+.inventory-086 .inventory-detail-action.approved-art.approved-variant-art.inventory-pressed {
+    background-image: resource("Delivery/UiKitV3/UX029/Common/button-pressed");
+}
+.inventory-back-content > .inventory-back-icon {
+    width: 38px;
+    height: 38px;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+.inventory-back-content > .inventory-back-caption {
+    height: 38px;
+    font-size: 38px;
+    padding-bottom: 5px;
+    white-space: nowrap;
+    -unity-text-align: middle-center;
+}
+.inventory-stat-values {
+    position: absolute;
+    right: 17px;
+    top: 0;
+    bottom: 0;
+    flex-direction: row;
+    justify-content: flex-end;
+    align-items: center;
+}
+.inventory-stat-values .inventory-stat-number {
+    margin: 0;
+    padding: 0;
+    font-size: 27px;
+    -unity-text-align: middle-right;
+    white-space: nowrap;
+}
+.inventory-stat-values .inventory-stat-arrow {
+    margin: 0 11px;
+    padding: 0;
+    font-size: 24px;
+}
+.inventory-stat-values .inventory-stat-increase { color: #195728; }
+.inventory-stat-values .inventory-stat-decrease { color: #8d201c; }
+
+.inventory-comparison .inventory-detail { left: 1203px; top: 63px; width: 696px; height: 683px; }
+.comparison-heading {
+    position: absolute; left: 187px; top: 1px; width: 320px; height: 54px;
+    justify-content: center; margin: 0; padding: 0; font-size: 26px; color: #f6e7bc;
+}
+.comparison-tag { position: absolute; left: 27px; top: 41px; width: 315px; height: 255px; }
+#growthComparisonCandidate { left: 353px; }
+.comparison-tag-title, .comparison-tag-name, .comparison-tag-level {
+    position: absolute; left: 22px; right: 127px; margin: 0; padding: 0;
+    color: #29231c; -unity-text-align: middle-left; white-space: normal;
+}
+.comparison-tag-title { top: 108px; font-size: 19px; -unity-font-style: bold; }
+.comparison-tag-name { top: 142px; font-size: 23px; }
+.comparison-tag-empty .comparison-tag-name { right: 22px; }
+.comparison-tag-level { top: 190px; font-size: 17px; }
+.comparison-tag-icon-frame { position: absolute; left: 191px; top: 83px; width: 103px; height: 119px; }
+.comparison-tag-icon-frame .inventory-detail-item { left: 10px; top: 10px; right: 10px; bottom: 14px; }
+.comparison-tag-check { position: absolute; right: 8px; bottom: 7px; width: 24px; height: 20px; }
+.inventory-comparison .inventory-stat-table { left: 38px; top: 300px; width: 615px; height: 169px; }
+.inventory-comparison .inventory-stat-value { min-width: 122px; font-size: 32px; }
+.comparison-delta {
+    width: 96px; height: 33px; margin-left: 10px; flex-shrink: 0; justify-content: center;
+    font-size: 18px; color: #f5e7c5;
+}
+.comparison-notice {
+    position: absolute; left: 87px; top: 501px; width: 505px; height: 57px; justify-content: center;
+    font-size: 20px; color: #f5e7c5;
+}
+.inventory-detail .comparison-equip {
+    position: absolute;
+    left: 176px;
+    top: 570px;
+    width: 326px;
+    height: 86px;
+    font-size: 30px;
+    -unity-font-style: bold;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.inventory-reference.growth-v3.inventory-comparison .growth-actions { left: 43px; top: 959px; height: 74px; }
+.inventory-reference.growth-v3.inventory-comparison .growth-actions #growthBack { width: 268px; height: 74px; }
+.inventory-reference.growth-v3.inventory-comparison .growth-status { left: 350px; right: 350px; top: 981px; }
+

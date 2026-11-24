@@ -1,0 +1,241 @@
+{
+  "assets": [
+    {
+      "id": "int076-hud-vitals-back",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/vitals-back",
+      "width": 479,
+      "height": 98
+    },
+    {
+      "id": "int076-hud-objective-back",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/objective-back",
+      "width": 470,
+      "height": 88,
+      "left": 39,
+      "top": 28,
+      "right": 39,
+      "bottom": 28
+    },
+    {
+      "id": "int078-hud-objective-marker",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/objective-marker",
+      "width": 62,
+      "height": 45
+    },
+    {
+      "id": "int076-hud-held-back",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/held-back",
+      "width": 554,
+      "height": 77
+    },
+    {
+      "id": "int076-hud-attack-round",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/attack-round-normal",
+      "width": 275,
+      "height": 275,
+      "pressed": "Delivery/UiKitV3/UX029/Combat08/attack-round-pressed",
+      "focus": "Delivery/UiKitV3/UX029/Combat08/attack-round-focus",
+      "disabled": "Delivery/UiKitV3/UX029/Combat08/attack-round-disabled"
+    },
+    {
+      "id": "int076-hud-secondary-round",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/secondary-round-normal",
+      "width": 151,
+      "height": 151,
+      "pressed": "Delivery/UiKitV3/UX029/Combat08/secondary-round-pressed",
+      "focus": "Delivery/UiKitV3/UX029/Combat08/secondary-round-focus",
+      "disabled": "Delivery/UiKitV3/UX029/Combat08/secondary-round-disabled"
+    },
+    {
+      "id": "int076-hud-pause-shell",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/pause-shell-normal",
+      "width": 85,
+      "height": 85,
+      "pressed": "Delivery/UiKitV3/UX029/Combat08/pause-shell-pressed",
+      "focus": "Delivery/UiKitV3/UX029/Combat08/pause-shell-focus",
+      "disabled": "Delivery/UiKitV3/UX029/Combat08/pause-shell-disabled"
+    },
+    {
+      "id": "int076-hud-hp-track",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/hp-track",
+      "width": 504,
+      "height": 19
+    },
+    {
+      "id": "int076-hud-hp-fill",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/hp-fill",
+      "width": 510,
+      "height": 30
+    },
+    {
+      "id": "int076-hud-enemy-hp-fill",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/enemy-hp-fill",
+      "width": 510,
+      "height": 30
+    },
+    {
+      "id": "int076-hud-enemy-hp-underlay",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/enemy-hp-underlay",
+      "width": 195,
+      "height": 28
+    },
+    {
+      "id": "int076-hud-enemy-hp-frame",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/enemy-hp-frame",
+      "width": 504,
+      "height": 19,
+      "left": 18,
+      "top": 6,
+      "right": 18,
+      "bottom": 6
+    },
+    {
+      "id": "int076-hud-enemy-nameplate",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/enemy-nameplate",
+      "width": 250,
+      "height": 44
+    },
+    {
+      "id": "int076-hud-icon-pause",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/icon-pause",
+      "width": 62,
+      "height": 82
+    },
+    {
+      "id": "int076-hud-icon-dodge",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/icon-dodge",
+      "width": 99,
+      "height": 88
+    },
+    {
+      "id": "int076-hud-icon-absorb",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/icon-absorb",
+      "width": 100,
+      "height": 69
+    },
+    {
+      "id": "int076-hud-icon-resend",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/icon-resend",
+      "width": 181,
+      "height": 106
+    },
+    {
+      "id": "int076-hud-icon-warning",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/icon-warning",
+      "width": 110,
+      "height": 101
+    },
+    {
+      "id": "int076-hud-special-ready",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/special-ready",
+      "width": 246,
+      "height": 248
+    },
+    {
+      "id": "int076-hud-special-wait",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/special-wait",
+      "width": 246,
+      "height": 248
+    },
+    {
+      "id": "int076-hud-special-candidate",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/special-candidate",
+      "width": 246,
+      "height": 248
+    },
+    {
+      "id": "int076-hud-held-patrol-dash",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/held-patrol-dash",
+      "width": 248,
+      "height": 152
+    },
+    {
+      "id": "int076-hud-held-seal-projectile",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/held-seal-projectile",
+      "width": 248,
+      "height": 132
+    },
+    {
+      "id": "int076-hud-held-wait-ring",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/held-wait-ring",
+      "width": 126,
+      "height": 126
+    },
+    {
+      "id": "int076-hud-held-ready-ring",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/held-ready-ring",
+      "width": 126,
+      "height": 126
+    },
+    {
+      "id": "int076-hud-held-candidate-ring",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/held-candidate-ring",
+      "width": 126,
+      "height": 126
+    },
+    {
+      "id": "int076-hud-warning-dodge-triangle",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/warning-dodge-triangle",
+      "width": 235,
+      "height": 115
+    },
+    {
+      "id": "int076-hud-warning-intercept-ring",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/warning-intercept-ring",
+      "width": 236,
+      "height": 118
+    },
+    {
+      "id": "int076-hud-warning-label-plate",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/warning-label-plate",
+      "width": 300,
+      "height": 44,
+      "left": 16,
+      "top": 9,
+      "right": 16,
+      "bottom": 9
+    },
+    {
+      "id": "int076-hud-stick-base-normal",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/stick-base-normal",
+      "width": 248,
+      "height": 248
+    },
+    {
+      "id": "int076-hud-stick-base-pressed",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/stick-base-pressed",
+      "width": 248,
+      "height": 248
+    },
+    {
+      "id": "int076-hud-stick-base-disabled",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/stick-base-disabled",
+      "width": 248,
+      "height": 248
+    },
+    {
+      "id": "int076-hud-stick-thumb-normal",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/stick-thumb-normal",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "id": "int076-hud-stick-thumb-pressed",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/stick-thumb-pressed",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "id": "int076-hud-stick-thumb-disabled",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/stick-thumb-disabled",
+      "width": 120,
+      "height": 120
+    },
+    {
+      "id": "int076-hud-hud-lem-portrait",
+      "resource": "Delivery/UiKitV3/UX029/Combat08/hud-lem-portrait",
+      "width": 140,
+      "height": 174
+    }
+  ]
+}

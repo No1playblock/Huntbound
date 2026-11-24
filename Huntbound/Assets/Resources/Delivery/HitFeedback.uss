@@ -1,0 +1,19 @@
+.enemy-feedback-layer { position: absolute; left: 0; right: 0; top: 0; bottom: 0; }
+.enemy-health-track {
+    position: absolute;
+}
+.enemy-health-reservoir { position: absolute; background-color: rgb(22, 27, 30); }
+.enemy-health-frame {
+    position: absolute; left: 0; right: 0; top: 0; bottom: 0;
+    -unity-slice-left: 48; -unity-slice-right: 48; -unity-slice-top: 20; -unity-slice-bottom: 20;
+    -unity-slice-scale: 0.25px;
+}
+.enemy-health-fill { position: absolute; left: 0; top: 0; bottom: 0; background-color: rgb(207, 82, 61); }
+.enemy-damage-number {
+    position: absolute; color: rgb(255, 238, 181); -unity-font-style: bold;
+    -unity-text-outline-width: 2px; -unity-text-outline-color: rgb(20, 24, 28);
+    -unity-text-align: middle-center; white-space: nowrap;
+    padding: 0;
+    -unity-slice-left: 32; -unity-slice-right: 32; -unity-slice-top: 24; -unity-slice-bottom: 24;
+    -unity-slice-scale: 0.25px;
+}

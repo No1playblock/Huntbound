@@ -1,0 +1,103 @@
+{
+  "assets": [
+    {
+      "id": "int076-materials-background",
+      "resource": "Delivery/UiKitV3/UX029/Materials086/materials-background",
+      "width": 1920,
+      "height": 1080,
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    {
+      "id": "int076-materials-drawer",
+      "resource": "Delivery/UiKitV3/UX029/Materials086/material-drawer",
+      "width": 1160,
+      "height": 831,
+      "left": 0,
+      "right": 0,
+      "top": 0,
+      "bottom": 0
+    },
+    {
+      "id": "int076-materials-detail-tag",
+      "resource": "Delivery/UiKitV3/UX029/Materials086/material-detail-tag",
+      "width": 615,
+      "height": 841,
+      "left": 0,
+      "top": 0,
+      "right": 0,
+      "bottom": 0
+    },
+    {
+      "id": "int076-materials-amount-chip",
+      "resource": "Delivery/UiKitV3/UX029/Materials03/amount-chip",
+      "width": 199,
+      "height": 44,
+      "left": 24,
+      "right": 24
+    },
+    {
+      "id": "int076-materials-empty-mark",
+      "resource": "Delivery/UiKitV3/UX029/Materials03/material-empty-mark",
+      "width": 248,
+      "height": 165
+    },
+    {
+      "id": "int076-materials-part",
+      "resource": "Delivery/UiKitV3/UX029/Materials03/material-part",
+      "width": 224,
+      "height": 203
+    },
+    {
+      "id": "int076-materials-alloy",
+      "resource": "Delivery/UiKitV3/UX029/Materials03/material-alloy",
+      "width": 224,
+      "height": 167
+    },
+    {
+      "id": "int076-materials-fabric",
+      "resource": "Delivery/UiKitV3/UX029/Materials03/material-fabric",
+      "width": 224,
+      "height": 173
+    },
+    {
+      "id": "int076-materials-seal-residue",
+      "resource": "Delivery/UiKitV3/UX029/Materials03/material-seal-residue",
+      "width": 224,
+      "height": 196
+    },
+    {
+      "id": "int076-materials-icon-next-ink",
+      "resource": "Delivery/UiKitV3/UX029/Materials03/icon-next-ink",
+      "width": 46,
+      "height": 82
+    },
+    {
+      "id": "int076-materials-icon-lock-ink",
+      "resource": "Delivery/UiKitV3/UX029/Materials03/icon-lock-ink",
+      "width": 80,
+      "height": 100
+    },
+    {
+      "id": "int076-materials-icon-envelope",
+      "resource": "Delivery/UiKitV3/UX029/Materials03/icon-envelope",
+      "width": 248,
+      "height": 167
+    },
+    {
+      "id": "int076-materials-source-row",
+      "resource": "Delivery/UiKitV3/UX029/Materials03/source-row-normal",
+      "width": 436,
+      "height": 71,
+      "left": 22,
+      "right": 22,
+      "top": 9,
+      "bottom": 9,
+      "pressed": "Delivery/UiKitV3/UX029/Materials03/source-row-pressed",
+      "focus": "Delivery/UiKitV3/UX029/Materials03/source-row-focus",
+      "disabled": "Delivery/UiKitV3/UX029/Materials03/source-row-disabled"
+    }
+  ]
+}

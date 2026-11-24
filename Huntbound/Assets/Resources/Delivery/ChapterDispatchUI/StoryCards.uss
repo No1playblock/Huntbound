@@ -1,0 +1,121 @@
+.chapter-overlay { background-color: #152936; }
+.chapter-panel { background-color: transparent; }
+.chapter-cards .chapter-columns { flex-direction: column; }
+.chapter-cards .chapter-journey-column { width: 100%; flex-basis: 0; flex-grow: 1; margin: 0; }
+.chapter-cards .chapter-offers { width: 100%; height: 100%; margin: 0; background-color: transparent; padding: 0; }
+.chapter-cards .chapter-detail-card { width: 68%; height: 270px; flex-basis: auto; flex-grow: 0; flex-shrink: 0; align-self: flex-end; padding: 8px 16px; margin-top: 5px; }
+.chapter-cards .chapter-title { font-size: 26px; min-height: 34px; margin: 0 0 8px; padding: 0; }
+.chapter-cards #chapterSelectedHeading, .chapter-cards #chapterTier { display: none; }
+.chapter-cards .chapter-actions { margin-top: 4px; }
+.chapter-cards .chapter-body { background-color: transparent; }
+.chapter-cards .chapter-heading { font-size: 21px; margin-bottom: 4px; }
+.chapter-cards .chapter-copy { font-size: 16px; margin-bottom: 0; }
+.chapter-cards .chapter-actions .chapter-button { min-height: 44px; margin-bottom: 0; font-size: 17px; }
+.chapter-cards .chapter-wallet-toggle { min-height: 44px; height: 44px; margin: 0; }
+.chapter-wallet-toggle { position: absolute; right: 28px; top: 22px; width: 180px; min-height: 42px; margin: 0; padding: 3px 8px; font-size: 16px; }
+.chapter-cards .chapter-materials { height: 120px; }
+.chapter-cards .chapter-status { min-height: 44px; margin: 10px 0 0 160px; padding: 10px 12px; font-size: 14px; }
+.story-progress { height: 28px; min-height: 28px; padding: 0; margin: 0; flex-shrink: 0; font-size: 20px; -unity-text-align: middle-center; color: #bce9ef; margin-bottom: 0; }
+.story-strip { flex-direction: row; flex-shrink: 0; }
+.story-branch-cell { flex-grow: 1; flex-basis: 0; min-width: 0; height: 48px; padding-right: 7px; }
+.chapter-offers .story-branch { min-height: 43px; height: 43px; width: 100%; margin: 0; font-size: 13px; padding: 3px; background-image: none; background-color: #223d4e; border-color: #6da3b3; border-width: 1px; }
+.chapter-offers .story-card {
+ flex-grow: 1; flex-basis: 0; min-width: 0; height: 134px; margin: 0 7px 0 0; padding: 6px;
+ flex-direction: column; justify-content: flex-start; align-items: stretch;
+ background-image: url("../PlayerTitle/Kit/panel-main.png"); background-color: transparent;
+ -unity-slice-left: 20; -unity-slice-right: 20; -unity-slice-top: 20; -unity-slice-bottom: 20;
+ border-width: 0; border-radius: 0;
+}
+.chapter-offers .story-card.chapter-offer-selected { border-width: 0; }
+.story-card-title { white-space: normal; font-size: 15px; min-height: 32px; color: #ebf0e4; -unity-font-style: bold; }
+.story-card-image { min-height: 32px; height: 50px; flex-grow: 1; background-size: cover; background-position: center; background-color: #203b4b; }
+.story-card-state { font-size: 14px; color: #92dbe3; margin-top: 3px; }
+.story-card-repeat { font-size: 12px; color: #d2caa8; white-space: normal; margin-right: 8px; }
+.story-card-rewards { flex-direction: row; height: 20px; min-height: 20px; align-items: center; }
+.story-card-reward-icon { width: 18px; height: 18px; }
+.story-reward-row { flex-direction: column; flex-wrap: nowrap; padding: 2px 0; border-top-width: 1px; border-top-color: #47707f; }
+.story-reward-items { flex-direction: row; flex-wrap: wrap; }
+.story-reward-heading { height: 20px; min-height: 20px; margin: 0; padding: 0; color: #8fe4eb; font-size: 16px; }
+.story-reward-tile { flex-direction: row; align-items: center; margin-right: 12px; }
+.story-reward-icon { width: 32px; height: 32px; margin-right: 5px; }
+.story-reward-copy { white-space: normal; font-size: 15px; color: #dce2d6; margin: 0; padding: 0; }
+.chapter-button { background-image: url("../PlayerTitle/Kit/button-secondary.png"); -unity-slice-left: 20; -unity-slice-right: 20; -unity-slice-top: 20; -unity-slice-bottom: 20; color: #ecede0; }
+
+.chapter-panel { width: 96%; height: 96%; padding: 20px 22px; }
+.chapter-cards .chapter-detail-card { width: 380px; height: 272px; background-color: transparent; padding: 12px; }
+.chapter-cards .chapter-body { padding: 0; }
+.chapter-cards .chapter-heading { font-size: 19px; }
+.chapter-cards .chapter-copy, .chapter-cards .story-reward-copy { font-size: 13px; }
+.chapter-cards .story-reward-heading { font-size: 14px; }
+.chapter-cards .story-reward-icon { width: 26px; height: 26px; }
+.chapter-cards .story-branch-cell { height: 112px; }
+.chapter-offers .story-branch { height: 100px; min-height: 100px; padding: 8px; }
+.story-branch-picture { width: 100%; height: 55px; }
+.story-branch-title { font-size: 12px; color: #e4e9d8; white-space: normal; }
+.story-branch-arrow { width: 18px; height: 18px; align-self: center; position: absolute; bottom: -3px; }
+.chapter-offers .story-card { height: 116px; padding: 7px; }
+.story-card-title { min-height: 20px; font-size: 13px; }
+.story-card-image { min-height: 24px; height: 44px; background-size: cover; }
+.story-card-state { font-size: 12px; }
+.story-state-mark { width: 17px; height: 17px; position: absolute; right: 8px; bottom: 6px; }
+.story-card-rewards { height: 17px; min-height: 17px; }
+.chapter-receipt-history .chapter-columns { flex-direction: row; }
+.chapter-receipt-history .chapter-journey-column { width: 40%; flex-grow: 0; }
+.chapter-receipt-history .chapter-offers { width: 100%; }
+.chapter-receipt-history .chapter-detail-card { width: 58%; background-color: rgba(16,35,45,0.96); }
+.chapter-receipt-row { min-height: 88px; height: 88px; max-height: 88px; margin: 0 0 10px; padding: 16px 20px; font-size: 16px; white-space: normal; -unity-text-align: middle-left; overflow: hidden; text-overflow: ellipsis; }
+.chapter-cards .story-branch-cell { height: 98px; }
+.chapter-offers .story-branch { height: 92px; min-height: 92px; padding: 4px; }
+.story-branch-picture { height: 36px; flex-shrink: 0; }
+.story-branch-condition { font-size: 10px; white-space: normal; color: #dbc89f; min-height: 24px; flex-shrink: 0; }
+.story-branch-lock { position: absolute; right: 4px; top: 4px; width: 16px; height: 16px; }
+.chapter-offers .story-card { height: 150px; }
+.story-card-image { height: 82px; min-height: 70px; }
+.chapter-cards .chapter-detail-card { height: 252px; }
+.chapter-header-return { position: absolute; left: 22px; right: auto; top: auto; bottom: 20px; width: 144px; min-height: 44px; height: 44px; margin: 0; padding: 8px 16px; font-size: 16px; }
+.chapter-cards .chapter-heading { margin: 0 0 4px; padding: 0; }
+.chapter-cards .chapter-copy { margin: 0; padding: 0; }
+.chapter-cards .chapter-actions { flex-wrap: nowrap; }
+.chapter-cards .chapter-actions .chapter-button { flex-grow: 1; flex-basis: 0; min-width: 0; padding: 4px; font-size: 15px; }
+.story-card-title { margin: 0; padding: 0; min-height: 20px; }
+.story-card-state { margin: 2px 0 0; padding: 0; min-height: 16px; }
+.story-card-repeat { margin: 0 8px 0 0; padding: 0; font-size: 11px; }
+.story-card-rewards { flex-shrink: 0; }
+.chapter-wide.chapter-cards .chapter-columns { flex-direction: row; }
+.chapter-wide.chapter-cards .chapter-journey-column { width: 66%; flex-basis: auto; flex-grow: 0; margin-right: 12px; }
+.chapter-wide.chapter-cards .chapter-detail-card { width: 34%; height: 100%; flex-grow: 1; flex-basis: 0; margin-top: 0; align-self: stretch; }
+.chapter-wide .story-card-title { font-size: 11px; }
+.chapter-wide .story-card { height: 166px; }
+.story-branch-title, .story-branch-condition { margin: 0; padding: 0; }
+.chapter-wide .story-branch-cell { height: 116px; }
+.chapter-wide .story-branch { height: 110px; min-height: 110px; }
+
+
+/* UX-028: fixed thumbnail cards, safe footer rewards and persistent right detail. */
+.chapter-cards .chapter-columns, .chapter-wide.chapter-cards .chapter-columns { flex-direction: row; align-items: stretch; }
+.chapter-cards .chapter-journey-column, .chapter-wide.chapter-cards .chapter-journey-column { width: auto; flex-basis: 0; flex-grow: 1; min-width: 0; margin: 0 16px 0 0; }
+.chapter-cards .chapter-detail-card, .chapter-wide.chapter-cards .chapter-detail-card { width: 360px; min-width: 360px; flex-basis: 360px; flex-grow: 0; flex-shrink: 0; height: 100%; margin: 0; padding: 28px 24px 20px; align-self: stretch; }
+.chapter-cards #chapterOffers .unity-scroll-view__content-container { flex-direction: column; align-items: flex-start; align-self: flex-start; width: auto; min-width: 100%; max-width: none; flex-shrink: 0; }
+.chapter-cards .story-progress { align-self: stretch; width: 100%; margin-bottom: 12px; font-size: 18px; }
+.chapter-cards .story-strip { flex-direction: row; flex-shrink: 0; align-self: flex-start; }
+.chapter-cards .story-branch-cell, .chapter-wide.chapter-cards .story-branch-cell { width: 200px; min-width: 200px; max-width: 200px; flex-basis: 200px; flex-grow: 0; flex-shrink: 0; margin-right: 12px; padding: 0; height: 90px; }
+.chapter-cards .chapter-offers .story-branch, .chapter-wide.chapter-cards .story-branch { width: 100%; min-height: 78px; height: 78px; padding: 6px 12px; margin: 0; }
+.chapter-cards .story-branch-picture { height: 24px; min-height: 24px; }
+.chapter-cards .story-branch-title { font-size: 11px; min-height: 16px; margin: 0; padding: 0; }
+.chapter-cards .story-branch-condition { font-size: 10px; min-height: 22px; margin: 0; padding: 0; white-space: normal; }
+.chapter-cards .story-branch-arrow { height: 16px; width: 16px; bottom: -1px; }
+.chapter-cards .chapter-offers .story-card, .chapter-wide.chapter-cards .story-card { position: relative; width: 200px; min-width: 200px; max-width: 200px; flex-basis: 200px; flex-grow: 0; flex-shrink: 0; height: 200px; margin: 0 12px 0 0; padding: 0; }
+.chapter-cards .story-card-title, .chapter-wide.chapter-cards .story-card-title { position: absolute; top: 10px; left: 12px; right: 12px; height: 20px; min-height: 20px; margin: 0; padding: 0; font-size: 13px; white-space: nowrap; -unity-text-align: middle-center; }
+.chapter-cards .story-card-image { position: absolute; top: 38px; bottom: 50px; left: 12px; right: 12px; height: auto; min-height: 0; flex-grow: 0; background-size: contain; background-position: center; background-repeat: no-repeat; }
+.chapter-cards .story-card-state { position: absolute; bottom: 24px; left: 12px; right: 28px; height: 16px; min-height: 16px; margin: 0; padding: 0; font-size: 12px; }
+.chapter-cards .story-card-rewards { position: absolute; left: 12px; right: 28px; bottom: 5px; height: 17px; min-height: 17px; margin: 0; padding: 0; flex-direction: row; flex-wrap: nowrap; align-items: center; }
+.chapter-cards .story-card-repeat { font-size: 12px; margin: 0 8px 0 0; padding: 0; flex-shrink: 0; }
+.chapter-cards .story-card-reward-icon { width: 16px; height: 16px; margin-right: 3px; flex-shrink: 0; }
+.chapter-cards .story-state-mark { right: 8px; bottom: 7px; width: 16px; height: 16px; }
+.chapter-cards .chapter-heading { font-size: 20px; margin: 0 0 12px; padding: 0; }
+.chapter-cards .chapter-copy, .chapter-cards .story-reward-copy { font-size: 14px; margin-bottom: 6px; }
+.chapter-cards .story-reward-heading { height: auto; min-height: 20px; font-size: 15px; }
+.chapter-cards .story-reward-items { flex-wrap: wrap; }
+.chapter-cards .story-reward-tile { margin: 4px 10px 2px 0; }
+.chapter-cards .chapter-actions { flex-wrap: wrap; margin-top: 12px; }
+.chapter-cards .chapter-actions .chapter-button { min-height: 48px; min-width: 132px; flex-basis: 132px; flex-grow: 1; margin: 4px 4px 0 0; padding: 8px 12px; font-size: 15px; }

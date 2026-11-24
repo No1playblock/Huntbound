@@ -1,0 +1,258 @@
+.growth-v3 { background-size: cover; background-position: center; }
+.growth-v3 .growth-panel { width: 96%; height: 94%; max-width: 1240px; max-height: none; padding: 16px 22px; background-image: none; background-color: transparent; }
+.growth-v3 .growth-eyebrow { color: #a5c9d3; margin-bottom: 3px; }
+.growth-v3 .growth-title { font-size: 27px; margin-bottom: 5px; color: #eceddf; }
+.growth-v3 .growth-body { padding: 0; margin: 0; min-height: 0; }
+.growth-v3 .growth-status { min-height: 32px; margin-top: 6px; padding: 5px 9px; font-size: 14px; background-color: rgba(16,37,48,0.9); }
+.growth-v3 .growth-actions { margin-top: 6px; flex-wrap: wrap; }
+.growth-v3 .growth-actions .growth-button { min-height: 48px; min-width: 144px; margin: 3px; padding: 5px 12px; font-size: 16px; }
+.growth-v3 .growth-actions .growth-primary { min-width: 176px; }
+.growth-v3 .growth-button { color: #e6e9de; background-color: transparent; }
+.growth-v3 .growth-button:disabled { color: #b8c5c6; opacity: 0.55; }
+.growth-v3 .growth-tabs { margin-bottom: 7px; }
+.growth-v3 .growth-tab { min-height: 48px; margin-top: 0; margin-bottom: 0; padding: 5px 18px; }
+.growth-v3 .growth-column { background-color: transparent; }
+.growth-v3 .growth-stat { font-size: 14px; min-height: 23px; }
+.growth-v3 .growth-stat .growth-copy { margin-bottom: 0; font-size: 14px; white-space: normal; }
+.growth-v3 .growth-arrow { width: 22px; height: 18px; background-image: url("../UiKitV3/icon-arrow-right.png"); }
+.growth-v3 .growth-icon { width: 50px; height: 56px; margin-right: 7px; }
+.growth-v3 .growth-postmark { background-image: url("../UiKitV3/equipment-retrieval-pole.png"); }
+.growth-v3 .growth-part { background-image: url("../UiKitV3/item-maintenance-part.png"); }
+.growth-v3 .growth-heading { font-size: 19px; margin-bottom: 4px; }
+.growth-v3 .growth-item { margin-bottom: 8px; }
+.growth-v3 .compact-inventory-columns { min-height: 350px; }
+.growth-v3 .compact-inventory-worn, .growth-v3 .compact-inventory-bag, .growth-v3 .compact-inventory-detail { background-color: transparent; border-width: 0; padding: 15px; }
+.growth-v3 .compact-inventory-worn { width: 27%; }
+.growth-v3 .compact-inventory-detail { width: 30%; }
+.growth-v3 .compact-inventory-character { height: 180px; margin-top: 10px; }
+.growth-v3 .compact-inventory-caption { font-size: 14px; margin: 3px 0; }
+.growth-v3 .compact-inventory-cell { border-width: 0; width: 54px; height: 62px; min-height: 62px; min-width: 54px; margin: 3px; }
+.growth-v3 .compact-inventory-socket { width: 66px; height: 72px; top: 70px; }
+.growth-v3 .compact-inventory-heading { font-size: 19px; margin-bottom: 5px; }
+.growth-v3 .compact-inventory-hand-label { top: 50px; }
+.growth-v3 .compact-inventory-selected { border-width: 0; }
+.v3-support-note { font-size: 12px; color: #bdced2; white-space: normal; margin: 3px 0; }
+.v3-empty-socket-plus { position: absolute; right: 3px; bottom: 3px; width: 15px; height: 15px; }
+.v3-section-heading { font-size: 21px; color: #e6eddf; margin: 0 0 8px; white-space: normal; -unity-font-style: bold; }
+.v3-detail-copy { font-size: 16px; color: #d3ded8; margin: 4px 0; white-space: normal; }
+.v3-domain-note { font-size: 13px; color: #b9cbd1; margin: 5px 0; white-space: normal; }
+.v3-selected { border-width: 0; }
+.v3-warning { color: #e4ad73; }
+.v3-material-columns { flex-direction: row; min-height: 350px; }
+.v3-material-bag { width: 69%; margin-right: 12px; padding: 18px; }
+.v3-material-detail { flex-grow: 1; min-width: 0; padding: 18px; }
+.v3-material-grid { flex-direction: row; flex-wrap: wrap; align-content: flex-start; }
+.v3-material-cell { width: 11%; height: 62px; min-height: 62px; margin: 3px; padding: 4px; flex-shrink: 0; border-width: 0; background-color: transparent; }
+.v3-cell-picture { width: 100%; height: 100%; }
+.v3-cell-quantity { position: absolute; bottom: 1px; right: 3px; font-size: 13px; margin: 0; background-color: #102a35; color: #eff1dd; }
+.v3-page-label { -unity-text-align: middle-center; font-size: 15px; color: #cbdfdd; margin-top: 5px; }
+.v3-detail-picture { width: 66px; height: 72px; margin-bottom: 6px; }
+.v3-material-detail .growth-button { min-height: 46px; margin: 8px 0 0; padding: 6px 9px; font-size: 15px; }
+.v3-upgrade-columns { flex-direction: row; min-height: 350px; }
+.v3-upgrade-targets { width: 22%; padding: 15px; margin-right: 10px; }
+.v3-upgrade-compare { width: 49%; padding: 15px; margin-right: 10px; }
+.v3-upgrade-explanation { flex-grow: 1; min-width: 0; padding: 15px; }
+.v3-target { flex-direction: row; align-items: center; padding: 4px; margin-bottom: 6px; min-height: 65px; background-color: transparent; border-width: 0; }
+.v3-target-icon { width: 50px; height: 56px; }
+.v3-target-copy { font-size: 15px; color: #e1e7dd; white-space: normal; }
+.v3-level-comparison { flex-direction: row; justify-content: center; align-items: center; }
+.v3-upgrade-item { align-items: center; margin: 0 8px; }
+.v3-upgrade-cell { width: 66px; height: 72px; padding: 4px; }
+.v3-level-badge { position: absolute; bottom: 1px; right: 0; width: 27px; height: 20px; align-items: center; justify-content: center; }
+.v3-level-copy { font-size: 13px; color: #eef2df; margin: 0; }
+.v3-upgrade-arrow { width: 32px; height: 24px; margin-top: 18px; }
+.v3-upgrade-effects { margin-top: 7px; margin-bottom: 7px; padding: 3px 0; border-top-width: 1px; border-bottom-width: 1px; border-color: #567783; }
+.v3-upgrade-cost { flex-direction: row; flex-wrap: wrap; align-items: center; }
+.v3-cost-icon { width: 40px; height: 42px; margin-right: 7px; }
+.v3-cost-copy { font-size: 14px; color: #dae4d8; margin: 3px 0; white-space: normal; width: 100%; }
+.v3-upgrade-compare .growth-button { min-height: 36px; padding: 4px 8px; font-size: 14px; margin: 3px 0; }
+.v3-upgrade-reason { font-size: 15px; color: #9adfe5; margin: 8px 0; white-space: normal; }
+.v3-gear-comparison { margin: 5px 0; }
+.v3-receipt-card { width: 78%; align-self: center; padding: 22px 35px; min-height: 290px; }
+.v3-receipt-heading { flex-direction: row; justify-content: center; align-items: center; margin-bottom: 8px; }
+.v3-paid-check { width: 32px; height: 32px; margin-right: 9px; }
+.v3-receipt-items { margin-top: 8px; }
+.v3-receipt-row { flex-direction: row; align-items: center; min-height: 70px; padding: 5px 12px; background-color: transparent; border-bottom-width: 1px; border-bottom-color: #6a8791; }
+.v3-receipt-icon { width: 50px; height: 56px; margin-right: 18px; }
+.v3-receipt-name { flex-grow: 1; font-size: 21px; color: #e5ebdf; }
+.v3-receipt-quantity { font-size: 22px; color: #e5ebdf; margin-left: 15px; }
+.v3-pending-panel { width: 75%; align-self: center; padding: 25px; min-height: 250px; }
+.v3-pending-icon { width: 42px; height: 42px; align-self: center; margin-bottom: 12px; }
+/* Keep dynamic copy clear of the source plates' decorative separator lines. */
+.growth-v3 .v3-warning { color: #e4ad73; }
+.growth-v3 .compact-inventory-bag { padding-top: 32px; padding-bottom: 18px; }
+.growth-v3 .v3-material-bag { padding-top: 32px; padding-bottom: 18px; }
+.growth-v3 .v3-upgrade-targets, .growth-v3 .v3-upgrade-explanation { padding-top: 32px; }
+.growth-v3 .v3-upgrade-effects { padding-top: 20px; }
+.growth-v3 .growth-success { white-space: normal; font-size: 15px; margin: 5px 0; }
+
+
+/* Low-height wide viewport only; existing 16:9 presentation keeps its rules. */
+.growth-v3.growth-wide .growth-panel { height: 98%; padding: 8px 16px; }
+.growth-v3.growth-wide .growth-eyebrow { font-size: 10px; margin-bottom: 1px; }
+.growth-v3.growth-wide .growth-title { font-size: 22px; margin-bottom: 3px; }
+.growth-v3.growth-wide .growth-tabs { margin-bottom: 4px; }
+.growth-v3.growth-wide .growth-tab { min-height: 36px; padding: 2px 12px; font-size: 14px; }
+.growth-v3.growth-wide .growth-status { min-height: 24px; margin-top: 3px; padding: 2px 6px; font-size: 12px; }
+.growth-v3.growth-wide .growth-actions { margin-top: 3px; }
+.growth-v3.growth-wide .growth-actions .growth-button { min-height: 36px; min-width: 120px; margin: 2px; padding: 3px 8px; font-size: 14px; }
+.growth-v3.growth-wide .compact-inventory-columns, .growth-v3.growth-wide .v3-material-columns, .growth-v3.growth-wide .v3-upgrade-columns { min-height: 0; }
+.growth-v3.growth-wide .compact-inventory-worn, .growth-v3.growth-wide .compact-inventory-bag, .growth-v3.growth-wide .compact-inventory-detail { padding: 12px; }
+.growth-v3.growth-wide .compact-inventory-heading, .growth-v3.growth-wide .v3-section-heading { font-size: 17px; margin-bottom: 4px; }
+.growth-v3.growth-wide .compact-inventory-character { height: 130px; margin-top: 4px; }
+.growth-v3.growth-wide .compact-inventory-caption { font-size: 12px; margin: 2px 0; }
+.growth-v3.growth-wide .compact-inventory-hand-label { top: 38px; font-size: 12px; }
+.growth-v3.growth-wide .compact-inventory-socket { top: 54px; width: 50px; height: 56px; min-width: 50px; min-height: 56px; }
+.growth-v3.growth-wide .compact-inventory-cell { width: 48px; height: 44px; min-width: 48px; min-height: 44px; margin: 2px; }
+.growth-v3.growth-wide .growth-stat { min-height: 18px; font-size: 12px; }
+.growth-v3.growth-wide .growth-stat .growth-copy { font-size: 12px; }
+.growth-v3.growth-wide .v3-support-note, .growth-v3.growth-wide .v3-domain-note { font-size: 11px; margin: 3px 0; }
+.growth-v3.growth-wide .v3-detail-copy { font-size: 14px; margin: 3px 0; }
+.growth-v3.growth-wide .v3-material-bag, .growth-v3.growth-wide .v3-material-detail { padding: 12px; }
+.growth-v3.growth-wide .v3-material-cell { height: 44px; min-height: 44px; margin: 2px; }
+.growth-v3.growth-wide .v3-detail-picture { width: 50px; height: 50px; margin-bottom: 3px; }
+.growth-v3.growth-wide .v3-material-detail .growth-button { min-height: 36px; margin-top: 4px; font-size: 14px; }
+.growth-v3.growth-wide .v3-upgrade-targets, .growth-v3.growth-wide .v3-upgrade-compare, .growth-v3.growth-wide .v3-upgrade-explanation { padding: 12px; }
+.growth-v3.growth-wide .v3-target { min-height: 52px; }
+.growth-v3.growth-wide .v3-target-icon { width: 40px; height: 44px; }
+.growth-v3.growth-wide .v3-upgrade-cell { width: 54px; height: 52px; }
+.growth-v3.growth-wide .v3-upgrade-effects { padding-top: 3px; margin: 4px 0; }
+.growth-v3.growth-wide .v3-cost-icon { width: 30px; height: 32px; }
+.growth-v3.growth-wide .v3-cost-copy { font-size: 12px; margin: 2px 0; }
+.growth-v3.growth-wide .v3-upgrade-compare .growth-button { min-height: 30px; font-size: 12px; margin: 2px 0; }
+.growth-v3.growth-wide .v3-upgrade-reason { font-size: 13px; margin: 5px 0; }
+.growth-v3.growth-wide .v3-receipt-card { min-height: 0; padding: 14px 24px; }
+.growth-v3.growth-wide .v3-receipt-row { min-height: 52px; }
+.growth-v3.growth-wide .v3-receipt-icon { width: 40px; height: 42px; }
+.growth-v3.growth-wide .v3-pending-panel { min-height: 0; padding: 16px; }
+
+
+/* UX-028: frame-safe copy, square item cells and one fixed action baseline. */
+.growth-v3 .growth-panel { position: relative; }
+.growth-v3 .growth-button { -unity-text-align: middle-center; justify-content: center; align-items: center; flex-shrink: 0; }
+.growth-v3 .growth-tabs { align-items: stretch; }
+.growth-v3 .growth-tab { min-width: 164px; white-space: nowrap; margin-right: 8px; }
+.growth-v3 .growth-actions { position: relative; min-height: 52px; padding-left: 184px; justify-content: flex-end; align-items: center; flex-wrap: nowrap; }
+.growth-v3 .growth-actions .growth-button { min-height: 52px; min-width: 144px; margin: 0 0 0 8px; padding: 8px 18px; white-space: nowrap; }
+.growth-v3 .growth-actions .growth-primary { min-width: 208px; }
+.growth-v3 .growth-actions #growthBack { position: absolute; left: 0; top: 0; width: 168px; min-width: 168px; margin: 0; }
+.growth-v3 .compact-inventory-worn, .growth-v3 .compact-inventory-bag, .growth-v3 .compact-inventory-detail { padding: 24px 20px 18px; }
+.growth-v3 .compact-inventory-caption, .growth-v3 .v3-support-note { margin: 5px 0; }
+.growth-v3 .compact-inventory-cell { width: 56px; min-width: 56px; max-width: 56px; height: 56px; min-height: 56px; max-height: 56px; padding: 5px; margin: 4px; }
+.growth-v3 .compact-inventory-socket { left: 20px; top: 76px; width: 64px; min-width: 64px; max-width: 64px; height: 64px; min-height: 64px; max-height: 64px; margin: 0; }
+.growth-v3 .compact-inventory-hand-label { left: 20px; top: 55px; }
+.growth-v3 .compact-inventory-level { right: 5px; bottom: 4px; padding: 0 2px; font-size: 12px; }
+.growth-v3 .compact-inventory-check { left: 5px; bottom: 4px; width: 16px; height: 16px; }
+.growth-v3 .v3-material-bag, .growth-v3 .v3-material-detail { padding: 24px 20px 18px; }
+.growth-v3 .v3-material-cell { width: 60px; min-width: 60px; max-width: 60px; height: 60px; min-height: 60px; max-height: 60px; padding: 6px; margin: 4px; }
+.growth-v3 .v3-cell-quantity { right: 5px; bottom: 4px; padding: 0 2px; min-width: 16px; max-width: 46px; white-space: nowrap; font-size: 12px; -unity-text-align: middle-right; }
+.growth-v3 .v3-upgrade-targets, .growth-v3 .v3-upgrade-compare, .growth-v3 .v3-upgrade-explanation { padding: 26px 20px 18px; }
+.growth-v3 .v3-target { min-height: 64px; padding: 6px 12px; }
+.growth-v3 .v3-target-copy { margin: 0 0 0 8px; padding: 0; flex-grow: 1; min-width: 0; }
+.growth-v3 .v3-upgrade-cell { width: 64px; height: 64px; }
+.growth-v3 .v3-level-badge { right: 4px; bottom: 4px; height: 18px; }
+.growth-v3 .v3-upgrade-effects { padding: 4px 0; margin-top: 4px; margin-bottom: 4px; }
+.growth-v3 .v3-upgrade-compare .v3-cost-copy { margin-top: 1px; margin-bottom: 1px; }
+.growth-v3 .v3-upgrade-cost { margin-top: 4px; }
+.growth-v3 .v3-upgrade-compare .growth-button { min-height: 44px; padding: 8px 14px; margin: 8px 0 0; white-space: nowrap; }
+.growth-v3 .v3-material-detail .growth-button { min-height: 48px; padding: 8px 16px; white-space: nowrap; }
+.growth-v3 .v3-receipt-card { padding: 28px 28px 22px; }
+.growth-v3 .v3-receipt-row { min-height: 56px; padding: 8px 12px; }
+.growth-v3 .v3-receipt-icon { width: 36px; height: 36px; margin-right: 14px; flex-shrink: 0; }
+.growth-v3 .v3-receipt-name { font-size: 18px; min-width: 0; flex-basis: 0; white-space: normal; margin: 0; }
+.growth-v3 .v3-receipt-quantity { font-size: 19px; min-width: 48px; margin: 0 0 0 12px; -unity-text-align: middle-right; }
+.growth-v3.growth-wide .growth-actions { min-height: 40px; padding-left: 160px; }
+.growth-v3.growth-wide .growth-actions .growth-button { min-height: 40px; min-width: 120px; padding: 5px 12px; }
+.growth-v3.growth-wide .growth-actions #growthBack { min-width: 144px; width: 144px; }
+.growth-v3.growth-wide .compact-inventory-cell, .growth-v3.growth-wide .v3-material-cell { min-width: 44px; max-width: 44px; width: 44px; min-height: 44px; max-height: 44px; height: 44px; margin: 3px; }
+.growth-v3.growth-wide .compact-inventory-socket { min-width: 52px; max-width: 52px; width: 52px; min-height: 52px; max-height: 52px; height: 52px; top: 56px; }
+.growth-v3.growth-wide .v3-upgrade-targets, .growth-v3.growth-wide .v3-upgrade-compare, .growth-v3.growth-wide .v3-upgrade-explanation { padding: 18px 16px 12px; }
+
+/* UX-029 product textures use the same growth data and navigation as the existing pages. */
+.growth-v3 .growth-panel { width: 96%; height: 96%; max-width: none; }
+.growth-v3 .growth-title { -unity-text-align: middle-center; }
+.growth-v3 .growth-tabs { justify-content: center; }
+.growth-v3 .growth-status { background-color: transparent; border-left-width: 0; -unity-text-align: middle-center; }
+.growth-v3 .compact-inventory-columns, .growth-v3 .v3-material-columns, .growth-v3 .v3-upgrade-columns { min-height: 390px; }
+.growth-v3 .compact-inventory-worn { width: 27%; padding: 20px 16px 13px; }
+.growth-v3 .compact-inventory-bag { padding: 24px 16px 16px; }
+.growth-v3 .compact-inventory-bag .compact-inventory-heading { margin-bottom: 13px; }
+.growth-v3 .compact-inventory-detail { width: 34%; padding: 38px 24px 18px; }
+.growth-v3 .compact-inventory-caption { -unity-text-align: middle-center; }
+.growth-v3 .compact-inventory-grid { justify-content: center; max-width: 400px; align-self: center; }
+.ux29-worn-display { flex-direction: row; align-items: center; justify-content: space-between; height: 226px; }
+.ux29-worn-slots { flex-shrink: 0; flex-basis: 66px; align-items: center; align-self: stretch; justify-content: center; }
+.ux29-worn-portrait { flex-grow: 1; flex-basis: 0; min-width: 0; height: 92%; }
+.ux29-slot-label { color: #dce7e2; font-size: 12px; margin: 2px 0; -unity-text-align: middle-center; }
+.ux29-display-slot { align-items: center; margin-top: 14px; }
+.ux29-display-slot .compact-inventory-cell { margin: 0; }
+.ux29-display-slot .compact-inventory-item { opacity: 0.6; }
+.growth-v3 .ux29-worn-slots .compact-inventory-socket { position: relative; left: auto; top: auto; }
+.ux29-appearance { flex-direction: row; align-items: center; }
+.ux29-eye-icon { width: 18px; height: 18px; margin-right: 6px; flex-shrink: 0; }
+.ux29-comparison-tags { flex-direction: row; margin-bottom: 6px; }
+.ux29-comparison-tag { flex-grow: 1; flex-basis: 0; min-width: 0; min-height: 76px; margin: 0 3px; padding: 15px 8px 7px; }
+.ux29-comparison-tag-title, .ux29-comparison-tag-copy { -unity-text-align: middle-center; }
+.ux29-comparison-tag-title { color: #283631; font-size: 13px; margin: 0 0 4px; }
+.ux29-comparison-tag-copy { color: #26342f; font-size: 15px; -unity-font-style: bold; margin: 0; }
+.growth-v3 .compact-inventory-detail .compact-inventory-caption,
+.growth-v3 .compact-inventory-detail .v3-domain-note,
+.growth-v3 .compact-inventory-detail .growth-copy,
+.growth-v3 .compact-inventory-detail .growth-heading,
+.growth-v3 .v3-material-detail .v3-section-heading,
+.growth-v3 .v3-material-detail .v3-detail-copy,
+.growth-v3 .v3-material-detail .v3-domain-note { color: #293632; }
+.growth-v3 .compact-inventory-detail .growth-stat { min-height: 31px; }
+.growth-v3 .v3-material-bag { width: 64%; padding: 24px 26px 18px; }
+.ux29-drawer-heading { color: #f1e1ba; font-size: 17px; -unity-text-align: middle-center; -unity-font-style: bold; margin: 0 0 22px; }
+.growth-v3 .v3-material-detail { padding: 49px 27px 22px; }
+.growth-v3 .v3-material-detail .v3-detail-copy { margin: 3px 0; }
+.growth-v3 .v3-material-grid { align-self: center; max-width: 550px; width: 100%; }
+.growth-v3 .v3-material-cell .v3-cell-quantity { right: 8px; bottom: 6px; }
+.growth-v3 .v3-material-detail .ux29-material-source { color: #263530; }
+.ux29-workbench-title, .ux29-upgrade-target-heading, .ux29-upgrade-cost-heading { color: #f1e1ba; font-size: 17px; -unity-text-align: middle-center; -unity-font-style: bold; margin: 0 0 17px; }
+.growth-v3 .v3-upgrade-targets { padding: 36px 20px 16px; width: 24%; }
+.growth-v3 .v3-upgrade-compare { padding: 17px 23px 18px; width: 49%; }
+.growth-v3 .v3-upgrade-explanation { padding: 52px 19px 14px; }
+.growth-v3 .v3-upgrade-explanation .growth-button { min-height: 38px; margin: 5px 0; padding: 5px 12px; font-size: 14px; }
+.growth-v3 .v3-upgrade-compare .v3-level-comparison { margin-top: 12px; }
+.growth-v3 .v3-upgrade-effects { position: absolute; top: 62%; bottom: 6%; left: 7%; right: 7%; padding: 4px 10px; justify-content: center; margin: 0; border-width: 0; }
+.growth-v3 .v3-upgrade-effects .growth-copy, .growth-v3 .v3-upgrade-effects .v3-detail-copy, .growth-v3 .v3-upgrade-effects .v3-section-heading, .growth-v3 .v3-cost-copy { color: #283631; }
+.growth-v3 .v3-upgrade-explanation .v3-cost-copy { font-size: 13px; min-height: 52px; padding: 10px 22px; white-space: normal; -unity-text-align: middle-center; }
+.growth-v3 .v3-upgrade-explanation .v3-domain-note, .growth-v3 .v3-upgrade-explanation .v3-upgrade-reason { margin: 4px 0; }
+.growth-v3.ux29-shows-upgrade-result .growth-status { display: none; }
+.growth-v3 .ux29-upgrade-result { flex-direction: row; align-items: center; margin: 4px 0 0; }
+.growth-v3 .ux29-upgrade-result .v3-paid-check { width: 23px; height: 23px; margin: 0 6px 0 0; flex-shrink: 0; }
+.growth-v3 .ux29-upgrade-result .growth-success { flex-grow: 1; min-width: 0; margin: 0; }
+.growth-v3 .v3-upgrade-explanation .v3-cost-copy.v3-warning { color: #792f23; }
+.ux29-receipt-columns { flex-direction: row; align-items: stretch; min-height: 418px; padding-top: 22px; }
+.growth-v3 .v3-receipt-card { width: 68%; align-self: stretch; padding: 40px 38px 30px; }
+.ux29-receipt-clip-left, .ux29-receipt-clip-right { position: absolute; width: 32px; height: 44px; top: -16px; }
+.ux29-receipt-clip-left { left: 22%; }
+.ux29-receipt-clip-right { right: 22%; }
+.growth-v3 .v3-receipt-heading { min-height: 54px; }
+.growth-v3 .v3-receipt-card .v3-section-heading,
+.growth-v3 .v3-receipt-card .v3-detail-copy,
+.growth-v3 .v3-receipt-card .v3-receipt-name,
+.growth-v3 .v3-receipt-card .v3-receipt-quantity { color: #293632; }
+.growth-v3 .v3-receipt-heading .v3-section-heading { font-size: 15px; margin: 0; }
+.growth-v3 .v3-receipt-heading .v3-paid-check { width: 21px; height: 21px; }
+.ux29-receipt-actions { flex-grow: 1; flex-basis: 0; min-width: 0; margin-left: 16px; padding: 45px 18px 20px; }
+.ux29-receipt-action-heading { font-size: 18px; color: #f1e1ba; -unity-text-align: middle-center; margin: 0 0 18px; }
+.ux29-receipt-actions .growth-button { width: 100%; min-width: 0; white-space: normal; margin: 0 0 12px; }
+.growth-v3 .v3-pending-panel { padding: 45px 37px 30px; }
+.ux29-stat-identity { flex-grow: 1; min-width: 0; flex-direction: row; align-items: center; }
+.ux29-stat-icon { width: 18px; height: 18px; margin-right: 5px; flex-shrink: 0; }
+.ux29-stat-name { flex-grow: 1; min-width: 0; }
+.ux29-stat-number, .ux29-stat-arrow { min-width: 29px; color: #26342f; -unity-text-align: middle-center; }
+.ux29-stat-chip { min-width: 44px; height: 24px; margin-left: 5px; padding: 0 3px; color: #efe6cf; font-size: 12px; -unity-text-align: middle-center; }
+.growth-v3.growth-wide .compact-inventory-columns, .growth-v3.growth-wide .v3-material-columns, .growth-v3.growth-wide .v3-upgrade-columns { min-height: 342px; }
+.growth-v3.growth-wide .ux29-worn-display { height: 195px; }
+.growth-v3.growth-wide .compact-inventory-detail, .growth-v3.growth-wide .v3-material-detail { padding: 31px 16px 18px; }
+.growth-v3.growth-wide .v3-upgrade-compare { padding: 16px 14px 14px; }
+.growth-v3.growth-wide .v3-upgrade-explanation { padding: 43px 14px 14px; }
+.growth-v3.growth-wide .ux29-workbench-title { margin-bottom: 10px; }
+.growth-v3.growth-wide .ux29-comparison-tag { min-height: 63px; }
+.growth-v3.growth-wide .ux29-comparison-tag-title { margin-bottom: 4px; }
+.growth-v3.growth-wide .v3-upgrade-effects { padding: 4px 8px; }
+.growth-v3.growth-wide .v3-receipt-card { padding: 32px 25px 19px; }

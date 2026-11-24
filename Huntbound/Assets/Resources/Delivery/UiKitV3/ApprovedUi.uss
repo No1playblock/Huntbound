@@ -1,0 +1,11 @@
+@import url("../Typography.uss");
+
+.approved-pressed-art { position: absolute; left: 0; right: 0; top: 0; bottom: 0; opacity: 0; scale: 1 1; transition-property: opacity, scale; transition-duration: 100ms; }
+.approved-pressed > .approved-pressed-art { transition-duration: 60ms; }
+.approved-state-art { border-width: 0; border-radius: 0; transition-property: opacity; transition-duration: 100ms; }
+.approved-interactive:disabled { opacity: 1; -unity-background-image-tint-color: rgba(255,255,255,0.55); }
+.approved-interactive:disabled > .approved-pressed-art { opacity: 0; }
+.approved-warn { color: #e4ad73; }
+.approved-success { transition-property: opacity; transition-duration: 220ms; }
+.approved-entry { transition-property: opacity; transition-duration: 140ms; }
+.approved-modal { transition-property: opacity; transition-duration: 120ms; }

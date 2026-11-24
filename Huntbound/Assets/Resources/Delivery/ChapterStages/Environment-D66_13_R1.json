@@ -1,0 +1,56 @@
+{
+  "schema": 1,
+  "roomIds": [],
+  "arena": {
+    "x": 6,
+    "y": 4
+  },
+  "depthSortUnits": 10,
+  "placements": [
+    {
+      "id": "r1-stone-floor",
+      "resource": "Delivery/Environment/warehouse-floor-slate",
+      "surface": "ground",
+      "position": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 0.5,
+        "z": 1
+      },
+      "sortingOrder": -99,
+      "tiled": true,
+      "size": {
+        "x": 24,
+        "y": 16
+      },
+      "tint": {
+        "r": 0.8,
+        "g": 0.9,
+        "b": 0.92,
+        "a": 1
+      }
+    }
+  ],
+  "rootName": "INT090 D66_13_R1 layered levee",
+  "standalone": true,
+  "hideDefaultLaneEdges": true,
+  "uprightPitch": 60,
+  "playerVisualScale": 0.5,
+  "backdropColor": {
+    "r": 0.012,
+    "g": 0.035,
+    "b": 0.045,
+    "a": 1
+  },
+  "sceneryLayers": [
+    "Delivery/ChapterStages/Scenery/RoomOne090-01-floor",
+    "Delivery/ChapterStages/Scenery/RoomOne090-02-outer-mist",
+    "Delivery/ChapterStages/Scenery/RoomOne090-03-frontage",
+    "Delivery/ChapterStages/Scenery/RoomOne090-04-props",
+    "Delivery/ChapterStages/Scenery/RoomOne090-05-east-passage"
+  ]
+}

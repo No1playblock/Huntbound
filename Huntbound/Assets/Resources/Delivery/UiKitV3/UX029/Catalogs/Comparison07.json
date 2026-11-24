@@ -1,0 +1,74 @@
+{
+  "assets": [
+    {
+      "id": "int076-comparison-background",
+      "resource": "Delivery/UiKitV3/UX029/Comparison07/background",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "int076-comparison-panel-owned-equipment",
+      "resource": "Delivery/UiKitV3/UX029/Comparison07/panel-owned-equipment",
+      "width": 535,
+      "height": 678
+    },
+    {
+      "id": "int076-comparison-comparison-panel",
+      "resource": "Delivery/UiKitV3/UX029/Comparison07/comparison-panel",
+      "width": 693,
+      "height": 659
+    },
+    {
+      "id": "int076-comparison-comparison-tag-normal",
+      "resource": "Delivery/UiKitV3/UX029/Comparison07/comparison-tag-normal",
+      "width": 315,
+      "height": 257
+    },
+    {
+      "id": "int076-comparison-comparison-tag-selected",
+      "resource": "Delivery/UiKitV3/UX029/Comparison07/comparison-tag-selected",
+      "width": 315,
+      "height": 257
+    },
+    {
+      "id": "int076-comparison-comparison-notice",
+      "resource": "Delivery/UiKitV3/UX029/Comparison07/comparison-notice",
+      "width": 497,
+      "height": 53,
+      "left": 56,
+      "right": 56,
+      "top": 12,
+      "bottom": 12
+    },
+    {
+      "id": "int076-comparison-chip-increase",
+      "resource": "Delivery/UiKitV3/UX029/Comparison07/chip-increase",
+      "width": 494,
+      "height": 76,
+      "left": 22,
+      "right": 22,
+      "top": 22,
+      "bottom": 22
+    },
+    {
+      "id": "int076-comparison-chip-decrease",
+      "resource": "Delivery/UiKitV3/UX029/Comparison07/chip-decrease",
+      "width": 494,
+      "height": 76,
+      "left": 22,
+      "right": 22,
+      "top": 22,
+      "bottom": 22
+    },
+    {
+      "id": "int076-comparison-chip-equal",
+      "resource": "Delivery/UiKitV3/UX029/Comparison07/chip-equal",
+      "width": 494,
+      "height": 76,
+      "left": 22,
+      "right": 22,
+      "top": 22,
+      "bottom": 22
+    }
+  ]
+}

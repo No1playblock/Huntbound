@@ -1,0 +1,120 @@
+#bakeryIntroCanvas {
+    position: absolute;
+    transform-origin: 50% 50%;
+}
+
+#bakeryIntroFrame {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 0;
+    bottom: 0;
+}
+
+#bakeryIntroDialogue {
+    position: absolute;
+    left: 33px;
+    top: 758px;
+    width: 1855px;
+    height: 272px;
+}
+
+#bakeryIntroDialoguePlate {
+    position: absolute;
+    left: 0;
+    right: 0;
+    top: 48px;
+    height: 224px;
+}
+
+#bakeryIntroSpeaker, #bakeryIntroLine, #bakeryIntroWait, #bakeryIntroSkip {
+    position: absolute;
+    margin: 0;
+    -unity-font-style: bold;
+}
+
+#bakeryIntroSpeaker {
+    left: 225px;
+    top: 25px;
+    width: 218px;
+    height: 75px;
+    padding: 0 21px 0 35px;
+    color: #3f2b1f;
+    font-size: 31px;
+    -unity-text-align: middle-center;
+}
+
+#bakeryIntroPortrait {
+    position: absolute;
+    left: 73px;
+    top: 0;
+    width: 192px;
+    height: 192px;
+    padding: 19px;
+}
+
+#bakeryIntroPortraitImage {
+    width: 100%;
+    height: 100%;
+}
+
+#bakeryIntroLine {
+    left: 427px;
+    top: 119px;
+    width: 1325px;
+    height: 110px;
+    padding: 0;
+    color: #fff0d7;
+    font-size: 36px;
+    white-space: normal;
+    -unity-text-align: middle-left;
+}
+
+#bakeryIntroWait {
+    left: 722px;
+    top: 404px;
+    width: 491px;
+    height: 199px;
+    padding: 24px 40px;
+    color: #fff0d7;
+    font-size: 25px;
+    white-space: normal;
+    -unity-text-align: middle-center;
+}
+
+#bakeryIntroSkip {
+    right: 35px;
+    top: 37px;
+    width: 218px;
+    height: 63px;
+    padding: 0 56px 0 20px;
+    color: #fff0d7;
+    font-size: 28px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-center;
+}
+
+#bakeryIntroSkipChevron {
+    position: absolute;
+    top: 19px;
+    right: 17px;
+    width: 24px;
+    height: 24px;
+}
+
+#bakeryIntroSkip.approved-art.approved-variant-art.int076-intro-skip {
+    background-image: resource("Delivery/UiKitV3/UX029/Intro09/skip-normal");
+}
+
+#bakeryIntroSkip.approved-art.approved-variant-art.int076-intro-skip:focus {
+    background-image: resource("Delivery/UiKitV3/UX029/Intro09/skip-focus");
+}
+
+#bakeryIntroSkip.approved-art.approved-variant-art.int076-intro-skip.approved-pressed {
+    background-image: resource("Delivery/UiKitV3/UX029/Intro09/skip-pressed");
+}
+
+#bakeryIntroSkip.approved-art.approved-variant-art.int076-intro-skip:disabled {
+    background-image: resource("Delivery/UiKitV3/UX029/Intro09/skip-disabled");
+    -unity-background-image-tint-color: white;
+}

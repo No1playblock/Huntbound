@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "REM_SEAL_PRODUCT_T1_V1",
+  "activityId": "C_T1",
+  "prerequisiteStage": "MAIN_1_4",
+  "environmentResource": "Delivery/SealChallenge/Environment",
+  "preparationSeconds": 3,
+  "health1": 72,
+  "health2": 96,
+  "guard1": 24,
+  "guard2": 24,
+  "restSeconds": 2.5,
+  "playerSpawn": {
+    "x": -3,
+    "y": 0
+  },
+  "enemySpawn": {
+    "x": 0.8,
+    "y": 0
+  },
+  "facing": {
+    "x": 1,
+    "y": 0
+  },
+  "historicalDefinitions": [
+    "Delivery/SealProduct/History/CODE110-v1-definition",
+    "Delivery/SealProduct/History/BeforeEndWindow-v1-definition"
+  ]
+}

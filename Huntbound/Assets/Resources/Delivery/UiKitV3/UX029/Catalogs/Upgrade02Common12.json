@@ -1,0 +1,128 @@
+{
+  "assets": [
+    {
+      "id": "int076-upgrade-workshop",
+      "resource": "Delivery/UiKitV3/UX029/Upgrade02/workshop",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "int076-upgrade-empty-cell-mark",
+      "resource": "Delivery/UiKitV3/UX029/Upgrade02/empty-cell-mark",
+      "width": 248,
+      "height": 166
+    },
+    {
+      "id": "int076-upgrade-result-paper",
+      "resource": "Delivery/UiKitV3/UX029/Upgrade02/result-paper",
+      "width": 924,
+      "height": 528
+    },
+    {
+      "id": "int076-upgrade-wax-seal",
+      "resource": "Delivery/UiKitV3/UX029/Upgrade02/wax-seal",
+      "width": 138,
+      "height": 138
+    },
+    {
+      "id": "int076-upgrade-transition-chevrons",
+      "resource": "Delivery/UiKitV3/UX029/Upgrade02/transition-chevrons",
+      "width": 101,
+      "height": 75
+    },
+    {
+      "id": "int076-upgrade-target-tray",
+      "resource": "Delivery/UiKitV3/UX029/Upgrade02/target-tray",
+      "width": 510,
+      "height": 747
+    },
+    {
+      "id": "int076-upgrade-workbench-frame",
+      "resource": "Delivery/UiKitV3/UX029/Upgrade02/workbench-frame",
+      "width": 1040,
+      "height": 746
+    },
+    {
+      "id": "int076-upgrade-workbench-stat-paper",
+      "resource": "Delivery/UiKitV3/UX029/Upgrade02/workbench-stat-paper",
+      "width": 980,
+      "height": 236
+    },
+    {
+      "id": "int078-confirm-stat-paper",
+      "resource": "Delivery/UiKitV3/UX029/Upgrade02/workbench-stat-paper",
+      "width": 980,
+      "height": 236,
+      "left": 76,
+      "top": 51,
+      "right": 76,
+      "bottom": 51
+    },
+    {
+      "id": "int076-upgrade-workbench-cost-strip",
+      "resource": "Delivery/UiKitV3/UX029/Upgrade02/workbench-cost-strip",
+      "width": 777,
+      "height": 86
+    },
+    {
+      "id": "int076-upgrade-material-part",
+      "resource": "Delivery/UiKitV3/UX029/Upgrade02/material-part",
+      "width": 248,
+      "height": 225
+    },
+    {
+      "id": "int076-upgrade-icon-level-badge",
+      "resource": "Delivery/UiKitV3/UX029/Upgrade02/icon-level-badge",
+      "width": 96,
+      "height": 48
+    },
+    {
+      "id": "int076-upgrade-icon-envelope",
+      "resource": "Delivery/UiKitV3/UX029/Upgrade02/icon-envelope",
+      "width": 248,
+      "height": 167
+    },
+    {
+      "id": "int076-common-wait-scene",
+      "resource": "Delivery/UiKitV3/UX029/Common12/wait-scene",
+      "width": 1920,
+      "height": 1080
+    },
+    {
+      "id": "int076-common-confirm-envelope",
+      "resource": "Delivery/UiKitV3/UX029/Common12/confirm-envelope",
+      "width": 1090,
+      "height": 1000
+    },
+    {
+      "id": "int076-common-receipt-envelope",
+      "resource": "Delivery/UiKitV3/UX029/Common12/receipt-envelope",
+      "width": 932,
+      "height": 789
+    },
+    {
+      "id": "int076-common-wait-spinner",
+      "resource": "Delivery/UiKitV3/UX029/Common12/wait-spinner",
+      "width": 142,
+      "height": 142
+    },
+    {
+      "id": "int076-common-wait-message-frame",
+      "resource": "Delivery/UiKitV3/UX029/Common12/wait-message-frame",
+      "width": 877,
+      "height": 330
+    },
+    {
+      "id": "int076-common-dimmer",
+      "resource": "Delivery/UiKitV3/UX029/Common12/dimmer",
+      "width": 6,
+      "height": 6
+    },
+    {
+      "id": "int076-common-wax-seal",
+      "resource": "Delivery/UiKitV3/UX029/Common12/wax-seal",
+      "width": 138,
+      "height": 138
+    }
+  ]
+}

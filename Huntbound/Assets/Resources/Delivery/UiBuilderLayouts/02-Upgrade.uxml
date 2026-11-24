@@ -1,0 +1,182 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements" editor-extension-mode="False">
+    <Style src="project://database/Assets/Resources/Delivery/GrowthUI/GrowthV3.uss?fileID=7433441132597879392&amp;guid=95695306558041028c0b0eb63ccac059&amp;type=3#GrowthV3"/>
+    <Style src="project://database/Assets/Resources/Delivery/GrowthUI/Upgrade02Common12.uss?fileID=7433441132597879392&amp;guid=e901ec12004146cca4df65ed37c5d66b&amp;type=3#Upgrade02Common12"/>
+    <Style src="project://database/Assets/Resources/Delivery/UiBuilderLayouts/PreviewCommon.uss?fileID=7433441132597879392&amp;guid=28fada79a8914060b4f6f11350e46fb7&amp;type=3#PreviewCommon"/>
+    <ui:VisualElement name="canvas1920x1080" class="preview-canvas preview-workbench">
+        <ui:VisualElement name="background" class="preview-art" style="position: absolute; left: 0; top: 0; width: 1920px; height: 1080px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Upgrade02/workshop&quot;);"/>
+        <ui:VisualElement name="targetTray" class="preview-art preview-frame" style="position: absolute; right: auto; bottom: auto; background-image: resource(&quot;Delivery/UiKitV3/UX029/Upgrade02/target-tray&quot;); background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1; left: 98px; width: 580px; height: 887px; top: 58px;">
+            <ui:Label name="ownedEquipment" text="보유 장비" class="preview-title" style="position: absolute; left: 48px; top: 43px; right: auto; bottom: auto; width: 484px; height: 64px; font-size: 35px;"/>
+            <ui:ScrollView name="workbenchTargetScroll" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Auto" touch-scroll-type="Clamped" style="position: absolute; left: 42px; right: 42px; top: 146px; bottom: 141px;">
+                <ui:VisualElement name="workbenchTargetGrid" class="workbench-owned-grid" picking-mode="Ignore">
+                    <ui:Button name="slot-1" class="preview-button preview-art preview-frame workbench-authored-target workbench-sample-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-2" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-3" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-4" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-5" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-6" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-7" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-8" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-9" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-10" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-11" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-12" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-13" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-14" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-15" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-16" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-17" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-18" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-19" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-20" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-21" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-22" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-23" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                    <ui:Button name="slot-24" class="preview-button preview-art preview-frame workbench-authored-target">
+                        <ui:Image name="targetItem" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" class="preview-icon workbench-target-preview"/>
+                        <ui:Label name="targetCaption" picking-mode="Ignore" class="preview-text workbench-target-caption"/>
+                    </ui:Button>
+                </ui:VisualElement>
+            </ui:ScrollView>
+        </ui:VisualElement>
+        <ui:VisualElement name="workbench" class="preview-art preview-frame" style="position: absolute; right: auto; bottom: auto; background-image: resource(&quot;Delivery/UiKitV3/UX029/Upgrade02/workbench-frame&quot;); background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1; left: 695px; width: 1127px; height: 891px; top: 58px;">
+            <ui:VisualElement name="benchGauge" picking-mode="Ignore" class="preview-art preview-icon" style="background-image: resource(&quot;Delivery/UiKitV3/UX029/Upgrade086/workbench-gauge&quot;); width: 144px; left: 916px; top: 141px; height: 140px; position: absolute;"/>
+            <ui:VisualElement name="benchNotes" picking-mode="Ignore" class="preview-art preview-icon" style="background-image: resource(&quot;Delivery/UiKitV3/UX029/Upgrade086/workbench-notes&quot;); width: 167px; left: 80px; top: 160px; height: 155px; position: absolute;"/>
+            <ui:Label name="workbenchName" text="장비 강화 작업대" class="preview-title" style="position: absolute; left: 286px; top: 15px; right: auto; bottom: auto; width: 556px; height: 63px; font-size: 38px;"/>
+            <ui:VisualElement name="oldWeaponSlot" picking-mode="Ignore" class="preview-art preview-frame workbench-ready-content" style="position: absolute; -unity-slice-scale: 1; -unity-slice-left: 0; left: 300px; height: 155px; -unity-slice-bottom: 0; width: 165px; background-size: contain; background-image: resource(&quot;Delivery/UiKitV3/UX029/Upgrade086/compare-item-normal&quot;); -unity-slice-top: 0; top: 182px; -unity-slice-right: 0;">
+                <ui:VisualElement name="oldWeapon" class="preview-art preview-icon workbench-ready-content" style="position: absolute; right: auto; bottom: auto; background-image: resource(&quot;Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon&quot;); left: 14px; width: 137px; height: 125px; top: 10px;"/>
+                <ui:Label name="beforeLevel" text="+0" class="preview-title workbench-ready-content preview-art preview-frame" style="position: absolute; background-image: resource(&quot;Delivery/UiKitV3/UX029/Upgrade02/icon-level-badge&quot;); background-size: 100% 100%; -unity-slice-left: 12; -unity-slice-top: 12; -unity-slice-right: 12; -unity-slice-bottom: 12; -unity-slice-scale: 1; left: 91px; width: 63px; height: 35px; font-size: 24px; top: 113px;"/>
+            </ui:VisualElement>
+            <ui:VisualElement name="upgradeArrow" class="preview-art preview-icon workbench-ready-content" style="position: absolute; right: auto; bottom: auto; background-image: resource(&quot;Delivery/UiKitV3/UX029/Upgrade02/transition-chevrons&quot;); left: 514px; width: 99px; height: 59px; top: 163px;"/>
+            <ui:VisualElement name="newWeaponSlot" picking-mode="Ignore" class="preview-art preview-frame workbench-ready-content" style="position: absolute; -unity-slice-scale: 1; -unity-slice-left: 0; left: 665px; height: 155px; -unity-slice-bottom: 0; width: 165px; background-size: contain; background-image: resource(&quot;Delivery/UiKitV3/UX029/Upgrade086/compare-item-selected&quot;); -unity-slice-top: 0; top: 182px; -unity-slice-right: 0;">
+                <ui:VisualElement name="newWeapon" class="preview-art preview-icon workbench-ready-content" style="position: absolute; right: auto; bottom: auto; background-image: resource(&quot;Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon&quot;); left: 14px; width: 137px; height: 125px; top: 10px;"/>
+                <ui:Label name="afterLevel" text="+1" class="preview-title workbench-ready-content preview-art preview-frame" style="position: absolute; background-image: resource(&quot;Delivery/UiKitV3/UX029/Upgrade02/icon-level-badge&quot;); background-size: 100% 100%; -unity-slice-left: 12; -unity-slice-top: 12; -unity-slice-right: 12; -unity-slice-bottom: 12; -unity-slice-scale: 1; left: 91px; width: 63px; height: 35px; font-size: 24px; top: 113px;"/>
+            </ui:VisualElement>
+            <ui:Label name="workbenchTargetName" picking-mode="Ignore" text="회수봉" class="preview-title workbench-ready-content" style="position: absolute; left: 248px; right: 248px; top: 310px; height: 57px; font-size: 29px;"/>
+            <ui:Button name="upgradeWeapon" text="강화하기" class="preview-button preview-art mockup-button-primary preview-frame" style="position: absolute; right: auto; bottom: auto; font-size: 39px; background-size: 100% 100%; -unity-slice-left: 44; -unity-slice-top: 16; -unity-slice-right: 44; -unity-slice-bottom: 16; -unity-slice-scale: 1; left: 326px; width: 479px; height: 80px; top: 729px;"/>
+            <ui:Label name="workbenchReason" class="preview-text" picking-mode="Ignore" style="position: absolute; left: 86px; right: 86px; top: 816px; height: 48px; font-size: 21px; display: none;"/>
+            <ui:ScrollView name="workbenchDetailsScroll" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden" class="workbench-ready-content" style="position: absolute; left: 59px; width: 1006px; height: 301px; top: 425px;">
+                <ui:VisualElement name="workbenchDetailsFlow" class="workbench-authored-details">
+                    <ui:VisualElement name="requiredMaterials" class="preview-art preview-frame workbench-ready-content workbench-cost-panel">
+                        <ui:Label text="강화 재료" class="preview-title workbench-material-title" picking-mode="Ignore"/>
+                        <ui:VisualElement class="workbench-material-rule" picking-mode="Ignore"/>
+                        <ui:Label name="partsNeeded" text="정비 부품" class="preview-text workbench-material-name"/>
+                        <ui:VisualElement name="workbenchMaterialToken" class="workbench-material-token">
+                            <ui:VisualElement name="materialPart" class="preview-art preview-icon workbench-material-icon" picking-mode="Ignore"/>
+                            <ui:VisualElement name="partsRatio" class="workbench-material-ratio">
+                                <ui:Label name="partsOwnedValue" text="4" class="preview-text workbench-material-value workbench-material-owned"/>
+                                <ui:Label text="/" class="preview-text workbench-material-divider" picking-mode="Ignore"/>
+                                <ui:Label name="partsRequiredValue" text="3" class="preview-text workbench-material-value"/>
+                            </ui:VisualElement>
+                        </ui:VisualElement>
+                        <ui:Label name="partsRatioHeading" text="보유 / 필요" class="preview-text workbench-material-heading"/>
+                    </ui:VisualElement>
+                    <ui:VisualElement name="statPanel" class="preview-art preview-frame workbench-ready-content" style="position: relative; right: auto; bottom: auto; background-image: resource(&quot;Delivery/UiKitV3/UX029/Upgrade02/workbench-stat-paper&quot;); background-size: 100% 100%; -unity-slice-left: 76; -unity-slice-top: 51; -unity-slice-right: 76; -unity-slice-bottom: 51; -unity-slice-scale: 1; flex-shrink: 0; margin-left: 18px; height: 294px; width: 628px;">
+                        <ui:Label name="workbenchEffectsTitle" text="강화 효과" class="preview-ink" picking-mode="Ignore" style="position: absolute; left: 87px; top: 20px; height: 42px; font-size: 28px; -unity-text-align: middle-left;"/>
+                        <ui:VisualElement name="baseDamageIcon" picking-mode="Ignore" class="preview-art preview-icon" style="position: absolute; left: 39px; top: 69px; width: 49px; height: 44px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Inventory/icon-stat-basic-hp&quot;);"/>
+                        <ui:Label name="baseDamage" text="기본 HP 피해" class="preview-ink" style="position: absolute; left: 92px; top: 60px; width: 274px; height: 62px; font-size: 27px; -unity-text-align: middle-left;"/>
+                        <ui:VisualElement name="guardDamageIcon" picking-mode="Ignore" class="preview-art preview-icon" style="position: absolute; left: 39px; top: 130px; width: 49px; height: 44px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Inventory/icon-stat-guard&quot;);"/>
+                        <ui:Label name="guardDamage" text="가드 피해" class="preview-ink" style="position: absolute; left: 92px; top: 121px; width: 274px; height: 62px; font-size: 27px; -unity-text-align: middle-left;"/>
+                        <ui:VisualElement name="resendDamageIcon" picking-mode="Ignore" class="preview-art preview-icon" style="position: absolute; left: 39px; top: 191px; width: 49px; height: 44px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Inventory/icon-stat-resend-hp&quot;);"/>
+                        <ui:Label name="resendDamage" text="재발송 HP 피해" class="preview-ink" style="position: absolute; left: 92px; top: 182px; width: 274px; height: 62px; font-size: 27px; -unity-text-align: middle-left;"/>
+                        <ui:Label name="baseDamage-value" text="12  →  15" class="preview-ink" style="position: absolute; right: 46px; top: 60px; width: 204px; height: 62px; font-size: 27px; -unity-text-align: middle-right;"/>
+                        <ui:Label name="guardDamage-value" text="12  →  12" class="preview-ink" style="position: absolute; right: 46px; top: 121px; width: 204px; height: 62px; font-size: 27px; -unity-text-align: middle-right;"/>
+                        <ui:Label name="resendDamage-value" text="24  →  24" class="preview-ink" style="position: absolute; right: 46px; top: 182px; width: 204px; height: 62px; font-size: 27px; -unity-text-align: middle-right;"/>
+                    </ui:VisualElement>
+                </ui:VisualElement>
+            </ui:ScrollView>
+            <ui:VisualElement name="workbenchResult" picking-mode="Ignore" class="preview-art preview-frame workbench-authored-result" style="position: absolute; left: 100px; top: 99px; width: 926px; height: 528px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Upgrade02/result-paper&quot;); background-size: 100% 100%;">
+                <ui:Label name="resultTitle" picking-mode="Ignore" text="강화 완료" class="preview-ink" style="position: absolute; left: 125px; right: 140px; top: 70px; min-height: 58px; height: auto; font-size: 44px;"/>
+                <ui:Label name="resultReceipt" picking-mode="Ignore" text="+0 → +1 · 정비 부품 보유량을 확인하세요." class="preview-ink" style="position: absolute; left: 125px; right: 140px; top: 141px; min-height: 32px; max-height: 64px; height: auto; font-size: 23px;"/>
+                <ui:Image name="resultSeal" picking-mode="Ignore" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Upgrade02/wax-seal.png?fileID=2800000&amp;guid=7a021d171cbf485f999375554b6ab3d8&amp;type=3#wax-seal" scale-mode="ScaleToFit" class="preview-icon" style="position: absolute; right: 43px; top: 22px; width: 141px; height: 141px;"/>
+                <ui:VisualElement name="resultBeforeSlot" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; left: 201px; top: 188px; width: 135px; height: 126px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Inventory/cell-inventory-normal&quot;); background-size: 100% 100%; -unity-slice-left: 16; -unity-slice-top: 16; -unity-slice-right: 16; -unity-slice-bottom: 16;">
+                    <ui:Image name="resultBeforeItem" picking-mode="Ignore" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" scale-mode="ScaleToFit" class="preview-icon" style="position: absolute; left: 21px; right: 21px; top: 14px; bottom: 14px;"/>
+                    <ui:Label name="resultBeforeLevel" picking-mode="Ignore" text="+0" class="preview-title preview-art preview-frame" style="position: absolute; right: 5px; bottom: 4px; width: 54px; height: 32px; font-size: 24px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Upgrade02/icon-level-badge&quot;); background-size: 100% 100%;"/>
+                </ui:VisualElement>
+                <ui:VisualElement name="resultAfterSlot" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; left: 576px; top: 188px; width: 135px; height: 126px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Inventory/cell-inventory-normal&quot;); background-size: 100% 100%; -unity-slice-left: 16; -unity-slice-top: 16; -unity-slice-right: 16; -unity-slice-bottom: 16;">
+                    <ui:Image name="resultAfterItem" picking-mode="Ignore" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon.png?fileID=2800000&amp;guid=4b30643111784df9b40f486f09a33381&amp;type=3#icon-equipment-weapon" scale-mode="ScaleToFit" class="preview-icon" style="position: absolute; left: 21px; right: 21px; top: 14px; bottom: 14px;"/>
+                    <ui:Label name="resultAfterLevel" picking-mode="Ignore" text="+1" class="preview-title preview-art preview-frame" style="position: absolute; right: 5px; bottom: 4px; width: 54px; height: 32px; font-size: 24px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Upgrade02/icon-level-badge&quot;); background-size: 100% 100%;"/>
+                </ui:VisualElement>
+                <ui:Image name="resultTransition" picking-mode="Ignore" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Upgrade02/transition-chevrons.png?fileID=2800000&amp;guid=aa4f2b246f9940e39f0447c43b631745&amp;type=3#transition-chevrons" scale-mode="ScaleToFit" class="preview-icon" style="position: absolute; left: 422px; top: 220px; width: 82px; height: 58px;"/>
+                <ui:VisualElement name="resultStats" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; left: 105px; top: 323px; width: 716px; height: 140px; background-image: resource(&quot;Delivery/UiKitV3/UX029/Upgrade02/workbench-stat-paper&quot;); background-size: 100% 100%; -unity-slice-left: 76; -unity-slice-top: 51; -unity-slice-right: 76; -unity-slice-bottom: 51; -unity-slice-scale: 0.3;">
+                    <ui:Label name="resultBasic" picking-mode="Ignore" text="기본 HP 피해" class="preview-ink" style="position: absolute; left: 48px; top: 18px; width: 365px; height: 34px; font-size: 26px; -unity-text-align: middle-left;"/>
+                    <ui:Label name="resultBasicValue" picking-mode="Ignore" text="12 → 15" class="preview-ink" style="position: absolute; right: 48px; top: 18px; width: 220px; height: 34px; font-size: 27px; -unity-text-align: middle-right;"/>
+                    <ui:Label name="resultGuard" picking-mode="Ignore" text="가드 피해" class="preview-ink" style="position: absolute; left: 48px; top: 52px; width: 365px; height: 34px; font-size: 26px; -unity-text-align: middle-left;"/>
+                    <ui:Label name="resultGuardValue" picking-mode="Ignore" text="12 → 12" class="preview-ink" style="position: absolute; right: 48px; top: 52px; width: 220px; height: 34px; font-size: 27px; -unity-text-align: middle-right;"/>
+                    <ui:Label name="resultResend" picking-mode="Ignore" text="재발송 HP 피해" class="preview-ink" style="position: absolute; left: 48px; top: 86px; width: 365px; height: 34px; font-size: 26px; -unity-text-align: middle-left;"/>
+                    <ui:Label name="resultResendValue" picking-mode="Ignore" text="24 → 24" class="preview-ink" style="position: absolute; right: 48px; top: 86px; width: 220px; height: 34px; font-size: 27px; -unity-text-align: middle-right;"/>
+                </ui:VisualElement>
+                <ui:Label name="resultNext" picking-mode="Ignore" text="변경한 장비 효과는 다음 출정부터 적용됩니다." class="preview-ink" style="position: absolute; left: 108px; right: 108px; top: 471px; min-height: 28px; max-height: 48px; height: auto; font-size: 20px;"/>
+            </ui:VisualElement>
+        </ui:VisualElement>
+        <ui:Button name="back" text="뒤로" class="preview-button preview-art mockup-button-normal preview-frame" style="position: absolute; right: auto; bottom: auto; font-size: 30px; background-size: 100% 100%; -unity-slice-left: 44; -unity-slice-top: 16; -unity-slice-right: 44; -unity-slice-bottom: 16; -unity-slice-scale: 1; left: 65px; width: 246px; height: 62px; top: 973px;"/>
+    </ui:VisualElement>
+</ui:UXML>

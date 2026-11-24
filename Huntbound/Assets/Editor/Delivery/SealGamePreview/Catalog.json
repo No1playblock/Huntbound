@@ -1,0 +1,14 @@
+{
+  "id":"TEST-CODE093-C-GAMEVIEW", "preparationSeconds":3,
+  "health1":36, "health2":48, "guard1":0, "guard2":0, "restSeconds":2.5,
+  "playerSpawn":{"x":-3,"y":0}, "enemySpawn":{"x":0.8,"y":0}, "facing":{"x":1,"y":0},
+  "view":{
+    "environmentResource":"Delivery/SealChallenge/Environment",
+    "title":"봉인 해제전 C · 게임 화면 검수", "notice":"개발 검수 전용 · 시험 적 수치 · 보상/해금/사용자 저장 없음",
+    "restart":"처음부터 재도전", "exit":"검수 닫기", "confirm":"도전 완료 확인 · 지급 없음",
+    "preparing":"감독기 준비 {0:0.0}초 · 남은 HP와 미사용 보관 유지", "waitingHit":"마지막 타격 표시 중 · 다음 전투 입력 대기",
+    "fighting":"지정 돌진이 닿기 직전 흡수 · 버튼을 놓고 재발송", "eligible":"두 라운드 제압 · 명시 완료 확인",
+    "completed":"검수 도전 완료 · 지급/해금 없음", "failed":"실패 · 처음부터 재도전 가능",
+    "statusFormat":"{0}/{1}라운드 · HP {2}/{3}", "held":"보관 한 통", "empty":"보관 없음", "roundNames":["정예 순찰기","창고 감독기"]
+  }
+}

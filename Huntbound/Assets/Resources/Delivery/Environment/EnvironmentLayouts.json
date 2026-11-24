@@ -1,0 +1,12 @@
+{
+  "schema": 1,
+  "standaloneLayout": "Delivery/Environment/BakeryFirstRoom",
+  "layouts": [
+    "Delivery/Environment/WarehouseEntry",
+    "Delivery/Environment/WarehouseMelee",
+    "Delivery/Environment/WarehouseMixed",
+    "Delivery/Environment/WarehouseInspect",
+    "Delivery/Environment/WarehouseBoss",
+    "Delivery/Environment/CentralReturnControl"
+  ]
+}

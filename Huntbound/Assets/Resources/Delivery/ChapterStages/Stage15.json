@@ -1,0 +1,156 @@
+{
+  "schemaVersion": 1,
+  "id": "MAIN_1_5",
+  "title": "1-5 · 기록 검수실",
+  "arena": {
+    "x": 6,
+    "y": 4
+  },
+  "start": {
+    "x": -3,
+    "y": 0
+  },
+  "facing": {
+    "x": 1,
+    "y": 0
+  },
+  "doorWidth": 1.2,
+  "triggerDepth": 0.4,
+  "rooms": [
+    {
+      "id": "D66_15_R1",
+      "kind": "combat",
+      "title": "기록 반입로",
+      "objective": "검수 기록 반입선 확보",
+      "environment": "Delivery/ChapterStages/Environment-D66_15_R1",
+      "enemies": [
+        {
+          "role": "patrol",
+          "position": {
+            "x": -0.3,
+            "y": -1.0
+          },
+          "health": 48,
+          "guard": 12,
+          "delay": 1.6
+        },
+        {
+          "role": "purple",
+          "position": {
+            "x": 3.0,
+            "y": 1.2
+          },
+          "health": 36,
+          "guard": 0,
+          "delay": 3.2
+        }
+      ]
+    },
+    {
+      "id": "D66_15_R2",
+      "kind": "combat",
+      "title": "기록 대조 통로",
+      "objective": "수령 기록 대조",
+      "environment": "Delivery/ChapterStages/Environment-D66_15_R2",
+      "enemies": [
+        {
+          "role": "patrol",
+          "position": {
+            "x": -0.4,
+            "y": 1.1
+          },
+          "health": 48,
+          "guard": 12,
+          "delay": 1.6
+        },
+        {
+          "role": "patrol",
+          "position": {
+            "x": 1.5,
+            "y": -1.2
+          },
+          "health": 48,
+          "guard": 12,
+          "delay": 2.8
+        },
+        {
+          "role": "red",
+          "position": {
+            "x": 3.2,
+            "y": 0.7
+          },
+          "health": 36,
+          "guard": 0,
+          "delay": 4.2
+        }
+      ]
+    },
+    {
+      "id": "D66_15_R3",
+      "kind": "combat",
+      "title": "감독기 경로",
+      "objective": "감독기실 진입 기록 확정",
+      "environment": "Delivery/ChapterStages/Environment-D66_15_R3",
+      "enemies": [
+        {
+          "role": "patrol",
+          "position": {
+            "x": -0.4,
+            "y": -1.1
+          },
+          "health": 48,
+          "guard": 12,
+          "delay": 1.6
+        },
+        {
+          "role": "patrol",
+          "position": {
+            "x": 1.5,
+            "y": 1.1
+          },
+          "health": 48,
+          "guard": 12,
+          "delay": 2.8
+        },
+        {
+          "role": "purple",
+          "position": {
+            "x": 3.2,
+            "y": -0.7
+          },
+          "health": 36,
+          "guard": 0,
+          "delay": 4.2
+        }
+      ]
+    }
+  ],
+  "doors": [
+    {
+      "id": "D69_15_D1",
+      "from": "D66_15_R1",
+      "to": "D66_15_R2",
+      "exit": {
+        "x": 5,
+        "y": 0
+      },
+      "arrival": {
+        "x": -5,
+        "y": 0
+      }
+    },
+    {
+      "id": "D69_15_D2",
+      "from": "D66_15_R2",
+      "to": "D66_15_R3",
+      "exit": {
+        "x": 5,
+        "y": 0
+      },
+      "arrival": {
+        "x": -5,
+        "y": 0
+      }
+    }
+  ]
+}

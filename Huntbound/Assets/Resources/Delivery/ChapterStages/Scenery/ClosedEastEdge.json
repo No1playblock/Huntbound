@@ -1,0 +1,6 @@
+{
+  "schema": 1,
+  "placements": [
+    {"id": "canal-east-closed-rail", "resource": "Delivery/Environment/floodgate-railing", "surface": "upright", "position": {"x": 6.03, "y": 0, "z": 0}, "scale": {"x": 0.37, "y": 0.35, "z": 1}, "sortingOrder": 98, "yaw": 90}
+  ]
+}

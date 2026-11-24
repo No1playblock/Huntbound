@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "activityId": "bakery-first-delivery",
+  "completionId": "REM_TUTORIAL_FIRST_DELIVERY",
+  "mapId": "bakery-tutorial",
+  "mapVersion": 1,
+  "encounterVersion": 1,
+  "rewardVersion": 1,
+  "equipmentId": "REM_POSTMARK_STANDARD",
+  "materialId": "REM_MAINTENANCE_PART",
+  "slotId": "REM_HAND",
+  "recipeId": "REM_HAND_FIRST_MAINTENANCE",
+  "recipeVersion": 1,
+  "firstMaterialQuantity": 4,
+  "firstMaintenanceCost": 3,
+  "maximumHandLevel": 1,
+  "firstMaintenanceHpBonus": 3
+}

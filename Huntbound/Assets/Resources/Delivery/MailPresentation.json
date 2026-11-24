@@ -1,0 +1,557 @@
+{
+  "absorb": {
+    "sprites": [
+      "Delivery/Art/MailPresentation/frames/absorb/lem-absorb-00",
+      "Delivery/Art/MailPresentation/frames/absorb/lem-absorb-01",
+      "Delivery/Art/MailPresentation/frames/absorb/lem-absorb-02",
+      "Delivery/Art/MailPresentation/frames/absorb/lem-absorb-03",
+      "Delivery/Art/MailPresentation/frames/absorb/lem-absorb-04",
+      "Delivery/Art/MailPresentation/frames/absorb/lem-absorb-05",
+      "Delivery/Art/MailPresentation/frames/absorb/lem-absorb-06",
+      "Delivery/Art/MailPresentation/frames/absorb/lem-absorb-07",
+      "Delivery/Art/MailPresentation/frames/absorb/lem-absorb-08",
+      "Delivery/Art/MailPresentation/frames/absorb/lem-absorb-09"
+    ],
+    "lips": [
+      "Delivery/Art/MailPresentation/layers/slot-lips/absorb/slot-lip-00",
+      "Delivery/Art/MailPresentation/layers/slot-lips/absorb/slot-lip-01",
+      "Delivery/Art/MailPresentation/layers/slot-lips/absorb/slot-lip-02",
+      "Delivery/Art/MailPresentation/layers/slot-lips/absorb/slot-lip-03",
+      "Delivery/Art/MailPresentation/layers/slot-lips/absorb/slot-lip-04",
+      "Delivery/Art/MailPresentation/layers/slot-lips/absorb/slot-lip-05",
+      "Delivery/Art/MailPresentation/layers/slot-lips/absorb/slot-lip-06",
+      "Delivery/Art/MailPresentation/layers/slot-lips/absorb/slot-lip-07",
+      "Delivery/Art/MailPresentation/layers/slot-lips/absorb/slot-lip-08",
+      "Delivery/Art/MailPresentation/layers/slot-lips/absorb/slot-lip-09"
+    ],
+    "starts": [
+      0.0,
+      0.03,
+      0.065,
+      0.1,
+      0.14,
+      0.18,
+      0.24,
+      0.3,
+      0.36,
+      0.4
+    ],
+    "slotLocal": [
+      {
+        "x": 0.92,
+        "y": 2.61
+      },
+      {
+        "x": 0.98,
+        "y": 2.76
+      },
+      {
+        "x": 1.09,
+        "y": 2.89
+      },
+      {
+        "x": 1.0,
+        "y": 2.85
+      },
+      {
+        "x": 1.01,
+        "y": 2.83
+      },
+      {
+        "x": 0.95,
+        "y": 2.87
+      },
+      {
+        "x": 0.94,
+        "y": 2.92
+      },
+      {
+        "x": 1.07,
+        "y": 2.91
+      },
+      {
+        "x": 0.96,
+        "y": 2.9
+      },
+      {
+        "x": 0.87,
+        "y": 2.89
+      }
+    ],
+    "immediateFrame": 0,
+    "immediateOffset": 0,
+    "duration": 0.42,
+    "intakeTailFrame": 3,
+    "intakeTailGate": "Delivery/Art/MailPresentation/layers/slot-lips/absorb/slot-gate-03"
+  },
+  "resend": {
+    "sprites": [
+      "Delivery/Art/MailPresentation/frames/resend/lem-resend-00",
+      "Delivery/Art/MailPresentation/frames/resend/lem-resend-01",
+      "Delivery/Art/MailPresentation/frames/resend/lem-resend-02",
+      "Delivery/Art/MailPresentation/frames/resend/lem-resend-03",
+      "Delivery/Art/MailPresentation/frames/resend/lem-resend-04",
+      "Delivery/Art/MailPresentation/frames/resend/lem-resend-05",
+      "Delivery/Art/MailPresentation/frames/resend/lem-resend-06",
+      "Delivery/Art/MailPresentation/frames/resend/lem-resend-07",
+      "Delivery/Art/MailPresentation/frames/resend/lem-resend-08",
+      "Delivery/Art/MailPresentation/frames/resend/lem-resend-09"
+    ],
+    "lips": [
+      "Delivery/Art/MailPresentation/layers/slot-lips/resend/slot-lip-00",
+      "Delivery/Art/MailPresentation/layers/slot-lips/resend/slot-lip-01",
+      "Delivery/Art/MailPresentation/layers/slot-lips/resend/slot-lip-02",
+      "Delivery/Art/MailPresentation/layers/slot-lips/resend/slot-lip-03",
+      "Delivery/Art/MailPresentation/layers/slot-lips/resend/slot-lip-04",
+      "Delivery/Art/MailPresentation/layers/slot-lips/resend/slot-lip-05",
+      "Delivery/Art/MailPresentation/layers/slot-lips/resend/slot-lip-06",
+      "Delivery/Art/MailPresentation/layers/slot-lips/resend/slot-lip-07",
+      "Delivery/Art/MailPresentation/layers/slot-lips/resend/slot-lip-08",
+      "Delivery/Art/MailPresentation/layers/slot-lips/resend/slot-lip-09"
+    ],
+    "starts": [
+      0.0,
+      0.02,
+      0.045,
+      0.07,
+      0.1,
+      0.13,
+      0.16,
+      0.19,
+      0.225,
+      0.255
+    ],
+    "slotLocal": [
+      {
+        "x": 0.9,
+        "y": 2.84
+      },
+      {
+        "x": 0.94,
+        "y": 2.85
+      },
+      {
+        "x": 0.93,
+        "y": 2.83
+      },
+      {
+        "x": 0.93,
+        "y": 2.72
+      },
+      {
+        "x": 0.96,
+        "y": 2.76
+      },
+      {
+        "x": 0.97,
+        "y": 2.77
+      },
+      {
+        "x": 0.93,
+        "y": 2.76
+      },
+      {
+        "x": 0.94,
+        "y": 2.86
+      },
+      {
+        "x": 0.92,
+        "y": 2.86
+      },
+      {
+        "x": 0.9,
+        "y": 2.84
+      }
+    ],
+    "immediateFrame": 4,
+    "immediateOffset": 0.1,
+    "duration": 0.28
+  },
+  "intake": {
+    "sprites": [
+      "Delivery/Art/MailPresentation/layers/intake/intake-00",
+      "Delivery/Art/MailPresentation/layers/intake/intake-01",
+      "Delivery/Art/MailPresentation/layers/intake/intake-02",
+      "Delivery/Art/MailPresentation/layers/intake/intake-03",
+      "Delivery/Art/MailPresentation/layers/intake/intake-04",
+      "Delivery/Art/MailPresentation/layers/intake/intake-05"
+    ],
+    "starts": [
+      0.0,
+      0.024,
+      0.048,
+      0.07200000000000001,
+      0.096,
+      0.12
+    ],
+    "duration": 0.144,
+    "scale": 1
+  },
+  "release": {
+    "sprites": [
+      "Delivery/Art/MailPresentation/layers/release/release-00",
+      "Delivery/Art/MailPresentation/layers/release/release-01",
+      "Delivery/Art/MailPresentation/layers/release/release-02",
+      "Delivery/Art/MailPresentation/layers/release/release-03",
+      "Delivery/Art/MailPresentation/layers/release/release-04",
+      "Delivery/Art/MailPresentation/layers/release/release-05"
+    ],
+    "starts": [
+      0.0,
+      0.024,
+      0.048,
+      0.07200000000000001,
+      0.096,
+      0.12
+    ],
+    "duration": 0.144,
+    "scale": 1
+  },
+  "echoShader": "Delivery/Effects/MailEchoNeon",
+  "echoNeonColor": {
+    "r": 0.12,
+    "g": 1.0,
+    "b": 0.8,
+    "a": 1.0
+  },
+  "echoNeonMix": 0.9,
+  "echoNeonMinimum": 0.65,
+  "echoNeonRim": 0.35,
+  "echoes": [
+    {
+      "sourceSilhouetteId": "Delivery/Art/recovery-patrol-idle",
+      "tint": {
+        "r": 0.65,
+        "g": 0.85,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "sprites": [
+        "Delivery/EnemyMotion/patrol/character-v1/attack/frame-02"
+      ],
+      "starts": [
+        0,
+        0.05,
+        0.15,
+        0.8,
+        0.9
+      ],
+      "alphas": [
+        0.25,
+        0.45,
+        0.6,
+        0.4,
+        0
+      ],
+      "duration": 0.9,
+      "scale": 0.858,
+      "offsetLocal": {
+        "x": -1.5,
+        "y": 0.15
+      }
+    },
+    {
+      "sourceSilhouetteId": "Delivery/Art/sealing-machine-idle",
+      "tint": {
+        "r": 0.65,
+        "g": 0.85,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "sprites": [
+        "Delivery/EnemyMotion/sealer/character-v1/attack/frame-02"
+      ],
+      "starts": [
+        0,
+        0.05,
+        0.15,
+        0.8,
+        0.9
+      ],
+      "alphas": [
+        0.25,
+        0.45,
+        0.6,
+        0.4,
+        0
+      ],
+      "duration": 0.9,
+      "scale": 0.904,
+      "offsetLocal": {
+        "x": -1.5,
+        "y": 0.15
+      }
+    },
+    {
+      "sourceSilhouetteId": "Delivery/Art/warehouse-supervisor-idle",
+      "tint": {
+        "r": 0.65,
+        "g": 0.85,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "sprites": [
+        "Delivery/EnemyMotion/supervisor/character-v1/charge/frame-03"
+      ],
+      "starts": [
+        0,
+        0.05,
+        0.15,
+        0.8,
+        0.9
+      ],
+      "alphas": [
+        0.25,
+        0.45,
+        0.6,
+        0.4,
+        0
+      ],
+      "duration": 0.9,
+      "scale": 0.957,
+      "offsetLocal": {
+        "x": -1.5,
+        "y": 0.15
+      }
+    },
+    {
+      "sourceSilhouetteId": "Delivery/EnemyMotion/int077-pressure-mailer/idle/frame-00",
+      "tint": {
+        "r": 0.65,
+        "g": 0.85,
+        "b": 1.0,
+        "a": 1.0
+      },
+      "sprites": [
+        "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/attack/frame-02"
+      ],
+      "starts": [
+        0,
+        0.05,
+        0.15,
+        0.8,
+        0.9
+      ],
+      "alphas": [
+        0.25,
+        0.45,
+        0.6,
+        0.4,
+        0
+      ],
+      "duration": 0.9,
+      "scale": 0.68,
+      "offsetLocal": {
+        "x": -1.5,
+        "y": 0.15
+      }
+    }
+  ],
+  "projectileSize": {
+    "x": 0.22,
+    "y": 0.22
+  },
+  "incomingPurpleColor": {
+    "r": 0.65,
+    "g": 0.25,
+    "b": 0.9,
+    "a": 1
+  },
+  "incomingRedColor": {
+    "r": 1,
+    "g": 0.25,
+    "b": 0.2,
+    "a": 1
+  },
+  "outgoingColor": {
+    "r": 0.78,
+    "g": 0.45,
+    "b": 1,
+    "a": 1
+  },
+  "projectileHeight": 0.25,
+  "transitionSeconds": 0.18,
+  "intakeTravelSeconds": 0.1,
+  "capturedMailSprite": "Delivery/Art/Markers/absorb-envelope",
+  "layerDepthOffset": -0.001,
+  "echoDepthOffset": 0.002,
+  "layerSortingOffset": 0,
+  "echoSortingOffset": -1,
+  "mailFxInternalOffset": 1,
+  "mailLipInternalOffset": 2,
+  "projectileAbsorbedHeld": "봉인탄 한 통 확보",
+  "projectileHeld": "봉인탄 한 통 보관 · 재발송 가능",
+  "projectileWarning": "보라 봉인탄 · 닿기 직전 흡수",
+  "approvedHorizontal": [
+    {
+      "id": "right",
+      "absorb": {
+        "sprites": [
+          "Delivery/Art/ApprovedMail/absorb/right/frame-01",
+          "Delivery/Art/ApprovedMail/absorb/right/frame-02",
+          "Delivery/Art/ApprovedMail/absorb/right/frame-03",
+          "Delivery/Art/ApprovedMail/absorb/right/frame-04",
+          "Delivery/Art/ApprovedMail/absorb/right/frame-05"
+        ],
+        "slotLocal": [
+          {
+            "x": 0.29660000000000025,
+            "y": 2.7944999999999998
+          },
+          {
+            "x": 0.23329999999999984,
+            "y": 2.8514999999999997
+          },
+          {
+            "x": 0.20449999999999988,
+            "y": 2.9177
+          },
+          {
+            "x": 0.25079999999999986,
+            "y": 2.8108
+          },
+          {
+            "x": 0.2225,
+            "y": 2.7886
+          }
+        ],
+        "starts": [
+          0,
+          0.05555555555555556,
+          0.1,
+          0.22606060606060607,
+          0.28424242424242424
+        ],
+        "duration": 0.42,
+        "immediateOffset": 0,
+        "immediateFrame": 0
+      },
+      "resend": {
+        "sprites": [
+          "Delivery/Art/ApprovedMail/resend/right/frame-01",
+          "Delivery/Art/ApprovedMail/resend/right/frame-02",
+          "Delivery/Art/ApprovedMail/resend/right/frame-03",
+          "Delivery/Art/ApprovedMail/resend/right/frame-04",
+          "Delivery/Art/ApprovedMail/resend/right/frame-05"
+        ],
+        "slotLocal": [
+          {
+            "x": 0.34100000000000025,
+            "y": 2.7493
+          },
+          {
+            "x": 0.13579999999999984,
+            "y": 2.8501999999999996
+          },
+          {
+            "x": 0.7644,
+            "y": 2.3257
+          },
+          {
+            "x": 0.41430000000000006,
+            "y": 2.7237999999999998
+          },
+          {
+            "x": 0.3805000000000001,
+            "y": 2.7451999999999996
+          }
+        ],
+        "starts": [
+          0,
+          0.05,
+          0.09,
+          0.15666666666666665,
+          0.19
+        ],
+        "duration": 0.27,
+        "immediateOffset": 0.09,
+        "immediateFrame": 2
+      }
+    },
+    {
+      "id": "left",
+      "absorb": {
+        "sprites": [
+          "Delivery/Art/ApprovedMail/absorb/left/frame-01",
+          "Delivery/Art/ApprovedMail/absorb/left/frame-02",
+          "Delivery/Art/ApprovedMail/absorb/left/frame-03",
+          "Delivery/Art/ApprovedMail/absorb/left/frame-04",
+          "Delivery/Art/ApprovedMail/absorb/left/frame-05"
+        ],
+        "slotLocal": [
+          {
+            "x": -0.28629999999999994,
+            "y": 2.6532
+          },
+          {
+            "x": -0.3129000000000002,
+            "y": 2.7705
+          },
+          {
+            "x": -0.3649000000000001,
+            "y": 2.8561
+          },
+          {
+            "x": -0.41319999999999996,
+            "y": 2.7073
+          },
+          {
+            "x": -0.39930000000000004,
+            "y": 2.6334
+          }
+        ],
+        "starts": [
+          0,
+          0.05555555555555556,
+          0.1,
+          0.22606060606060607,
+          0.28424242424242424
+        ],
+        "duration": 0.42,
+        "immediateOffset": 0,
+        "immediateFrame": 0
+      },
+      "resend": {
+        "sprites": [
+          "Delivery/Art/ApprovedMail/resend/left/frame-01",
+          "Delivery/Art/ApprovedMail/resend/left/frame-02",
+          "Delivery/Art/ApprovedMail/resend/left/frame-03",
+          "Delivery/Art/ApprovedMail/resend/left/frame-04",
+          "Delivery/Art/ApprovedMail/resend/left/frame-05"
+        ],
+        "slotLocal": [
+          {
+            "x": -0.4092000000000002,
+            "y": 2.7138999999999998
+          },
+          {
+            "x": -0.3024000000000001,
+            "y": 2.7965
+          },
+          {
+            "x": -1.0108999999999997,
+            "y": 2.2498
+          },
+          {
+            "x": -0.5031,
+            "y": 2.7171
+          },
+          {
+            "x": -0.47589999999999977,
+            "y": 2.7168
+          }
+        ],
+        "starts": [
+          0,
+          0.05,
+          0.09,
+          0.15666666666666665,
+          0.19
+        ],
+        "duration": 0.27,
+        "immediateOffset": 0.09,
+        "immediateFrame": 2
+      }
+    }
+  ]
+}

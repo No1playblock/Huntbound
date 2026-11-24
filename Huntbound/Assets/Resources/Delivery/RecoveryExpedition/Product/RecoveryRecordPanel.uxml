@@ -1,0 +1,18 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <ui:VisualElement name="bRecordOverlay" class="b-record-overlay">
+    <ui:VisualElement name="bRecordPanel" class="b-record-panel">
+      <ui:Label name="bRecordHeading" class="b-record-heading" picking-mode="Ignore" />
+      <ui:Label name="bRecordNumber" class="b-record-number" picking-mode="Ignore" />
+      <ui:VisualElement name="bRecordEntry" class="b-record-entry" picking-mode="Ignore">
+        <ui:Image name="ux29RecoveryRecordIcon" class="b-record-medal" picking-mode="Ignore" />
+        <ui:Label name="bRecordStatus" class="b-record-copy" picking-mode="Ignore" />
+      </ui:VisualElement>
+      <ui:Label name="bRecordState" class="b-record-state" picking-mode="Ignore" />
+      <ui:VisualElement class="b-record-mark" picking-mode="Ignore">
+        <ui:Image name="bRecordSpinner" class="b-record-spinner" picking-mode="Ignore" />
+        <ui:Image name="bRecordEmblem" class="b-record-emblem" picking-mode="Ignore" />
+      </ui:VisualElement>
+      <ui:VisualElement name="bRecordActions" class="b-record-actions" />
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>

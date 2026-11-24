@@ -1,0 +1,11 @@
+{
+  "schema": 1,
+  "placements": [
+    {"id": "supervisor-industrial-hall", "resource": "Delivery/Environment/BakeryAlley103/east-workshop-block", "surface": "upright", "position": {"x": 0.47, "y": 0, "z": 8.4}, "scale": {"x": 1.12, "y": 0.86, "z": 1}, "sortingOrder": 83},
+    {"id": "supervisor-west-annex", "resource": "Delivery/Environment/BakeryAlley103/west-relay-block", "surface": "upright", "position": {"x": -9.9, "y": 0, "z": 8.25}, "scale": {"x": 0.71, "y": 0.6, "z": 1}, "sortingOrder": 77},
+    {"id": "supervisor-quay-sluice", "resource": "Delivery/Environment/floodgate-sluice", "surface": "upright", "position": {"x": 6.4, "y": 0, "z": 6.92}, "scale": {"x": 0.76, "y": 0.65, "z": 1}, "sortingOrder": 92},
+    {"id": "supervisor-quay-sorter", "resource": "Delivery/Environment/central-sorter", "surface": "upright", "position": {"x": -5.85, "y": 0, "z": 7.23}, "scale": {"x": 0.65, "y": 0.53, "z": 1}, "sortingOrder": 88},
+    {"id": "supervisor-west-worklight", "resource": "Delivery/Environment/warehouse-worklight", "surface": "upright", "position": {"x": -4.87, "y": 0, "z": 3.55}, "scale": {"x": 0.29, "y": 0.35, "z": 1}, "sortingOrder": 95},
+    {"id": "supervisor-south-joint", "resource": "Delivery/Environment/BakeryAlley073/paving-transition", "surface": "ground", "position": {"x": -0.35, "y": 0.012, "z": -3.56}, "scale": {"x": 0.74, "y": 0.27, "z": 1}, "sortingOrder": -86}
+  ]
+}

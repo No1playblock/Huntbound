@@ -1,0 +1,422 @@
+.delivery-safe {
+    position: absolute;
+    color: #f3e8ce;
+    font-size: 18px;
+}
+
+.delivery-header {
+    position: absolute;
+    top: 16px;
+    left: 20px;
+    max-width: 44%;
+    padding: 10px 14px;
+    background-color: #202b30;
+    border-width: 2px;
+    border-color: #9e8964;
+    border-radius: 5px;
+    font-size: 16px;
+}
+
+.delivery-header Label {
+    margin: 0;
+    padding: 0;
+    min-height: 22px;
+    white-space: normal;
+}
+
+.delivery-navigation-identity { display: none; }
+
+.delivery-header.delivery-navigation-header {
+    top: 12px;
+    left: 50%;
+    translate: -28% 0;
+    width: 368px;
+    padding: 4px 12px;
+}
+
+.delivery-navigation-header > .delivery-navigation-identity {
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+}
+
+.delivery-navigation-vitals {
+    width: 136px;
+    margin-right: 12px;
+    flex-shrink: 0;
+}
+
+.delivery-navigation-identity > #deliveryObjective {
+    min-width: 0;
+    flex-grow: 1;
+    flex-shrink: 1;
+    font-size: 14px;
+}
+
+.delivery-navigation-header > #deliveryPhase {
+    min-height: 18px;
+    font-size: 13px;
+    color: #d1c5aa;
+}
+
+.delivery-navigation-header .warehouse-receipt-row > Label {
+    flex-grow: 1;
+    min-width: 0;
+}
+
+.delivery-health-track {
+    height: 3px;
+    margin-top: 3px;
+    background-color: #142027;
+}
+
+.delivery-health-fill {
+    height: 100%;
+    background-color: #c49376;
+}
+
+#deliveryEnvelope {
+    margin-top: 6px;
+    margin-bottom: 6px;
+    padding: 6px 10px;
+    background-color: #e6d7b7;
+    color: #253239;
+    border-width: 1px;
+    border-color: #aa9673;
+    border-radius: 3px;
+    font-size: 17px;
+    -unity-font-style: bold;
+}
+
+.delivery-top {
+    position: absolute;
+    top: 16px;
+    right: 20px;
+    flex-direction: row;
+}
+
+Button {
+    min-height: 64px;
+    min-width: 100px;
+    padding: 10px 18px;
+    margin-left: 8px;
+    color: #f3e8ce;
+    background-color: #202b30;
+    background-image: none;
+    font-size: 18px;
+    border-radius: 5px;
+    border-width: 2px;
+    border-color: #9e8964;
+    -unity-text-align: middle-center;
+}
+
+Button:hover { background-color: #29373d; }
+Button:active { background-color: #454a42; border-color: #e6d7b7; }
+Button:focus { border-color: #f3e8ce; }
+Button:disabled {
+    opacity: 1;
+    color: #d1c5aa;
+    background-color: #18242a;
+    border-color: #756c58;
+    -unity-background-image-tint-color: #d1c5aa;
+}
+
+.delivery-controls {
+    position: absolute;
+    left: 28px;
+    right: 28px;
+    bottom: 24px;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: flex-end;
+}
+
+.delivery-stick {
+    width: 144px;
+    height: 144px;
+    background-color: rgba(24, 37, 45, 0.78);
+    border-radius: 72px;
+    border-width: 3px;
+    border-color: #b8a98c;
+    align-items: center;
+    justify-content: center;
+    font-size: 42px;
+    color: #e6d7b7;
+}
+
+.delivery-actions {
+    position: relative;
+    width: 342px;
+    height: 176px;
+    flex-shrink: 0;
+}
+
+.delivery-actions Button {
+    position: absolute;
+    bottom: 0;
+    margin: 0;
+    min-height: 0;
+    min-width: 0;
+    padding: 42px 6px 8px;
+    border-width: 3px;
+    border-radius: 60px;
+    font-size: 18px;
+    white-space: normal;
+    background-size: 100% 100%;
+    background-position-x: center;
+    background-position-y: center;
+    background-repeat: no-repeat;
+    -unity-background-image-tint-color: #f3e8ce;
+}
+
+#deliveryAttack {
+    left: 0;
+    width: 104px;
+    height: 104px;
+}
+
+#deliveryDodge {
+    left: 120px;
+    width: 96px;
+    height: 96px;
+}
+
+#deliverySpecial {
+    left: 226px;
+    bottom: 58px;
+    width: 116px;
+    height: 116px;
+    padding-top: 48px;
+    padding-bottom: 8px;
+    background-size: 100% 100%;
+    border-color: #c8b58e;
+}
+
+.delivery-action-legacy-attack { background-image: url("ActionHud/attack.png"); }
+.delivery-action-legacy-dodge { background-image: url("ActionHud/dodge.png"); }
+.delivery-action-legacy-special { background-image: url("ActionHud/special.png"); }
+
+.delivery-continue {
+    position: absolute;
+    align-self: center;
+    bottom: 70px;
+    min-width: 230px;
+    color: #253239;
+    background-color: #e6d7b7;
+    border-color: #aa9673;
+}
+
+.delivery-continue:hover { color: #253239; background-color: #efe3c9; }
+.delivery-continue:active { color: #253239; background-color: #d4c3a0; }
+.delivery-continue:disabled { color: #d1c5aa; background-color: #18242a; border-color: #756c58; }
+.delivery-actions Button:disabled { -unity-background-image-tint-color: #d1c5aa; }
+
+.delivery-enemy-signal {
+    position: absolute;
+    translate: -50% -100%;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.delivery-signal-selected {
+    border-width: 2px;
+    border-radius: 6px;
+    border-color: #f5dfff;
+}
+
+.delivery-absorb-cue {
+    position: absolute;
+    -unity-background-scale-mode: scale-to-fit;
+}
+
+.delivery-first-guide {
+    position: absolute;
+    right: 28px;
+    bottom: 214px;
+    width: 342px;
+    flex-shrink: 0;
+    min-height: 48px;
+    margin: 0;
+    padding: 10px 12px;
+    font-size: 16px;
+    white-space: normal;
+    color: #f3e8ce;
+    background-color: #202b30;
+    border-width: 2px;
+    border-color: #9e8964;
+    border-radius: 5px;
+}
+
+.delivery-first-guide.delivery-guide-purple { color: #e4c8ff; border-color: #c39bed; }
+.delivery-first-guide.delivery-guide-danger { color: #ffc1ad; border-color: #c78473; }
+.delivery-first-guide.delivery-guide-held { color: #fff0c7; border-color: #d6bd88; }
+
+#deliverySpecial.delivery-first-ready {
+    color: #f1dcff;
+    background-color: #392d4b;
+    border-color: #d9b4ff;
+    -unity-background-image-tint-color: #f1dcff;
+}
+
+#deliverySpecial.delivery-first-held {
+    color: #fff0c7;
+    background-color: #393c39;
+    border-color: #d6bd88;
+    -unity-background-image-tint-color: #fff0c7;
+}
+
+#deliverySpecial.delivery-first-locked {
+    color: #d1c5aa;
+    background-color: #263137;
+    border-color: #9e8964;
+    -unity-background-image-tint-color: #d1c5aa;
+}
+
+.delivery-product-layout .delivery-header {
+    width: 304px;
+    padding: 8px 12px;
+    background-color: rgba(16, 32, 42, 0.94);
+    border-color: #617788;
+    border-radius: 9px;
+}
+
+.delivery-product-vitals {
+    flex-direction: row;
+    align-items: center;
+    margin-bottom: 8px;
+}
+
+.delivery-product-portrait {
+    width: 46px;
+    height: 46px;
+    flex-shrink: 0;
+    margin-right: 8px;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-position-x: center;
+    background-position-y: center;
+    background-image: url("ActionHud/portrait-lem.png");
+}
+
+.delivery-product-health {
+    flex: 1 1 auto;
+    min-width: 0;
+}
+
+.delivery-product-health #deliveryStatus { font-size: 14px; }
+
+.delivery-product-health .delivery-health-track {
+    height: 13px;
+    margin-top: 3px;
+    padding: 4px 5px;
+    overflow: hidden;
+    background-color: transparent;
+    background-image: url("ActionHud/hp-track.png");
+    background-size: 100% 100%;
+    background-repeat: no-repeat;
+}
+
+.delivery-product-health .delivery-health-fill {
+    background-color: #59d9d9;
+    border-radius: 2px;
+}
+
+.delivery-product-layout #deliveryEnvelope {
+    background-color: #243a47;
+    border-color: #617788;
+    color: #f3e8ce;
+}
+
+.delivery-product-layout .delivery-actions {
+    width: 264px;
+    height: 258px;
+}
+
+.delivery-product-layout .delivery-actions Button {
+    left: auto;
+    right: 0;
+    bottom: 0;
+    border-radius: 100px;
+    border-width: 0;
+    background-color: #132a36;
+    -unity-background-image-tint-color: #ffffff;
+}
+
+.delivery-product-layout .delivery-action-legacy-product { background-image: url("ActionHud/hud-circle.png"); }
+
+.delivery-product-layout .delivery-actions Button:active {
+    background-color: #375263;
+    -unity-background-image-tint-color: #d1f5f3;
+}
+
+.delivery-product-layout .delivery-actions Button:focus { background-color: #afdfd9; }
+.delivery-product-layout .delivery-actions Button:disabled { opacity: 0.7; }
+
+.delivery-product-layout .delivery-action-icon {
+    position: absolute;
+    left: 24%;
+    right: 24%;
+    top: 14%;
+    height: 43%;
+    background-size: contain;
+    background-position-x: center;
+    background-position-y: center;
+    background-repeat: no-repeat;
+}
+
+.delivery-product-layout #deliveryAttack {
+    left: auto;
+    width: 154px;
+    height: 154px;
+    padding: 82px 8px 10px;
+    font-size: 24px;
+}
+
+.delivery-product-layout #deliveryDodge {
+    left: auto;
+    right: 170px;
+    width: 94px;
+    height: 94px;
+    padding: 47px 6px 8px;
+}
+
+.delivery-product-layout #deliverySpecial {
+    left: auto;
+    right: 33px;
+    bottom: 168px;
+    width: 88px;
+    height: 88px;
+    padding: 39px 6px 8px;
+    font-size: 14px;
+}
+
+.delivery-product-layout #deliveryAttack .delivery-action-icon {
+    background-image: url("GrowthUI/Art/equipment-retrieval-pole.png");
+}
+
+.delivery-product-layout #deliveryDodge .delivery-action-icon {
+    background-image: url("ActionHud/icon-dodge.png");
+}
+
+.delivery-product-layout #deliverySpecial .delivery-action-icon {
+    background-image: url("ActionHud/icon-absorb.png");
+}
+
+.delivery-product-layout .delivery-first-guide {
+    bottom: 294px;
+    width: 300px;
+}
+
+.delivery-product-layout #deliverySpecial.delivery-first-ready {
+    background-color: #392d4b;
+    -unity-background-image-tint-color: #d9b4ff;
+}
+
+.delivery-product-layout #deliverySpecial.delivery-first-held {
+    background-color: #393c39;
+    -unity-background-image-tint-color: #e6c881;
+}
+
+.delivery-product-layout #deliverySpecial.delivery-first-locked {
+    background-color: #263137;
+    -unity-background-image-tint-color: #beb9ac;
+}

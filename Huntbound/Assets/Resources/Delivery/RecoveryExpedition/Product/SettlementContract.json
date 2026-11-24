@@ -1,0 +1,81 @@
+{
+  "roles": [
+    {
+      "id": "REM_MAINTENANCE_PART",
+      "role": 0
+    },
+    {
+      "id": "REM_REINFORCEMENT_FABRIC",
+      "role": 2
+    },
+    {
+      "id": "REM_BODY_ARMOR_T1_STANDARD",
+      "role": 4
+    }
+  ],
+  "domain": 1,
+  "ledger": {
+    "recipes": [],
+    "equipmentIds": [
+      "REM_BODY_ARMOR_T1_STANDARD"
+    ],
+    "tiers": [
+      1
+    ],
+    "schemaVersion": 2,
+    "slotIds": [
+      "REM_BODY"
+    ],
+    "rarityIds": [
+      "REM_COMMON"
+    ],
+    "materialIds": [
+      "REM_MAINTENANCE_PART",
+      "REM_REINFORCEMENT_FABRIC"
+    ],
+    "id": "REM_B_PRODUCT_REWARD_LEDGER_V1",
+    "contracts": [
+      {
+        "claimKey": "",
+        "id": "REM_B_T1_REWARD",
+        "activityId": "REM_B_T1",
+        "version": 1,
+        "requiresCompletions": [],
+        "materials": [
+          {
+            "amount": 3,
+            "itemId": "REM_MAINTENANCE_PART"
+          },
+          {
+            "amount": 2,
+            "itemId": "REM_REINFORCEMENT_FABRIC"
+          }
+        ],
+        "tier": 1,
+        "completionId": "REM_B_T1_COMPLETED",
+        "equipment": [
+          {
+            "tier": 1,
+            "rarityId": "REM_COMMON",
+            "slotId": "REM_BODY",
+            "definitionId": "REM_BODY_ARMOR_T1_STANDARD"
+          }
+        ]
+      }
+    ]
+  },
+  "schemaVersion": 1,
+  "activities": [
+    {
+      "id": "REM_B_T1",
+      "kind": 1,
+      "contractId": "REM_B_T1_REWARD",
+      "executionHash": "addbae49cd4762bb341252547edb5af394fc00ba29b96b3d7e02f49068843eba",
+      "contractVersion": 1,
+      "gateId": "B_T1",
+      "tier": 1,
+      "executionId": "REM_B_T1_EXECUTION"
+    }
+  ],
+  "id": "REM_B_PRODUCT_SETTLEMENT_V1"
+}

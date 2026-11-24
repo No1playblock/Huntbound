@@ -1,0 +1,58 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <Style src="../FirstRoom.uss" />
+  <Style src="../ApprovedCombatUi.uss" />
+  <Style src="../CombatHud08.uss" />
+  <Style src="PreviewCommon.uss" />
+  <Style src="NonGrowthAuthoring.uss" />
+  <ui:VisualElement name="deliveryCombatHud" class="preview-canvas" picking-mode="Ignore" style="position: absolute; transform-origin: 0 0;">
+    <ui:VisualElement name="previewWorld" picking-mode="Ignore" style="position: absolute; left: 0; right: 0; top: 0; bottom: 0;">
+      <ui:VisualElement name="brickFloor" class="preview-art preview-floor preview-cover" style="position: absolute; left: 0px; top: 313px; right: auto; bottom: auto; width: 1920px; height: 767px; background-image: resource('Delivery/Environment/bakery-floor-wet-brick');" />
+      <ui:VisualElement name="bakeryFacade" class="preview-art preview-icon" style="position: absolute; left: 539px; top: -61px; right: auto; bottom: auto; width: 1215px; height: 476px; background-image: resource('Delivery/Environment/bakery-front-facade'); background-size: contain;" />
+      <ui:VisualElement name="sandbags" class="preview-art preview-icon" style="position: absolute; left: 1117px; top: 301px; right: auto; bottom: auto; width: 290px; height: 119px; background-image: resource('Delivery/Environment/bakery-sandbags'); background-size: contain;" />
+      <ui:VisualElement name="lem" class="preview-art preview-icon" style="position: absolute; left: 758px; top: 475px; right: auto; bottom: auto; width: 158px; height: 201px; background-image: resource('Delivery/UiKitV3/UX029/Inventory/character-ram-portrait'); background-size: contain;" />
+      <ui:VisualElement name="patrol" class="preview-art preview-icon" style="position: absolute; left: 1210px; top: 496px; right: auto; bottom: auto; width: 212px; height: 182px; background-image: resource('Delivery/Art/recovery-patrol-idle'); background-size: contain;" />
+      <ui:VisualElement name="enemyHpBar" class="preview-art preview-frame" style="position: absolute; left: 1253px; top: 462px; width: 198px; height: 28px; background-image: resource('Delivery/UiKitV3/UX029/Combat08/enemy-hp-frame'); background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1;">
+        <ui:VisualElement name="enemyHpFill" style="position: absolute; left: 10px; top: 9px; width: 178px; height: 10px; background-color: #c7342e;" />
+      </ui:VisualElement>
+    </ui:VisualElement>
+    <ui:VisualElement name="deliveryCombatLayout" class="hud08-canvas" picking-mode="Ignore" style="width: 100%; height: 100%;">
+      <ui:VisualElement name="approvedCombatVitals" class="approved-vitals preview-art preview-frame" style="position: absolute; right: auto; bottom: auto; background-image: resource('Delivery/UiKitV3/UX029/Combat08/vitals-back'); background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1; width: 474px; top: 39px; height: 109px; left: 34px;">
+        <ui:VisualElement name="approvedCombatPortraitFrame" picking-mode="Ignore" class="preview-art preview-icon" style="top: -10px; width: 133px; left: 0px; background-image: resource('Delivery/UiKitV3/UX029/Combat086/hud-portrait-ring'); position: absolute; height: 132px;">
+          <ui:VisualElement name="approvedCombatPortraitBacking" class="hud08-portrait-backing" picking-mode="Ignore" />
+          <ui:VisualElement name="approvedCombatPortrait" class="approved-portrait preview-art preview-icon" style="position: absolute; right: auto; bottom: auto; background-image: resource('Delivery/UiKitV3/UX029/Combat08/hud-lem-portrait'); background-size: contain; width: 96px; top: 7px; height: 115px; left: 19px;" />
+        </ui:VisualElement>
+        <ui:Label name="approvedCombatHealth" class="approved-health" text="HP 100 / 100" style="position: absolute; right: auto; bottom: auto; font-size: 29px; padding: 0; width: 298px; height: 42px; left: 147px;" />
+        <ui:VisualElement name="approvedCombatHealthTrack" class="approved-health-track preview-art preview-frame" style="position: absolute; right: auto; bottom: auto; background-image: resource('Delivery/UiKitV3/UX029/Combat08/hp-track'); background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1; width: 301px; height: 26px; left: 147px;">
+          <ui:VisualElement name="deliveryProductHealthFill" class="delivery-health-fill preview-art preview-frame" style="width: 100%; background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1;" />
+        </ui:VisualElement>
+      </ui:VisualElement>
+      <ui:VisualElement name="approvedCombatObjective" class="approved-objective preview-art preview-frame" style="position: absolute; right: auto; bottom: auto; height: auto; background-image: resource('Delivery/UiKitV3/UX029/Combat08/objective-back'); background-size: 100% 100%; -unity-slice-left: 39; -unity-slice-top: 28; -unity-slice-right: 39; -unity-slice-bottom: 28; -unity-slice-scale: 1; min-height: 66px; width: 409px; top: 156px; padding: 7px 16px 7px 79px; left: 37px;">
+        <ui:VisualElement name="approvedCombatObjectiveMarker" class="preview-art preview-icon" picking-mode="Ignore" style="position: absolute; background-image: resource('Delivery/UiKitV3/UX029/Combat08/objective-marker'); background-size: contain; width: 45px; top: 10px; height: 36px; left: 19px;" />
+        <ui:Label name="deliveryObjective" picking-mode="Ignore" text="제빵소 첫 배달" style="font-size: 24px; -unity-text-align: middle-left;" />
+        <ui:Label name="deliveryMessage" picking-mode="Ignore" text="" style="display: none;" />
+      </ui:VisualElement>
+      <ui:Label name="deliveryEnvelope" picking-mode="Ignore" style="display: none;" />
+      <ui:Button name="deliveryPause" class="approved-pause preview-art preview-frame" style="min-width: 0; min-height: 0; margin: 0; position: absolute; right: auto; bottom: auto; background-image: resource('Delivery/UiKitV3/UX029/Combat08/pause-shell-normal'); background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1; width: 93px; top: 29px; height: 93px; padding: 20px; left: 1797px;">
+        <ui:VisualElement name="pauseIcon" picking-mode="Ignore" class="preview-icon preview-art" style="width: 100%; height: 100%; background-image: resource('Delivery/UiKitV3/UX029/Combat08/icon-pause'); background-size: contain;" />
+      </ui:Button>
+      <ui:Label name="deliveryPhase" picking-mode="Ignore" class="delivery-first-guide" style="display: none;" />
+      <ui:VisualElement name="deliveryControls" picking-mode="Ignore" class="delivery-controls">
+        <ui:VisualElement name="deliveryStick" class="delivery-stick preview-art preview-frame" style="position: absolute; right: auto; bottom: auto; background-image: resource('Delivery/UiKitV3/UX029/Combat08/stick-base-normal'); background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1; width: 262px; top: 714px; height: 262px; left: 62px;">
+          <ui:Image name="approvedJoystickThumb" class="approved-stick-thumb" picking-mode="Ignore" scale-mode="ScaleToFit" style="position: absolute; width: 79px; top: 91.5px; height: 79px; left: 91.5px;" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Combat08/stick-thumb-normal.png?fileID=2800000&amp;guid=8c0d166169074775acad3b17a1bd1247&amp;type=3#stick-thumb-normal" />
+          <ui:Label name="stickCross" text="+" picking-mode="Ignore" class="preview-title" style="position: absolute; left: 92px; top: 92px; width: 80px; height: 80px; font-size: 55px;" />
+        </ui:VisualElement>
+        <ui:VisualElement name="combatActions" picking-mode="Ignore" class="delivery-actions" style="position: absolute; left: 0px; top: 0px; right: auto; bottom: auto; width: 1920px; height: 1080px;">
+          <ui:Button name="deliveryAttack" class="approved-art approved-variant-art int076-hud-attack-round preview-art preview-frame" text="공격" style="min-width: 0; min-height: 0; margin: 0; position: absolute; left: 1572px; top: 708px; right: auto; bottom: auto; width: 286px; height: 286px; font-size: 35px; padding: 143px 12px 15px; background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1;">
+            <ui:VisualElement name="deliveryAttackIcon" picking-mode="Ignore" class="approved-action-icon preview-art preview-icon" style="background-image: resource('Delivery/UiKitV3/UX029/Inventory/icon-equipment-weapon'); background-size: contain; width: 145px; height: 145px; top: 35px; right: auto; left: 72px;" />
+          </ui:Button>
+          <ui:Button name="deliveryDodge" class="approved-art approved-variant-art int076-hud-secondary-round preview-art preview-frame" text="회피" style="min-width: 0; min-height: 0; margin: 0; position: absolute; right: auto; bottom: auto; width: 157px; height: 157px; font-size: 23px; padding: 75px 12px 15px; background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1; top: 810px; left: 1409px;">
+            <ui:VisualElement name="deliveryDodgeIcon" picking-mode="Ignore" class="approved-action-icon preview-art preview-icon" style="background-image: resource('Delivery/UiKitV3/UX029/Combat08/icon-dodge'); background-size: contain; width: 67px; height: 60px; top: 35px; right: auto; left: 43px;" />
+          </ui:Button>
+          <ui:Button name="deliverySpecial" class="approved-art approved-variant-art int076-hud-secondary-round preview-art preview-frame" text="흡수" style="min-width: 0; min-height: 0; margin: 0; position: absolute; right: auto; bottom: auto; width: 156px; height: 156px; font-size: 23px; padding: 72px 12px 15px; background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1; top: 535px; left: 1684px;">
+            <ui:Image name="deliverySpecialIcon" class="approved-action-icon preview-icon" picking-mode="Ignore" scale-mode="ScaleToFit" style="background-image: resource('Delivery/UiKitV3/UX029/Combat08/icon-absorb'); background-size: contain; width: 88px; height: 72px; top: 15px; right: auto; left: 34px;" />
+          </ui:Button>
+        </ui:VisualElement>
+      </ui:VisualElement>
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>

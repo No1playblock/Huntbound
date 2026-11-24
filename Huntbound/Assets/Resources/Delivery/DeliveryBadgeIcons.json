@@ -1,0 +1,12 @@
+{
+  "items": [
+    {
+      "itemId": "REM_BADGE_SEAL",
+      "sprite": "Delivery/Art/Badges/rem-badge-seal"
+    },
+    {
+      "itemId": "REM_BADGE_FINISH",
+      "sprite": "Delivery/Art/Badges/rem-badge-finish"
+    }
+  ]
+}

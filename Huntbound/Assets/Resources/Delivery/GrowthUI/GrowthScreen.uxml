@@ -1,0 +1,13 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <ui:Style src="GrowthStyles.uss" />
+  <ui:VisualElement name="growthOverlay" class="growth-overlay">
+    <ui:VisualElement name="growthPanel" class="growth-panel">
+      <ui:Label text="DEAD LETTER SHIFT" class="growth-eyebrow" picking-mode="Ignore" />
+      <ui:Label name="growthTitle" class="growth-title" picking-mode="Ignore" />
+      <ui:VisualElement name="growthTabs" class="growth-tabs" />
+      <ui:ScrollView name="growthBody" class="growth-body" mode="Vertical" />
+      <ui:Label name="growthStatus" class="growth-status" picking-mode="Ignore" />
+      <ui:VisualElement name="growthActions" class="growth-actions" />
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>

@@ -1,0 +1,103 @@
+{
+  "schemaVersion": 1,
+  "entries": [
+    {
+      "id": "CODE110-B-v1",
+      "settingsResource": "Delivery/RecoveryExpedition/Product/Content",
+      "expectedExecutionHash": "04a98785cb2fcf04569244e702424f610e04e6c98c47e203ac6eb0da6e7f7c5d",
+      "sources": [
+        {
+          "source": "Delivery/RecoveryExpedition/Product/Content",
+          "resource": "Delivery/RecoveryExpedition/Product/History/CODE110/Content"
+        },
+        {
+          "source": "Delivery/FirstRoom",
+          "resource": "Delivery/RecoveryExpedition/Product/History/CODE110/FirstRoom"
+        },
+        {
+          "source": "Delivery/WarehouseSealer",
+          "resource": "Delivery/RecoveryExpedition/Product/History/CODE110/WarehouseSealer"
+        },
+        {
+          "source": "Delivery/PurpleSealer",
+          "resource": "Delivery/RecoveryExpedition/Product/History/CODE110/PurpleSealer"
+        },
+        {
+          "source": "Delivery/WarehouseSupervisor",
+          "resource": "Delivery/RecoveryExpedition/Product/History/CODE110/WarehouseSupervisor"
+        },
+        {
+          "source": "Delivery/RecoveryExpedition/Product/Environment/Melee",
+          "resource": "Delivery/RecoveryExpedition/Product/History/CODE110/Environments/Melee"
+        },
+        {
+          "source": "Delivery/RecoveryExpedition/Product/Environment/Entry",
+          "resource": "Delivery/RecoveryExpedition/Product/History/CODE110/Environments/Entry"
+        },
+        {
+          "source": "Delivery/RecoveryExpedition/Product/Environment/Inspect",
+          "resource": "Delivery/RecoveryExpedition/Product/History/CODE110/Environments/Inspect"
+        },
+        {
+          "source": "Delivery/RecoveryExpedition/Product/Environment/Mixed",
+          "resource": "Delivery/RecoveryExpedition/Product/History/CODE110/Environments/Mixed"
+        },
+        {
+          "source": "Delivery/RecoveryExpedition/Product/Environment/Boss",
+          "resource": "Delivery/RecoveryExpedition/Product/History/CODE110/Environments/Boss"
+        }
+      ]
+    },
+    {
+      "id": "combo-before-end-window",
+      "settingsResource": "Delivery/EnemyMotion/B-INT077",
+      "expectedExecutionHash": "4f07914a616ca6ffc2162b202ff6969190a27ea9ae796d9314f76edf26f40429",
+      "sources": [
+        {
+          "source": "Delivery/EnemyMotion/B-INT077",
+          "resource": "Delivery/RecoveryExpedition/Product/History/BeforeEndWindow/EnemyMotion/B-INT077"
+        },
+        {
+          "source": "Delivery/FirstRoom",
+          "resource": "Delivery/RecoveryExpedition/Product/History/BeforeEndWindow/FirstRoom"
+        },
+        {
+          "source": "Delivery/WarehouseSealer",
+          "resource": "Delivery/RecoveryExpedition/Product/History/BeforeEndWindow/WarehouseSealer"
+        },
+        {
+          "source": "Delivery/PurpleSealer",
+          "resource": "Delivery/RecoveryExpedition/Product/History/BeforeEndWindow/PurpleSealer"
+        },
+        {
+          "source": "Delivery/WarehouseSupervisor",
+          "resource": "Delivery/RecoveryExpedition/Product/History/BeforeEndWindow/WarehouseSupervisor"
+        },
+        {
+          "source": "Delivery/RecoveryExpedition/Product/Environment/Melee",
+          "resource": "Delivery/RecoveryExpedition/Product/History/BeforeEndWindow/RecoveryExpedition/Product/Environment/Melee"
+        },
+        {
+          "source": "Delivery/RecoveryExpedition/Product/Environment/Entry",
+          "resource": "Delivery/RecoveryExpedition/Product/History/BeforeEndWindow/RecoveryExpedition/Product/Environment/Entry"
+        },
+        {
+          "source": "Delivery/RecoveryExpedition/Product/Environment/Inspect",
+          "resource": "Delivery/RecoveryExpedition/Product/History/BeforeEndWindow/RecoveryExpedition/Product/Environment/Inspect"
+        },
+        {
+          "source": "Delivery/RecoveryExpedition/Product/Environment/Mixed",
+          "resource": "Delivery/RecoveryExpedition/Product/History/BeforeEndWindow/RecoveryExpedition/Product/Environment/Mixed"
+        },
+        {
+          "source": "Delivery/RecoveryExpedition/Product/Environment/Boss",
+          "resource": "Delivery/RecoveryExpedition/Product/History/BeforeEndWindow/RecoveryExpedition/Product/Environment/Boss"
+        },
+        {
+          "source": "Delivery/EnemyMotion/Expansion",
+          "resource": "Delivery/RecoveryExpedition/Product/History/BeforeEndWindow/EnemyMotion/Expansion"
+        }
+      ]
+    }
+  ]
+}

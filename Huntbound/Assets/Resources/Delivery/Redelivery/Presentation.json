@@ -1,0 +1,53 @@
+{
+  "objective": "완료한 1-2 스테이지의 세 방에 다시 도전 · 마지막 인계에서 반복 보상 정산",
+  "items": [
+    {
+      "detail": "스테이지 반복 보상 · 공통 정비 부품",
+      "id": "REM_MAINTENANCE_PART",
+      "icon": "parts",
+      "displayId": "REM_REDELIVERY_WALLET_PART",
+      "name": "정비 부품"
+    },
+    {
+      "detail": "스테이지 반복 보상 · 사용처 연결 전",
+      "id": "REM_POSTMARK_ALLOY",
+      "icon": "alloy",
+      "displayId": "REM_REDELIVERY_WALLET_ALLOY",
+      "name": "소인 합금"
+    }
+  ],
+  "walletLabel": "스테이지 반복 보상 내역",
+  "catalogResource": "Delivery/Redelivery/Contract",
+  "stageResource": "Delivery/Redelivery/Stage",
+  "schemaVersion": 1,
+  "receiptTitle": "최근 스테이지 정산",
+  "currentReceiptTitle": "스테이지 정산",
+  "receiptPaid": "지급 완료",
+  "receiptRewards": "정산 보상",
+  "receiptMap": "출정 지도",
+  "rewardPreview": "완료 보상 · {0}",
+  "view": {
+    "status": "체력 {0}/{1} · 남은 적 {2} · 대상 {3}/{4} · 가드 {5}",
+    "completionReady": "세 방 인계 준비 완료 · 정산을 확인하세요",
+    "restart": "다시 도전",
+    "retry": "같은 출정 다시 확인",
+    "exit": "출정 목록으로",
+    "registering": "출정 저장 상태 확인 중",
+    "completed": "구호품 회수길 완료",
+    "completionStored": "반복 보상 저장 완료",
+    "failed": "도전 실패 · 이번 지급 없음",
+    "confirm": "스테이지 정산 확인",
+    "schemaVersion": 1,
+    "door": "다음 방으로"
+  },
+  "title": "1-2 · 구호품 회수길",
+  "saveDirectory": "DeliveryRedelivery/v1",
+  "activityId": "REM_REDELIVERY_T1",
+  "offerId": "REDELIVERY_T1",
+  "pending": "이전 출정의 저장 상태를 같은 출정으로 확인하세요",
+  "persistenceProblem": "결과 저장을 확인하지 못했습니다 · 같은 출정으로 다시 확인하세요",
+  "failedReceiptTitle": "도전 종료 · 지급 없음",
+  "unknown": "출정 결과 확인 필요",
+  "rewardLine": "{0} +{1}",
+  "available": "완료한 1-2 스테이지에 다시 도전해 반복 보상을 받습니다"
+}

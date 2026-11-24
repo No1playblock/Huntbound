@@ -1,0 +1,63 @@
+{
+  "schemaVersion": 1,
+  "offerId": "C_T1",
+  "activityId": "REM_SEAL_T1",
+  "title": "반송국 진압 · 1등급",
+  "objective": "정예 순찰기와 창고 감독기 두 라운드 · 마지막 명시 정산",
+  "rewardPreview": "완료 보상 · {0}",
+  "walletLabel": "반송국 진압 획득 내역",
+  "receiptTitle": "최근 반송국 진압 정산",
+  "failedReceiptTitle": "반송국 진압 종료 · 지급 없음",
+  "pending": "이전 반송국 진압의 저장 상태를 같은 출정으로 확인하세요",
+  "unknown": "반송국 진압 결과 확인 필요",
+  "available": "1-4 완료 자격 · 새 반송국 진압 출정",
+  "persistenceProblem": "결과 저장을 확인하지 못했습니다 · 같은 출정으로 다시 확인하세요",
+  "rewardLine": "{0} +{1}",
+  "items": [
+    { "id": "REM_MAINTENANCE_PART", "displayId": "REM_SEAL_WALLET_PART", "name": "정비 부품", "icon": "parts", "detail": "반송국 진압 획득 · 공통 정비 부품" },
+    { "id": "REM_SEAL_RESIDUE", "displayId": "REM_SEAL_WALLET_RESIDUE", "name": "봉인 잔재", "icon": "residue", "detail": "반송국 진압 획득 · 사용처 연결 전" },
+    { "id": "REM_SEAL_COMMON_ACCESSORY", "displayId": "REM_SEAL_WALLET_ACCESSORY", "name": "1등급 일반 장신구 후보", "icon": "accessory", "detail": "반송국 진압 정산으로 생성된 개별 장신구 후보 · 기존 장착과 별도" }
+  ],
+  "view": {
+    "schemaVersion": 1,
+    "registering": "반송국 진압 저장 상태 확인 중",
+    "retry": "같은 출정 다시 확인",
+    "completionReady": "두 라운드 완료 · 정산을 확인하세요",
+    "confirm": "반송국 진압 정산 확인",
+    "completed": "정산 완료",
+    "completionStored": "반송국 진압 보상 저장 완료",
+    "failed": "반송국 진압 실패 · 이번 지급 없음",
+    "restart": "새 반송국 진압 출정",
+    "exit": "출정 목록으로"
+  },
+  "catalog": {
+    "schemaVersion": 1,
+    "id": "REM_SEAL_PRODUCT_SETTLEMENT_V1",
+    "domain": 1,
+    "roles": [
+      { "id": "REM_MAINTENANCE_PART", "role": 0 },
+      { "id": "REM_SEAL_RESIDUE", "role": 3 },
+      { "id": "REM_SEAL_COMMON_ACCESSORY", "role": 5 }
+    ],
+    "activities": [
+      { "id": "REM_SEAL_T1", "kind": 2, "gateId": "C_T1", "contractId": "REM_SEAL_T1_REWARD", "contractVersion": 1, "tier": 1,
+        "executionId": "REM_SEAL_PRODUCT_T1_V1", "executionHash": "computed-from-current-base-product-definition" }
+    ],
+    "ledger": {
+      "schemaVersion": 2,
+      "id": "REM_SEAL_REWARD_LEDGER_V1",
+      "tiers": [1],
+      "materialIds": ["REM_MAINTENANCE_PART", "REM_SEAL_RESIDUE"],
+      "equipmentIds": ["REM_SEAL_COMMON_ACCESSORY"],
+      "slotIds": ["REM_ACCESSORY"],
+      "rarityIds": ["REM_COMMON"],
+      "recipes": [],
+      "contracts": [
+        { "id": "REM_SEAL_T1_REWARD", "activityId": "REM_SEAL_T1", "version": 1, "tier": 1, "completionId": "REM_SEAL_T1_COMPLETED", "claimKey": "", "requiresCompletions": [],
+          "materials": [{ "itemId": "REM_MAINTENANCE_PART", "amount": 3 }, { "itemId": "REM_SEAL_RESIDUE", "amount": 2 }],
+          "equipment": [{ "definitionId": "REM_SEAL_COMMON_ACCESSORY", "slotId": "REM_ACCESSORY", "rarityId": "REM_COMMON", "tier": 1 }]
+        }
+      ]
+    }
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "schema": 2,
+  "musicResource": "Delivery/Audio/Music/dark-noir-jazz",
+  "rainResource": "Delivery/Audio/Ambience/r7-light-rain",
+  "baseMusicGain": 1.0,
+  "baseRainGain": 0.2,
+  "defaultBackgroundVolume": 1.0,
+  "scheduleLead": 0.05,
+  "preferencesRelativePath": "DeliveryAudio/v1/settings.json",
+  "backgroundLabel": "배경음",
+  "volumeFormat": "{0:0}%",
+  "mutedLabel": "꺼짐",
+  "saveFailureLabel": "음량은 이번 실행에만 적용됩니다.",
+  "unavailableLabel": "배경 소리를 재생할 수 없습니다."
+}

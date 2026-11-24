@@ -1,0 +1,85 @@
+{
+  "schemaVersion": 1,
+  "firstStageId": "MAIN_1_1",
+  "completionStored": "완료 기록 저장됨 · 신규 장비·재료 지급 없음",
+  "recordOnlyPreview": "완료 확인 시 기록 저장 · 이번 연결은 신규 장비·재료 지급 없음",
+  "completionReady": "구호품 회수 가능 · 완료 확인 전에는 다음 임무가 열리지 않습니다",
+  "confirm": "구호품 회수 · 완료 기록 확정",
+  "retry": "같은 출정의 기록 다시 확인",
+  "failed": "출정 실패 · 첫 방부터 다시 출정할 수 있습니다",
+  "exit": "출정 목록으로",
+  "restart": "첫 방부터 다시 출정",
+  "door": "다음 방 →",
+  "locked": "잠김 · {0} 완료 확정 필요",
+  "unlinked": "출정 연결 준비 중",
+  "unlockedUnlinked": "해금됨 · 출정 연결 준비 중",
+  "completed": "완료 기록 확정",
+  "registering": "출정 기록 확인 필요 · 이전 누름은 예약하지 않습니다",
+  "status": "HP {0}/{1} · 남은 적 {2} · {3}/{4} · 가드 {5}",
+  "interrupted": "진행 상태를 확인하고 있습니다.",
+  "gates": [
+    {
+      "id": "REDELIVERY_T1",
+      "title": "1-2 · 구호품 회수길 · 다시 도전",
+      "mode": 0
+    },
+    {
+      "id": "B_T1",
+      "title": "반송품 회수",
+      "mode": 1
+    },
+    {
+      "id": "C_T1",
+      "title": "반송국 진압",
+      "mode": 2
+    }
+  ],
+  "stages": [
+    {
+      "id": "MAIN_1_1",
+      "title": "1-1 · 제빵소 첫 배달",
+      "objective": "기존 첫 배달 · 자루 회수와 첫 장비·정비",
+      "resource": ""
+    },
+    {
+      "id": "MAIN_1_2",
+      "title": "1-2 · 구호품 회수길",
+      "objective": "보라 봉인탄과 빨간 탄을 구별해 구호품 회수",
+      "resource": "Delivery/ChapterStages/INT095/Stage12"
+    },
+    {
+      "id": "MAIN_1_3",
+      "title": "1-3 · 제방 접근로",
+      "objective": "반송품 접근 경로와 반입표 확인",
+      "resource": "Delivery/ChapterStages/INT095/Stage13"
+    },
+    {
+      "id": "MAIN_1_4",
+      "title": "1-4 · 봉인 분류실",
+      "objective": "봉인 분류 기록 확보",
+      "resource": "Delivery/ChapterStages/INT095/Stage14"
+    },
+    {
+      "id": "MAIN_1_5",
+      "title": "1-5 · 기록 검수실",
+      "objective": "수령 기록 대조와 감독기 경로 확보",
+      "resource": "Delivery/ChapterStages/INT095/Stage15"
+    },
+    {
+      "id": "MAIN_1_6",
+      "title": "1-6 · 제방 창고 감독기",
+      "objective": "장 최종 수령 기록 확인",
+      "resource": "Delivery/ChapterStages/INT095/Stage16"
+    }
+  ],
+  "forwardDoor": "다음 방 {0}",
+  "returnDoor": "이전 방 {0}",
+  "mainRewardPreview": "정비 부품 ×{0}",
+  "mainFirstNote": "최초 완료 보상 · 처음 한 번만 지급",
+  "mainReceiptTitle": "배달 완료",
+  "mainReceiptFirst": "최초 보상",
+  "mainReceiptRepeat": "재완료 보상",
+  "mainReceiptRewards": "이번 획득 품목",
+  "mainReceiptMap": "메인 스토리",
+  "mainLegacyNote": "최초 보상은 소급 지급하지 않습니다."
+}

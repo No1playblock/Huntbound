@@ -1,0 +1,9 @@
+{
+  "schema": 1,
+  "placements": [
+    {"id": "dispatch-threshold-wear", "resource": "Delivery/Environment/BakeryAlley073/paving-transition", "surface": "ground", "position": {"x": 4.8, "y": 0.01, "z": 0}, "scale": {"x": 0.55, "y": 0.43, "z": 1}, "sortingOrder": -89, "yaw": 90},
+    {"id": "dispatch-post-north", "resource": "Delivery/Environment/BakeryAlley073/exit-post-left", "surface": "upright", "position": {"x": 5.1, "y": 0, "z": 0.86}, "scale": {"x": 0.2, "y": 0.25, "z": 1}, "sortingOrder": 105},
+    {"id": "dispatch-post-south", "resource": "Delivery/Environment/BakeryAlley073/exit-post-right", "surface": "upright", "position": {"x": 5.1, "y": 0, "z": -0.86}, "scale": {"x": 0.2, "y": 0.25, "z": 1}, "sortingOrder": 105},
+    {"id": "dispatch-post-light", "resource": "Delivery/Environment/BakeryAlley073/exit-lantern", "surface": "upright", "position": {"x": 5.14, "y": 0.6, "z": 1.01}, "scale": {"x": 0.13, "y": 0.13, "z": 1}, "sortingOrder": 109}
+  ]
+}

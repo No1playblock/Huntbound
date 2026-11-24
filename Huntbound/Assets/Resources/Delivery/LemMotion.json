@@ -1,0 +1,140 @@
+{
+  "schema": 1,
+  "enabled": true,
+  "sprites": ["Delivery/Art/lem-stamp-front-hit01", "Delivery/Art/lem-stamp-front-hit02"],
+  "regions": [
+    {
+      "min": {
+        "x": 774,
+        "y": 307
+      },
+      "max": {
+        "x": 851,
+        "y": 384
+      }
+    },
+    {
+      "min": {
+        "x": 675,
+        "y": 305
+      },
+      "max": {
+        "x": 752,
+        "y": 382
+      }
+    }
+  ],
+  "sortingOffset": 1,
+  "maximumSortingLift": 4,
+  "eventTimeTolerance": 0.00001,
+  "directions": [
+  {
+    "id": "far",
+    "verticalSign": 1,
+    "minAngleDegrees": 22.5,
+    "maxAngleDegrees": 90,
+    "clips": [
+      {
+        "frameNumbers": [
+          4,
+          5,
+          6
+        ],
+        "sprites": [
+          "Delivery/Art/HookDiagonal/far-hit1-pre",
+          "Delivery/Art/HookDiagonal/far-hit1",
+          "Delivery/Art/HookDiagonal/far-hit1-post"
+        ],
+        "foreground": "Delivery/Art/HookDiagonal/far-hit1-hook",
+        "region": {
+          "min": {
+            "x": 724,
+            "y": 250
+          },
+          "max": {
+            "x": 801,
+            "y": 327
+          }
+        }
+      },
+      {
+        "frameNumbers": [
+          3,
+          4,
+          5
+        ],
+        "sprites": [
+          "Delivery/Art/HookDiagonal/far-hit2-pre",
+          "Delivery/Art/HookDiagonal/far-hit2",
+          "Delivery/Art/HookDiagonal/far-hit2-post"
+        ],
+        "foreground": "Delivery/Art/HookDiagonal/far-hit2-hook",
+        "region": {
+          "min": {
+            "x": 739,
+            "y": 268
+          },
+          "max": {
+            "x": 816,
+            "y": 345
+          }
+        }
+      }
+    ]
+  },
+  {
+    "id": "near",
+    "verticalSign": -1,
+    "minAngleDegrees": 22.5,
+    "maxAngleDegrees": 90,
+    "clips": [
+      {
+        "frameNumbers": [
+          4,
+          5,
+          6
+        ],
+        "sprites": [
+          "Delivery/Art/HookDiagonal/near-hit1-pre",
+          "Delivery/Art/HookDiagonal/near-hit1",
+          "Delivery/Art/HookDiagonal/near-hit1-post"
+        ],
+        "foreground": "Delivery/Art/HookDiagonal/near-hit1-hook",
+        "region": {
+          "min": {
+            "x": 751,
+            "y": 440
+          },
+          "max": {
+            "x": 828,
+            "y": 517
+          }
+        }
+      },
+      {
+        "frameNumbers": [
+          3,
+          4,
+          5
+        ],
+        "sprites": [
+          "Delivery/Art/HookDiagonal/near-hit2-pre",
+          "Delivery/Art/HookDiagonal/near-hit2",
+          "Delivery/Art/HookDiagonal/near-hit2-post"
+        ],
+        "foreground": "Delivery/Art/HookDiagonal/near-hit2-hook",
+        "region": {
+          "min": {
+            "x": 727,
+            "y": 422
+          },
+          "max": {
+            "x": 804,
+            "y": 499
+          }
+        }
+      }
+    ]
+  }
+]
+}

@@ -1,0 +1,16 @@
+{
+  "profile": {
+    "id": "sealer", "sprite": "Delivery/Art/sealing-machine-idle", "displayName": "원거리 봉인기",
+    "warningText": "빨간 봉인탄 · 흡수 불가 · 피하기",
+    "scale": 0.3, "signalLift": 1.5, "shadowSize": { "x": 0.65, "y": 0.28 },
+    "pattern": ["sealer-shot"]
+  },
+  "projectileSize": { "x": 0.22, "y": 0.22 },
+  "projectileHeight": 0.25,
+  "projectileColor": { "r": 1, "g": 0.25, "b": 0.2, "a": 1 },
+  "attacks": [
+    { "id": "sealer-shot", "kind": "projectile", "absorbable": false, "resendId": "", "signalStyleId": "danger",
+      "warningSeconds": 0.9, "duration": 0.05, "width": 0.18, "speed": 4, "lifetime": 2,
+      "recoverySeconds": 1.5, "aimLockSeconds": 0, "damage": 18 }
+  ]
+}

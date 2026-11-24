@@ -1,0 +1,17 @@
+/* Title card state textures share the same rectangle. Secondary buttons retain their existing art. */
+.approved-art.approved-variant-art.int076-hub-activity-card { background-image: resource("Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-normal"); }
+.approved-art.approved-variant-art.int076-hub-activity-card.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-selected"); }
+.approved-art.approved-variant-art.int076-hub-activity-card:focus { background-image: resource("Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-focus"); }
+.approved-art.approved-variant-art.int076-hub-activity-card.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-selected-focus"); }
+.approved-art.approved-variant-art.int076-hub-activity-card.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-pressed"); }
+.approved-art.approved-variant-art.int076-hub-activity-card.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-selected-pressed"); }
+.approved-art.approved-variant-art.int076-hub-activity-card.hub-locked { background-image: resource("Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-locked"); }
+.approved-art.approved-variant-art.int076-hub-activity-card.hub-locked:focus { background-image: resource("Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-locked-focus"); }
+.approved-art.approved-variant-art.int076-hub-activity-card.hub-locked.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-locked-pressed"); }
+.approved-art.approved-variant-art.int076-hub-activity-card:disabled { background-image: resource("Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-disabled"); }
+.approved-art.approved-variant-art.int076-hub-activity-card.hub-locked:disabled { background-image: resource("Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-disabled"); }
+.approved-art.approved-variant-art.int076-hub-activity-card.approved-export-selected:disabled { background-image: resource("Delivery/UiKitV3/UX029/TitleGoldCard/hub-activity-card-disabled"); }
+.approved-art.approved-variant-art.int076-hub-secondary-button { background-image: resource("Delivery/UiKitV3/UX029/Hub05/hub-secondary-button-normal"); }
+.approved-art.approved-variant-art.int076-hub-secondary-button:focus { background-image: resource("Delivery/UiKitV3/UX029/Hub05/hub-secondary-button-focus"); }
+.approved-art.approved-variant-art.int076-hub-secondary-button.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Hub05/hub-secondary-button-pressed"); }
+.approved-art.approved-variant-art.int076-hub-secondary-button:disabled { background-image: resource("Delivery/UiKitV3/UX029/Hub05/hub-secondary-button-disabled"); }

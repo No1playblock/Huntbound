@@ -1,0 +1,58 @@
+{
+  "schema": 1,
+  "roomIds": [],
+  "arena": {
+    "x": 6,
+    "y": 4
+  },
+  "depthSortUnits": 10,
+  "placements": [
+    {
+      "id": "floor",
+      "resource": "Delivery/Environment/warehouse-floor-slate",
+      "surface": "ground",
+      "position": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "tiled": true,
+      "size": {
+        "x": 12,
+        "y": 8
+      },
+      "sortingOrder": -99
+    },
+    {
+      "id": "central-ledger",
+      "resource": "Delivery/Environment/central-ledger",
+      "surface": "upright",
+      "position": {
+        "x": -0.9,
+        "y": 0,
+        "z": 2.9
+      },
+      "scale": {
+        "z": 1,
+        "x": 0.3,
+        "y": 0.3
+      },
+      "tiled": false,
+      "sortingOrder": 100
+    }
+  ],
+  "rootName": "DES069 D66_14_R3 environment",
+  "standalone": true,
+  "hideDefaultLaneEdges": true,
+  "uprightPitch": 30,
+  "sceneryLayers": [
+    "Delivery/ChapterStages/Scenery/CanalAndQuay",
+    "Delivery/ChapterStages/Scenery/SortingCourt",
+    "Delivery/ChapterStages/Scenery/ClosedEastEdge"
+  ]
+}

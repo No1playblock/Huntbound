@@ -1,0 +1,75 @@
+{
+  "schema": 1,
+  "roomIds": [],
+  "arena": {
+    "x": 6,
+    "y": 4
+  },
+  "depthSortUnits": 10,
+  "placements": [
+    {
+      "id": "floor",
+      "resource": "Delivery/Environment/warehouse-floor-slate",
+      "surface": "ground",
+      "position": {
+        "x": 0,
+        "y": 0.004,
+        "z": 0
+      },
+      "scale": {
+        "x": 1,
+        "y": 1,
+        "z": 1
+      },
+      "tiled": true,
+      "size": {
+        "x": 12,
+        "y": 8
+      },
+      "sortingOrder": -99
+    },
+    {
+      "id": "floodgate-sluice",
+      "resource": "Delivery/Environment/floodgate-sluice",
+      "surface": "upright",
+      "position": {
+        "x": -1.6,
+        "z": 4.02,
+        "y": 0
+      },
+      "scale": {
+        "z": 1,
+        "x": 0.35,
+        "y": 0.35
+      },
+      "tiled": false,
+      "sortingOrder": 100
+    },
+    {
+      "id": "floodgate-railing",
+      "resource": "Delivery/Environment/floodgate-railing",
+      "surface": "upright",
+      "position": {
+        "x": 2.9,
+        "z": 3.2,
+        "y": 0
+      },
+      "scale": {
+        "x": 0.5,
+        "z": 1,
+        "y": 0.5
+      },
+      "tiled": false,
+      "sortingOrder": 100
+    }
+  ],
+  "rootName": "DES069 D66_16_R3 environment",
+  "standalone": true,
+  "hideDefaultLaneEdges": true,
+  "uprightPitch": 30,
+  "sceneryLayers": [
+    "Delivery/ChapterStages/Scenery/CanalAndQuay",
+    "Delivery/ChapterStages/Scenery/SupervisorYard",
+    "Delivery/ChapterStages/Scenery/ClosedEastEdge"
+  ]
+}

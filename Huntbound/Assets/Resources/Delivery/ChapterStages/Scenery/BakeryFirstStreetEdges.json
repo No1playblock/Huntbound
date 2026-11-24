@@ -1,0 +1,13 @@
+{
+  "schema": 1,
+  "placements": [
+    {"id": "bakery-west-boundary-n", "resource": "Delivery/Environment/floodgate-railing", "surface": "upright", "position": {"x": -4.53, "y": 0, "z": 1.5}, "scale": {"x": 0.42, "y": 0.27, "z": 1}, "sortingOrder": 97, "yaw": 90, "bakeryRoomIds": ["BAK_T01"]},
+    {"id": "bakery-west-boundary-s", "resource": "Delivery/Environment/floodgate-railing", "surface": "upright", "position": {"x": -4.53, "y": 0, "z": -1.5}, "scale": {"x": 0.42, "y": 0.27, "z": 1}, "sortingOrder": 98, "yaw": 90, "bakeryRoomIds": ["BAK_T01"]},
+    {"id": "bakery-east-boundary-n", "resource": "Delivery/Environment/floodgate-railing", "surface": "upright", "position": {"x": 4.54, "y": 0, "z": 2.03}, "scale": {"x": 0.25, "y": 0.27, "z": 1}, "sortingOrder": 98, "yaw": 90, "bakeryRoomIds": ["BAK_T01"]},
+    {"id": "bakery-east-boundary-s", "resource": "Delivery/Environment/floodgate-railing", "surface": "upright", "position": {"x": 4.54, "y": 0, "z": -2.03}, "scale": {"x": 0.25, "y": 0.27, "z": 1}, "sortingOrder": 98, "yaw": 90, "bakeryRoomIds": ["BAK_T01"]},
+    {"id": "bakery-south-boundary-mid", "resource": "Delivery/Environment/floodgate-railing", "surface": "upright", "position": {"x": -0.8, "y": 0, "z": -3.04}, "scale": {"x": 0.68, "y": 0.26, "z": 1}, "sortingOrder": 96, "bakeryRoomIds": ["BAK_T01"]},
+    {"id": "bakery-south-boundary-east", "resource": "Delivery/Environment/floodgate-railing", "surface": "upright", "position": {"x": 3.0, "y": 0, "z": -3.04}, "scale": {"x": 0.43, "y": 0.26, "z": 1}, "sortingOrder": 96, "bakeryRoomIds": ["BAK_T01"]},
+    {"id": "bakery-north-boundary-left", "resource": "Delivery/Environment/BakeryAlley073/curb-straight", "surface": "ground", "position": {"x": -2.97, "y": 0.015, "z": 3.0}, "scale": {"x": 0.94, "y": 0.8, "z": 1}, "sortingOrder": -91, "bakeryRoomIds": ["BAK_T01"]},
+    {"id": "bakery-north-boundary-right", "resource": "Delivery/Environment/BakeryAlley073/curb-straight", "surface": "ground", "position": {"x": 2.1, "y": 0.015, "z": 3.0}, "scale": {"x": 0.86, "y": 0.8, "z": 1}, "sortingOrder": -91, "bakeryRoomIds": ["BAK_T01"]}
+  ]
+}

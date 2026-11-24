@@ -1,0 +1,1969 @@
+{
+  "schemaVersion": 1,
+  "spawnSeconds": 0.2,
+  "hurtSeconds": 0.16,
+  "guardBreakSeconds": 0.25,
+  "absorbedSeconds": 0.3,
+  "turnSeconds": 0.12,
+  "movementHoldSeconds": 0.12,
+  "movementEpsilon": 0.0001,
+  "movementCueWidth": 0.12,
+  "movementCueColor": {
+    "r": 0.8,
+    "g": 0.7,
+    "b": 0.35,
+    "a": 1
+  },
+  "profiles": [
+    {
+      "id": "patrol",
+      "baseSprite": "Delivery/Art/recovery-patrol-idle",
+      "profileIds": [],
+      "placeholder": false,
+      "clips": [
+        {
+          "state": "spawn",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/patrol/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0
+          ],
+          "duration": 0.2,
+          "scale": 1.105,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "idle",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/patrol/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/patrol/character-v1/idle/frame-01",
+            "Delivery/EnemyMotion/patrol/character-v1/idle/frame-02",
+            "Delivery/EnemyMotion/patrol/character-v1/idle/frame-03"
+          ],
+          "starts": [
+            0.0,
+            0.45,
+            0.9,
+            1.35
+          ],
+          "duration": 1.8,
+          "scale": 1.105,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": true,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "move",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/patrol/character-v1/walk/frame-00",
+            "Delivery/EnemyMotion/patrol/character-v1/walk/frame-01",
+            "Delivery/EnemyMotion/patrol/character-v1/walk/frame-02",
+            "Delivery/EnemyMotion/patrol/character-v1/walk/frame-03",
+            "Delivery/EnemyMotion/patrol/character-v1/walk/frame-04",
+            "Delivery/EnemyMotion/patrol/character-v1/walk/frame-05",
+            "Delivery/EnemyMotion/patrol/character-v1/walk/frame-06",
+            "Delivery/EnemyMotion/patrol/character-v1/walk/frame-07"
+          ],
+          "starts": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7
+          ],
+          "duration": 0.8,
+          "scale": 1.105,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": true,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "turn",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/patrol/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0
+          ],
+          "duration": 0.12,
+          "scale": 1.105,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": true
+        },
+        {
+          "state": "warning",
+          "attackId": "patrol-marked",
+          "frames": [
+            "Delivery/EnemyMotion/patrol/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/patrol/character-v1/attack/frame-01"
+          ],
+          "starts": [
+            0.0,
+            0.205714
+          ],
+          "duration": 0.8,
+          "scale": 1.105,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "warning",
+          "attackId": "patrol-ordinary",
+          "frames": [
+            "Delivery/EnemyMotion/patrol/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/patrol/character-v1/attack/frame-01"
+          ],
+          "starts": [
+            0.0,
+            0.205714
+          ],
+          "duration": 0.8,
+          "scale": 1.105,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "active",
+          "attackId": "patrol-marked",
+          "frames": [
+            "Delivery/EnemyMotion/patrol/character-v1/attack/frame-02",
+            "Delivery/EnemyMotion/patrol/character-v1/attack/frame-03"
+          ],
+          "starts": [
+            0.0,
+            0.136957
+          ],
+          "duration": 0.35,
+          "scale": 1.105,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "active",
+          "attackId": "patrol-ordinary",
+          "frames": [
+            "Delivery/EnemyMotion/patrol/character-v1/attack/frame-02",
+            "Delivery/EnemyMotion/patrol/character-v1/attack/frame-03"
+          ],
+          "starts": [
+            0.0,
+            0.136957
+          ],
+          "duration": 0.35,
+          "scale": 1.105,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "recovery",
+          "attackId": "patrol-marked",
+          "frames": [
+            "Delivery/EnemyMotion/patrol/character-v1/attack/frame-03",
+            "Delivery/EnemyMotion/patrol/character-v1/attack/frame-04",
+            "Delivery/EnemyMotion/patrol/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.32766,
+            0.77234
+          ],
+          "duration": 1.1,
+          "scale": 1.105,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "recovery",
+          "attackId": "patrol-ordinary",
+          "frames": [
+            "Delivery/EnemyMotion/patrol/character-v1/attack/frame-03",
+            "Delivery/EnemyMotion/patrol/character-v1/attack/frame-04",
+            "Delivery/EnemyMotion/patrol/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.32766,
+            0.77234
+          ],
+          "duration": 1.1,
+          "scale": 1.105,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "hurt",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/patrol/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/patrol/character-v1/hurt/frame-01",
+            "Delivery/EnemyMotion/patrol/character-v1/hurt/frame-02",
+            "Delivery/EnemyMotion/patrol/character-v1/hurt/frame-03",
+            "Delivery/EnemyMotion/patrol/character-v1/hurt/frame-04",
+            "Delivery/EnemyMotion/patrol/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.015238,
+            0.038095,
+            0.064762,
+            0.095238,
+            0.125714
+          ],
+          "duration": 0.16,
+          "scale": 1.105,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "guard-break",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/patrol/character-v1/hurt/frame-01",
+            "Delivery/EnemyMotion/patrol/character-v1/hurt/frame-02",
+            "Delivery/EnemyMotion/patrol/character-v1/hurt/frame-03",
+            "Delivery/EnemyMotion/patrol/character-v1/hurt/frame-04",
+            "Delivery/EnemyMotion/patrol/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.039474,
+            0.085526,
+            0.138158,
+            0.190789
+          ],
+          "duration": 0.25,
+          "scale": 1.105,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "absorbed",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/patrol/character-v1/hurt/frame-01",
+            "Delivery/EnemyMotion/patrol/character-v1/hurt/frame-02",
+            "Delivery/EnemyMotion/patrol/character-v1/hurt/frame-03",
+            "Delivery/EnemyMotion/patrol/character-v1/hurt/frame-04",
+            "Delivery/EnemyMotion/patrol/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.047368,
+            0.102632,
+            0.165789,
+            0.228947
+          ],
+          "duration": 0.3,
+          "scale": 1.105,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "death",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/patrol/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/patrol/character-v1/death/frame-01",
+            "Delivery/EnemyMotion/patrol/character-v1/death/frame-02",
+            "Delivery/EnemyMotion/patrol/character-v1/death/frame-03",
+            "Delivery/EnemyMotion/patrol/character-v1/death/frame-04"
+          ],
+          "starts": [
+            0.0,
+            0.013636,
+            0.038182,
+            0.073636,
+            0.12
+          ],
+          "duration": 0.24,
+          "scale": 1.105,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": true,
+          "placeholder": false
+        }
+      ]
+    },
+    {
+      "id": "sealer",
+      "baseSprite": "Delivery/Art/sealing-machine-idle",
+      "profileIds": [
+        "sealer",
+        "purple-sealer"
+      ],
+      "placeholder": false,
+      "clips": [
+        {
+          "state": "warning",
+          "attackId": "sealer-shot",
+          "frames": [
+            "Delivery/EnemyMotion/sealer/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/sealer/character-v1/attack/frame-01"
+          ],
+          "starts": [
+            0.0,
+            0.231429
+          ],
+          "duration": 0.9,
+          "scale": 1.028,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "warning",
+          "attackId": "sealer-purple-shot",
+          "frames": [
+            "Delivery/EnemyMotion/sealer/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/sealer/character-v1/attack/frame-01"
+          ],
+          "starts": [
+            0.0,
+            0.231429
+          ],
+          "duration": 0.9,
+          "scale": 1.028,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "active",
+          "attackId": "sealer-shot",
+          "frames": [
+            "Delivery/EnemyMotion/sealer/character-v1/attack/frame-02"
+          ],
+          "starts": [
+            0.0
+          ],
+          "duration": 0.05,
+          "scale": 1.028,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "active",
+          "attackId": "sealer-purple-shot",
+          "frames": [
+            "Delivery/EnemyMotion/sealer/character-v1/attack/frame-02"
+          ],
+          "starts": [
+            0.0
+          ],
+          "duration": 0.05,
+          "scale": 1.028,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "recovery",
+          "attackId": "sealer-shot",
+          "frames": [
+            "Delivery/EnemyMotion/sealer/character-v1/attack/frame-03",
+            "Delivery/EnemyMotion/sealer/character-v1/attack/frame-04",
+            "Delivery/EnemyMotion/sealer/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.446809,
+            1.053191
+          ],
+          "duration": 1.5,
+          "scale": 1.028,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "recovery",
+          "attackId": "sealer-purple-shot",
+          "frames": [
+            "Delivery/EnemyMotion/sealer/character-v1/attack/frame-03",
+            "Delivery/EnemyMotion/sealer/character-v1/attack/frame-04",
+            "Delivery/EnemyMotion/sealer/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.446809,
+            1.053191
+          ],
+          "duration": 1.5,
+          "scale": 1.028,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "idle",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/sealer/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/sealer/character-v1/idle/frame-01",
+            "Delivery/EnemyMotion/sealer/character-v1/idle/frame-02",
+            "Delivery/EnemyMotion/sealer/character-v1/idle/frame-03"
+          ],
+          "starts": [
+            0.0,
+            0.45,
+            0.9,
+            1.35
+          ],
+          "duration": 1.8,
+          "scale": 1.028,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": true,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "spawn",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/sealer/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0
+          ],
+          "duration": 0.2,
+          "scale": 1.028,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "hurt",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/sealer/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/sealer/character-v1/hurt/frame-01",
+            "Delivery/EnemyMotion/sealer/character-v1/hurt/frame-02",
+            "Delivery/EnemyMotion/sealer/character-v1/hurt/frame-03",
+            "Delivery/EnemyMotion/sealer/character-v1/hurt/frame-04",
+            "Delivery/EnemyMotion/sealer/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.015238,
+            0.038095,
+            0.064762,
+            0.095238,
+            0.125714
+          ],
+          "duration": 0.16,
+          "scale": 1.028,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "guard-break",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/sealer/character-v1/hurt/frame-01",
+            "Delivery/EnemyMotion/sealer/character-v1/hurt/frame-02",
+            "Delivery/EnemyMotion/sealer/character-v1/hurt/frame-03",
+            "Delivery/EnemyMotion/sealer/character-v1/hurt/frame-04",
+            "Delivery/EnemyMotion/sealer/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.039474,
+            0.085526,
+            0.138158,
+            0.190789
+          ],
+          "duration": 0.25,
+          "scale": 1.028,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "death",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/sealer/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/sealer/character-v1/death/frame-01",
+            "Delivery/EnemyMotion/sealer/character-v1/death/frame-02",
+            "Delivery/EnemyMotion/sealer/character-v1/death/frame-03",
+            "Delivery/EnemyMotion/sealer/character-v1/death/frame-04"
+          ],
+          "starts": [
+            0.0,
+            0.013636,
+            0.038182,
+            0.073636,
+            0.12
+          ],
+          "duration": 0.24,
+          "scale": 1.028,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": true,
+          "placeholder": false
+        },
+        {
+          "state": "move",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/sealer/character-v1/walk/frame-00",
+            "Delivery/EnemyMotion/sealer/character-v1/walk/frame-01",
+            "Delivery/EnemyMotion/sealer/character-v1/walk/frame-02",
+            "Delivery/EnemyMotion/sealer/character-v1/walk/frame-03",
+            "Delivery/EnemyMotion/sealer/character-v1/walk/frame-04",
+            "Delivery/EnemyMotion/sealer/character-v1/walk/frame-05",
+            "Delivery/EnemyMotion/sealer/character-v1/walk/frame-06",
+            "Delivery/EnemyMotion/sealer/character-v1/walk/frame-07"
+          ],
+          "starts": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7
+          ],
+          "duration": 0.8,
+          "scale": 1.028,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": true,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "turn",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/sealer/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0
+          ],
+          "duration": 0.12,
+          "scale": 1.028,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": true
+        }
+      ]
+    },
+    {
+      "id": "supervisor",
+      "baseSprite": "Delivery/Art/warehouse-supervisor-idle",
+      "profileIds": [
+        "supervisor"
+      ],
+      "placeholder": false,
+      "clips": [
+        {
+          "state": "warning",
+          "attackId": "supervisor-dash",
+          "frames": [
+            "Delivery/EnemyMotion/supervisor/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/supervisor/character-v1/charge/frame-01",
+            "Delivery/EnemyMotion/supervisor/character-v1/charge/frame-02"
+          ],
+          "starts": [
+            0.0,
+            0.237838,
+            0.772973
+          ],
+          "duration": 1.1,
+          "scale": 1.179,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "active",
+          "attackId": "supervisor-dash",
+          "frames": [
+            "Delivery/EnemyMotion/supervisor/character-v1/charge/frame-03",
+            "Delivery/EnemyMotion/supervisor/character-v1/charge/frame-04"
+          ],
+          "starts": [
+            0.0,
+            0.222222
+          ],
+          "duration": 0.5,
+          "scale": 1.179,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "recovery",
+          "attackId": "supervisor-dash",
+          "frames": [
+            "Delivery/EnemyMotion/supervisor/character-v1/charge/frame-05",
+            "Delivery/EnemyMotion/supervisor/character-v1/charge/frame-06",
+            "Delivery/EnemyMotion/supervisor/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.394872,
+            0.817949
+          ],
+          "duration": 1.1,
+          "scale": 1.179,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "warning",
+          "attackId": "supervisor-pulse",
+          "frames": [
+            "Delivery/EnemyMotion/supervisor/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/supervisor/character-v1/attack/frame-01"
+          ],
+          "starts": [
+            0.0,
+            0.231429
+          ],
+          "duration": 0.9,
+          "scale": 1.179,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "active",
+          "attackId": "supervisor-pulse",
+          "frames": [
+            "Delivery/EnemyMotion/supervisor/character-v1/attack/frame-02"
+          ],
+          "starts": [
+            0.0
+          ],
+          "duration": 0.05,
+          "scale": 1.179,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "recovery",
+          "attackId": "supervisor-pulse",
+          "frames": [
+            "Delivery/EnemyMotion/supervisor/character-v1/attack/frame-03",
+            "Delivery/EnemyMotion/supervisor/character-v1/attack/frame-04",
+            "Delivery/EnemyMotion/supervisor/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.32766,
+            0.77234
+          ],
+          "duration": 1.1,
+          "scale": 1.179,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "spawn",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/supervisor/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0
+          ],
+          "duration": 0.2,
+          "scale": 1.179,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "idle",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/supervisor/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/supervisor/character-v1/idle/frame-01",
+            "Delivery/EnemyMotion/supervisor/character-v1/idle/frame-02",
+            "Delivery/EnemyMotion/supervisor/character-v1/idle/frame-03"
+          ],
+          "starts": [
+            0.0,
+            0.45,
+            0.9,
+            1.35
+          ],
+          "duration": 1.8,
+          "scale": 1.179,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": true,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "hurt",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/supervisor/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/supervisor/character-v1/hurt/frame-01",
+            "Delivery/EnemyMotion/supervisor/character-v1/hurt/frame-02",
+            "Delivery/EnemyMotion/supervisor/character-v1/hurt/frame-03",
+            "Delivery/EnemyMotion/supervisor/character-v1/hurt/frame-04",
+            "Delivery/EnemyMotion/supervisor/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.015238,
+            0.038095,
+            0.064762,
+            0.095238,
+            0.125714
+          ],
+          "duration": 0.16,
+          "scale": 1.179,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "guard-break",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/supervisor/character-v1/hurt/frame-01",
+            "Delivery/EnemyMotion/supervisor/character-v1/hurt/frame-02",
+            "Delivery/EnemyMotion/supervisor/character-v1/hurt/frame-03",
+            "Delivery/EnemyMotion/supervisor/character-v1/hurt/frame-04",
+            "Delivery/EnemyMotion/supervisor/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.039474,
+            0.085526,
+            0.138158,
+            0.190789
+          ],
+          "duration": 0.25,
+          "scale": 1.179,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "absorbed",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/supervisor/character-v1/hurt/frame-01",
+            "Delivery/EnemyMotion/supervisor/character-v1/hurt/frame-02",
+            "Delivery/EnemyMotion/supervisor/character-v1/hurt/frame-03",
+            "Delivery/EnemyMotion/supervisor/character-v1/hurt/frame-04",
+            "Delivery/EnemyMotion/supervisor/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.047368,
+            0.102632,
+            0.165789,
+            0.228947
+          ],
+          "duration": 0.3,
+          "scale": 1.179,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "death",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/supervisor/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/supervisor/character-v1/death/frame-01",
+            "Delivery/EnemyMotion/supervisor/character-v1/death/frame-02",
+            "Delivery/EnemyMotion/supervisor/character-v1/death/frame-03",
+            "Delivery/EnemyMotion/supervisor/character-v1/death/frame-04"
+          ],
+          "starts": [
+            0.0,
+            0.013636,
+            0.038182,
+            0.073636,
+            0.12
+          ],
+          "duration": 0.24,
+          "scale": 1.179,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": true,
+          "placeholder": false
+        },
+        {
+          "state": "move",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/supervisor/character-v1/walk/frame-00",
+            "Delivery/EnemyMotion/supervisor/character-v1/walk/frame-01",
+            "Delivery/EnemyMotion/supervisor/character-v1/walk/frame-02",
+            "Delivery/EnemyMotion/supervisor/character-v1/walk/frame-03",
+            "Delivery/EnemyMotion/supervisor/character-v1/walk/frame-04",
+            "Delivery/EnemyMotion/supervisor/character-v1/walk/frame-05",
+            "Delivery/EnemyMotion/supervisor/character-v1/walk/frame-06",
+            "Delivery/EnemyMotion/supervisor/character-v1/walk/frame-07"
+          ],
+          "starts": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7
+          ],
+          "duration": 0.8,
+          "scale": 1.179,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": true,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "turn",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/supervisor/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0
+          ],
+          "duration": 0.12,
+          "scale": 1.179,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": true
+        }
+      ]
+    },
+    {
+      "id": "int077-load-clamp",
+      "baseSprite": "Delivery/EnemyMotion/int077-load-clamp/idle/frame-00",
+      "profileIds": [
+        "int077-load-clamp"
+      ],
+      "placeholder": false,
+      "clips": [
+        {
+          "state": "warning",
+          "attackId": "int077-clamp-pulse",
+          "frames": [
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/attack/frame-01"
+          ],
+          "starts": [
+            0.0,
+            0.257143
+          ],
+          "duration": 1.0,
+          "scale": 0.838,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "active",
+          "attackId": "int077-clamp-pulse",
+          "frames": [
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/attack/frame-02"
+          ],
+          "starts": [
+            0.0
+          ],
+          "duration": 0.05,
+          "scale": 0.838,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "recovery",
+          "attackId": "int077-clamp-pulse",
+          "frames": [
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/attack/frame-03",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/attack/frame-04",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.446809,
+            1.053191
+          ],
+          "duration": 1.5,
+          "scale": 0.838,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "spawn",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0
+          ],
+          "duration": 0.2,
+          "scale": 0.838,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "idle",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/idle/frame-01",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/idle/frame-02",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/idle/frame-03"
+          ],
+          "starts": [
+            0.0,
+            0.45,
+            0.9,
+            1.35
+          ],
+          "duration": 1.8,
+          "scale": 0.838,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": true,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "hurt",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/hurt/frame-01",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/hurt/frame-02",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/hurt/frame-03",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/hurt/frame-04",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.015238,
+            0.038095,
+            0.064762,
+            0.095238,
+            0.125714
+          ],
+          "duration": 0.16,
+          "scale": 0.838,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "guard-break",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/hurt/frame-01",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/hurt/frame-02",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/hurt/frame-03",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/hurt/frame-04",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.039474,
+            0.085526,
+            0.138158,
+            0.190789
+          ],
+          "duration": 0.25,
+          "scale": 0.838,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "death",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/death/frame-01",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/death/frame-02",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/death/frame-03",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/death/frame-04"
+          ],
+          "starts": [
+            0.0,
+            0.013636,
+            0.038182,
+            0.073636,
+            0.12
+          ],
+          "duration": 0.24,
+          "scale": 0.838,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": true,
+          "placeholder": false
+        },
+        {
+          "state": "move",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/walk/frame-00",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/walk/frame-01",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/walk/frame-02",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/walk/frame-03",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/walk/frame-04",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/walk/frame-05",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/walk/frame-06",
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/walk/frame-07"
+          ],
+          "starts": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7
+          ],
+          "duration": 0.8,
+          "scale": 0.838,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": true,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "turn",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-load-clamp/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0
+          ],
+          "duration": 0.12,
+          "scale": 0.838,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": true
+        }
+      ]
+    },
+    {
+      "id": "int077-pressure-mailer",
+      "baseSprite": "Delivery/EnemyMotion/int077-pressure-mailer/idle/frame-00",
+      "profileIds": [
+        "int077-pressure-mailer"
+      ],
+      "placeholder": false,
+      "clips": [
+        {
+          "state": "warning",
+          "attackId": "int077-pressure-shot",
+          "frames": [
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/attack/frame-01"
+          ],
+          "starts": [
+            0.0,
+            0.282857
+          ],
+          "duration": 1.1,
+          "scale": 0.867,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "active",
+          "attackId": "int077-pressure-shot",
+          "frames": [
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/attack/frame-02"
+          ],
+          "starts": [
+            0.0
+          ],
+          "duration": 0.05,
+          "scale": 0.867,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "recovery",
+          "attackId": "int077-pressure-shot",
+          "frames": [
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/attack/frame-03",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/attack/frame-04",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.506383,
+            1.193617
+          ],
+          "duration": 1.7,
+          "scale": 0.867,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "idle",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/idle/frame-01",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/idle/frame-02",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/idle/frame-03"
+          ],
+          "starts": [
+            0.0,
+            0.45,
+            0.9,
+            1.35
+          ],
+          "duration": 1.8,
+          "scale": 0.867,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": true,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "spawn",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0
+          ],
+          "duration": 0.2,
+          "scale": 0.867,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "hurt",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/hurt/frame-01",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/hurt/frame-02",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/hurt/frame-03",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/hurt/frame-04",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.015238,
+            0.038095,
+            0.064762,
+            0.095238,
+            0.125714
+          ],
+          "duration": 0.16,
+          "scale": 0.867,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "guard-break",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/hurt/frame-01",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/hurt/frame-02",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/hurt/frame-03",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/hurt/frame-04",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.039474,
+            0.085526,
+            0.138158,
+            0.190789
+          ],
+          "duration": 0.25,
+          "scale": 0.867,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "death",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/death/frame-01",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/death/frame-02",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/death/frame-03",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/death/frame-04"
+          ],
+          "starts": [
+            0.0,
+            0.013636,
+            0.038182,
+            0.073636,
+            0.12
+          ],
+          "duration": 0.24,
+          "scale": 0.867,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": true,
+          "placeholder": false
+        },
+        {
+          "state": "move",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/walk/frame-00",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/walk/frame-01",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/walk/frame-02",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/walk/frame-03",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/walk/frame-04",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/walk/frame-05",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/walk/frame-06",
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/walk/frame-07"
+          ],
+          "starts": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7
+          ],
+          "duration": 0.8,
+          "scale": 0.867,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": true,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "turn",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0
+          ],
+          "duration": 0.12,
+          "scale": 0.867,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": true
+        }
+      ]
+    },
+    {
+      "id": "int077-sorting-rotor",
+      "baseSprite": "Delivery/EnemyMotion/int077-sorting-rotor/idle/frame-00",
+      "profileIds": [
+        "int077-sorting-rotor"
+      ],
+      "placeholder": false,
+      "clips": [
+        {
+          "state": "warning",
+          "attackId": "int077-rotor-lateral",
+          "frames": [
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/lateral/frame-01",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/lateral/frame-02"
+          ],
+          "starts": [
+            0.0,
+            0.151351,
+            0.491892
+          ],
+          "duration": 0.7,
+          "scale": 1.07,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "active",
+          "attackId": "int077-rotor-lateral",
+          "frames": [
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/lateral/frame-03",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/lateral/frame-04",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/lateral/frame-05"
+          ],
+          "starts": [
+            0.0,
+            0.1,
+            0.225
+          ],
+          "duration": 0.4,
+          "scale": 1.07,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "recovery",
+          "attackId": "int077-rotor-lateral",
+          "frames": [
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/lateral/frame-06",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.12
+          ],
+          "duration": 0.2,
+          "scale": 1.07,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "warning",
+          "attackId": "int077-rotor-pulse",
+          "frames": [
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/attack/frame-01"
+          ],
+          "starts": [
+            0.0,
+            0.231429
+          ],
+          "duration": 0.9,
+          "scale": 1.07,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "active",
+          "attackId": "int077-rotor-pulse",
+          "frames": [
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/attack/frame-02"
+          ],
+          "starts": [
+            0.0
+          ],
+          "duration": 0.05,
+          "scale": 1.07,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "recovery",
+          "attackId": "int077-rotor-pulse",
+          "frames": [
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/attack/frame-03",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/attack/frame-04",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.476596,
+            1.123404
+          ],
+          "duration": 1.6,
+          "scale": 1.07,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "idle",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/idle/frame-01",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/idle/frame-02",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/idle/frame-03"
+          ],
+          "starts": [
+            0.0,
+            0.45,
+            0.9,
+            1.35
+          ],
+          "duration": 1.8,
+          "scale": 1.07,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": true,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "spawn",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0
+          ],
+          "duration": 0.2,
+          "scale": 1.07,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "hurt",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/hurt/frame-01",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/hurt/frame-02",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/hurt/frame-03",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/hurt/frame-04",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.015238,
+            0.038095,
+            0.064762,
+            0.095238,
+            0.125714
+          ],
+          "duration": 0.16,
+          "scale": 1.07,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "guard-break",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/hurt/frame-01",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/hurt/frame-02",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/hurt/frame-03",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/hurt/frame-04",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0.0,
+            0.039474,
+            0.085526,
+            0.138158,
+            0.190789
+          ],
+          "duration": 0.25,
+          "scale": 1.07,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "death",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/idle/frame-00",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/death/frame-01",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/death/frame-02",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/death/frame-03",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/death/frame-04"
+          ],
+          "starts": [
+            0.0,
+            0.013636,
+            0.038182,
+            0.073636,
+            0.12
+          ],
+          "duration": 0.24,
+          "scale": 1.07,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": true,
+          "placeholder": false
+        },
+        {
+          "state": "move",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/walk/frame-00",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/walk/frame-01",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/walk/frame-02",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/walk/frame-03",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/walk/frame-04",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/walk/frame-05",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/walk/frame-06",
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/walk/frame-07"
+          ],
+          "starts": [
+            0.0,
+            0.1,
+            0.2,
+            0.3,
+            0.4,
+            0.5,
+            0.6,
+            0.7
+          ],
+          "duration": 0.8,
+          "scale": 1.07,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": true,
+          "hideAfter": false,
+          "placeholder": false
+        },
+        {
+          "state": "turn",
+          "attackId": "",
+          "frames": [
+            "Delivery/EnemyMotion/int077-sorting-rotor/character-v1/idle/frame-00"
+          ],
+          "starts": [
+            0
+          ],
+          "duration": 0.12,
+          "scale": 1.07,
+          "offset": {
+            "x": 0,
+            "y": 0
+          },
+          "facing": "mirror",
+          "loop": false,
+          "hideAfter": false,
+          "placeholder": true
+        }
+      ]
+    }
+  ],
+  "launchBridge": {
+    "frames": [
+      "Delivery/EnemyMotion/SharedFx/muzzle-link/frame-00",
+      "Delivery/EnemyMotion/SharedFx/muzzle-link/frame-01",
+      "Delivery/EnemyMotion/SharedFx/muzzle-link/frame-02"
+    ],
+    "starts": [
+      0.0,
+      0.03,
+      0.06
+    ],
+    "duration": 0.09,
+    "alphas": [
+      0.55,
+      0.35,
+      0.12
+    ],
+    "span": 2.24,
+    "red": {
+      "r": 1,
+      "g": 0.25,
+      "b": 0.2,
+      "a": 1
+    },
+    "purple": {
+      "r": 0.65,
+      "g": 0.25,
+      "b": 0.9,
+      "a": 1
+    }
+  },
+  "anchors": [
+    {
+      "resource": "Delivery/EnemyMotion/sealer/character-v1/attack/frame-02",
+      "muzzle": {
+        "x": 1.11,
+        "y": 2.39
+      }
+    },
+    {
+      "resource": "Delivery/EnemyMotion/int077-pressure-mailer/character-v1/attack/frame-02",
+      "muzzle": {
+        "x": 2.1,
+        "y": 2.69
+      }
+    }
+  ]
+}

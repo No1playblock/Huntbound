@@ -1,0 +1,32 @@
+{
+  "assets": [
+    {
+      "id": "int076-record11d-interrupted-folder",
+      "resource": "Delivery/UiKitV3/UX029/Record11D/interrupted-folder",
+      "width": 1526,
+      "height": 878,
+      "left": 215,
+      "top": 145,
+      "right": 535,
+      "bottom": 55
+    },
+    {
+      "id": "int076-record11d-seal-record",
+      "resource": "Delivery/UiKitV3/UX029/Record11D/seal-record",
+      "width": 376,
+      "height": 88
+    },
+    {
+      "id": "int076-record11d-icon-warning-ink",
+      "resource": "Delivery/UiKitV3/UX029/Record11D/icon-warning-ink",
+      "width": 110,
+      "height": 101
+    },
+    {
+      "id": "int076-record11d-entry",
+      "resource": "Delivery/UiKitV3/UX029/Materials03/source-row-normal",
+      "width": 436,
+      "height": 71
+    }
+  ]
+}

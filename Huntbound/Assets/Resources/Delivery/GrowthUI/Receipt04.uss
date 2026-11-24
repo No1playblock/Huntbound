@@ -1,0 +1,81 @@
+.receipt04 {
+    position: absolute; left: 0; top: 0; right: 0; bottom: 0;
+    overflow: hidden; color: #342318;
+}
+.receipt04-canvas { position: absolute; width: 1920px; height: 1080px; transform-origin: 50% 50%; }
+.receipt04-perimeter { position: absolute; left: 8px; top: 8px; width: 1904px; height: 1064px; }
+.receipt04-logo { position: absolute; left: 66px; top: 24px; width: 98px; height: 65px; }
+.receipt04-clip-left, .receipt04-clip-right { position: absolute; top: 186px; width: 101px; height: 100px; }
+.receipt04-clip-left { left: 485px; }
+.receipt04-clip-right { right: 480px; }
+.receipt04-title, .receipt04-chapter, .receipt04-status, .receipt04-rewards-title, .receipt04-chapter-label, .receipt04-rewards-label {
+    position: absolute; margin: 0; padding: 0; -unity-text-align: middle-center;
+    -unity-font-style: bold; overflow: hidden;
+}
+.receipt04-title { left: 510px; right: 510px; top: 55px; height: 119px; font-size: 71px; color: #ffe5a7; }
+.receipt04-chapter { left: 741px; top: 174px; width: 435px; height: 60px; }
+.receipt04-chapter-label { left: 24px; right: 24px; top: 0; bottom: 0; font-size: 28px; }
+.receipt04-paper { position: absolute; left: 311px; top: 230px; width: 1294px; height: 750px; }
+.receipt04-postmark { position: absolute; left: 184px; top: 77px; width: 270px; height: 143px; }
+.receipt04-stamp { position: absolute; left: 492px; top: 47px; width: 321px; height: 145px; }
+.receipt04-status { left: 28px; right: 28px; top: 16px; bottom: 16px; color: #873a27; font-size: 44px; rotate: -8deg; }
+.receipt04-branch { position: absolute; left: 819px; top: 60px; width: 312px; height: 152px; }
+.receipt04-rewards-title { left: 380px; top: 196px; width: 523px; height: 100px; }
+.receipt04-rewards-label { left: 76px; right: 76px; top: 4px; bottom: 14px; font-size: 40px; }
+.receipt04-items {
+    position: absolute; left: 108px; right: 108px; top: 296px; height: 228px; flex-direction: row;
+    justify-content: center; align-items: stretch;
+}
+.receipt04-item {
+    position: relative; height: 100%; min-width: 0; max-width: 508px; flex-grow: 1; flex-basis: 0;
+    margin: 0 10px; padding: 0; color: #fff0cf; overflow: hidden;
+}
+.receipt04-item-icon { position: absolute; left: 28px; top: 22px; width: 30%; height: 78%; }
+.receipt04-item-name, .receipt04-item-quantity, .receipt04-action-label { margin: 0; padding: 0; overflow: hidden; }
+.receipt04-item-name { position: absolute; left: 41%; right: 28px; top: 28px; height: 80px; font-size: 36px; white-space: normal; -unity-text-align: middle-left; }
+.receipt04-item-count { position: absolute; left: 41%; width: 35%; top: 112px; height: 56px; }
+.receipt04-item-quantity { position: absolute; left: 19px; right: 19px; top: 6px; bottom: 6px; color: #2b2118; font-size: 36px; -unity-text-align: middle-center; }
+.receipt04-action {
+    position: absolute; margin: 0; padding: 0 22px; flex-direction: row; justify-content: center; align-items: center;
+    top: 556px; height: 128px; color: #fff0cf; overflow: hidden;
+}
+.receipt04-action-label { font-size: 35px; -unity-text-align: middle-center; }
+.receipt04-action-icon { width: 72px; height: 54px; margin-right: 16px; }
+.receipt04-route-first { left: 152px; width: 461px; }
+.receipt04-route-repeat { left: 367px; width: 562px; }
+.receipt04-upgrade { left: 658px; width: 486px; }
+.receipt04-history { left: 31px; top: 694px; width: 217px; height: 48px; }
+.receipt04-close { right: 31px; top: 694px; width: 170px; height: 48px; }
+.receipt04-history .receipt04-action-label, .receipt04-close .receipt04-action-label { font-size: 21px; }
+.receipt04-markup-action-icon { position: absolute; left: 33px; top: 26%; width: 61px; height: 50%; }
+
+/* Shared by the editable receipt and its runtime data binding. New reward rows
+   grow inside the existing paper viewport instead of painting over its actions. */
+.receipt04-authored-rewards {
+    width: 100%; min-width: 0; flex-shrink: 0;
+    flex-direction: row; flex-wrap: wrap; justify-content: center; align-items: stretch;
+}
+.preview-canvas .receipt04-authored-reward {
+    position: relative; width: 509px; min-width: 0; min-height: 221px; height: auto;
+    flex-shrink: 0; flex-direction: row; align-items: center;
+    margin: 0 20px 7px; padding: 24px 30px;
+}
+.receipt04-authored-icon { position: relative; width: 153px; height: 151px; flex-shrink: 0; margin-right: 30px; }
+.receipt04-authored-copy { min-width: 0; flex-grow: 1; flex-basis: 0; align-items: stretch; justify-content: center; }
+.receipt04-authored-name, .receipt04-authored-quantity {
+    position: relative; margin: 0; padding: 0; height: auto; white-space: normal;
+    -unity-text-align: middle-left;
+}
+.receipt04-authored-name { min-height: 65px; font-size: 34px; }
+.receipt04-authored-quantity {
+    align-self: center; min-width: 152px; max-width: 100%; min-height: 56px;
+    padding: 4px 12px; font-size: 29px; color: #302416; -unity-text-align: middle-center;
+    background-image: resource("Delivery/UiKitV3/UX029/Receipt04/count-chip");
+    background-size: 100% 100%; -unity-slice-left: 24; -unity-slice-right: 24;
+}
+.receipt04-no-action-icon > .receipt04-markup-action-icon { display: none; }
+
+/* The authoring document represents an already-paid receipt by default. Only
+   an explicit authoring state or an actual runtime ActionButton reveals this action. */
+.receipt04-authored-close { display: none; }
+.preview-receipt-action .receipt04-authored-close { display: flex; }

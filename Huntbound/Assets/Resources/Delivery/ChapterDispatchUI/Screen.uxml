@@ -1,0 +1,20 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <ui:Style src="ChapterDispatch.uss" />
+  <ui:VisualElement name="chapterDispatchOverlay" class="chapter-overlay" tabindex="0">
+    <ui:VisualElement name="chapterDispatchPanel" class="chapter-panel">
+      <ui:Label name="chapterHeading" class="chapter-title" />
+      <ui:VisualElement class="chapter-columns">
+        <ui:VisualElement class="chapter-journey-column">
+          <ui:ScrollView name="chapterOffers" class="chapter-offers" mode="Vertical" />
+        </ui:VisualElement>
+        <ui:VisualElement class="chapter-detail-card">
+          <ui:ScrollView name="chapterBody" class="chapter-body" mode="Vertical" />
+          <ui:Button name="chapterWalletToggle" class="chapter-button chapter-wallet-toggle" />
+          <ui:ScrollView name="chapterMaterials" class="chapter-materials" mode="Vertical" />
+          <ui:VisualElement name="chapterActions" class="chapter-actions" />
+        </ui:VisualElement>
+      </ui:VisualElement>
+      <ui:Label name="chapterStatus" class="chapter-status" />
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>

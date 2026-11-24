@@ -1,0 +1,58 @@
+/* Editable authoring documents use the project's 1920 × 1080 reference canvas. */
+.preview-canvas {
+    position: relative;
+    flex-shrink: 0;
+    width: 1920px;
+    height: 1080px;
+    overflow: hidden;
+    background-color: #131922;
+    color: #f0e1bd;
+    -unity-font: resource("HuntExpansion/Fonts/NanumGothic-Regular");
+}
+.preview-art, .preview-icon {
+    background-size: contain;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+.preview-canvas > #background {
+    background-size: cover;
+}
+.preview-floor {
+    background-size: cover;
+}
+.preview-title,
+.preview-text,
+.preview-ink,
+.preview-button {
+    margin: 0;
+    padding: 0;
+    white-space: normal;
+    -unity-text-align: middle-center;
+}
+.preview-title {
+    color: #f6e4b5;
+    -unity-font-style: bold;
+    -unity-text-outline-width: 1px;
+    -unity-text-outline-color: #281b13;
+}
+.preview-text {
+    color: #f0e1bd;
+}
+.preview-ink {
+    color: #352617;
+    -unity-font-style: bold;
+}
+.preview-button {
+    color: #f5e6bc;
+    border-width: 0;
+    background-color: transparent;
+    -unity-font-style: bold;
+}
+.preview-canvas .hub-control {
+    -unity-background-image-tint-color: white;
+}
+.preview-canvas .hud08-canvas .approved-health,
+.preview-canvas .hud08-canvas .approved-objective,
+.preview-canvas .hud08-canvas #deliveryPhase {
+    -unity-font: resource("HuntExpansion/Fonts/NanumGothic-Regular");
+}

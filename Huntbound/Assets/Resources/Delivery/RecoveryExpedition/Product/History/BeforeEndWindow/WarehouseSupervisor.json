@@ -1,0 +1,56 @@
+{
+  "sprite": "Delivery/Art/warehouse-supervisor-idle",
+  "displayName": "창고 감독기",
+  "note": "감독기 · 보라 돌진 흡수 / 빨강 충격파 회피·이탈",
+  "scale": 0.3,
+  "shadowSize": {
+    "x": 2.3,
+    "y": 0.6
+  },
+  "signalLift": 1.9,
+  "pulseWarning": "빨강 충격파 · 회피 또는 반경 밖으로",
+  "dashWarning": "보라 돌진 · 닿기 직전 흡수 가능",
+  "recoveryText": "감독기 회수 중 · 반격 기회",
+  "rest": 1.1,
+  "pattern": [
+    "supervisor-pulse",
+    "supervisor-dash"
+  ],
+  "attacks": [
+    {
+      "id": "supervisor-dash",
+      "kind": "dash",
+      "absorbable": true,
+      "resendId": "patrol-dash",
+      "signalStyleId": "absorbable",
+      "warningSeconds": 1.1,
+      "duration": 0.5,
+      "distance": 5,
+      "width": 0.4,
+      "damage": 18
+    },
+    {
+      "id": "supervisor-pulse",
+      "kind": "pulse",
+      "absorbable": false,
+      "resendId": "",
+      "signalStyleId": "danger",
+      "warningSeconds": 0.9,
+      "duration": 0.05,
+      "radius": 2,
+      "damage": 18
+    }
+  ],
+  "warningPoses": [
+    {
+      "attackId": "supervisor-dash",
+      "sprite": "Delivery/Art/warehouse-supervisor-dash-windup",
+      "signalLift": 1.75
+    },
+    {
+      "attackId": "supervisor-pulse",
+      "sprite": "Delivery/Art/warehouse-supervisor-pulse-windup",
+      "signalLift": 2.5
+    }
+  ]
+}

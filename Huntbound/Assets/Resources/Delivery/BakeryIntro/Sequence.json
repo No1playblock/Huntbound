@@ -1,0 +1,26 @@
+{
+  "room": "BAK_T01",
+  "scale": 0.3,
+  "patrolEnter": 5.4,
+  "patrolStop": 6.0,
+  "patrolOffset": 1.5,
+  "duration": 6.5,
+  "sack": "Delivery/BakeryIntro/Art/sack-recovered",
+  "skip": "건너뛰기",
+  "speaker": "렘",
+  "objective": "파란 차양의 제빵소로 가기",
+  "secondary": "길을 막는 회수 순찰기 제압",
+  "waiting": "손을 떼면 조작 시작\n이전 누름은 공격·회피·흡수에\n쓰이지 않습니다.",
+  "panel": "Delivery/GrowthUI/Art/panel-metal",
+  "button": "Delivery/GrowthUI/Art/button-normal",
+  "poses": [
+    {"at":0,"sprite":"Delivery/BakeryIntro/Art/discovery"},
+    {"at":0.7,"sprite":"Delivery/BakeryIntro/Art/01-reach"},
+    {"at":1.1,"sprite":"Delivery/BakeryIntro/Art/02-latched"},
+    {"at":1.6,"sprite":"Delivery/BakeryIntro/Art/03-pull-start"},
+    {"at":2.1,"sprite":"Delivery/BakeryIntro/Art/04-low-drag"},
+    {"at":2.5,"sprite":"Delivery/BakeryIntro/Art/05-set-down","line":"더 젖기 전에."},
+    {"at":3.6,"sprite":"Delivery/BakeryIntro/Art/06-clue-look","line":"파란 차양… 저기네."},
+    {"at":5.4,"sprite":"Delivery/BakeryIntro/Art/ready-group"}
+  ]
+}

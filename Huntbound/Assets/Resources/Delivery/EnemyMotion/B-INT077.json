@@ -1,0 +1,359 @@
+{
+  "supplySkip": "보급 지나가기",
+  "buffs": [
+    {
+      "title": "이번 출정 기본 HP 피해 +20%",
+      "id": "REM_B_TEMP_BASIC"
+    },
+    {
+      "title": "이번 출정 기본 가드 피해 +25%",
+      "id": "REM_B_TEMP_GUARD"
+    },
+    {
+      "title": "이번 출정 돌진 재발송 HP 피해 +20%",
+      "id": "REM_B_TEMP_RESEND"
+    },
+    {
+      "title": "이번 출정 최대 HP +20%",
+      "id": "REM_B_TEMP_HEALTH"
+    }
+  ],
+  "route": {
+    "generatorVersion": 1,
+    "contentVersion": 1,
+    "bossNode": "REM_B1_BOSS",
+    "schemaVersion": 1,
+    "startNode": "REM_B1_START",
+    "id": "REM_B_T1_ROUTE",
+    "approaches": [
+      "REM_B1_APPROACH_P",
+      "REM_B1_APPROACH_M",
+      "REM_B1_APPROACH_S"
+    ],
+    "nodes": [
+      {
+        "encounter": "REM_B_E_START",
+        "id": "REM_B1_START",
+        "kind": 0,
+        "healBasisPoints": 0
+      },
+      {
+        "encounter": "",
+        "id": "REM_B1_REST_EARLY",
+        "kind": 1,
+        "healBasisPoints": 3000
+      },
+      {
+        "encounter": "REM_B_E_RISK",
+        "id": "REM_B1_RISK_EARLY",
+        "kind": 0,
+        "healBasisPoints": 0
+      },
+      {
+        "encounter": "REM_B_E_MIX",
+        "id": "REM_B1_FIGHT_AFTER_REST",
+        "kind": 0,
+        "healBasisPoints": 0
+      },
+      {
+        "encounter": "",
+        "id": "REM_B1_REST_LATE",
+        "kind": 1,
+        "healBasisPoints": 1000
+      },
+      {
+        "encounter": "REM_B_E_PATROLS",
+        "id": "REM_B1_APPROACH_P",
+        "kind": 0,
+        "healBasisPoints": 0
+      },
+      {
+        "encounter": "REM_B_E_MIX",
+        "id": "REM_B1_APPROACH_M",
+        "kind": 0,
+        "healBasisPoints": 0
+      },
+      {
+        "encounter": "REM_B_E_SEALERS",
+        "id": "REM_B1_APPROACH_S",
+        "kind": 0,
+        "healBasisPoints": 0
+      },
+      {
+        "encounter": "REM_B_E_BOSS",
+        "id": "REM_B1_BOSS",
+        "kind": 2,
+        "healBasisPoints": 0
+      }
+    ],
+    "buffs": [
+      {
+        "effect": 0,
+        "basisPoints": 2000,
+        "id": "REM_B_TEMP_BASIC"
+      },
+      {
+        "effect": 1,
+        "basisPoints": 2500,
+        "id": "REM_B_TEMP_GUARD"
+      },
+      {
+        "effect": 2,
+        "basisPoints": 2000,
+        "id": "REM_B_TEMP_RESEND"
+      },
+      {
+        "effect": 3,
+        "basisPoints": 2000,
+        "id": "REM_B_TEMP_HEALTH"
+      }
+    ],
+    "branches": [
+      {
+        "id": "safe",
+        "nodes": [
+          "REM_B1_REST_EARLY",
+          "REM_B1_FIGHT_AFTER_REST"
+        ]
+      },
+      {
+        "id": "risk",
+        "nodes": [
+          "REM_B1_RISK_EARLY",
+          "REM_B1_REST_LATE"
+        ]
+      }
+    ],
+    "storedActions": [
+      "patrol-dash",
+      "seal-return"
+    ],
+    "offerCount": 3
+  },
+  "nodes": [
+    {
+      "x": 0,
+      "id": "REM_B1_START",
+      "y": 0,
+      "title": "반송품 입구",
+      "environment": "Delivery/RecoveryExpedition/Product/Environment/Melee"
+    },
+    {
+      "x": 1,
+      "id": "REM_B1_REST_EARLY",
+      "y": 1,
+      "title": "앞 보급",
+      "environment": "Delivery/RecoveryExpedition/Product/Environment/Entry"
+    },
+    {
+      "x": 1,
+      "id": "REM_B1_RISK_EARLY",
+      "y": -1,
+      "title": "위험 회수",
+      "environment": "Delivery/RecoveryExpedition/Product/Environment/Inspect"
+    },
+    {
+      "x": 2,
+      "id": "REM_B1_FIGHT_AFTER_REST",
+      "y": 1,
+      "title": "하역 통로",
+      "environment": "Delivery/RecoveryExpedition/Product/Environment/Mixed"
+    },
+    {
+      "x": 2,
+      "id": "REM_B1_REST_LATE",
+      "y": -1,
+      "title": "뒤 보급",
+      "environment": "Delivery/RecoveryExpedition/Product/Environment/Entry"
+    },
+    {
+      "x": 3,
+      "id": "REM_B1_APPROACH_P",
+      "y": 1,
+      "title": "순찰 경로",
+      "environment": "Delivery/RecoveryExpedition/Product/Environment/Melee"
+    },
+    {
+      "x": 3,
+      "id": "REM_B1_APPROACH_M",
+      "y": 0,
+      "title": "혼합 경로",
+      "environment": "Delivery/RecoveryExpedition/Product/Environment/Mixed"
+    },
+    {
+      "x": 3,
+      "id": "REM_B1_APPROACH_S",
+      "y": -1,
+      "title": "봉인 경로",
+      "environment": "Delivery/RecoveryExpedition/Product/Environment/Mixed"
+    },
+    {
+      "x": 4,
+      "id": "REM_B1_BOSS",
+      "y": 0,
+      "title": "회수 감독기",
+      "environment": "Delivery/RecoveryExpedition/Product/Environment/Boss"
+    }
+  ],
+  "supplyUse": "보급 받기",
+  "encounters": [
+    {
+      "enemies": [
+        {
+          "role": "patrol",
+          "position": {
+            "x": 1,
+            "y": 0
+          }
+        }
+      ],
+      "health": 48,
+      "environment": "Delivery/RecoveryExpedition/Product/Environment/Melee",
+      "id": "REM_B_E_START",
+      "guard": 12,
+      "firstDelay": 1.6,
+      "delaySpacing": 1.2
+    },
+    {
+      "enemies": [
+        {
+          "role": "patrol",
+          "position": {
+            "x": -0.3,
+            "y": 1
+          }
+        },
+        {
+          "role": "patrol",
+          "position": {
+            "x": 1.5,
+            "y": -1.1
+          }
+        },
+        {
+          "role": "red",
+          "position": {
+            "x": 3,
+            "y": 0.6
+          }
+        }
+      ],
+      "health": 48,
+      "environment": "Delivery/RecoveryExpedition/Product/Environment/Inspect",
+      "id": "REM_B_E_RISK",
+      "guard": 12,
+      "firstDelay": 1.6,
+      "delaySpacing": 1.2
+    },
+    {
+      "enemies": [
+        {
+          "role": "patrol",
+          "position": {
+            "x": -0.3,
+            "y": 0.8
+          }
+        },
+        {
+          "role": "purple",
+          "position": {
+            "x": 2.8,
+            "y": -0.8
+          }
+        }
+      ],
+      "health": 48,
+      "environment": "Delivery/RecoveryExpedition/Product/Environment/Mixed",
+      "id": "REM_B_E_MIX",
+      "guard": 12,
+      "firstDelay": 1.6,
+      "delaySpacing": 1.2
+    },
+    {
+      "enemies": [
+        {
+          "role": "int077-sorting-rotor",
+          "position": {
+            "x": -0.2,
+            "y": 1.2
+          }
+        },
+        {
+          "role": "patrol",
+          "position": {
+            "x": 2.4,
+            "y": -1
+          }
+        }
+      ],
+      "health": 48,
+      "environment": "Delivery/RecoveryExpedition/Product/Environment/Melee",
+      "id": "REM_B_E_PATROLS",
+      "guard": 12,
+      "firstDelay": 1.6,
+      "delaySpacing": 1.2
+    },
+    {
+      "enemies": [
+        {
+          "role": "purple",
+          "position": {
+            "x": 2.4,
+            "y": 1.1
+          }
+        },
+        {
+          "role": "red",
+          "position": {
+            "x": 2.8,
+            "y": -1.1
+          }
+        }
+      ],
+      "health": 48,
+      "environment": "Delivery/RecoveryExpedition/Product/Environment/Mixed",
+      "id": "REM_B_E_SEALERS",
+      "guard": 12,
+      "firstDelay": 1.6,
+      "delaySpacing": 1.2
+    },
+    {
+      "enemies": [
+        {
+          "role": "supervisor",
+          "position": {
+            "x": 0.8,
+            "y": 0
+          }
+        }
+      ],
+      "health": 120,
+      "environment": "Delivery/RecoveryExpedition/Product/Environment/Boss",
+      "id": "REM_B_E_BOSS",
+      "guard": 48,
+      "firstDelay": 1.6,
+      "delaySpacing": 1.2
+    }
+  ],
+  "title": "반송품 회수 · 1등급",
+  "riskLabel": "위험 경로 · 3기 전투 뒤 10% 보급",
+  "gateId": "B_T1",
+  "playerSpawn": {
+    "x": -3,
+    "y": 0
+  },
+  "safeLabel": "안전 경로 · 먼저 30% 보급",
+  "unregistered": "별도 활동 등록 확인 전 · 조작 대기",
+  "failed": "회수 실패 · 새 출정은 입구부터",
+  "id": "REM_B_T1_CONTENT",
+  "activityId": "REM_B_T1",
+  "arena": {
+    "x": 6,
+    "y": 4
+  },
+  "executionId": "REM_B_T1_EXECUTION",
+  "next": "다음 방으로",
+  "version": 2,
+  "eligible": "최종 회수 자격 · 별도 정산 확인 대기",
+  "schemaVersion": 1
+}

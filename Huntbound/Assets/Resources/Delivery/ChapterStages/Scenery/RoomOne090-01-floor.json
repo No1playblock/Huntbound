@@ -1,0 +1,216 @@
+{
+  "schema": 1,
+  "placements": [
+    {
+      "id": "r1-front-cut",
+      "resource": "Delivery/Environment/warehouse-front-cut-face",
+      "surface": "front",
+      "position": {
+        "x": 0,
+        "y": -0.05,
+        "z": -4.01
+      },
+      "scale": {
+        "x": 1.55,
+        "y": 1.5,
+        "z": 1
+      },
+      "sortingOrder": -83
+    },
+    {
+      "id": "r1-back-cut",
+      "resource": "Delivery/Environment/warehouse-front-cut-face",
+      "surface": "front",
+      "position": {
+        "x": 0,
+        "y": -0.02,
+        "z": 4.01
+      },
+      "scale": {
+        "x": 1.55,
+        "y": 0.4,
+        "z": 1
+      },
+      "sortingOrder": -95
+    },
+    {
+      "id": "r1-left-cut",
+      "resource": "Delivery/Environment/warehouse-front-cut-face",
+      "surface": "front",
+      "position": {
+        "x": -6.01,
+        "y": -0.04,
+        "z": 0
+      },
+      "scale": {
+        "x": 1.04,
+        "y": 0.65,
+        "z": 1
+      },
+      "sortingOrder": -84,
+      "yaw": 90
+    },
+    {
+      "id": "r1-east-cut-north",
+      "resource": "Delivery/Environment/warehouse-front-cut-face",
+      "surface": "front",
+      "position": {
+        "x": 6.01,
+        "y": -0.04,
+        "z": 2.65
+      },
+      "scale": {
+        "x": 0.345,
+        "y": 0.65,
+        "z": 1
+      },
+      "sortingOrder": -84,
+      "yaw": 90
+    },
+    {
+      "id": "r1-east-cut-south",
+      "resource": "Delivery/Environment/warehouse-front-cut-face",
+      "surface": "front",
+      "position": {
+        "x": 6.01,
+        "y": -0.04,
+        "z": -2.65
+      },
+      "scale": {
+        "x": 0.345,
+        "y": 0.65,
+        "z": 1
+      },
+      "sortingOrder": -84,
+      "yaw": 90
+    },
+    {
+      "id": "r1-back-coping-0",
+      "resource": "Delivery/Environment/BakeryAlley073/curb-straight",
+      "surface": "ground",
+      "position": {
+        "x": -4.5,
+        "y": 0.015,
+        "z": 3.91
+      },
+      "scale": {
+        "x": 0.95,
+        "y": 0.65,
+        "z": 1
+      },
+      "sortingOrder": -81
+    },
+    {
+      "id": "r1-front-coping-0",
+      "resource": "Delivery/Environment/BakeryAlley073/curb-straight",
+      "surface": "ground",
+      "position": {
+        "x": -4.5,
+        "y": 0.015,
+        "z": -3.97
+      },
+      "scale": {
+        "x": 0.95,
+        "y": 0.55,
+        "z": 1
+      },
+      "sortingOrder": -81
+    },
+    {
+      "id": "r1-back-coping-1",
+      "resource": "Delivery/Environment/BakeryAlley073/curb-straight",
+      "surface": "ground",
+      "position": {
+        "x": -1.5,
+        "y": 0.015,
+        "z": 3.91
+      },
+      "scale": {
+        "x": 0.95,
+        "y": 0.65,
+        "z": 1
+      },
+      "sortingOrder": -81
+    },
+    {
+      "id": "r1-front-coping-1",
+      "resource": "Delivery/Environment/BakeryAlley073/curb-straight",
+      "surface": "ground",
+      "position": {
+        "x": -1.5,
+        "y": 0.015,
+        "z": -3.97
+      },
+      "scale": {
+        "x": 0.95,
+        "y": 0.55,
+        "z": 1
+      },
+      "sortingOrder": -81
+    },
+    {
+      "id": "r1-back-coping-2",
+      "resource": "Delivery/Environment/BakeryAlley073/curb-straight",
+      "surface": "ground",
+      "position": {
+        "x": 1.5,
+        "y": 0.015,
+        "z": 3.91
+      },
+      "scale": {
+        "x": 0.95,
+        "y": 0.65,
+        "z": 1
+      },
+      "sortingOrder": -81
+    },
+    {
+      "id": "r1-front-coping-2",
+      "resource": "Delivery/Environment/BakeryAlley073/curb-straight",
+      "surface": "ground",
+      "position": {
+        "x": 1.5,
+        "y": 0.015,
+        "z": -3.97
+      },
+      "scale": {
+        "x": 0.95,
+        "y": 0.55,
+        "z": 1
+      },
+      "sortingOrder": -81
+    },
+    {
+      "id": "r1-back-coping-3",
+      "resource": "Delivery/Environment/BakeryAlley073/curb-straight",
+      "surface": "ground",
+      "position": {
+        "x": 4.5,
+        "y": 0.015,
+        "z": 3.91
+      },
+      "scale": {
+        "x": 0.95,
+        "y": 0.65,
+        "z": 1
+      },
+      "sortingOrder": -81
+    },
+    {
+      "id": "r1-front-coping-3",
+      "resource": "Delivery/Environment/BakeryAlley073/curb-straight",
+      "surface": "ground",
+      "position": {
+        "x": 4.5,
+        "y": 0.015,
+        "z": -3.97
+      },
+      "scale": {
+        "x": 0.95,
+        "y": 0.55,
+        "z": 1
+      },
+      "sortingOrder": -81
+    }
+  ]
+}

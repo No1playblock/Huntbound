@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "dataVersion": "central-return-progress-v1",
+  "activityId": "central-return-main",
+  "mapId": "central-return",
+  "mapVersion": 1,
+  "encounterVersion": 1,
+  "mapResource": "Delivery/CentralReturnRegion",
+  "encounterResource": "Delivery/CentralReturnEncounters",
+  "completionId": "REM_CENTRAL_RETURN_COMPLETED",
+  "prerequisiteActivityId": "warehouse-main",
+  "storageDirectory": "DeliveryCentral",
+  "storageVersion": "v1"
+}

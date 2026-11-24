@@ -1,0 +1,270 @@
+{
+  "schema": 1,
+  "rootName": "INT091 D66_16_R2 shaped environment",
+  "standalone": true,
+  "roomIds": [],
+  "arena": {
+    "x": 6,
+    "y": 4
+  },
+  "depthSortUnits": 10,
+  "hideDefaultLaneEdges": true,
+  "uprightPitch": 60,
+  "playerVisualScale": 1,
+  "backdropColor": {
+    "r": 0.012,
+    "g": 0.035,
+    "b": 0.045,
+    "a": 1
+  },
+  "floorResource": "Delivery/Environment/INT091/terrain/archive-slate-tile",
+  "floorShader": "Delivery/ChapterStages/INT091/FloorSurface",
+  "floorTileWorld": {
+    "x": 4,
+    "y": 4
+  },
+  "floorTint": {
+    "r": 0.8,
+    "g": 0.9,
+    "b": 0.92,
+    "a": 1
+  },
+  "passageFadeLength": 1.1,
+  "placements": [
+    {
+      "id": "outer-fog-0",
+      "resource": "Delivery/Environment/INT090RoomOne/low-fog",
+      "surface": "ground",
+      "position": {
+        "x": -7,
+        "y": 0.015,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 1.3,
+        "z": 1
+      },
+      "sortingOrder": 210,
+      "tint": {
+        "r": 0.17,
+        "g": 0.29,
+        "b": 0.33,
+        "a": 0.5
+      }
+    },
+    {
+      "id": "outer-fog-1",
+      "resource": "Delivery/Environment/INT090RoomOne/low-fog",
+      "surface": "ground",
+      "position": {
+        "x": 7,
+        "y": 0.015,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.5,
+        "y": 1.3,
+        "z": 1
+      },
+      "sortingOrder": 210,
+      "tint": {
+        "r": 0.17,
+        "g": 0.29,
+        "b": 0.33,
+        "a": 0.5
+      }
+    },
+    {
+      "id": "outer-fog-2",
+      "resource": "Delivery/Environment/INT090RoomOne/low-fog",
+      "surface": "ground",
+      "position": {
+        "x": 0,
+        "y": 0.015,
+        "z": 5.1
+      },
+      "scale": {
+        "x": 1.3,
+        "y": 0.3,
+        "z": 1
+      },
+      "sortingOrder": 210,
+      "tint": {
+        "r": 0.17,
+        "g": 0.29,
+        "b": 0.33,
+        "a": 0.5
+      }
+    },
+    {
+      "id": "outer-fog-3",
+      "resource": "Delivery/Environment/INT090RoomOne/low-fog",
+      "surface": "ground",
+      "position": {
+        "x": 0,
+        "y": 0.015,
+        "z": -5.2
+      },
+      "scale": {
+        "x": 1.3,
+        "y": 0.3,
+        "z": 1
+      },
+      "sortingOrder": 210,
+      "tint": {
+        "r": 0.17,
+        "g": 0.29,
+        "b": 0.33,
+        "a": 0.5
+      }
+    },
+    {
+      "id": "lamp-0",
+      "resource": "Delivery/Environment/warehouse-worklight",
+      "surface": "upright",
+      "position": {
+        "x": -6.4,
+        "y": -0.2,
+        "z": 2.3
+      },
+      "scale": {
+        "x": 0.36,
+        "y": 0.36,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "lamp-1",
+      "resource": "Delivery/Environment/warehouse-worklight",
+      "surface": "upright",
+      "position": {
+        "x": -6.2,
+        "y": -0.2,
+        "z": -2.5
+      },
+      "scale": {
+        "x": 0.44,
+        "y": 0.44,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "lamp-2",
+      "resource": "Delivery/Environment/warehouse-worklight",
+      "surface": "upright",
+      "position": {
+        "x": 6.5,
+        "y": -0.2,
+        "z": 2.7
+      },
+      "scale": {
+        "x": 0.35,
+        "y": 0.35,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "cargo-0",
+      "resource": "Delivery/Environment/BakeryAlley073/mail-crate",
+      "surface": "upright",
+      "position": {
+        "x": -3.6,
+        "y": 0,
+        "z": 1.8
+      },
+      "scale": {
+        "x": 0.22,
+        "y": 0.22,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "cargo-1",
+      "resource": "Delivery/Environment/BakeryAlley073/mail-sack",
+      "surface": "upright",
+      "position": {
+        "x": -3.1,
+        "y": 0,
+        "z": 2
+      },
+      "scale": {
+        "x": 0.22,
+        "y": 0.22,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "cargo-2",
+      "resource": "Delivery/Environment/BakeryAlley073/mail-sack",
+      "surface": "upright",
+      "position": {
+        "x": 1.6,
+        "y": 0,
+        "z": 2.6
+      },
+      "scale": {
+        "x": 0.22,
+        "y": 0.22,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "cargo-3",
+      "resource": "Delivery/Environment/BakeryAlley073/mail-crate",
+      "surface": "upright",
+      "position": {
+        "x": 2.3,
+        "y": 0,
+        "z": 2.6
+      },
+      "scale": {
+        "x": 0.22,
+        "y": 0.22,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "rear-facade",
+      "resource": "Delivery/Environment/INT091/facades/rear-supervisor-shutter",
+      "surface": "upright",
+      "position": {
+        "x": 0,
+        "y": -0.6,
+        "z": 5
+      },
+      "scale": {
+        "x": 0.65,
+        "y": 0.65,
+        "z": 1
+      },
+      "sortingOrder": -90
+    },
+    {
+      "id": "int091-supervisor-gauge-station",
+      "resource": "Delivery/Environment/INT091/props/supervisor-gauge-station",
+      "surface": "upright",
+      "position": {
+        "x": 2.3,
+        "y": 0,
+        "z": 2.3
+      },
+      "scale": {
+        "x": 0.56,
+        "y": 0.56,
+        "z": 1
+      },
+      "sortingOrder": 100
+    }
+  ],
+  "doorLampResource": "Delivery/Environment/INT091/terrain/threshold-lamp",
+  "doorLampScale": 1.15,
+  "doorLampOffset": 0.1
+}

@@ -1,0 +1,305 @@
+{
+  "width": 1920,
+  "height": 1080,
+  "layers": [
+    {
+      "asset": "int076-hub-perimeter-frame",
+      "rect": [
+        0,
+        0,
+        1920,
+        1080
+      ]
+    },
+    {
+      "asset": "int076-hub-icon-emblem",
+      "rect": [
+        906,
+        21,
+        111,
+        64
+      ]
+    },
+    {
+      "asset": "int076-hub-secondary-pipe",
+      "rect": [
+        169,
+        921,
+        847,
+        38
+      ]
+    }
+  ],
+  "heading": [
+    660,
+    74,
+    600,
+    80
+  ],
+  "subtitle": [
+    710,
+    151,
+    500,
+    38
+  ],
+  "buttons": [
+    {
+      "name": "chapterDispatchOpen",
+      "asset": "int076-hub-activity-card",
+      "rect": [
+        165,
+        225,
+        842,
+        197
+      ],
+      "layers": [
+        {
+          "asset": "int076-hub-vignette-story",
+          "rect": [
+            20,
+            15,
+            358,
+            166
+          ]
+        },
+        {
+          "asset": "int076-hub-medal-story",
+          "rect": [
+            509,
+            -27,
+            90,
+            90
+          ]
+        },
+        {
+          "asset": "int076-hub-card-laurels",
+          "rect": [
+            402,
+            62,
+            332,
+            87
+          ]
+        },
+        {
+          "asset": "int076-hub-icon-chevron",
+          "rect": [
+            769,
+            76,
+            28,
+            45
+          ]
+        }
+      ],
+      "label": [
+        448,
+        64,
+        246,
+        55
+      ],
+      "condition": [
+        410,
+        128,
+        320,
+        34
+      ]
+    },
+    {
+      "name": "playerRecoveryOpen",
+      "asset": "int076-hub-activity-card",
+      "rect": [
+        165,
+        444,
+        842,
+        197
+      ],
+      "layers": [
+        {
+          "asset": "int076-hub-vignette-recovery",
+          "rect": [
+            20,
+            15,
+            358,
+            166
+          ]
+        },
+        {
+          "asset": "int076-hub-medal-recovery",
+          "rect": [
+            509,
+            -27,
+            90,
+            90
+          ]
+        },
+        {
+          "asset": "int076-hub-card-laurels",
+          "rect": [
+            402,
+            62,
+            332,
+            87
+          ]
+        },
+        {
+          "asset": "int076-hub-icon-chevron",
+          "rect": [
+            769,
+            76,
+            28,
+            45
+          ]
+        }
+      ],
+      "label": [
+        448,
+        64,
+        246,
+        55
+      ],
+      "condition": [
+        410,
+        128,
+        320,
+        34
+      ],
+      "lockIcon": {
+        "asset": "int076-hub-icon-lock",
+        "rect": [
+          766,
+          78,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "name": "playerSealOpen",
+      "asset": "int076-hub-activity-card",
+      "rect": [
+        165,
+        663,
+        842,
+        197
+      ],
+      "layers": [
+        {
+          "asset": "int076-hub-vignette-seal",
+          "rect": [
+            20,
+            15,
+            358,
+            166
+          ]
+        },
+        {
+          "asset": "int076-hub-medal-seal",
+          "rect": [
+            509,
+            -27,
+            90,
+            90
+          ]
+        },
+        {
+          "asset": "int076-hub-card-laurels",
+          "rect": [
+            402,
+            62,
+            332,
+            87
+          ]
+        },
+        {
+          "asset": "int076-hub-icon-chevron",
+          "rect": [
+            769,
+            76,
+            28,
+            45
+          ]
+        }
+      ],
+      "label": [
+        448,
+        64,
+        246,
+        55
+      ],
+      "condition": [
+        410,
+        128,
+        320,
+        34
+      ],
+      "lockIcon": {
+        "asset": "int076-hub-icon-lock",
+        "rect": [
+          766,
+          78,
+          27,
+          34
+        ]
+      }
+    },
+    {
+      "name": "deliveryGrowthOpen",
+      "asset": "int076-hub-secondary-button",
+      "rect": [
+        236,
+        892,
+        343,
+        78
+      ],
+      "layers": [
+        {
+          "asset": "int076-hub-icon-inventory",
+          "rect": [
+            55,
+            14,
+            65,
+            50
+          ]
+        }
+      ],
+      "label": [
+        122,
+        13,
+        179,
+        52
+      ]
+    },
+    {
+      "name": "playerUpgradeOpen",
+      "asset": "int076-hub-secondary-button",
+      "rect": [
+        621,
+        892,
+        343,
+        78
+      ],
+      "layers": [
+        {
+          "asset": "int076-hub-icon-upgrade",
+          "rect": [
+            55,
+            14,
+            65,
+            50
+          ]
+        }
+      ],
+      "label": [
+        122,
+        13,
+        179,
+        52
+      ]
+    }
+  ],
+  "recovery": [
+    1080,
+    880,
+    650,
+    140
+  ]
+}

@@ -1,0 +1,71 @@
+{
+  "assets": [
+    {
+      "id": "int076-intro-dialogue-body",
+      "resource": "Delivery/UiKitV3/UX029/Intro09/dialogue-body",
+      "width": 1855,
+      "height": 224
+    },
+    {
+      "id": "int076-intro-speaker-nameplate",
+      "resource": "Delivery/UiKitV3/UX029/Intro09/speaker-nameplate",
+      "width": 218,
+      "height": 75
+    },
+    {
+      "id": "int076-intro-portrait-stamp-frame",
+      "resource": "Delivery/UiKitV3/UX029/Intro09/portrait-stamp-frame",
+      "width": 192,
+      "height": 192
+    },
+    {
+      "id": "int076-intro-skip",
+      "resource": "Delivery/UiKitV3/UX029/Intro09/skip-normal",
+      "width": 218,
+      "height": 63,
+      "pressed": "int076-intro-skip-pressed",
+      "focus": "int076-intro-skip-focus",
+      "disabled": "int076-intro-skip-disabled"
+    },
+    {
+      "id": "int076-intro-skip-pressed",
+      "resource": "Delivery/UiKitV3/UX029/Intro09/skip-pressed",
+      "width": 218,
+      "height": 63
+    },
+    {
+      "id": "int076-intro-skip-focus",
+      "resource": "Delivery/UiKitV3/UX029/Intro09/skip-focus",
+      "width": 218,
+      "height": 63
+    },
+    {
+      "id": "int076-intro-skip-disabled",
+      "resource": "Delivery/UiKitV3/UX029/Intro09/skip-disabled",
+      "width": 218,
+      "height": 63
+    },
+    {
+      "id": "int076-intro-portrait-lem",
+      "resource": "Delivery/UiKitV3/UX029/Intro09/portrait-lem",
+      "width": 143,
+      "height": 178
+    },
+    {
+      "id": "int076-intro-wait-panel",
+      "resource": "Delivery/UiKitV3/UX029/Intro09/wait-panel",
+      "width": 472,
+      "height": 65,
+      "left": 24,
+      "top": 24,
+      "right": 24,
+      "bottom": 24
+    },
+    {
+      "id": "int076-intro-perimeter",
+      "resource": "Delivery/UiKitV3/UX029/Intro09/intro-perimeter",
+      "width": 1920,
+      "height": 1078
+    }
+  ]
+}

@@ -1,0 +1,137 @@
+{
+  "schema": 1,
+  "placements": [
+    {
+      "id": "r1-dark-gap-north",
+      "resource": "Delivery/Environment/INT090RoomOne/low-fog",
+      "surface": "ground",
+      "position": {
+        "x": 0,
+        "y": 0.013,
+        "z": 5.3
+      },
+      "scale": {
+        "x": 1.416,
+        "y": 0.49559999999999993,
+        "z": 1
+      },
+      "sortingOrder": -112,
+      "tint": {
+        "r": 0.008,
+        "g": 0.02,
+        "b": 0.026,
+        "a": 0.8
+      }
+    },
+    {
+      "id": "r1-fog-front",
+      "resource": "Delivery/Environment/INT090RoomOne/low-fog",
+      "surface": "ground",
+      "position": {
+        "x": 0,
+        "y": 0.013,
+        "z": -4.85
+      },
+      "scale": {
+        "x": 1.2508,
+        "y": 0.6372,
+        "z": 1
+      },
+      "sortingOrder": 220,
+      "tint": {
+        "r": 0.2,
+        "g": 0.37,
+        "b": 0.41,
+        "a": 0.45
+      }
+    },
+    {
+      "id": "r1-fog-west",
+      "resource": "Delivery/Environment/INT090RoomOne/low-fog",
+      "surface": "ground",
+      "position": {
+        "x": -7.7,
+        "y": 0.013,
+        "z": 0
+      },
+      "scale": {
+        "x": 0.4248,
+        "y": 1.77,
+        "z": 1
+      },
+      "sortingOrder": 220,
+      "tint": {
+        "r": 0.2,
+        "g": 0.37,
+        "b": 0.41,
+        "a": 0.45
+      }
+    },
+    {
+      "id": "r1-fog-east-north",
+      "resource": "Delivery/Environment/INT090RoomOne/low-fog",
+      "surface": "ground",
+      "position": {
+        "x": 7.45,
+        "y": 0.013,
+        "z": 3.7
+      },
+      "scale": {
+        "x": 0.354,
+        "y": 0.708,
+        "z": 1
+      },
+      "sortingOrder": 220,
+      "tint": {
+        "r": 0.2,
+        "g": 0.37,
+        "b": 0.41,
+        "a": 0.5
+      }
+    },
+    {
+      "id": "r1-fog-east-south",
+      "resource": "Delivery/Environment/INT090RoomOne/low-fog",
+      "surface": "ground",
+      "position": {
+        "x": 7.45,
+        "y": 0.013,
+        "z": -3.4
+      },
+      "scale": {
+        "x": 0.354,
+        "y": 0.708,
+        "z": 1
+      },
+      "sortingOrder": 220,
+      "tint": {
+        "r": 0.2,
+        "g": 0.37,
+        "b": 0.41,
+        "a": 0.5
+      }
+    },
+    {
+      "id": "r1-fog-gap-mid",
+      "resource": "Delivery/Environment/INT090RoomOne/low-fog",
+      "surface": "ground",
+      "position": {
+        "x": -3,
+        "y": 0.013,
+        "z": 5.7
+      },
+      "scale": {
+        "x": 0.7787999999999999,
+        "y": 0.6018,
+        "z": 1
+      },
+      "sortingOrder": -105,
+      "tint": {
+        "r": 0.2,
+        "g": 0.37,
+        "b": 0.41,
+        "a": 0.35
+      }
+    }
+  ]
+}

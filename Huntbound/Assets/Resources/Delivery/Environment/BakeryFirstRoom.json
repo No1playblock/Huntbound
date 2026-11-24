@@ -1,0 +1,728 @@
+{
+  "schema": 1,
+  "rootName": "Bakery alley environment",
+  "standalone": true,
+  "keepBaseFloor": false,
+  "roomIds": [],
+  "arena": {
+    "x": 4.5,
+    "y": 3
+  },
+  "depthSortUnits": 10,
+  "uprightPitch": 30,
+  "uprightPitchBakeryRooms": [
+    "BAK_T01"
+  ],
+  "placements": [
+    {
+      "id": "bakery-floor-wet-brick",
+      "resource": "Delivery/Environment/bakery-floor-wet-brick",
+      "surface": "ground",
+      "position": {
+        "y": 0.004,
+        "z": 0,
+        "x": 0
+      },
+      "scale": {
+        "y": 1,
+        "z": 1,
+        "x": 1
+      },
+      "tiled": true,
+      "size": {
+        "x": 9,
+        "y": 6
+      },
+      "sortingOrder": -99,
+      "hiddenInBakeryRooms": [
+        "BAK_T01"
+      ]
+    },
+    {
+      "id": "bakery-front-facade",
+      "resource": "Delivery/Environment/bakery-front-facade",
+      "surface": "upright",
+      "position": {
+        "y": 0,
+        "z": 2.98,
+        "x": 0.8
+      },
+      "scale": {
+        "y": 0.45,
+        "z": 1,
+        "x": 0.45
+      },
+      "sortingOrder": 98
+    },
+    {
+      "id": "bakery-awning",
+      "resource": "Delivery/Environment/bakery-awning",
+      "surface": "upright",
+      "position": {
+        "x": 0.3,
+        "y": 0,
+        "z": 2.93
+      },
+      "scale": {
+        "x": 0.4,
+        "y": 0.4,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "id": "bakery-sandbags",
+      "resource": "Delivery/Environment/bakery-sandbags",
+      "surface": "upright",
+      "position": {
+        "x": -3.25,
+        "y": 0,
+        "z": 2.85
+      },
+      "scale": {
+        "x": 0.35,
+        "y": 0.35,
+        "z": 1
+      },
+      "sortingOrder": 100
+    },
+    {
+      "surface": "ground",
+      "position": {
+        "z": 0,
+        "y": -0.02,
+        "x": 0
+      },
+      "resource": "Delivery/Environment/BakeryAlley103/outer-pavement-mirror-tile",
+      "id": "art103-outer-ground",
+      "scale": {
+        "z": 1,
+        "y": 1,
+        "x": 1
+      },
+      "tiled": true,
+      "sortingOrder": -200,
+      "size": {
+        "x": 40,
+        "y": 32
+      },
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ]
+    },
+    {
+      "position": {
+        "z": 4.7,
+        "y": 0,
+        "x": 0.25
+      },
+      "scale": {
+        "z": 1.4,
+        "y": 1.4,
+        "x": 1.4
+      },
+      "resource": "Delivery/Environment/BakeryAlley103/far-roofline",
+      "id": "art103-far-roofline-1",
+      "sortingOrder": -150,
+      "surface": "upright",
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ]
+    },
+    {
+      "position": {
+        "z": 2.65,
+        "y": 0,
+        "x": -4.9
+      },
+      "scale": {
+        "z": 0.6,
+        "y": 0.6,
+        "x": 0.6
+      },
+      "resource": "Delivery/Environment/BakeryAlley103/west-relay-block",
+      "id": "art103-west-relay-block-2",
+      "sortingOrder": 100,
+      "surface": "upright",
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ]
+    },
+    {
+      "position": {
+        "z": 2.8,
+        "y": 0,
+        "x": 5.55
+      },
+      "scale": {
+        "z": 0.6,
+        "y": 0.6,
+        "x": 0.6
+      },
+      "resource": "Delivery/Environment/BakeryAlley103/east-workshop-block",
+      "id": "art103-east-workshop-block-3",
+      "sortingOrder": 100,
+      "surface": "upright",
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ]
+    },
+    {
+      "position": {
+        "z": -0.95,
+        "y": 0,
+        "x": -4.25
+      },
+      "scale": {
+        "z": 0.42,
+        "y": 0.42,
+        "x": 0.42
+      },
+      "resource": "Delivery/Environment/BakeryAlley103/telegraph-pole",
+      "id": "art103-telegraph-pole-4",
+      "sortingOrder": -130,
+      "surface": "upright",
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ]
+    },
+    {
+      "position": {
+        "z": 2.3,
+        "y": 0,
+        "x": 5.3
+      },
+      "scale": {
+        "z": 0.42,
+        "y": 0.42,
+        "x": 0.42
+      },
+      "resource": "Delivery/Environment/BakeryAlley103/telegraph-pole",
+      "id": "art103-telegraph-pole-5",
+      "sortingOrder": -130,
+      "surface": "upright",
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ]
+    },
+    {
+      "position": {
+        "z": 2.5,
+        "y": 0.5,
+        "x": -4.4
+      },
+      "scale": {
+        "z": 0.24,
+        "y": 0.24,
+        "x": 0.24
+      },
+      "resource": "Delivery/Environment/BakeryAlley103/wall-pipes",
+      "id": "art103-wall-pipes-6",
+      "sortingOrder": 100,
+      "surface": "upright",
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ]
+    },
+    {
+      "position": {
+        "z": 2.35,
+        "y": 0.8,
+        "x": 5.05
+      },
+      "scale": {
+        "z": 0.19,
+        "y": 0.19,
+        "x": 0.19
+      },
+      "resource": "Delivery/Environment/BakeryAlley103/duct-vent",
+      "id": "art103-duct-vent-7",
+      "sortingOrder": 100,
+      "surface": "upright",
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ]
+    },
+    {
+      "position": {
+        "z": 1.83,
+        "y": 0,
+        "x": -3.7
+      },
+      "scale": {
+        "z": 0.1,
+        "y": 0.1,
+        "x": 0.1
+      },
+      "resource": "Delivery/Environment/BakeryAlley103/postbox-prop",
+      "id": "art103-postbox-prop-8",
+      "sortingOrder": 100,
+      "surface": "upright",
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ]
+    },
+    {
+      "position": {
+        "z": -2.9,
+        "y": 0,
+        "x": -3.8
+      },
+      "scale": {
+        "z": 0.14,
+        "y": 0.14,
+        "x": 0.14
+      },
+      "resource": "Delivery/Environment/BakeryAlley103/iron-railing",
+      "id": "art103-iron-railing-9",
+      "sortingOrder": 101,
+      "surface": "upright",
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ]
+    },
+    {
+      "position": {
+        "z": -2.15,
+        "y": 0,
+        "x": 4.8
+      },
+      "scale": {
+        "z": 0.14,
+        "y": 0.14,
+        "x": 0.14
+      },
+      "resource": "Delivery/Environment/BakeryAlley103/iron-railing",
+      "id": "art103-iron-railing-10",
+      "sortingOrder": 101,
+      "surface": "upright",
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ]
+    },
+    {
+      "position": {
+        "z": -3.05,
+        "y": 0,
+        "x": -3.15
+      },
+      "scale": {
+        "z": 0.1,
+        "y": 0.1,
+        "x": 0.1
+      },
+      "resource": "Delivery/Environment/BakeryAlley103/retaining-wall",
+      "id": "art103-retaining-wall-11",
+      "sortingOrder": 101,
+      "surface": "upright",
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ]
+    },
+    {
+      "position": {
+        "z": -3.2,
+        "y": 0,
+        "x": 3.05
+      },
+      "scale": {
+        "z": 0.1,
+        "y": 0.1,
+        "x": 0.1
+      },
+      "resource": "Delivery/Environment/BakeryAlley103/retaining-wall",
+      "id": "art103-retaining-wall-12",
+      "sortingOrder": 101,
+      "surface": "upright",
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ]
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": 100,
+      "scale": {
+        "x": 0.28,
+        "y": 0.28,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/curb-straight",
+      "position": {
+        "x": -2.7,
+        "y": 0,
+        "z": 1.8
+      },
+      "surface": "upright",
+      "id": "art073-curb-n1"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": 100,
+      "scale": {
+        "x": 0.28,
+        "y": 0.28,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/curb-bowed",
+      "position": {
+        "x": -1.55,
+        "y": 0,
+        "z": 1.86
+      },
+      "surface": "upright",
+      "id": "art073-curb-n2"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": 100,
+      "scale": {
+        "x": 0.28,
+        "y": 0.28,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/curb-broken-end",
+      "position": {
+        "x": 0.1,
+        "y": 0,
+        "z": 1.92
+      },
+      "surface": "upright",
+      "id": "art073-curb-n3"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": 100,
+      "scale": {
+        "x": 0.28,
+        "y": 0.28,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/curb-bowed",
+      "position": {
+        "x": -2.5,
+        "y": 0,
+        "z": -2.35
+      },
+      "surface": "upright",
+      "id": "art073-curb-s1"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": 100,
+      "scale": {
+        "x": 0.28,
+        "y": 0.28,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/curb-broken-end",
+      "position": {
+        "x": 1.7,
+        "y": 0,
+        "z": -2.5
+      },
+      "surface": "upright",
+      "id": "art073-curb-s2"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": -78,
+      "scale": {
+        "x": 0.25,
+        "y": 0.25,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/drain-grate",
+      "position": {
+        "x": -2.15,
+        "y": 0.006,
+        "z": 1.55
+      },
+      "surface": "ground",
+      "id": "art073-drain-n"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": -78,
+      "scale": {
+        "x": 0.25,
+        "y": 0.25,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/drain-grate",
+      "position": {
+        "x": 1.75,
+        "y": 0.006,
+        "z": -2.18
+      },
+      "surface": "ground",
+      "id": "art073-drain-s"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": -78,
+      "scale": {
+        "x": 0.45,
+        "y": 0.45,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/paving-transition",
+      "position": {
+        "x": -1.5,
+        "y": 0.006,
+        "z": 2.1
+      },
+      "surface": "ground",
+      "id": "art073-patch-n"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": -78,
+      "scale": {
+        "x": 0.45,
+        "y": 0.45,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/paving-transition",
+      "position": {
+        "x": -2.6,
+        "y": 0.006,
+        "z": -2.5
+      },
+      "surface": "ground",
+      "id": "art073-patch-s"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": 100,
+      "scale": {
+        "x": 0.3,
+        "y": 0.3,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/low-handcart",
+      "position": {
+        "x": -1.4,
+        "y": 0,
+        "z": 2.1
+      },
+      "surface": "upright",
+      "id": "art073-cart"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": 100,
+      "scale": {
+        "x": 0.16,
+        "y": 0.16,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/mail-crate",
+      "position": {
+        "x": -2.15,
+        "y": 0,
+        "z": 2.05
+      },
+      "surface": "upright",
+      "id": "art073-crate"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": 100,
+      "scale": {
+        "x": 0.15,
+        "y": 0.15,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/mail-sack",
+      "position": {
+        "x": -0.55,
+        "y": 0,
+        "z": 2.05
+      },
+      "surface": "upright",
+      "id": "art073-sack"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": 100,
+      "scale": {
+        "x": 0.16,
+        "y": 0.16,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/low-bollard",
+      "position": {
+        "x": 0,
+        "y": 0,
+        "z": -1.8
+      },
+      "surface": "upright",
+      "id": "art073-bollard"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": 100,
+      "scale": {
+        "x": 0.4,
+        "y": 0.4,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/exit-post-left",
+      "position": {
+        "x": 4.5,
+        "y": 0,
+        "z": 1.0
+      },
+      "surface": "upright",
+      "id": "art073-gate-n"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": 100,
+      "scale": {
+        "x": 0.4,
+        "y": 0.4,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/exit-post-right",
+      "position": {
+        "x": 4.5,
+        "y": 0,
+        "z": -1.0
+      },
+      "surface": "upright",
+      "id": "art073-gate-s"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": 107,
+      "scale": {
+        "x": 0.16,
+        "y": 0.16,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/exit-lantern",
+      "position": {
+        "x": 4.5,
+        "y": 0.72746,
+        "z": 1.42
+      },
+      "surface": "upright",
+      "id": "art073-lamp"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": -78,
+      "scale": {
+        "x": 0.65,
+        "y": 0.65,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/paving-transition",
+      "position": {
+        "x": 4.47,
+        "y": 0.006,
+        "z": 0
+      },
+      "surface": "ground",
+      "id": "art073-east-paving"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": -73,
+      "scale": {
+        "x": 0.3,
+        "y": 0.3,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/contact-shadow",
+      "position": {
+        "x": -1.4,
+        "y": 0.007,
+        "z": 2.1
+      },
+      "surface": "ground",
+      "id": "art073-cart-shadow"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": 100,
+      "scale": {
+        "x": 0.21,
+        "y": 0.21,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/mail-sack",
+      "position": {
+        "x": -1.3,
+        "y": 0,
+        "z": -1.7
+      },
+      "surface": "upright",
+      "id": "art073-south-sack"
+    },
+    {
+      "bakeryRoomIds": [
+        "BAK_T01"
+      ],
+      "sortingOrder": -73,
+      "scale": {
+        "x": 0.24,
+        "y": 0.24,
+        "z": 1
+      },
+      "resource": "Delivery/Environment/BakeryAlley073/contact-shadow",
+      "position": {
+        "x": -1.3,
+        "y": 0.007,
+        "z": -1.7
+      },
+      "surface": "ground",
+      "id": "art073-south-sack-shadow"
+    }
+  ],
+  "hideLaneEdgesInBakeryRooms": [
+    "BAK_T01"
+  ],
+  "sceneryLayers": [
+    "Delivery/ChapterStages/Scenery/BakeryFirstStreetEdges"
+  ]
+}

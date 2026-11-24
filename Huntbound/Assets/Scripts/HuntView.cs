@@ -1,359 +1,248 @@
+using System;
 using UnityEngine;
 using UnityEngine.UIElements;
 
 [RequireComponent(typeof(UIDocument))]
-public sealed class HuntView : MonoBehaviour
+public sealed partial class HuntView : MonoBehaviour
 {
-    [SerializeField] private TextAsset configuration;
     [SerializeField] private StyleSheet styles;
-    [SerializeField] private Camera arenaCamera;
-    [SerializeField] private SpriteRenderer floor, player, enemy, warning;
-    [SerializeField] private Sprite fieldSprite, bossSprite, dayArena, nightArena;
-    private bool hardHunt;
-
-    public event System.Action<HuntCombatCue> CombatCue;
-    public int StrikeIndex => hunt?.StrikeIndex ?? 0;
-    public bool IsSlashPreparing => hunt?.SlashPreparing == true;
-    public bool IsBossActive => hunt?.BossActive == true;
-
-    private HuntConfig config;
-    private HuntRun hunt;
-    private HuntRun.Screen renderedScreen;
-    private VisualElement safe, hud, menu, stick, thumb;
-    private Button attack, dodge, skill, slash;
-    private Label playerHp, enemyHp, phase, feedback;
-    private Vector2 movement;
-    private int? stickPointer;
-    private bool screenRendered, renderedBoss;
+    private VisualElement safe, titleBackdrop, titleContent;
     private Rect currentSafeArea;
-    private Color playerBaseColor, enemyBaseColor, enemyFlashColor;
-    private float feedbackUntil, playerFlashUntil, enemyFlashUntil;
+    private Vector2Int currentScreenSize;
 
     private void Start()
     {
-        config = HuntConfig.Parse(configuration);
-        HuntProgress progress = null;
-        if (PlayerPrefs.HasKey(config.saveKey))
-        {
-            try
-            {
-                progress = JsonUtility.FromJson<HuntProgress>(PlayerPrefs.GetString(config.saveKey));
-            }
-            catch (System.ArgumentException)
-            {
-                Debug.LogWarning("Ignoring invalid hunt progress.");
-            }
-        }
-        hunt = new HuntRun(config, progress);
-        hunt.CombatCue += HandleCombatCue;
-        hunt.Feedback += ShowFeedback;
-        playerBaseColor = player.color;
-        enemyBaseColor = enemy.color;
+        var delivery = DeliveryConfig.Load();
         var root = GetComponent<UIDocument>().rootVisualElement;
         root.pickingMode = PickingMode.Ignore;
         root.styleSheets.Add(styles);
-        root.style.unityFont = Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
+        var configuredFont = delivery.font;
+        var font = string.IsNullOrEmpty(configuredFont) ? null : Resources.Load<Font>(configuredFont);
+        root.style.unityFont = font ?? Resources.GetBuiltinResource<Font>("LegacyRuntime.ttf");
         safe = Element("screen", false);
         root.Add(safe);
-        menu = Element("menu", false);
-        hud = Element("hud", false);
-        safe.Add(menu);
-        safe.Add(hud);
-        BuildHud();
-        Render();
+        root.RegisterCallback<GeometryChangedEvent>(_ => ApplySafeArea());
+
+        BuildTitle(root);
     }
 
-    private void Update()
+    private void BuildTitle(VisualElement root)
     {
-        hunt.Tick(Mathf.Min(Time.deltaTime, Time.maximumDeltaTime), movement);
-        Render();
-    }
+        var title = DeliveryConfig.Load();
+        titleBackdrop = Element("title-backdrop", false);
+        root.Insert(0, titleBackdrop);
 
-    private void BuildHud()
-    {
-        var stats = Element("stats", false);
-        playerHp = Caption();
-        enemyHp = Caption();
-        phase = Caption(null, "state");
-        feedback = Caption(null, "combat-feedback");
-        stats.Add(playerHp);
-        stats.Add(enemyHp);
-        stats.Add(phase);
-        stats.Add(feedback);
-        hud.Add(stats);
-
-        var controls = Element("controls", false);
-        attack = Action(config.attackName, hunt.Attack);
-        dodge = Action(config.dodgeName, () => hunt.Dodge(movement));
-        skill = Action(config.skillName, hunt.Skill);
-        slash = Action(config.slashName, hunt.DownwardSlash);
-        controls.Add(slash);
-        controls.Add(dodge);
-        controls.Add(skill);
-        controls.Add(attack);
-        hud.Add(controls);
-
-        stick = Element("stick");
-        thumb = Element("stick-thumb", false);
-        stick.Add(thumb);
-        stick.Add(Caption(config.moveName, "stick-text"));
-        stick.RegisterCallback<PointerDownEvent>(evt =>
+        titleContent = Element("title-content", false);
+        titleContent.style.top = Length.Percent(8);
+        titleContent.style.width = Length.Percent(70);
+        var heading = Caption(title.titleHeading, "title-heading");
+        heading.style.fontSize = 48;
+        heading.style.paddingTop = 8; heading.style.paddingBottom = 10;
+        titleContent.Add(heading);
+        titleContent.Add(Caption(title.titleSubtitle, "title-subtitle"));
+        var start = MakeButton(title.startLabel, BeginHunt, "title-start");
+        start.name = "titleStart";
+        start.style.height = 64; start.style.marginTop = 18; start.style.fontSize = 30;
+        titleContent.Add(start);
+        var entries = DeliveryEntryDefinition.Load();
+        if (!string.IsNullOrWhiteSpace(entries.entryNote))
         {
-            if (stickPointer.HasValue)
-                return;
-            stickPointer = evt.pointerId;
-            stick.CapturePointer(evt.pointerId);
-            MoveStick(evt.localPosition);
-        });
-        stick.RegisterCallback<PointerMoveEvent>(evt =>
-        {
-            if (stickPointer == evt.pointerId)
-                MoveStick(evt.localPosition);
-        });
-        stick.RegisterCallback<PointerUpEvent>(evt => ReleaseStick(evt.pointerId));
-        stick.RegisterCallback<PointerCancelEvent>(evt => ReleaseStick(evt.pointerId));
-        stick.RegisterCallback<PointerCaptureOutEvent>(evt => ReleaseStick(evt.pointerId));
-        hud.Add(stick);
-    }
-
-    private void MoveStick(Vector2 point)
-    {
-        Vector2 size = stick.contentRect.size;
-        if (size.x <= 0 || size.y <= 0)
-            return;
-        Vector2 offset = point - size * 0.5f;
-        float travel = (size.x - thumb.resolvedStyle.width) * 0.5f;
-        if (travel <= 0)
-            return;
-        Vector2 axis = Vector2.ClampMagnitude(offset / travel, 1);
-        movement = new Vector2(axis.x, -axis.y);
-        thumb.style.translate = new Translate(axis.x * travel, axis.y * travel);
-    }
-
-    private void ReleaseStick(int pointer)
-    {
-        if (stickPointer != pointer)
-            return;
-        stickPointer = null;
-        movement = Vector2.zero;
-        thumb.style.translate = new Translate(0, 0);
-        if (stick.HasPointerCapture(pointer))
-            stick.ReleasePointer(pointer);
-    }
-
-    private void Render()
-    {
-        if (currentSafeArea != Screen.safeArea)
-        {
-            currentSafeArea = Screen.safeArea;
-            safe.style.marginLeft = Length.Percent(currentSafeArea.xMin / Screen.width * 100);
-            safe.style.marginRight = Length.Percent((Screen.width - currentSafeArea.xMax) / Screen.width * 100);
-            safe.style.marginTop = Length.Percent((Screen.height - currentSafeArea.yMax) / Screen.height * 100);
-            safe.style.marginBottom = Length.Percent(currentSafeArea.yMin / Screen.height * 100);
+            var note = Caption(entries.entryNote, "preview");
+            note.style.fontSize = 16; note.style.marginTop = 12; note.style.whiteSpace = WhiteSpace.Normal;
+            titleContent.Add(note);
         }
-        bool battle = hunt.State == HuntRun.Screen.Battle;
-        if (!screenRendered || renderedScreen != hunt.State)
+        foreach (var entry in entries.entries)
         {
-            if (stickPointer.HasValue)
-                ReleaseStick(stickPointer.Value);
-            screenRendered = true;
-            renderedScreen = hunt.State;
-            hud.style.display = battle ? DisplayStyle.Flex : DisplayStyle.None;
-            menu.style.display = battle ? DisplayStyle.None : DisplayStyle.Flex;
-            if (hunt.State == HuntRun.Screen.Victory)
-                Save();
-            if (!battle)
+            var route = entry;
+            var button = MakeButton(route.label, () =>
             {
-                feedbackUntil = playerFlashUntil = enemyFlashUntil = 0;
-                feedback.RemoveFromClassList("combat-feedback-visible");
-                BuildMenu();
+                if (CentralInputBlocked || GrowthHubOpen || ChapterDispatchOpen) return;
+                var document = GetComponent<UIDocument>();
+                try
+                {
+                    DeliveryView.OpenProductRegion(document, route, () =>
+                    { RefreshDeliveryTitle(); document.rootVisualElement.Q<Button>(route.buttonName)?.Focus(); });
+                }
+                catch (Exception)
+                {
+                    RefreshDeliveryTitle();
+                    titleContent.Q<Label>("deliveryProgressState").text = entries.progressUi.error;
+                }
+            }, "title-start");
+            button.name = route.buttonName;
+            button.style.height = 56; button.style.marginTop = 8; button.style.fontSize = 24;
+            titleContent.Add(button);
+        }
+        var progressState = Caption("", "preview"); progressState.name = "deliveryProgressState";
+        progressState.style.fontSize = 16; progressState.style.whiteSpace = WhiteSpace.Normal;
+        progressState.style.marginTop = 8; titleContent.Add(progressState);
+        safe.Add(titleContent);
+        RefreshDeliveryTitle();
+        BuildCentralTitle(root);
+        BuildBakeryGrowthHub(root);
+        BuildChapterDispatchTitle(root);
+        BuildPlayerTitle(root);
+    }
+
+    private void RefreshDeliveryTitle()
+    { if (!ChapterDispatchOpen) RenderDeliveryTitle(true); }
+
+    private void RenderDeliveryTitle(bool recoverInterruptedRuns)
+    {
+        var entries = DeliveryEntryDefinition.Load();
+        var state = titleContent.Q<Label>("deliveryProgressState");
+        titleContent.Q<Button>("deliveryProgressResume")?.RemoveFromHierarchy();
+        titleContent.Q<Button>("deliveryReceivedBadgeCompare")?.RemoveFromHierarchy();
+        try
+        {
+            var progress = DeliveryProgressIntegration.Current;
+            if (recoverInterruptedRuns) progress.RecoverInterruptedRuns();
+            var pending = progress.PendingCompletion();
+            bool unlocked = progress.Progress.IsGridUnlocked;
+            state.text = pending != null ? (progress.IsRetiredBadgeRun(pending) ? progress.Ui.retiredPending : progress.Ui.pending) : (unlocked ? progress.Ui.ready : progress.Ui.locked);
+            var receipt = progress.LastCompletedReceipt();
+            string result = progress.LastResult(receipt);
+            if (!string.IsNullOrEmpty(result)) state.text += "\n" + result;
+            foreach (var route in entries.entries)
+            {
+                var button = titleContent.Q<Button>(route.buttonName);
+                button.SetEnabled(pending == null && progress.CanEnter(route.id));
+                button.tooltip = button.enabledSelf ? "" : pending != null ? progress.Ui.pending : progress.Ui.locked;
+            }
+            if (pending != null)
+            {
+                var retry = MakeButton(progress.IsRetiredBadgeRun(pending) ? progress.Ui.retiredConfirm : progress.Ui.pendingConfirm, () =>
+                {
+                    if (ChapterDispatchOpen) return;
+                    try { progress.RetryPendingCompletion(); }
+                    catch (Exception) { state.text = progress.Ui.error; }
+                    RefreshDeliveryTitle();
+                }, "title-start");
+                retry.name = "deliveryProgressResume";
+                retry.style.height = 64; retry.style.marginTop = 8; retry.style.fontSize = 22;
+                retry.style.paddingTop = 4; retry.style.paddingBottom = 4; retry.style.whiteSpace = WhiteSpace.NoWrap;
+                titleContent.Add(retry);
             }
         }
-
-        floor.enabled = player.enabled = enemy.enabled = battle;
-        warning.enabled = battle && hunt.Phase == HuntRun.EnemyPhase.Warning;
-        if (!battle)
-            return;
-
-        RenderArena();
-        playerHp.text = string.Format(config.playerInfo, hunt.PlayerHealth, config.health);
-        enemyHp.text = string.Format(config.enemyInfo, hunt.EnemyHealth, hunt.Guard);
-        phase.text = hunt.Phase switch
+        catch (Exception)
         {
-            HuntRun.EnemyPhase.Warning => string.Format(config.clearWarning, hunt.StrikeIndex, hunt.Enemy.strikes),
-            HuntRun.EnemyPhase.Stagger => config.staggerName,
-            _ => string.Empty
-        };
-        slash.style.display = hunt.SlashUnlocked ? DisplayStyle.Flex : DisplayStyle.None;
-        slash.EnableInClassList("action-unavailable", !hunt.CanSlash);
-        attack.EnableInClassList("action-unavailable", !hunt.CanAttack);
-        dodge.EnableInClassList("action-unavailable", !hunt.CanDodge);
-        skill.EnableInClassList("action-unavailable", !hunt.CanUseSkill || hunt.Guard == 0);
-        if (feedbackUntil > 0 && Time.unscaledTime >= feedbackUntil)
-        {
-            feedbackUntil = 0;
-            feedback.RemoveFromClassList("combat-feedback-visible");
+            titleContent.Q<Button>("deliveryReceivedBadgeCompare")?.RemoveFromHierarchy();
+            state.text = entries.progressUi.error;
+            foreach (var route in entries.entries) titleContent.Q<Button>(route.buttonName).SetEnabled(false);
+            var retry = MakeButton(entries.progressUi.retry, RefreshDeliveryTitle, "title-start");
+            retry.name = "deliveryProgressResume";
+            retry.style.height = 64; retry.style.marginTop = 8; retry.style.fontSize = 22;
+            retry.style.paddingTop = 4; retry.style.paddingBottom = 4; retry.style.whiteSpace = WhiteSpace.NoWrap;
+            titleContent.Add(retry);
         }
+        RefreshCentralTitle(false);
+        RefreshPlayerTitleRecovery();
     }
 
-    private void HandleCombatCue(HuntCombatCue cue)
+    private DeliveryBakeryGrowthOverlay growthHub;
+    private Label growthHubState;
+    private Button growthHubOpen, growthHubRecovery;
+    private bool GrowthHubOpen => growthHub != null;
+    private void SetBakeryGrowthNotice(string message)
     {
-        float end = Time.unscaledTime + config.feedback.hitFlashDuration;
-        switch (cue)
+        growthHubState.text = message;
+        growthHubState.style.display = string.IsNullOrEmpty(message) ? DisplayStyle.None : DisplayStyle.Flex;
+    }
+    private void BuildBakeryGrowthHub(VisualElement root)
+    {
+        growthHubOpen = new Button(() => OpenBakeryGrowthHub(null)) { name = "deliveryGrowthOpen", text = "첫 장비 · 인벤토리와 정비" };
+        growthHubOpen.style.height = 56; growthHubOpen.style.fontSize = 22; titleContent.Add(growthHubOpen);
+        growthHubState = new Label { name = "deliveryGrowthState" }; growthHubState.style.whiteSpace = WhiteSpace.Normal; titleContent.Add(growthHubState);
+        growthHubRecovery = new Button(RecoverBakeryGrowth) { name = "deliveryGrowthRecovery", text = "이전 배달 · 같은 요청 결과 확인" };
+        growthHubRecovery.style.height = 56; titleContent.Add(growthHubRecovery);
+        RefreshBakeryGrowthHub();
+    }
+    private void RefreshBakeryGrowthHub()
+    {
+        if (growthHubState == null) return;
+        try
         {
-            case HuntCombatCue.PlayerHit:
-                playerFlashUntil = end;
-                break;
-            case HuntCombatCue.EnemyHit:
-                enemyFlashUntil = end;
-                enemyFlashColor = config.feedback.enemyHitColor;
-                break;
-            case HuntCombatCue.GuardHit:
-                enemyFlashUntil = end;
-                enemyFlashColor = config.feedback.guardHitColor;
-                break;
+            var product = DeliveryBakeryGrowthProduct.Current;
+            product.RecoverStartup();
+            int pending = product.Blocked ? 0 : product.Bridge.PendingCompletions().Count;
+            bool uiPending = product.ReadUIContext()?.pending.Count > 0;
+            SetBakeryGrowthNotice(product.Blocked ? "이전 저장 요청의 결과를 확인하세요" : pending > 0 ? "완료하지 않은 배달이 있습니다 · 명시 확인 후 정산합니다" :
+                uiPending ? "장착·정비의 이전 승인 결과를 인벤토리에서 확인하세요" : string.Empty);
+            growthHubRecovery.style.display = product.Blocked || pending > 0 ? DisplayStyle.Flex : DisplayStyle.None;
+            titleContent.Q<Button>("titleStart")?.SetEnabled(!CentralInputBlocked && !product.Blocked && pending == 0 && !uiPending && !GrowthHubOpen);
+            growthHubOpen.SetEnabled(!product.Blocked && pending == 0 && !GrowthHubOpen);
         }
-        CombatCue?.Invoke(cue);
-    }
-
-    private void ShowFeedback(HuntFeedback outcome, float amount)
-    {
-        var messages = config.feedback;
-        string template = outcome switch
+        catch (Exception error)
         {
-            HuntFeedback.AttackCooldown => messages.attackCooldown,
-            HuntFeedback.AttackDuringDodge => messages.attackDuringDodge,
-            HuntFeedback.AttackOutOfRange => messages.attackOutOfRange,
-            HuntFeedback.AttackHit => messages.attackHit,
-            HuntFeedback.BreakCooldown => messages.breakCooldown,
-            HuntFeedback.BreakNoGuard => messages.breakNoGuard,
-            HuntFeedback.BreakOutOfRange => messages.breakOutOfRange,
-            HuntFeedback.BreakHit => messages.breakHit,
-            HuntFeedback.BreakShattered => messages.breakShattered,
-            HuntFeedback.DodgeCooldown => messages.dodgeCooldown,
-            HuntFeedback.PlayerHit => messages.playerHit,
-            HuntFeedback.SlashUnavailable => messages.slashUnavailable,
-            HuntFeedback.SlashPreparing => messages.slashPreparing,
-            HuntFeedback.SlashHit => messages.slashHit,
-            HuntFeedback.SlashCancelled => messages.slashCancelled,
-            _ => string.Empty
-        };
-        feedback.text = string.Format(template, amount);
-        feedback.AddToClassList("combat-feedback-visible");
-        feedbackUntil = Time.unscaledTime + messages.messageDuration;
-    }
-
-    private void RenderArena()
-    {
-        HuntPresentation view = config.presentation;
-        var backdrop = hardHunt ? nightArena : dayArena;
-        if (backdrop != null)
-            floor.sprite = backdrop;
-        float floorHalfHeight = config.arena.y * view.depthScale;
-        float backdropWidth = (config.arena.x + view.sideMargin) * 2;
-        float backdropHeight = floorHalfHeight * 2 + view.rearWallHeight + view.frontMargin;
-        float centerY = (view.rearWallHeight - view.frontMargin) * 0.5f;
-        Vector2 backdropSize = floor.sprite.bounds.size;
-        floor.transform.localPosition = new Vector3(0, centerY, 0);
-        floor.transform.localScale = new Vector3(backdropWidth / backdropSize.x, backdropHeight / backdropSize.y, 1);
-        Vector3 cameraPosition = arenaCamera.transform.position;
-        arenaCamera.transform.position = new Vector3(cameraPosition.x, centerY, cameraPosition.z);
-        arenaCamera.orthographicSize = Mathf.Max(backdropHeight, backdropWidth / arenaCamera.aspect) * 0.5f;
-
-        Vector2 playerFoot = Project(hunt.PlayerPosition);
-        Vector2 enemyFoot = Project(hunt.EnemyPosition);
-        player.transform.position = playerFoot;
-        enemy.transform.position = enemyFoot;
-        enemy.sprite = hunt.BossActive ? bossSprite : fieldSprite;
-        if (renderedBoss != hunt.BossActive)
-        {
-            renderedBoss = hunt.BossActive;
-            enemyFlashUntil = 0;
+            SetBakeryGrowthNotice("첫 배달 저장을 확인하지 못했습니다 · 같은 요청으로 재시도하세요\n" + error.Message);
+            growthHubRecovery.style.display = DisplayStyle.Flex;
+            titleContent.Q<Button>("titleStart")?.SetEnabled(false);
         }
-        var feedbackStyle = config.feedback;
-        float now = Time.unscaledTime;
-        player.color = Color.Lerp(playerBaseColor, feedbackStyle.playerHitColor,
-            (playerFlashUntil - now) / feedbackStyle.hitFlashDuration);
-        enemy.color = Color.Lerp(enemyBaseColor, enemyFlashColor,
-            (enemyFlashUntil - now) / feedbackStyle.hitFlashDuration);
-        FitHeight(player, view.playerHeight);
-        FitHeight(enemy, view.enemyHeight * hunt.Enemy.displaySize);
-        if (movement.x != 0)
-            player.flipX = movement.x < 0;
-        enemy.flipX = playerFoot.x > enemyFoot.x;
-        bool playerInFront = playerFoot.y <= enemyFoot.y;
-        player.sortingOrder = playerInFront ? warning.sortingOrder + 2 : warning.sortingOrder + 1;
-        enemy.sortingOrder = playerInFront ? warning.sortingOrder + 1 : warning.sortingOrder + 2;
-
-        warning.transform.position = enemyFoot;
-        float diameter = hunt.Enemy.radius * 2;
-        warning.transform.localScale = new Vector3(diameter, diameter * view.depthScale, 1);
+        RefreshPlayerTitleRecovery();
     }
-
-    private Vector2 Project(Vector2 position) => new(position.x, position.y * config.presentation.depthScale);
-
-    private static void FitHeight(SpriteRenderer actor, float height)
+    private void RecoverBakeryGrowth()
     {
-        float scale = height / actor.sprite.bounds.size.y;
-        actor.transform.localScale = new Vector3(scale, scale, 1);
-    }
-
-    private void BuildMenu()
-    {
-        menu.Clear();
-        if (hunt.State != HuntRun.Screen.Hub)
+        if (ChapterDispatchOpen) return;
+        try
         {
-            bool won = hunt.State == HuntRun.Screen.Victory;
-            menu.Add(Caption(won ? config.victoryName : config.defeatName, "title"));
-            menu.Add(Caption(string.Format(config.resultInfo, hunt.Reward, hunt.Progress.material), "info"));
-            if (hunt.FirstClear)
-                menu.Add(Caption(config.unlockInfo, "info"));
-            menu.Add(MenuButton(config.backName, hunt.ReturnToHub));
-            return;
+            var product = DeliveryBakeryGrowthProduct.Current;
+            DeliveryGrowthReceipt receipt = null;
+            if (product.Blocked) receipt = product.Retry();
+            product.RecoverStartup();
+            var pending = product.Bridge.PendingCompletions();
+            if (receipt == null && pending.Count > 0) receipt = product.Bridge.ConfirmRecovered(Guid.Parse(pending[0].runId));
+            RefreshBakeryGrowthHub();
+            if (receipt?.outcome == DeliveryGrowthRunState.Completed) OpenBakeryGrowthHub(Guid.Parse(receipt.runId));
         }
-
-        HuntProgress progress = hunt.Progress;
-        menu.Add(Caption(config.title, "title"));
-        menu.Add(Caption(string.Format(config.hubInfo, progress.material, progress.weapon, progress.companion), "info"));
-        var stages = Element("row", false);
-        stages.Add(MenuButton(string.Format(config.stageInfo, config.normalName, config.normal.reward), () => StartHunt(false)));
-        stages.Add(MenuButton(progress.hardUnlocked ? string.Format(config.stageInfo, config.hardName, config.hard.reward)
-            : config.lockedName, () => StartHunt(true), progress.hardUnlocked));
-        menu.Add(stages);
-        if (hunt.SlashUnlocked)
-            menu.Add(Caption(config.slashLearned, "info"));
-        menu.Add(Caption(string.Format(config.upgradePreview, config.weaponName,
-            hunt.AttackDamage, hunt.AttackDamage + config.weaponBonus), "preview"));
-        menu.Add(Caption(string.Format(config.slashPreview, hunt.AttackDamage + config.downwardSlashBonus,
-            hunt.AttackDamage + config.downwardSlashBonus + config.weaponBonus), "preview"));
-        menu.Add(Caption(string.Format(config.upgradePreview, config.companionName,
-            hunt.BreakDamage, hunt.BreakDamage + config.companionBonus), "preview"));
-        var upgrades = Element("row", false);
-        bool canBuy = progress.material >= config.upgradeCost;
-        upgrades.Add(MenuButton(string.Format(config.costInfo, config.weaponName, config.upgradeCost), () => Upgrade(false), canBuy));
-        upgrades.Add(MenuButton(string.Format(config.costInfo, config.companionName, config.upgradeCost), () => Upgrade(true), canBuy));
-        menu.Add(upgrades);
+        catch (Exception error) { SetBakeryGrowthNotice("같은 저장 요청을 다시 확인하세요\n" + error.Message); }
     }
-
-    private void StartHunt(bool hard)
+    private void OpenBakeryGrowthHub(Guid? receipt, DeliveryGrowthUIPage initialPage = DeliveryGrowthUIPage.Inventory,
+        VisualElement returnFocus = null)
     {
-        if (hunt.Start(hard))
-            hardHunt = hard;
-    }
-
-    private void Upgrade(bool companion)
-    {
-        if (hunt.Upgrade(companion))
+        if (GrowthHubOpen || CentralInputBlocked || ChapterDispatchOpen) return;
+        try
         {
-            Save();
-            BuildMenu();
+            titleContent.SetEnabled(false); centralSelect?.SetEnabled(false);
+            growthHub = new DeliveryBakeryGrowthOverlay(GetComponent<UIDocument>().rootVisualElement, DeliveryBakeryGrowthProduct.Current, receipt,
+                () => { growthHub = null; titleContent.SetEnabled(true); RenderDeliveryTitle(false); RefreshBakeryGrowthHub(); (returnFocus ?? growthHubOpen).Focus(); }, initialPage);
         }
+        catch (Exception error)
+        { titleContent.SetEnabled(true); SetBakeryGrowthNotice(error.Message); RenderDeliveryTitle(false); }
+    }
+    private void BeginHunt() => BeginHunt(titleContent.Q<Button>("titleStart"));
+    private void BeginHunt(VisualElement returnFocus, string dispatchOffer = null)
+    {
+        if (CentralInputBlocked || GrowthHubOpen || ChapterDispatchOpen) return;
+        var document = GetComponent<UIDocument>();
+        try
+        {
+            var view = DeliveryView.OpenBakeryTutorial(document, () => { RefreshBakeryGrowthHub(); returnFocus?.Focus(); });
+            if (dispatchOffer != null)
+                view.BakeryDefeatReturn = () => { RefreshBakeryGrowthHub(); OpenPlayerChapter(dispatchOffer); };
+        }
+        catch (Exception error) { SetBakeryGrowthNotice(error.Message); RefreshBakeryGrowthHub(); }
     }
 
-    private void Save()
+    private void Update() => UpdateSafeArea();
+
+    private void ApplySafeArea()
     {
-        PlayerPrefs.SetString(config.saveKey, JsonUtility.ToJson(hunt.Progress));
-        PlayerPrefs.Save();
+        currentSafeArea = Screen.safeArea;
+        currentScreenSize = new Vector2Int(Screen.width, Screen.height);
+        var topLeft = RuntimePanelUtils.ScreenToPanel(safe.panel,
+            new Vector2(currentSafeArea.xMin, currentScreenSize.y - currentSafeArea.yMax));
+        var bottomRight = RuntimePanelUtils.ScreenToPanel(safe.panel,
+            new Vector2(currentScreenSize.x - currentSafeArea.xMax, currentSafeArea.yMin));
+        safe.style.left = topLeft.x;
+        safe.style.top = topLeft.y;
+        safe.style.right = bottomRight.x;
+        safe.style.bottom = bottomRight.y;
+    }
+
+    private void UpdateSafeArea()
+    {
+        if (currentSafeArea != Screen.safeArea || currentScreenSize.x != Screen.width || currentScreenSize.y != Screen.height)
+            ApplySafeArea();
     }
 
     private static VisualElement Element(string className, bool pick = true)

@@ -1,0 +1,37 @@
+.warehouse-minimap { --warehouse-combat-map-spacing: 28; --warehouse-combat-map-cell: 22; --warehouse-combat-map-gap: 12; position: absolute; right: 20px; bottom: 212px; width: 220px; height: 250px; padding: 12px; background-color: #202b30; border-width: 2px; border-color: #9e8964; border-radius: 5px; color: #f3e8ce; font-size: 16px; }
+.warehouse-minimap-combat { left: 188px; right: 392px; bottom: 24px; width: 208px; height: 140px; padding: 6px; }
+.warehouse-minimap-combat .warehouse-map-title { display: none; }
+.warehouse-minimap-combat .warehouse-map-grid { width: 106px; height: 106px; margin-top: 0; margin-left: 45px; }
+.warehouse-minimap-combat .warehouse-map-room { margin: 0; font-size: 12px; }
+.warehouse-minimap-combat .warehouse-current { border-width: 2px; }
+.warehouse-minimap-combat .warehouse-map-door { margin: 0; font-size: 11px; }
+.warehouse-minimap-combat .warehouse-map-legend { margin: 2px 0 0; padding: 0; height: 20px; }
+.warehouse-map-grid { position: relative; margin-top: 8px; height: 158px; flex-shrink: 0; margin-left: 12px; }
+.warehouse-map-legend { font-size: 11px; margin-top: 6px; white-space: normal; }
+.warehouse-map-room { position: absolute; background-color: #142027; border-width: 1px; border-color: #c8b58e; -unity-text-align: middle-center; font-size: 14px; }
+.warehouse-visited { background-color: #776b53; }
+.warehouse-cleared { background-color: #56665c; }
+.warehouse-current { border-width: 3px; border-color: #f3e8ce; }
+.warehouse-map-door { position: absolute; background-color: #b7a582; color: #f3e8ce; font-size: 13px; -unity-text-align: middle-center; }
+.warehouse-locked { background-color: #6f6044; }
+.warehouse-supply-panel { position: absolute; top: 224px; left: 20px; width: 440px; max-width: 42%; padding: 14px; background-color: #202b30; color: #f3e8ce; border-width: 2px; border-color: #9e8964; border-radius: 5px; }
+.warehouse-supply-info { font-size: 17px; white-space: normal; margin-bottom: 8px; }
+.warehouse-supply { min-height: 48px; }
+.warehouse-door-label { --warehouse-door-inset: 12; --warehouse-door-gap: 8; position: absolute; translate: -50% -50%; margin: 0; background-color: #202b30; color: #f3e8ce; font-size: 14px; padding: 3px 6px; border-width: 1px; border-color: #9e8964; border-radius: 3px; white-space: nowrap; }
+.warehouse-door-locked { color: #f3dfb1; border-color: #c8b58e; }
+.warehouse-receipt-row { flex-direction: row; align-items: center; }
+.warehouse-receipt-row > Label { flex-shrink: 1; }
+.warehouse-badge-icon { display: none; width: 48px; height: 48px; flex-shrink: 0; margin-right: 8px; }
+
+.warehouse-minimap { background-image: url("GrowthUI/Art/panel-metal.png"); -unity-slice-left: 32; -unity-slice-right: 32; -unity-slice-top: 24; -unity-slice-bottom: 24; -unity-slice-scale: 0.5px; }
+.warehouse-map-room { background-image: url("Theme074/node-known.png"); border-width: 0; -unity-slice-left: 12; -unity-slice-right: 12; -unity-slice-top: 12; -unity-slice-bottom: 12; -unity-slice-scale: 0.3px; }
+.warehouse-map-room.warehouse-visited { background-image: url("Theme074/node-visited.png"); }
+.warehouse-map-room.warehouse-cleared { background-image: url("Theme074/node-cleared.png"); }
+.warehouse-map-room.warehouse-current { border-width: 0; }
+.warehouse-map-current-ring, .warehouse-map-supply-used { position: absolute; left: 0; right: 0; top: 0; bottom: 0; background-size: 100% 100%; }
+.warehouse-map-current-ring { background-image: url("Theme074/node-current.png"); }
+.warehouse-map-supply-used { background-image: url("Theme074/supply-used.png"); }
+.warehouse-map-door { background-color: transparent; background-size: 100% 100%; background-image: url("Theme074/link-open.png"); }
+.warehouse-map-door.warehouse-locked { background-color: transparent; background-image: url("Theme074/link-blocked.png"); }
+.warehouse-map-door.warehouse-map-vertical { background-image: url("Theme074/link-open-vertical.png"); }
+.warehouse-map-door.warehouse-map-vertical.warehouse-locked { background-image: url("Theme074/link-blocked-vertical.png"); }

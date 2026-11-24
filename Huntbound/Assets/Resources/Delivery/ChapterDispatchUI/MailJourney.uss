@@ -1,0 +1,264 @@
+.chapter-overlay { background-position: center; background-repeat: no-repeat; }
+.ux29-journey-only { display: none; }
+.ux29-dispatch.chapter-cards .ux29-journey-only { display: flex; }
+.ux29-chapter-mission-paper { display: none; position: absolute; left: 0; right: 0; top: 0; bottom: 52px; }
+.ux29-dispatch .ux29-chapter-mission-paper { display: flex; }
+
+.chapter-overlay.ux29-dispatch .chapter-panel { width: 97%; height: 97%; padding: 12px 16px; }
+.chapter-overlay.ux29-dispatch .chapter-title {
+    margin: 0 0 8px;
+    color: #f1e4c3;
+    font-size: 27px;
+    -unity-text-align: middle-center;
+}
+.chapter-overlay.ux29-dispatch .chapter-columns { flex-direction: row; align-items: stretch; }
+.chapter-overlay.ux29-dispatch .chapter-journey-column {
+    width: auto;
+    flex-basis: 0;
+    flex-grow: 1;
+    min-width: 0;
+    margin: 0 17px 0 0;
+}
+.chapter-overlay.ux29-dispatch .chapter-offers {
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+}
+.chapter-overlay.ux29-dispatch .chapter-detail-card {
+    width: 359px;
+    min-width: 330px;
+    height: 100%;
+    flex-basis: 359px;
+    flex-grow: 0;
+    flex-shrink: 0;
+    align-self: stretch;
+    padding: 54px 44px 0;
+    margin: 0;
+    background-color: transparent;
+    border-width: 0;
+}
+.ux29-dispatch .chapter-body {
+    background-color: transparent;
+    margin: 0;
+    padding: 0 4px 8px;
+}
+.ux29-dispatch #chapterSelectedHeading, .ux29-dispatch #chapterTier { display: none; }
+.ux29-dispatch #chapterOfferTitle {
+    margin: 0 0 9px;
+    color: #2b3935;
+    font-size: 21px;
+    -unity-font-style: bold;
+}
+.ux29-dispatch .ux29-offer-photo {
+    height: 98px;
+    min-height: 98px;
+    flex-shrink: 0;
+    margin: 0 0 9px;
+}
+.ux29-dispatch .chapter-body .chapter-copy,
+.ux29-dispatch .chapter-body .story-reward-copy,
+.ux29-dispatch .chapter-body .story-reward-heading {
+    margin: 0 0 4px;
+    color: #2b3b36;
+    font-size: 14px;
+    white-space: normal;
+}
+.ux29-dispatch .chapter-body .story-reward-heading { -unity-font-style: bold; font-size: 15px; }
+.ux29-dispatch .chapter-body .story-reward-row { border-top-color: rgba(94,72,47,0.6); padding: 5px 0; margin: 5px 0 0; }
+.ux29-dispatch .chapter-body .story-reward-icon { width: 24px; height: 24px; }
+.ux29-dispatch .chapter-body .chapter-lock-reason {
+    background-color: rgba(91,62,41,0.14);
+    color: #553623;
+    margin: 0 0 6px;
+    font-size: 12px;
+    padding: 5px 7px;
+}
+.chapter-overlay.ux29-dispatch .chapter-actions {
+    min-height: 46px;
+    flex-wrap: nowrap;
+    margin: 6px 0 0;
+}
+.chapter-overlay.ux29-dispatch .chapter-actions .chapter-button {
+    min-width: 0;
+    min-height: 42px;
+    flex-basis: 0;
+    flex-grow: 1;
+    margin: 0 1px;
+    padding: 2px 5px;
+    color: #f1e4c3;
+    font-size: 14px;
+}
+.ux29-dispatch .chapter-header-return, .ux29-dispatch .chapter-wallet-toggle {
+    color: #f1e4c3;
+    font-size: 15px;
+}
+.ux29-dispatch .chapter-status {
+    min-height: 44px;
+    color: #f3e5c0;
+    background-color: rgba(15,33,46,0.74);
+}
+.ux29-dispatch .chapter-materials {
+    margin: 0 0 2px;
+    background-color: rgba(16,34,44,0.96);
+}
+.chapter-overlay.ux29-dispatch .story-progress {
+    align-self: flex-start;
+    margin: 0;
+    padding-left: 3px;
+    color: #f1e4c3;
+    font-size: 18px;
+    -unity-font-style: bold;
+    -unity-text-align: middle-left;
+}
+
+.chapter-overlay.ux29-dispatch .ux29-branch-strip { margin-top: 26px; }
+.chapter-overlay.ux29-dispatch .story-branch-cell,
+.chapter-overlay.ux29-dispatch .ux29-route-cell {
+    position: relative;
+    width: 147px;
+    min-width: 147px;
+    max-width: 147px;
+    flex-basis: 147px;
+    flex-grow: 0;
+    flex-shrink: 0;
+    height: 106px;
+    padding: 0;
+    margin: 0 15px 0 0;
+}
+.chapter-overlay.ux29-dispatch .story-branch-cell { align-items: center; }
+.chapter-overlay.ux29-dispatch .chapter-offers .story-branch {
+    width: 142px;
+    min-width: 0;
+    min-height: 51px;
+    height: 51px;
+    margin: 0;
+    padding: 4px 12px 2px 38px;
+    align-items: flex-start;
+    justify-content: center;
+    background-color: transparent;
+    border-width: 0;
+    -unity-text-align: middle-left;
+}
+.ux29-dispatch .story-branch-picture {
+    position: absolute;
+    left: 8px;
+    top: 13px;
+    width: 24px;
+    height: 24px;
+    min-height: 0;
+}
+.chapter-overlay.ux29-dispatch .story-branch-title,
+.chapter-overlay.ux29-dispatch .story-branch-condition {
+    position: absolute;
+    left: 36px;
+    right: 9px;
+    height: 13px;
+    min-height: 13px;
+    margin: 0;
+    padding: 0;
+    white-space: nowrap;
+    -unity-text-align: middle-left;
+}
+.chapter-overlay.ux29-dispatch .story-branch-title {
+    top: 19px;
+    color: #fcf0d2;
+    font-size: 11px;
+}
+.chapter-overlay.ux29-dispatch .ux29-branch-locked .story-branch-title { top: 12px; }
+.chapter-overlay.ux29-dispatch .story-branch-condition { top: 25px; color: #f2ca94; font-size: 9px; }
+.ux29-branch-path { position: absolute; top: 42px; left: 68px; width: 45px; height: 110px; }
+.ux29-dispatch .ux29-route-cell { height: 53px; align-items: center; justify-content: flex-end; }
+.ux29-route-line { position: absolute; left: 72px; right: 87px; bottom: 3px; height: 15px; }
+.ux29-route-node {
+    width: 26px;
+    height: 26px;
+    margin: 0;
+    padding: 0;
+    background-color: transparent;
+    border-width: 0;
+}
+.ux29-route-node-selected { scale: 1.16 1.16; }
+.ux29-route-bubble { position: absolute; top: -17px; left: 12px; width: 123px; height: 43px; }
+.ux29-bubble-caption {
+    height: 32px;
+    margin: 0;
+    padding: 0;
+    color: #f5e8c8;
+    font-size: 14px;
+    -unity-text-align: middle-center;
+}
+.ux29-route-hint {
+    align-self: flex-start;
+    margin: 0 0 15px;
+    padding: 0 3px;
+    color: #cbe0e7;
+    font-size: 15px;
+}
+
+.chapter-overlay.ux29-dispatch .chapter-offers .story-card {
+    width: 147px;
+    min-width: 147px;
+    max-width: 147px;
+    flex-basis: 147px;
+    height: 137px;
+    margin: 0 15px 0 0;
+    padding: 0;
+}
+.chapter-overlay.ux29-dispatch .story-card-title {
+    top: 12px;
+    left: 8px;
+    right: 8px;
+    height: 19px;
+    min-height: 19px;
+    font-size: 12px;
+    color: #253630;
+}
+.chapter-overlay.ux29-dispatch .story-card-image {
+    top: 34px;
+    left: 8px;
+    right: 8px;
+    bottom: 22px;
+    background-color: transparent;
+}
+.chapter-overlay.ux29-dispatch .ux29-card-with-rewards .story-card-image { bottom: 40px; }
+.chapter-overlay.ux29-dispatch .story-card-state {
+    bottom: 7px;
+    left: 12px;
+    right: 22px;
+    min-height: 14px;
+    height: 14px;
+    font-size: 12px;
+    color: #263833;
+}
+.chapter-overlay.ux29-dispatch .ux29-card-with-rewards .story-card-state { bottom: 22px; }
+.chapter-overlay.ux29-dispatch .story-card-rewards { left: 12px; right: 24px; bottom: 6px; height: 14px; min-height: 14px; }
+.chapter-overlay.ux29-dispatch .story-card-repeat { font-size: 11px; color: #283832; }
+.chapter-overlay.ux29-dispatch .story-card-reward-icon { width: 14px; height: 14px; }
+.chapter-overlay.ux29-dispatch .story-state-mark { height: 13px; width: 13px; right: 12px; bottom: 9px; }
+
+.ux29-dispatch .chapter-offers .ux29-activity-board {
+    position: relative;
+    width: 390px;
+    height: 364px;
+    max-width: 94%;
+    align-self: center;
+    margin: 32px 0 8px;
+    padding: 0;
+}
+.ux29-activity-photo { position: absolute; left: 10%; right: 10%; top: 15%; height: 57%; }
+.ux29-activity-caption {
+    position: absolute;
+    left: 7%;
+    right: 7%;
+    top: 75%;
+    height: 16%;
+    margin: 0;
+    padding: 0;
+    -unity-text-align: middle-center;
+    -unity-font-style: bold;
+    font-size: 21px;
+    color: #263833;
+}
+.chapter-overlay.ux29-dispatch.chapter-compact .chapter-detail-card { padding-top: 46px; }
+.chapter-overlay.ux29-dispatch.chapter-compact .ux29-offer-photo { height: 76px; min-height: 76px; }
+

@@ -1,0 +1,108 @@
+/* State textures of the UX029 catalogs. Text and input remain in the controls. */
+.approved-art.approved-variant-art.ux29-combat-action-cap { background-image: resource("Delivery/UiKitV3/UX029/Combat/action-cap"); }
+.approved-art.approved-variant-art.ux29-combat-action-cap:focus { background-image: resource("Delivery/UiKitV3/UX029/Combat/action-cap-focus"); }
+.approved-art.approved-variant-art.ux29-combat-action-cap.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Combat/action-cap-pressed"); }
+.approved-art.approved-variant-art.ux29-combat-action-cap:disabled { background-image: resource("Delivery/UiKitV3/UX029/Combat/action-cap-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-combat-pause-cap { background-image: resource("Delivery/UiKitV3/UX029/Combat/pause-cap"); }
+.approved-art.approved-variant-art.ux29-combat-pause-cap:focus { background-image: resource("Delivery/UiKitV3/UX029/Combat/pause-cap-focus"); }
+.approved-art.approved-variant-art.ux29-combat-pause-cap.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Combat/pause-cap-pressed"); }
+.approved-art.approved-variant-art.ux29-combat-pause-cap:disabled { background-image: resource("Delivery/UiKitV3/UX029/Combat/pause-cap-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-combat-route-ticket { background-image: resource("Delivery/UiKitV3/UX029/Combat/route-ticket"); }
+.approved-art.approved-variant-art.ux29-combat-route-ticket:focus { background-image: resource("Delivery/UiKitV3/UX029/Combat/route-ticket-focus"); }
+.approved-art.approved-variant-art.ux29-combat-route-ticket.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Combat/route-ticket-selected"); }
+.approved-art.approved-variant-art.ux29-combat-route-ticket.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Combat/route-ticket-selected-focus"); }
+.approved-art.approved-variant-art.ux29-combat-route-ticket.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Combat/route-ticket-pressed"); }
+.approved-art.approved-variant-art.ux29-combat-route-ticket.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Combat/route-ticket-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-combat-route-ticket:disabled { background-image: resource("Delivery/UiKitV3/UX029/Combat/route-ticket-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-combat-run-effect-card { background-image: resource("Delivery/UiKitV3/UX029/Combat/run-effect-card"); }
+.approved-art.approved-variant-art.ux29-combat-run-effect-card:focus { background-image: resource("Delivery/UiKitV3/UX029/Combat/run-effect-card-focus"); }
+.approved-art.approved-variant-art.ux29-combat-run-effect-card.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Combat/run-effect-card-selected"); }
+.approved-art.approved-variant-art.ux29-combat-run-effect-card.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Combat/run-effect-card-selected-focus"); }
+.approved-art.approved-variant-art.ux29-combat-run-effect-card.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Combat/run-effect-card-pressed"); }
+.approved-art.approved-variant-art.ux29-combat-run-effect-card.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Combat/run-effect-card-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-combat-run-effect-card:disabled { background-image: resource("Delivery/UiKitV3/UX029/Combat/run-effect-card-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-combat-skip { background-image: resource("Delivery/UiKitV3/UX029/Combat/skip"); }
+.approved-art.approved-variant-art.ux29-combat-skip:focus { background-image: resource("Delivery/UiKitV3/UX029/Combat/skip-focus"); }
+.approved-art.approved-variant-art.ux29-combat-skip.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Combat/skip-pressed"); }
+.approved-art.approved-variant-art.ux29-combat-skip:disabled { background-image: resource("Delivery/UiKitV3/UX029/Combat/skip-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-combat-special-candidate { background-image: resource("Delivery/UiKitV3/UX029/Combat/special-candidate"); }
+.approved-art.approved-variant-art.ux29-combat-special-candidate:focus { background-image: resource("Delivery/UiKitV3/UX029/Combat/action-cap-focus"); }
+.approved-art.approved-variant-art.ux29-combat-special-candidate.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Combat/action-cap-pressed"); }
+.approved-art.approved-variant-art.ux29-combat-special-candidate:disabled { background-image: resource("Delivery/UiKitV3/UX029/Combat/action-cap-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-combat-special-ready { background-image: resource("Delivery/UiKitV3/UX029/Combat/special-ready"); }
+.approved-art.approved-variant-art.ux29-combat-special-ready:focus { background-image: resource("Delivery/UiKitV3/UX029/Combat/action-cap-focus"); }
+.approved-art.approved-variant-art.ux29-combat-special-ready.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Combat/action-cap-pressed"); }
+.approved-art.approved-variant-art.ux29-combat-special-ready:disabled { background-image: resource("Delivery/UiKitV3/UX029/Combat/action-cap-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-combat-special-wait { background-image: resource("Delivery/UiKitV3/UX029/Combat/special-wait"); }
+.approved-art.approved-variant-art.ux29-combat-special-wait:focus { background-image: resource("Delivery/UiKitV3/UX029/Combat/action-cap-focus"); }
+.approved-art.approved-variant-art.ux29-combat-special-wait.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Combat/action-cap-pressed"); }
+.approved-art.approved-variant-art.ux29-combat-special-wait:disabled { background-image: resource("Delivery/UiKitV3/UX029/Combat/action-cap-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-combat-stick-base { background-image: resource("Delivery/UiKitV3/UX029/Combat/stick-base"); }
+.approved-art.approved-variant-art.ux29-combat-stick-base.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Combat/stick-base-pressed"); }
+.approved-art.approved-variant-art.ux29-combat-stick-base:disabled { background-image: resource("Delivery/UiKitV3/UX029/Combat/stick-base-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-combat-stick-thumb { background-image: resource("Delivery/UiKitV3/UX029/Combat/stick-thumb"); }
+.approved-art.approved-variant-art.ux29-combat-stick-thumb.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Combat/stick-thumb-pressed"); }
+.approved-art.approved-variant-art.ux29-combat-stick-thumb:disabled { background-image: resource("Delivery/UiKitV3/UX029/Combat/stick-thumb-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-common-button { background-image: resource("Delivery/UiKitV3/UX029/Common/button-normal"); }
+.approved-art.approved-variant-art.ux29-common-button:focus { background-image: resource("Delivery/UiKitV3/UX029/Common/button-focus"); }
+.approved-art.approved-variant-art.ux29-common-button.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Common/button-selected"); }
+.approved-art.approved-variant-art.ux29-common-button.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Common/button-selected-focus"); }
+.approved-art.approved-variant-art.ux29-common-button.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Common/button-pressed"); }
+.approved-art.approved-variant-art.ux29-common-button.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Common/button-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-common-button:disabled { background-image: resource("Delivery/UiKitV3/UX029/Common/button-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-common-cell { background-image: resource("Delivery/UiKitV3/UX029/Common/cell-normal"); }
+.approved-art.approved-variant-art.ux29-common-cell:focus { background-image: resource("Delivery/UiKitV3/UX029/Common/cell-focus"); }
+.approved-art.approved-variant-art.ux29-common-cell.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Common/cell-selected"); }
+.approved-art.approved-variant-art.ux29-common-cell.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Common/cell-selected-focus"); }
+.approved-art.approved-variant-art.ux29-common-cell.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Common/cell-pressed"); }
+.approved-art.approved-variant-art.ux29-common-cell.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Common/cell-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-common-cell:disabled { background-image: resource("Delivery/UiKitV3/UX029/Common/cell-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-common-primary { background-image: resource("Delivery/UiKitV3/UX029/Common/button-primary"); }
+.approved-art.approved-variant-art.ux29-common-primary:focus { background-image: resource("Delivery/UiKitV3/UX029/Common/button-primary-focus"); }
+.approved-art.approved-variant-art.ux29-common-primary.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Common/button-selected"); }
+.approved-art.approved-variant-art.ux29-common-primary.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Common/button-primary-focus"); }
+.approved-art.approved-variant-art.ux29-common-primary.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Common/button-primary-pressed"); }
+.approved-art.approved-variant-art.ux29-common-primary.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Common/button-primary-pressed"); }
+.approved-art.approved-variant-art.ux29-common-primary:disabled { background-image: resource("Delivery/UiKitV3/UX029/Common/button-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-common-tab { background-image: resource("Delivery/UiKitV3/UX029/Common/tab-normal"); }
+.approved-art.approved-variant-art.ux29-common-tab:focus { background-image: resource("Delivery/UiKitV3/UX029/Common/tab-focus"); }
+.approved-art.approved-variant-art.ux29-common-tab.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Common/tab-selected"); }
+.approved-art.approved-variant-art.ux29-common-tab.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Common/tab-selected-focus"); }
+.approved-art.approved-variant-art.ux29-common-tab.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Common/tab-pressed"); }
+.approved-art.approved-variant-art.ux29-common-tab.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Common/tab-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-common-tab:disabled { background-image: resource("Delivery/UiKitV3/UX029/Common/tab-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-growth-receipt-row { background-image: resource("Delivery/UiKitV3/UX029/Growth/receipt-row-normal"); }
+.approved-art.approved-variant-art.ux29-growth-receipt-row:focus { background-image: resource("Delivery/UiKitV3/UX029/Growth/receipt-row-focus"); }
+.approved-art.approved-variant-art.ux29-growth-receipt-row.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Growth/receipt-row-selected"); }
+.approved-art.approved-variant-art.ux29-growth-receipt-row.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Growth/receipt-row-selected-focus"); }
+.approved-art.approved-variant-art.ux29-growth-receipt-row.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Growth/receipt-row-pressed"); }
+.approved-art.approved-variant-art.ux29-growth-receipt-row.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Growth/receipt-row-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-growth-receipt-row:disabled { background-image: resource("Delivery/UiKitV3/UX029/Growth/receipt-row-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-growth-source-row { background-image: resource("Delivery/UiKitV3/UX029/Growth/source-row-normal"); }
+.approved-art.approved-variant-art.ux29-growth-source-row:focus { background-image: resource("Delivery/UiKitV3/UX029/Growth/source-row-focus"); }
+.approved-art.approved-variant-art.ux29-growth-source-row.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Growth/source-row-selected"); }
+.approved-art.approved-variant-art.ux29-growth-source-row.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Growth/source-row-selected-focus"); }
+.approved-art.approved-variant-art.ux29-growth-source-row.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Growth/source-row-pressed"); }
+.approved-art.approved-variant-art.ux29-growth-source-row.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Growth/source-row-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-growth-source-row:disabled { background-image: resource("Delivery/UiKitV3/UX029/Growth/source-row-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-story-hub-enamel-sign { background-image: resource("Delivery/UiKitV3/UX029/Story/hub-enamel-sign-normal"); }
+.approved-art.approved-variant-art.ux29-story-hub-enamel-sign:focus { background-image: resource("Delivery/UiKitV3/UX029/Story/hub-enamel-sign-focus"); }
+.approved-art.approved-variant-art.ux29-story-hub-enamel-sign.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Story/hub-enamel-sign-selected"); }
+.approved-art.approved-variant-art.ux29-story-hub-enamel-sign.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Story/hub-enamel-sign-selected-focus"); }
+.approved-art.approved-variant-art.ux29-story-hub-enamel-sign.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Story/hub-enamel-sign-pressed"); }
+.approved-art.approved-variant-art.ux29-story-hub-enamel-sign.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Story/hub-enamel-sign-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-story-hub-enamel-sign:disabled { background-image: resource("Delivery/UiKitV3/UX029/Story/hub-enamel-sign-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-story-hub-paper-sign { background-image: resource("Delivery/UiKitV3/UX029/Story/hub-paper-sign-normal"); }
+.approved-art.approved-variant-art.ux29-story-hub-paper-sign:focus { background-image: resource("Delivery/UiKitV3/UX029/Story/hub-paper-sign-focus"); }
+.approved-art.approved-variant-art.ux29-story-hub-paper-sign.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Story/hub-paper-sign-selected"); }
+.approved-art.approved-variant-art.ux29-story-hub-paper-sign.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Story/hub-paper-sign-selected-focus"); }
+.approved-art.approved-variant-art.ux29-story-hub-paper-sign.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Story/hub-paper-sign-pressed"); }
+.approved-art.approved-variant-art.ux29-story-hub-paper-sign.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Story/hub-paper-sign-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-story-hub-paper-sign:disabled { background-image: resource("Delivery/UiKitV3/UX029/Story/hub-paper-sign-disabled"); -unity-background-image-tint-color: white; }
+.approved-art.approved-variant-art.ux29-story-stage-card { background-image: resource("Delivery/UiKitV3/UX029/Story/stage-card-normal"); }
+.approved-art.approved-variant-art.ux29-story-stage-card:focus { background-image: resource("Delivery/UiKitV3/UX029/Story/stage-card-focus"); }
+.approved-art.approved-variant-art.ux29-story-stage-card.approved-export-selected { background-image: resource("Delivery/UiKitV3/UX029/Story/stage-card-selected"); }
+.approved-art.approved-variant-art.ux29-story-stage-card.approved-export-selected:focus { background-image: resource("Delivery/UiKitV3/UX029/Story/stage-card-selected-focus"); }
+.approved-art.approved-variant-art.ux29-story-stage-card.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Story/stage-card-pressed"); }
+.approved-art.approved-variant-art.ux29-story-stage-card.approved-export-selected.approved-pressed { background-image: resource("Delivery/UiKitV3/UX029/Story/stage-card-selected-pressed"); }
+.approved-art.approved-variant-art.ux29-story-stage-card:disabled { background-image: resource("Delivery/UiKitV3/UX029/Story/stage-card-disabled"); -unity-background-image-tint-color: white; }

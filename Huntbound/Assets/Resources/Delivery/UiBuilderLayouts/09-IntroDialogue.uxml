@@ -1,0 +1,29 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <Style src="PreviewCommon.uss" />
+  <Style src="../BakeryIntro/Intro09.uss" />
+  <Style src="NonGrowthAuthoring.uss" />
+  <ui:VisualElement name="bakeryIntroCanvas" class="preview-canvas" picking-mode="Ignore">
+    <ui:VisualElement name="previewWorld" picking-mode="Ignore" style="position: absolute; left: 0; right: 0; top: 0; bottom: 0;">
+      <ui:VisualElement name="brickFloor" class="preview-art preview-floor preview-cover" style="position: absolute; left: 0px; top: 297px; right: auto; bottom: auto; width: 1920px; height: 783px; background-image: resource('Delivery/Environment/bakery-floor-wet-brick');" />
+      <ui:VisualElement name="bakeryFacade" class="preview-art preview-icon" style="position: absolute; left: 182px; top: -108px; right: auto; bottom: auto; width: 1395px; height: 530px; background-image: resource('Delivery/Environment/bakery-front-facade'); background-size: contain;" />
+      <ui:VisualElement name="sandbags" class="preview-art preview-icon" style="position: absolute; left: 1182px; top: 304px; right: auto; bottom: auto; width: 270px; height: 98px; background-image: resource('Delivery/Environment/bakery-sandbags'); background-size: contain;" />
+      <ui:VisualElement name="lem" class="preview-art preview-icon" style="position: absolute; left: 804px; top: 460px; right: auto; bottom: auto; width: 175px; height: 207px; background-image: resource('Delivery/UiKitV3/UX029/Inventory/character-ram-portrait'); background-size: contain;" />
+      <ui:VisualElement name="patrol" class="preview-art preview-icon" style="position: absolute; left: 1516px; top: 324px; right: auto; bottom: auto; width: 214px; height: 175px; background-image: resource('Delivery/Art/recovery-patrol-idle'); background-size: contain;" />
+    </ui:VisualElement>
+    <ui:VisualElement name="bakeryIntroFrame" picking-mode="Ignore" />
+    <ui:VisualElement name="bakeryIntroDialogue" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; top: auto; right: auto; height: auto; background-image: resource('Delivery/UiKitV3/UX029/Intro09/dialogue-body'); background-size: 100% 100%; -unity-slice-left: 112; -unity-slice-top: 64; -unity-slice-right: 160; -unity-slice-bottom: 42; -unity-slice-scale: 1; min-height: 239px; width: 1855px; bottom: 49px; padding: 70px 74px 34px 422px; left: 33px;">
+      <ui:VisualElement name="bakeryIntroPortraitStamp" picking-mode="Ignore" class="preview-art preview-icon" style="top: -30px; width: 178px; left: 84px; background-image: resource('Delivery/UiKitV3/UX029/Intro09/portrait-stamp-frame'); position: absolute; height: 178px; rotate: -9deg;">
+        <ui:VisualElement name="bakeryIntroPortrait" picking-mode="Ignore" class="preview-art preview-icon" style="position: absolute; right: auto; bottom: auto; padding: 0; background-image: resource('Delivery/UiKitV3/UX029/Intro09/portrait-lem'); background-size: contain; width: 146px; top: 12px; height: 154px; left: 16px;" />
+      </ui:VisualElement>
+      <ui:VisualElement name="bakeryIntroPostmark" picking-mode="Ignore" class="preview-art preview-icon" style="top: 142px; width: 145px; left: 171px; background-image: resource('Delivery/UiKitV3/UX029/Inventory086/postmark'); position: absolute; height: 60px;" />
+      <ui:VisualElement name="bakeryIntroSpeakerPlate" picking-mode="Ignore" class="preview-art preview-frame" style="position: absolute; right: auto; bottom: auto; background-image: resource('Delivery/UiKitV3/UX029/Intro09/speaker-nameplate'); background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1; width: 196px; top: -4px; height: 71px; left: 247px;">
+        <ui:Label name="bakeryIntroSpeaker" picking-mode="Ignore" class="preview-ink" style="position: absolute; right: auto; bottom: auto; padding: 0; font-size: 34px; width: 140px; top: 6px; height: 58px; left: 28px;" text="렘" />
+      </ui:VisualElement>
+      <ui:Label name="bakeryIntroLine" picking-mode="Ignore" class="preview-text int085-flow" style="position: relative; left: auto; top: auto; right: auto; bottom: auto; width: auto; height: auto; white-space: normal; flex-shrink: 0; font-size: 34px; min-height: 105px; -unity-text-align: middle-left;" text="파란 차양… 저기네." />
+    </ui:VisualElement>
+    <ui:Label name="bakeryIntroWait" class="preview-text preview-art preview-frame" picking-mode="Ignore" style="display: none; background-image: resource('Delivery/UiKitV3/UX029/Intro09/wait-panel'); background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1;" />
+    <ui:Button name="bakeryIntroSkip" class="preview-button preview-art approved-art approved-variant-art int076-intro-skip preview-frame" style="position: absolute; right: auto; bottom: auto; font-size: 28px; padding: 0 58px 0 20px; background-size: 100% 100%; -unity-slice-left: 0; -unity-slice-top: 0; -unity-slice-right: 0; -unity-slice-bottom: 0; -unity-slice-scale: 1; width: 221px; top: 41px; height: 60px; left: 1667px;" text="건너뛰기">
+      <ui:VisualElement name="bakeryIntroSkipChevron" class="preview-icon" picking-mode="Ignore" style="background-size: contain; top: 16px; width: 27px; left: 161px; background-image: resource('Delivery/UiKitV3/UX029/Inventory/icon-nav-swap'); position: absolute; height: 24px;" />
+    </ui:Button>
+  </ui:VisualElement>
+</ui:UXML>
