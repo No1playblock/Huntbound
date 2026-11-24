@@ -1,0 +1,58 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1-1 제빵소 골목 · Unity 적용 전후</title>
+<style>
+  :root { color-scheme: dark; background: #10181d; color: #ede7da; font: 16px/1.6 system-ui, sans-serif; }
+  body { max-width: 1440px; margin: auto; padding: 32px clamp(16px, 4vw, 56px); }
+  header, section { padding-bottom: 20px; border-bottom: 1px solid #3d5058; margin-bottom: 24px; }
+  h1 { font-size: clamp(30px, 4.8vw, 54px); line-height: 1.2; margin: 10px 0; }
+  h2 { font-size: 23px; margin: 0 0 14px; }
+  a { color: #a3ded6; text-underline-offset: 3px; }
+  .compare { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 14px; }
+  figure { margin: 0; background: #18252b; padding: 10px; }
+  figcaption { padding-bottom: 8px; color: #e3d6ba; }
+  img { display: block; width: 100%; aspect-ratio: 16 / 9; object-fit: contain; background: #080e12; }
+  .note { color: #c0cdd1; }
+  @media(max-width: 780px) { .compare { grid-template-columns: 1fr; } }
+</style>
+<main>
+  <header>
+    <h1>1-1 제빵소 골목</h1>
+    <p>1920×1080 Unity Play 캡처로 첫 배달의 세 방을 비교합니다. 이미지를 열면 원본 크기로 볼 수 있습니다.</p>
+    <p>기존 벽돌에 네 가지 타일을 섞어 보수 돌판, 균열, 젖은 띠와 흙 자국을 냈습니다. 걷는 면에는 자루, 수레, 종이와 풀을 흩어 배치했고, 바깥에는 철골·배관·기둥·갈대를 여러 깊이에 세워 하단을 별도 안개로 가렸습니다.</p>
+    <p><a href="../../ArtLibrary/Maps/BakeryAlley/INT-092/">개별 PNG 폴더</a> · <a href="../../AssetSources/Art/INT-092/index.html">아트 모아보기</a> · <a href="../../evidence/INT-092/code/after/result.json">Unity Play 결과</a></p>
+  </header>
+  <section>
+    <h2>첫 방 · 제빵소 앞</h2>
+    <div class="compare">
+      <figure><figcaption>변경 전</figcaption><a href="../../evidence/INT-092/code/before/fresh-profile-02-room-one-fighting.png"><img src="../../evidence/INT-092/code/before/fresh-profile-02-room-one-fighting.png" alt="첫 방 변경 전 전투"></a></figure>
+      <figure><figcaption>변경 후</figcaption><a href="../../evidence/INT-092/code/after/fresh-profile-02-room-one-fighting.png"><img src="../../evidence/INT-092/code/after/fresh-profile-02-room-one-fighting.png" alt="첫 방 변경 후 전투"></a></figure>
+    </div>
+  </section>
+  <section>
+    <h2>두 번째 방 · 골목 안쪽</h2>
+    <div class="compare">
+      <figure><figcaption>변경 전</figcaption><a href="../../evidence/INT-092/code/before/fresh-profile-04-room-two-arrival.png"><img loading="lazy" src="../../evidence/INT-092/code/before/fresh-profile-04-room-two-arrival.png" alt="두 번째 방 변경 전"></a></figure>
+      <figure><figcaption>변경 후</figcaption><a href="../../evidence/INT-092/code/after/fresh-profile-04-room-two-arrival.png"><img loading="lazy" src="../../evidence/INT-092/code/after/fresh-profile-04-room-two-arrival.png" alt="두 번째 방 변경 후"></a></figure>
+    </div>
+  </section>
+  <section>
+    <h2>세 번째 방 · 감독기</h2>
+    <div class="compare">
+      <figure><figcaption>변경 전</figcaption><a href="../../evidence/INT-092/code/before/fresh-profile-08-boss-arrival.png"><img loading="lazy" src="../../evidence/INT-092/code/before/fresh-profile-08-boss-arrival.png" alt="감독기 방 변경 전"></a></figure>
+      <figure><figcaption>변경 후</figcaption><a href="../../evidence/INT-092/code/after/fresh-profile-08-boss-arrival.png"><img loading="lazy" src="../../evidence/INT-092/code/after/fresh-profile-08-boss-arrival.png" alt="감독기 방 변경 후"></a></figure>
+    </div>
+  </section>
+  <section>
+    <h2>걸어서 통로 왕복</h2>
+    <div class="compare">
+      <figure><figcaption>첫 방에서 오른쪽으로 이동</figcaption><a href="../../evidence/INT-092/code/after/fresh-profile-corridor-BAK_T01-to-BAK_T02.png"><img loading="lazy" src="../../evidence/INT-092/code/after/fresh-profile-corridor-BAK_T01-to-BAK_T02.png" alt="첫 방의 동쪽 통로"></a></figure>
+      <figure><figcaption>두 번째 방에서 왼쪽으로 복귀</figcaption><a href="../../evidence/INT-092/code/after/fresh-profile-corridor-BAK_T02-to-BAK_T01.png"><img loading="lazy" src="../../evidence/INT-092/code/after/fresh-profile-corridor-BAK_T02-to-BAK_T01.png" alt="두 번째 방의 서쪽 통로"></a></figure>
+    </div>
+    <p class="note">격리 Unity Play에서 튜토리얼 전투, 도보 이동과 복귀, 첫 보상과 재진입 중복 방지 등 295개 검사를 통과했습니다. 실제 기기 실행은 검증 범위에 포함되지 않았습니다.</p>
+    <p><a href="INT-092-code.html">좌우 이동 화면과 기술 검증</a> · <a href="../handoffs/INT-092.md">통합 인계</a></p>
+  </section>
+</main>
+</html>

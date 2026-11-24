@@ -1,0 +1,11 @@
+{
+  "type": "static-source-only",
+  "protectedFiles": 48,
+  "unchangedProtectedFiles": 47,
+  "changedPresentation": [
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/Presentation.json"
+  ],
+  "changedExistingPresentationProperties": [],
+  "mainRuleAmounts": "MAIN_1_1=0/1;MAIN_1_3=2/1;MAIN_1_4=2/1;MAIN_1_5=3/2;MAIN_1_6=4/3",
+  "note": "Original 1-1 first grant stays elsewhere; new policy slot zero is not change to original grant."
+}

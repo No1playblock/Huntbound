@@ -1,0 +1,112 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>미배달국 · UI 삽화 교체 전후</title>
+  <style>
+    :root { color-scheme: dark; --canvas: #101a22; --paper: #192833; --ink: #f0e8d9; --muted: #b9c7cc; --gold: #dcb77b; --line: #3a4c57; }
+    * { box-sizing: border-box; }
+    body { margin: 0; background: var(--canvas); color: var(--ink); font: 16px/1.65 system-ui, sans-serif; }
+    main { max-width: 1550px; margin: auto; padding: clamp(18px, 4vw, 56px); }
+    header { border-bottom: 1px solid var(--line); padding-bottom: 24px; }
+    h1, h2, h3, p { margin-top: 0; }
+    h1 { color: var(--gold); font-size: clamp(28px, 5vw, 49px); line-height: 1.18; margin-bottom: 14px; }
+    h2 { font-size: 25px; margin-bottom: 10px; }
+    h3 { font-size: 18px; margin-bottom: 8px; }
+    p, figcaption { color: var(--muted); }
+    a { color: #a8dedd; text-decoration-thickness: 1px; text-underline-offset: 3px; }
+    nav { display: flex; flex-wrap: wrap; gap: 8px 20px; }
+    section { padding: 26px 0; border-bottom: 1px solid var(--line); }
+    figure { margin: 12px 0 20px; padding: 12px; background: var(--paper); border: 1px solid var(--line); }
+    figure a { display: block; }
+    img { display: block; width: 100%; height: auto; }
+    figcaption { margin: 6px 2px 0; }
+    .pair { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 13px; }
+    .pair figure { margin-top: 0; }
+    .compact { max-width: 980px; }
+    footer { padding-top: 18px; }
+    @media (max-width: 760px) { .pair { grid-template-columns: 1fr; } }
+  </style>
+</head>
+<body>
+<main>
+  <header>
+    <h1>미배달국 UI 삽화 교체 전후</h1>
+    <p>실제 게임의 펜선, 손으로 칠한 색면, 낮은 채도의 청회색과 황동 조명에 맞춰 14장을 다시 그렸다. 제품에 교체한 PNG 14장의 해시와 투명 영역이 납품본과 일치하고, Unity 메타 파일의 해시도 교체 전과 일치한다. 이미지를 누르면 원본 크기로 열린다.</p>
+    <nav aria-label="비교 항목">
+      <a href="#play">Unity Play</a><a href="#walls">배경 2장</a><a href="#cards">거점 카드 3장</a><a href="#stages">스테이지 6장</a><a href="#detail">상세 삽화 3장</a><a href="#files">파일</a>
+    </nav>
+  </header>
+  <section id="play">
+    <h2>Unity Play 전후</h2>
+    <!-- Unity Play evidence begins -->
+    <p>격리 Unity 6000.4.7f1에서 교체 전후 모두 1920×1080으로 같은 상태 5개를 캡처했다. 양쪽에서 각각 52개 검사가 통과했다. 공유 에디터와 실기기 검증은 이번 비교 범위에서 제외했다.</p>
+    <p><a href="../../evidence/INT-086/code/ui-scenery-style/before/result.json">교체 전 Play 검증</a> · <a href="../../evidence/INT-086/code/ui-scenery-style/after/result.json">교체 후 Play 검증</a></p>
+    <article><h3>타이틀</h3><p>광장과 카드 세 장. 빛 반사가 약해지고 파란 차양과 봉인문이 또렷해졌다.</p><div class="pair">
+    <figure><a href="../../evidence/INT-086/code/ui-scenery-style/before/05-title.png"><img src="../../evidence/INT-086/code/ui-scenery-style/before/05-title.png" width="1920" height="1080" loading="lazy" alt="타이틀 교체 전 Unity Play"></a><figcaption>교체 전 · Unity Play</figcaption></figure>
+    <figure><a href="../../evidence/INT-086/code/ui-scenery-style/after/05-title.png"><img src="../../evidence/INT-086/code/ui-scenery-style/after/05-title.png" width="1920" height="1080" loading="lazy" alt="타이틀 교체 후 Unity Play"></a><figcaption>교체 후 · Unity Play</figcaption></figure>
+    </div></article>
+    <article><h3>메인 스토리 · 미선택</h3><p>스테이지 열을 펼친 상태. 뒤쪽 청사와 선로를 볼 수 있다.</p><div class="pair">
+    <figure><a href="../../evidence/INT-086/code/ui-scenery-style/before/06-story-unselected.png"><img src="../../evidence/INT-086/code/ui-scenery-style/before/06-story-unselected.png" width="1920" height="1080" loading="lazy" alt="메인 스토리 · 미선택 교체 전 Unity Play"></a><figcaption>교체 전 · Unity Play</figcaption></figure>
+    <figure><a href="../../evidence/INT-086/code/ui-scenery-style/after/06-story-unselected.png"><img src="../../evidence/INT-086/code/ui-scenery-style/after/06-story-unselected.png" width="1920" height="1080" loading="lazy" alt="메인 스토리 · 미선택 교체 후 Unity Play"></a><figcaption>교체 후 · Unity Play</figcaption></figure>
+    </div></article>
+    <article><h3>메인 스토리 · 1-2 선택</h3><p>같은 1-2 의뢰서를 열었다. 배경과 카드 썸네일, 구호품 창고 그림이 바뀌었다.</p><div class="pair">
+    <figure><a href="../../evidence/INT-086/code/ui-scenery-style/before/06-story-selected.png"><img src="../../evidence/INT-086/code/ui-scenery-style/before/06-story-selected.png" width="1920" height="1080" loading="lazy" alt="메인 스토리 · 1-2 선택 교체 전 Unity Play"></a><figcaption>교체 전 · Unity Play</figcaption></figure>
+    <figure><a href="../../evidence/INT-086/code/ui-scenery-style/after/06-story-selected.png"><img src="../../evidence/INT-086/code/ui-scenery-style/after/06-story-selected.png" width="1920" height="1080" loading="lazy" alt="메인 스토리 · 1-2 선택 교체 후 Unity Play"></a><figcaption>교체 후 · Unity Play</figcaption></figure>
+    </div></article>
+    <article><h3>반송품 회수 상세</h3><p>왼쪽 창고와 오른쪽의 작은 의뢰서 삽화에 동일한 새 원화를 사용한다.</p><div class="pair">
+    <figure><a href="../../evidence/INT-086/code/ui-scenery-style/before/06b-recovery.png"><img src="../../evidence/INT-086/code/ui-scenery-style/before/06b-recovery.png" width="1920" height="1080" loading="lazy" alt="반송품 회수 상세 교체 전 Unity Play"></a><figcaption>교체 전 · Unity Play</figcaption></figure>
+    <figure><a href="../../evidence/INT-086/code/ui-scenery-style/after/06b-recovery.png"><img src="../../evidence/INT-086/code/ui-scenery-style/after/06b-recovery.png" width="1920" height="1080" loading="lazy" alt="반송품 회수 상세 교체 후 Unity Play"></a><figcaption>교체 후 · Unity Play</figcaption></figure>
+    </div></article>
+    <article><h3>반송국 진압 상세</h3><p>황동 봉인 압착기와 컨베이어의 광택을 줄이고 재질의 경계를 살렸다.</p><div class="pair">
+    <figure><a href="../../evidence/INT-086/code/ui-scenery-style/before/06c-return-office.png"><img src="../../evidence/INT-086/code/ui-scenery-style/before/06c-return-office.png" width="1920" height="1080" loading="lazy" alt="반송국 진압 상세 교체 전 Unity Play"></a><figcaption>교체 전 · Unity Play</figcaption></figure>
+    <figure><a href="../../evidence/INT-086/code/ui-scenery-style/after/06c-return-office.png"><img src="../../evidence/INT-086/code/ui-scenery-style/after/06c-return-office.png" width="1920" height="1080" loading="lazy" alt="반송국 진압 상세 교체 후 Unity Play"></a><figcaption>교체 후 · Unity Play</figcaption></figure>
+    </div></article>
+    <!-- Unity Play evidence ends -->
+  </section>
+  <section id="walls">
+    <h2>타이틀과 메인 스토리 배경</h2>
+    <p>우편국 광장과 철도교 구도를 살리고 빛 반사를 줄였다. 타이틀과 스테이지 카드가 놓이는 영역의 대비를 낮췄다.</p>
+    <figure>
+      <a href="../../evidence/INT-086/art/ui-scenery-style/backdrops-before-after.png"><img src="../../evidence/INT-086/art/ui-scenery-style/backdrops-before-after.png" width="1476" height="882" loading="lazy" alt="타이틀 및 메인 스토리 배경의 교체 전과 새 원화"></a>
+      <figcaption>왼쪽 열 타이틀, 오른쪽 열 메인 스토리. 위가 적용 전 원화, 아래가 새 원화다.</figcaption>
+    </figure>
+  </section>
+  <section id="cards">
+    <h2>거점 카드 삽화</h2>
+    <p>파란 차양 제빵소, 반송품 컨베이어, 반송국 봉인문을 작은 카드에서 바로 구분할 수 있게 그렸다.</p>
+    <figure>
+      <a href="../../evidence/INT-086/art/ui-scenery-style/hub-cards-before-after.png"><img src="../../evidence/INT-086/art/ui-scenery-style/hub-cards-before-after.png" width="1122" height="404" loading="lazy" alt="메인 스토리, 반송품 회수, 반송국 카드 삽화 전후"></a>
+      <figcaption>위가 적용 전 원화, 아래가 새 원화다. 각 이미지의 납품 크기는 358×166이다.</figcaption>
+    </figure>
+  </section>
+  <section id="stages">
+    <h2>메인 스토리 1-1~1-6</h2>
+    <p>각 스테이지의 장소를 읽기 쉽게 그렸다. 1-4~1-6은 실제 제목에 맞춰 봉인 분류실, 기록 검수실, 제방 창고 감독 설비로 구분했다.</p>
+    <figure class="compact">
+      <a href="../../evidence/INT-086/art/ui-scenery-style/stages-before-after.png"><img src="../../evidence/INT-086/art/ui-scenery-style/stages-before-after.png" width="762" height="776" loading="lazy" alt="메인 스토리 여섯 스테이지의 썸네일 전후"></a>
+      <figcaption>각 번호에서 적용 전 원화가 위, 새 원화가 아래다. 납품 크기는 238×161이다.</figcaption>
+    </figure>
+  </section>
+  <section id="detail">
+    <h2>의뢰서와 반송품·반송국 상세</h2>
+    <div class="pair">
+      <figure>
+        <a href="../../evidence/INT-086/art/ui-scenery-style/mission-before-after.png"><img src="../../evidence/INT-086/art/ui-scenery-style/mission-before-after.png" width="470" height="520" loading="lazy" alt="1-2 구호품 회수길 의뢰서 삽화 전후"></a>
+        <figcaption>1-2 구호품 회수길 의뢰서.</figcaption>
+      </figure>
+      <figure>
+        <a href="../../evidence/INT-086/art/ui-scenery-style/branches-before-after.png"><img src="../../evidence/INT-086/art/ui-scenery-style/branches-before-after.png" width="956" height="560" loading="lazy" alt="반송품과 반송국 상세 좌측 삽화 전후"></a>
+        <figcaption>반송품 창고와 반송국 봉인 압착기.</figcaption>
+      </figure>
+    </div>
+  </section>
+  <footer id="files">
+    <a href="../../AssetSources/Art/INT-086/ui-scenery-style/manifest.json">14개 PNG 교체 경로와 해시</a> ·
+    <a href="../../evidence/INT-086/code/ui-scenery-style/applied-assets.json">제품 교체 및 메타 검증</a> ·
+    <a href="../handoffs/INT-086-ART.md">아트 인계</a>
+  </footer>
+</main>
+</body>
+</html>

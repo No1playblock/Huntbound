@@ -1,0 +1,217 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>미배달국 거점과 스테이지 탐색</title>
+<style>
+  :root{color-scheme:dark;background:#101b24;color:#f1e8d8;--line:#56717d;--cyan:#abeced;--gold:#dcba7a;font:16px/1.55 system-ui,sans-serif}
+  *{box-sizing:border-box}
+  body{max-width:1450px;margin:auto;padding:clamp(14px,4vw,46px)}
+  a{color:var(--cyan)}h1,h2,h3,p{margin:0 0 .55em}h1{font-size:clamp(28px,5vw,54px)}h2{margin-top:24px}
+  button{font:inherit;color:inherit;cursor:pointer}button:focus-visible,[tabindex]:focus-visible{outline:3px solid var(--cyan);outline-offset:3px}
+  [hidden]{display:none!important}
+  .preview{background:#102a3d url("../../Huntbound/Assets/Resources/Delivery/UiKitV3/UX029/Story/story-backdrop.png") center/cover;min-height:380px;border:1px solid var(--line);padding:clamp(12px,3vw,32px);border-radius:8px}
+  .preview > h3{text-align:center;text-shadow:0 2px 5px black}
+  .layout{display:grid;grid-template-columns:minmax(0,1.75fr) minmax(0,1fr);gap:18px;align-items:start}
+  .stage-select{min-width:0;margin-top:18px}
+  .stage-scroll{display:flex;align-items:center;gap:14px;overflow-x:auto;padding:8px 5px 14px;scroll-snap-type:x proximity;scrollbar-color:#e0b76f #1b3040}
+  .stage{flex:0 0 clamp(123px,13vw,205px);scroll-snap-align:start;border:2px solid var(--gold);padding:8px;background:#162b38;border-radius:7px;min-height:115px;line-height:1.3}
+  .stage img{display:block;width:100%;height:clamp(55px,8vw,108px);object-fit:cover;margin:6px 0}
+  .stage span{display:block;font-size:.86rem}
+  .stage[aria-pressed="true"]{background:#234551;border-color:#91f9f5;box-shadow:0 0 10px #8afbf588}
+  .connector{color:#ffda93;flex:0 0 auto;font-size:1.25rem;text-shadow:0 2px 4px black}
+  .stage-controls{display:flex;flex-wrap:wrap;gap:8px;margin-top:16px}
+  .stage-controls button,.dispatch{background:#193543;border:1px solid var(--gold);border-radius:5px;padding:5px 10px}
+  .mission{min-width:0}
+  .sheet{background:#f2dfb0;color:#34251d;border:2px solid #bc995e;border-radius:7px;overflow:hidden}
+  .sheet > h3{padding:10px 12px;margin:0;border-bottom:1px solid #ad915b}
+  #stage-title{font-size:1rem;padding:8px 12px 0;margin:0}
+  .paper-scroll{max-height:230px;overflow-y:auto;overscroll-behavior-y:contain;overflow-anchor:none;padding:10px 12px 14px;scrollbar-color:#ae8249 #e5cf98}
+  .paper-scroll > img{display:block;width:100%;height:126px;object-fit:cover;margin-bottom:12px}
+  .paper-scroll section{border-top:1px solid #af9461;padding-top:10px;margin-top:12px}
+  .paper-scroll ul{margin:.3rem 0;padding-left:1.2rem}
+  .dispatch{width:100%;margin-top:8px;border-color:var(--cyan)}
+  .dispatch:disabled{cursor:default;color:#d7e6e5}
+  .gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}
+  figure{margin:0;border:1px solid var(--line);background:#18303b}
+  figure img{display:block;width:100%;height:auto}
+  figcaption{padding:8px 12px}
+  @media(max-width:590px){.layout{grid-template-columns:1fr}.gallery{grid-template-columns:1fr}.paper-scroll{max-height:190px}.paper-scroll > img{height:96px}}
+</style>
+<main>
+  <h1>미배달국 거점과 스테이지 탐색</h1>
+  <p>거점에는 메인 스토리, 반송품 회수, 봉인 해제전을 같은 크기로 세로 배치했다. 스테이지 카드 사이는 화살표로 연결한다.</p>
+  <h2>스크롤과 선택 체험</h2>
+  <p>왼쪽 카드 줄을 좌우로 밀거나 아래 버튼을 누른다. 카드 하나를 누르면 의뢰서가 열리고, 그 안에서 아래로 내려 최초 완료와 재수행 완료 보상을 볼 수 있다.</p>
+  <div class="preview" id="preview">
+    <h3>메인 스토리 · 제1장</h3>
+    <div class="layout">
+      <div class="stage-select">
+        <div class="stage-scroll" id="stages" role="region" aria-label="스테이지 가로 목록" tabindex="0"></div>
+        <div class="stage-controls">
+          <button type="button" id="prev">〈 이전 카드</button>
+          <button type="button" id="next">다음 카드 〉</button>
+          <button type="button" id="clear" hidden>선택 해제</button>
+        </div>
+      </div>
+      <aside class="mission" id="mission" hidden>
+        <div class="sheet">
+          <h3>우편 임무 의뢰서</h3>
+          <h4 id="stage-title"></h4>
+          <div class="paper-scroll" id="paper" role="region" aria-label="임무 상세 및 보상" tabindex="0">
+            <img id="stage-art" alt="">
+            <h4>임무 목표</h4>
+            <p id="objective"></p>
+            <section><h4>최초 완료 보상</h4><ul id="first"></ul></section>
+            <section><h4>재수행 완료 보상</h4><ul id="repeat"></ul></section>
+          </div>
+        </div>
+        <button type="button" id="dispatch" class="dispatch" disabled>출정</button>
+      </aside>
+    </div>
+  </div>
+  <p>HTML에서 목록과 의뢰서의 두 스크롤을 확인할 수 있다. 출정은 보기용 표시다.</p>
+  <h2>1920×1080 목업</h2>
+  <div class="gallery">
+    <figure><a href="../../AssetSources/Art/INT-075/screens/05-hub.png"><img src="../../AssetSources/Art/INT-075/screens/05-hub.png" loading="lazy" width="1920" height="1080" alt="세 콘텐츠를 왼쪽에 세로로 쌓은 우편국 거점"></a><figcaption>거점 · 세로 콘텐츠 메뉴</figcaption></figure>
+    <figure><a href="../../AssetSources/Art/INT-075/screens/06d-story-unselected.png"><img src="../../AssetSources/Art/INT-075/screens/06d-story-unselected.png" loading="lazy" width="1920" height="1080" alt="의뢰서가 숨겨진 미선택 본편 화면"></a><figcaption>메인 스토리 · 선택 전</figcaption></figure>
+    <figure><a href="../../AssetSources/Art/INT-075/screens/06-story.png"><img src="../../AssetSources/Art/INT-075/screens/06-story.png" loading="lazy" width="1920" height="1080" alt="화살표로 이어진 스테이지와 선택한 임무의 의뢰서 상단"></a><figcaption>메인 스토리 · 1-2 선택</figcaption></figure>
+    <figure><a href="../../AssetSources/Art/INT-075/screens/06e-story-rewards-scroll.png"><img src="../../AssetSources/Art/INT-075/screens/06e-story-rewards-scroll.png" loading="lazy" width="1920" height="1080" alt="의뢰서에 최초 완료와 재수행 완료 보상이 보이는 상태"></a><figcaption>메인 스토리 · 의뢰서 하단</figcaption></figure>
+  </div>
+  <p><a href="INT-074.html">직전 목업</a> · <a href="../../AssetSources/Art/INT-075/manifest.json">PNG 출처·크기</a> · <a href="../../AssetSources/Art/INT-075/prompts.json">ImageGen 지시</a> · <a href="../../AssetSources/Art/INT-075/button-state-panel-map.json">화면 상태 인계표</a></p>
+</main>
+<script type="application/json" id="preview-data">
+[
+  {
+    "title": "1-1 · 제빵소 첫 배달",
+    "objective": "기존 첫 배달 · 자루 회수와 첫 장비·정비",
+    "art": "../../Huntbound/Assets/Resources/Delivery/UiKitV3/stage-1-1.png",
+    "first": [
+      "회수봉 ×1",
+      "정비 부품 ×4"
+    ],
+    "repeat": ["이 스테이지에 연결된 별도 재수행 보상 없음"]
+  },
+  {
+    "title": "1-2 · 구호품 회수길",
+    "objective": "보라 봉인탄과 빨간 탄을 구별해 구호품 회수",
+    "art": "../../Huntbound/Assets/Resources/Delivery/UiKitV3/stage-1-2.png",
+    "first": [
+      "완료 기록 저장",
+      "장비·재료 지급 없음"
+    ],
+    "repeat": [
+      "1-2 최초 완료 후 재배달에서 획득",
+      "정비 부품 ×3",
+      "소인 합금 ×2"
+    ]
+  },
+  {
+    "title": "1-3 · 제방 접근로",
+    "objective": "반송품 접근 경로와 반입표 확인",
+    "art": "../../Huntbound/Assets/Resources/Delivery/UiKitV3/stage-1-3.png",
+    "first": [
+      "완료 기록 저장",
+      "장비·재료 지급 없음"
+    ],
+    "repeat": ["이 스테이지에 연결된 별도 재수행 보상 없음"]
+  },
+  {
+    "title": "1-4 · 봉인 분류실",
+    "objective": "봉인 분류 기록 확보",
+    "art": "../../Huntbound/Assets/Resources/Delivery/UiKitV3/stage-1-4.png",
+    "first": [
+      "완료 기록 저장",
+      "장비·재료 지급 없음"
+    ],
+    "repeat": ["이 스테이지에 연결된 별도 재수행 보상 없음"]
+  },
+  {
+    "title": "1-5 · 기록 검수실",
+    "objective": "수령 기록 대조와 감독기 경로 확보",
+    "art": "../../Huntbound/Assets/Resources/Delivery/UiKitV3/stage-1-5.png",
+    "first": [
+      "완료 기록 저장",
+      "장비·재료 지급 없음"
+    ],
+    "repeat": ["이 스테이지에 연결된 별도 재수행 보상 없음"]
+  },
+  {
+    "title": "1-6 · 제방 창고 감독기",
+    "objective": "장 최종 수령 기록 확인",
+    "art": "../../Huntbound/Assets/Resources/Delivery/UiKitV3/stage-1-6.png",
+    "first": [
+      "완료 기록 저장",
+      "장비·재료 지급 없음"
+    ],
+    "repeat": ["이 스테이지에 연결된 별도 재수행 보상 없음"]
+  }
+]
+</script>
+<script>
+  const stageData = JSON.parse(document.getElementById('preview-data').textContent);
+  const row = document.getElementById('stages');
+  const mission = document.getElementById('mission');
+  const paper = document.getElementById('paper');
+  const clear = document.getElementById('clear');
+  const buttons = [];
+
+  function writeRewards(id, rewards) {
+    document.getElementById(id).replaceChildren(...rewards.map(reward => {
+      const item = document.createElement('li');
+      item.textContent = reward;
+      return item;
+    }));
+  }
+
+  function showStage(stage, index) {
+    buttons.forEach((button, position) => button.setAttribute('aria-pressed', String(index === position)));
+    document.getElementById('stage-title').textContent = stage.title;
+    document.getElementById('objective').textContent = stage.objective;
+    document.getElementById('stage-art').src = stage.art;
+    writeRewards('first', stage.first);
+    writeRewards('repeat', stage.repeat);
+    mission.hidden = false;
+    clear.hidden = false;
+    paper.scrollTo({top:0, behavior:'instant'});
+  }
+
+  stageData.forEach((stage, index) => {
+    if (index > 0) {
+      const arrow = document.createElement('span');
+      arrow.className = 'connector';
+      arrow.setAttribute('aria-hidden', 'true');
+      arrow.textContent = '➜';
+      row.append(arrow);
+    }
+    const button = document.createElement('button');
+    button.type = 'button';
+    button.className = 'stage';
+    button.setAttribute('aria-pressed', 'false');
+    const picture = document.createElement('img');
+    picture.src = stage.art;
+    picture.alt = '';
+    const label = document.createElement('span');
+    label.textContent = stage.title;
+    button.append(picture, label);
+    row.append(button);
+    buttons.push(button);
+    button.addEventListener('click', () => showStage(stage, index));
+  });
+
+  function moveCards(direction) {
+    row.scrollBy({left: direction * Math.round(row.clientWidth * 0.72)});
+  }
+  document.getElementById('prev').addEventListener('click', () => moveCards(-1));
+  document.getElementById('next').addEventListener('click', () => moveCards(1));
+  clear.addEventListener('click', () => {
+    const selected = buttons.find(button => button.getAttribute('aria-pressed') === 'true');
+    if (selected) {
+      selected.setAttribute('aria-pressed', 'false');
+      selected.focus({preventScroll:true});
+    }
+    mission.hidden = true;
+    clear.hidden = true;
+  });
+</script>
+</html>

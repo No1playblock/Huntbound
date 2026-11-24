@@ -1,0 +1,39 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>미배달국 UI 에셋과 Unity 적용</title>
+<style>
+  :root{color-scheme:dark;background:#101a23;color:#f0e7d7;font:16px/1.6 system-ui,sans-serif}
+  body{max-width:1200px;margin:auto;padding:clamp(15px,4vw,42px)}
+  h1,h2{line-height:1.25}a{color:#9be4e8}
+  table{width:100%;border-collapse:collapse}th,td{padding:8px 11px;border-bottom:1px solid #415462;text-align:left}
+  .panel{padding:14px 18px;background:#1a2b37;border:1px solid #436071;border-radius:6px}
+  figure{margin:0;border:1px solid #436071}img{display:block;width:100%;height:auto}
+  figcaption{padding:8px 12px}.pair{display:grid;gap:12px;grid-template-columns:repeat(auto-fit,minmax(min(100%,380px),1fr))}
+</style>
+<main>
+  <h1>미배달국 UI 에셋과 Unity 적용</h1>
+  <p class="panel">최신 목업 12개 화면군, 30개 상태를 입력으로 삼았다. <strong>UI 목업 기반 UI 에셋 제작</strong>에서 PNG와 코딩 인계를 내고, <strong>UI 화면 적용 코딩</strong>에서 Unity를 적용하고 검증한다.</p>
+  <table>
+    <thead><tr><th scope="col">화면군</th><th scope="col">현재 확인 상태</th></tr></thead>
+    <tbody>
+      <tr><td>05 세로 거점</td><td id="status-05">Unity 격리 Play에서 세로 카드와 B·C 직행, 인벤토리·강화 버튼을 두 해상도로 확인했다. <a href="../../evidence/INT-076/05/after/1280/audit.txt">1280×720 조작 기록</a> · <a href="../../evidence/INT-076/05/after/1920/audit.txt">1920×1080 조작 기록</a></td></tr>
+      <tr><td>06 메인 스토리와 B·C 입장</td><td id="status-06">분리 에셋과 코딩 인계가 준비됐고 69개 납품 파일 해시가 일치했다. <a href="../../AssetSources/Art/INT-076/06/coding-handoff.html">06 코딩 인계서</a></td></tr>
+      <tr><td>01·07 인벤토리와 장비 비교</td><td id="status-01-07">예정</td></tr>
+      <tr><td>02·12 강화와 공통 상태</td><td id="status-02-12">예정</td></tr>
+      <tr><td>03·04 재료와 정산</td><td id="status-03-04">예정</td></tr>
+      <tr><td>08·09 전투와 도입</td><td id="status-08-09">예정</td></tr>
+      <tr><td>10·11 출정 선택과 복구</td><td id="status-10-11">예정</td></tr>
+    </tbody>
+  </table>
+  <h2>05 세로 거점</h2>
+  <div class="pair" id="images-05">
+    <figure><a href="../../evidence/INT-076/05/before/1920/hub.png"><img src="../../evidence/INT-076/05/before/1920/hub.png" alt="변경 전 Unity 거점"></a><figcaption>적용 전 Unity 캡처</figcaption></figure>
+    <figure><a href="../../AssetSources/Art/INT-076/05/assembly-locked-1920x1080.png"><img src="../../AssetSources/Art/INT-076/05/assembly-locked-1920x1080.png" alt="새 세로 거점의 에셋 조립 검수 이미지"></a><figcaption>새 에셋 조립 · 문구는 Unity에서 표시</figcaption></figure>
+    <figure><a href="../../evidence/INT-076/05/after/1280/01-hub.png"><img src="../../evidence/INT-076/05/after/1280/01-hub.png" alt="Unity에 연결된 세로 콘텐츠 카드 거점"></a><figcaption>적용 후 Unity 1280×720 캡처</figcaption></figure>
+    <figure><a href="../../evidence/INT-076/05/after/1920/01-hub.png"><img src="../../evidence/INT-076/05/after/1920/01-hub.png" alt="1920×1080에서 Unity에 연결된 세로 카드"></a><figcaption>적용 후 Unity 1920×1080 캡처</figcaption></figure>
+  </div>
+  <p><a href="../../AssetSources/Art/INT-076/05/coding-handoff.html">05 코딩 인계서</a> · <a href="../tasks/INT-076.md">적용 순서와 검증 범위</a></p>
+</main>
+</html>

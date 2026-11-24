@@ -1,0 +1,182 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INT-078 미배달국 UI 비율·글자 교정</title>
+<style>
+:root { color-scheme: dark; background: #14212b; color: #f4ecda; font: 16px/1.65 system-ui, sans-serif; }
+body { max-width: 1200px; margin: auto; padding: clamp(16px, 4vw, 48px); }
+h1, h2 { line-height: 1.35; }
+p { max-width: 88ch; }
+a { color: #a5e8ef; }
+nav { display: flex; flex-wrap: wrap; gap: 6px 16px; }
+section { border-top: 1px solid #465964; margin-top: 2rem; padding-top: .8rem; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 360px), 1fr)); gap: 12px; }
+figure { margin: 0; background: #1d303b; border: 1px solid #465964; }
+img { display: block; width: 100%; height: auto; }
+figcaption { padding: .45rem .8rem; }
+</style>
+</head>
+<body>
+<main>
+<h1>미배달국 UI 비율·글자 교정</h1>
+<p>INT-078 · 2026년 11월 22일. 제품 Unity UI에 아트 비율을 맞추고 글자 크기·정렬·안쪽 여백을 교정했다. 12개 화면군 30개 상태의 전후를 1920×1080에서 비교할 수 있다.</p>
+<p>Unity 6000.4.7f1의 격리 Hunt 씬에서 1,984개 검사를 통과했다. 실제 버튼 입력, 저장 재조회, 강화 취소·확정, 지급과 출정 복귀를 확인했다. 인벤토리를 연 상태에서 1280×720과 1600×720을 오가며 선택과 클릭이 유지되는지 확인했다.</p>
+<p>Windows Unity에서 한글, 숫자, 굵기, 외곽선과 그림자를 실제로 렌더링했다. 제품은 기존 NanumGothic과 UI Toolkit 스타일을 사용한다. Android 실기기 및 다른 운영체제의 대체 글꼴 선택은 미검증이다.</p>
+<p id="automation-status">30개 상태의 제품 적용과 검수가 끝났다. INT-078 Unity UI 자동화를 삭제했고 Codex에서 삭제 결과를 확인했다.</p>
+<p><a href="../handoffs/INT-078-CODE.md">담당 작업 인계</a> · <a href="../../evidence/INT-078/code/after/font-render/font-render-1920.png">글꼴 렌더 비교</a> · <a href="../../evidence/INT-078/code/after/01-resize/audit.txt">열린 화면 해상도 전환 로그</a></p>
+<nav aria-label="화면 상태">
+<a href="#ui-01">01</a>
+<a href="#ui-02">02</a>
+<a href="#ui-02b">02b</a>
+<a href="#ui-03">03</a>
+<a href="#ui-04">04</a>
+<a href="#ui-04b">04b</a>
+<a href="#ui-04c">04c</a>
+<a href="#ui-05">05</a>
+<a href="#ui-06">06</a>
+<a href="#ui-06b">06b</a>
+<a href="#ui-06c">06c</a>
+<a href="#ui-06d">06d</a>
+<a href="#ui-06e">06e</a>
+<a href="#ui-07">07</a>
+<a href="#ui-08">08</a>
+<a href="#ui-08b">08b</a>
+<a href="#ui-09">09</a>
+<a href="#ui-09b">09b</a>
+<a href="#ui-10">10</a>
+<a href="#ui-10b">10b</a>
+<a href="#ui-10c">10c</a>
+<a href="#ui-10d">10d</a>
+<a href="#ui-11">11</a>
+<a href="#ui-11b">11b</a>
+<a href="#ui-11c">11c</a>
+<a href="#ui-11d">11d</a>
+<a href="#ui-12">12</a>
+<a href="#ui-12b">12b</a>
+<a href="#ui-12c">12c</a>
+<a href="#ui-12d">12d</a>
+</nav>
+<section id="ui-01"><h2>01 인벤토리</h2><p>인벤토리 제목을 키우고, 그림과 칸의 모서리를 보존했다. 능력치 이름은 왼쪽, 숫자는 오른쪽이다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/01/1920/equipment.png"><img src="../../evidence/INT-078/code/before/01/1920/equipment.png" alt="01 인벤토리 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/01/1920/equipment.png"><img src="../../evidence/INT-078/code/after/01/1920/equipment.png" alt="01 인벤토리 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-02"><h2>02 회수봉 강화</h2><p>작업대 스탯과 강화 버튼의 글자를 키우고 버튼 모서리를 보호했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/02/1920/ready.png"><img src="../../evidence/INT-078/code/before/02/1920/ready.png" alt="02 회수봉 강화 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/02/1920/ready.png"><img src="../../evidence/INT-078/code/after/02/1920/ready.png" alt="02 회수봉 강화 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-02b"><h2>02b 강화 완료차이</h2><p>확정 영수증에서 동일한 회수봉의 전후 단계와 수치를 표시한다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/02/1920/completed.png"><img src="../../evidence/INT-078/code/before/02/1920/completed.png" alt="02b 강화 완료차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/02/1920/completed.png"><img src="../../evidence/INT-078/code/after/02/1920/completed.png" alt="02b 강화 완료차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-03"><h2>03 재료 가방차이</h2><p>재료 보유량과 설명 영역을 넓히고, 획득처 버튼 안에서 화살표와 라벨의 여백을 확보했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/03/1920/03-material-return.png"><img src="../../evidence/INT-078/code/before/03/1920/03-material-return.png" alt="03 재료 가방차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/03/1920/03-material-return.png"><img src="../../evidence/INT-078/code/after/03/1920/03-material-return.png" alt="03 재료 가방차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-04"><h2>04 첫 배달 정산차이</h2><p>표시 영역에 맞춘 보상판과 수량판을 사용하고 수량을 가운데에 맞췄다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/04/1920/04a-first-grant.png"><img src="../../evidence/INT-078/code/before/04/1920/04a-first-grant.png" alt="04 첫 배달 정산차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/04/1920/04a-first-grant.png"><img src="../../evidence/INT-078/code/after/04/1920/04a-first-grant.png" alt="04 첫 배달 정산차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-04b"><h2>04b 정산 내역</h2><p>내역 폴더의 모서리를 보호하고 두 줄 제목의 높이를 확보했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/04/1920/04b-history-first.png"><img src="../../evidence/INT-078/code/before/04/1920/04b-history-first.png" alt="04b 정산 내역 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/04/1920/04b-history-first.png"><img src="../../evidence/INT-078/code/after/04/1920/04b-history-first.png" alt="04b 정산 내역 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-04c"><h2>04c 재배달 정산</h2><p>실제 반복 지급 영수증에도 동일한 보상판과 가운데 정렬 수량을 적용했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/04/1920/04c-repeat-confirmed.png"><img src="../../evidence/INT-078/code/before/04/1920/04c-repeat-confirmed.png" alt="04c 재배달 정산 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/04/1920/04c-repeat-confirmed.png"><img src="../../evidence/INT-078/code/after/04/1920/04c-repeat-confirmed.png" alt="04c 재배달 정산 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-05"><h2>05 우편국 거점</h2><p>세 활동 카드와 하단 보조 버튼의 영역을 유지하며 글자 위계를 조정했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/05/1920/01-hub.png"><img src="../../evidence/INT-078/code/before/05/1920/01-hub.png" alt="05 우편국 거점 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/05/1920/01-hub.png"><img src="../../evidence/INT-078/code/after/05/1920/01-hub.png" alt="05 우편국 거점 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-06"><h2>06 메인 스토리차이</h2><p>의뢰 본문과 출정 버튼을 읽기 쉽게 키웠다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/06/1920/03-story-selected.png"><img src="../../evidence/INT-078/code/before/06/1920/03-story-selected.png" alt="06 메인 스토리차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/06/1920/03-story-selected.png"><img src="../../evidence/INT-078/code/after/06/1920/03-story-selected.png" alt="06 메인 스토리차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-06b"><h2>06b 반송품 회수 입장차이</h2><p>B 전용 사진틀과 의뢰서 명패를 적용하고 잠금 사유를 표시한다.</p><div class="pair">
+<figure><a href="../../evidence/INT-076/06/after-fresh/1920/05-recovery-direct.png"><img src="../../evidence/INT-076/06/after-fresh/1920/05-recovery-direct.png" alt="06b 반송품 회수 입장차이 수정 전 Unity · INT-076 초기 저장" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity · INT-076 초기 저장</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/06/fresh/1920/05-recovery-direct.png"><img src="../../evidence/INT-078/code/after/06/fresh/1920/05-recovery-direct.png" alt="06b 반송품 회수 입장차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-06c"><h2>06c 봉인 해제전 입장차이</h2><p>C 전용 사진틀과 의뢰서 명패를 적용하고 잠금 사유가 리벳 안쪽에 오도록 여백을 조정했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-076/06/after-fresh/1920/06-seal-direct.png"><img src="../../evidence/INT-076/06/after-fresh/1920/06-seal-direct.png" alt="06c 봉인 해제전 입장차이 수정 전 Unity · INT-076 초기 저장" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity · INT-076 초기 저장</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/06/fresh/1920/06-seal-direct.png"><img src="../../evidence/INT-078/code/after/06/fresh/1920/06-seal-direct.png" alt="06c 봉인 해제전 입장차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-06d"><h2>06d 메인 스토리 미선택차이</h2><p>첫 진입에는 스테이지 선택 전까지 의뢰 상세와 출정 버튼을 숨기는 동작을 확인했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/06/1920/02-story-entry.png"><img src="../../evidence/INT-078/code/before/06/1920/02-story-entry.png" alt="06d 메인 스토리 미선택차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/06/1920/02-story-entry.png"><img src="../../evidence/INT-078/code/after/06/1920/02-story-entry.png" alt="06d 메인 스토리 미선택차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-06e"><h2>06e 의뢰서 보상 스크롤차이</h2><p>세로 레일과 손잡이의 비율을 맞췄다. 의뢰서를 내려도 출정 버튼은 고정된다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/06/1920/03b-story-rewards-scroll.png"><img src="../../evidence/INT-078/code/before/06/1920/03b-story-rewards-scroll.png" alt="06e 의뢰서 보상 스크롤차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/06/1920/03b-story-rewards-scroll.png"><img src="../../evidence/INT-078/code/after/06/1920/03b-story-rewards-scroll.png" alt="06e 의뢰서 보상 스크롤차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-07"><h2>07 장비 비교상태 차이</h2><p>비교 수치와 배지, 장착 버튼 배경을 교정했다. 판정은 실제 보유 장비를 따른다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/07/1920/comparison.png"><img src="../../evidence/INT-078/code/before/07/1920/comparison.png" alt="07 장비 비교상태 차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/07/1920/comparison.png"><img src="../../evidence/INT-078/code/after/07/1920/comparison.png" alt="07 장비 비교상태 차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-08"><h2>08 전투 HUD</h2><p>목표판과 마름모를 분리하고 HP 글자와 프레임을 맞췄다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/hud/1920/08-empty.png"><img src="../../evidence/INT-078/code/before/hud/1920/08-empty.png" alt="08 전투 HUD 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/hud/1920/08-empty.png"><img src="../../evidence/INT-078/code/after/hud/1920/08-empty.png" alt="08 전투 HUD 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-08b"><h2>08b 재발송 준비차이</h2><p>재발송 가능한 상태에서 경고판 모서리와 특수 버튼의 위치를 확인했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/hud/1920/08-resend-ready.png"><img src="../../evidence/INT-078/code/before/hud/1920/08-resend-ready.png" alt="08b 재발송 준비차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/hud/1920/08-resend-ready.png"><img src="../../evidence/INT-078/code/after/hud/1920/08-resend-ready.png" alt="08b 재발송 준비차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-09"><h2>09 도입 대사</h2><p>대사와 건너뛰기 라벨의 글자 크기를 조정했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/intro/1920/09-dialogue-2.png"><img src="../../evidence/INT-078/code/before/intro/1920/09-dialogue-2.png" alt="09 도입 대사 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/intro/1920/09-dialogue-2.png"><img src="../../evidence/INT-078/code/after/intro/1920/09-dialogue-2.png" alt="09 도입 대사 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-09b"><h2>09b 도입 시작차이</h2><p>자루를 끄는 도입 상태에서도 대사와 아이콘 영역을 확인했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/intro/1920/09-sack-drag.png"><img src="../../evidence/INT-078/code/before/intro/1920/09-sack-drag.png" alt="09b 도입 시작차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/intro/1920/09-sack-drag.png"><img src="../../evidence/INT-078/code/after/intro/1920/09-sack-drag.png" alt="09b 도입 시작차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-10"><h2>10 경로 선택차이</h2><p>실제 경로 선택과 확정 입력을 같은 캡처 조건에서 확인했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/run-choice/1920/10-route-safe.png"><img src="../../evidence/INT-078/code/before/run-choice/1920/10-route-safe.png" alt="10 경로 선택차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/run-choice/1920/10-route-safe.png"><img src="../../evidence/INT-078/code/after/run-choice/1920/10-route-safe.png" alt="10 경로 선택차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-10b"><h2>10b 출정 효과 선택차이</h2><p>효과판 모서리를 보호하고 효과명과 실제 수치를 나눠 표시했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/run-choice/1920/10-buff-selected-safe.png"><img src="../../evidence/INT-078/code/before/run-choice/1920/10-buff-selected-safe.png" alt="10b 출정 효과 선택차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/run-choice/1920/10-buff-selected-safe.png"><img src="../../evidence/INT-078/code/after/run-choice/1920/10-buff-selected-safe.png" alt="10b 출정 효과 선택차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-10c"><h2>10c 우편 보급차이</h2><p>보급 전후 라벨과 실제 HP를 표시하고 증가 수치를 청록색으로 구분했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/run-choice/1920/10-supply.png"><img src="../../evidence/INT-078/code/before/run-choice/1920/10-supply.png" alt="10c 우편 보급차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/run-choice/1920/10-supply.png"><img src="../../evidence/INT-078/code/after/run-choice/1920/10-supply.png" alt="10c 우편 보급차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-10d"><h2>10d 다음 라운드</h2><p>다음 라운드 배지의 비율을 보존하고 제목과 숫자를 키웠다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/run-choice/1920/10d-round.png"><img src="../../evidence/INT-078/code/before/run-choice/1920/10d-round.png" alt="10d 다음 라운드 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/run-choice/1920/10d-round.png"><img src="../../evidence/INT-078/code/after/run-choice/1920/10d-round.png" alt="10d 다음 라운드 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-11"><h2>11 일시정지차이</h2><p>일시정지 버튼의 둥근 모서리와 두 줄 설명의 높이를 교정했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/modal/1920/11-pause.png"><img src="../../evidence/INT-078/code/before/modal/1920/11-pause.png" alt="11 일시정지차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/modal/1920/11-pause.png"><img src="../../evidence/INT-078/code/after/modal/1920/11-pause.png" alt="11 일시정지차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-11b"><h2>11b 출정 포기 확인</h2><p>가로형 봉투를 연결하고 밀랍과 포기 문구를 각각 제자리에서 표시했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/modal/1920/11b-abandon.png"><img src="../../evidence/INT-078/code/before/modal/1920/11b-abandon.png" alt="11b 출정 포기 확인 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/modal/1920/11b-abandon.png"><img src="../../evidence/INT-078/code/after/modal/1920/11b-abandon.png" alt="11b 출정 포기 확인 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-11c"><h2>11c 패배차이</h2><p>실패 화면의 문구와 복귀 버튼을 확인했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/modal/1920/11c-defeat.png"><img src="../../evidence/INT-078/code/before/modal/1920/11c-defeat.png" alt="11c 패배차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/modal/1920/11c-defeat.png"><img src="../../evidence/INT-078/code/after/modal/1920/11c-defeat.png" alt="11c 패배차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-11d"><h2>11d 중단 기록상태 차이</h2><p>중단 기록철의 집게와 탭을 보호하고 두 줄 버튼의 높이를 확보했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/recovery-record/1920/11d-interrupted.png"><img src="../../evidence/INT-078/code/before/recovery-record/1920/11d-interrupted.png" alt="11d 중단 기록상태 차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/recovery-record/1920/11d-interrupted.png"><img src="../../evidence/INT-078/code/after/recovery-record/1920/11d-interrupted.png" alt="11d 중단 기록상태 차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-12"><h2>12 저장 결과 조회상태 차이</h2><p>저장 결과 재확인 제목을 추가했다. 재시도는 같은 저장 요청을 사용한다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/12a-wait/1920/acknowledgement-lost.png"><img src="../../evidence/INT-078/code/before/12a-wait/1920/acknowledgement-lost.png" alt="12 저장 결과 조회상태 차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/12a-wait/1920/acknowledgement-lost.png"><img src="../../evidence/INT-078/code/after/12a-wait/1920/acknowledgement-lost.png" alt="12 저장 결과 조회상태 차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-12b"><h2>12b 강화 확인차이</h2><p>강화 확인의 제목&#183;수치&#183;버튼 글자와 스탯 판을 교정했다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/12b-confirmation/1920/confirmation.png"><img src="../../evidence/INT-078/code/before/12b-confirmation/1920/confirmation.png" alt="12b 강화 확인차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/12b-confirmation/1920/confirmation.png"><img src="../../evidence/INT-078/code/after/12b-confirmation/1920/confirmation.png" alt="12b 강화 확인차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-12c"><h2>12c 재료 툴팁차이</h2><p>말풍선 비율과 꼬리를 보존하면서 이름&#183;수량과 획득처 버튼을 키웠다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/12c-tooltip/1920/material-tooltip.png"><img src="../../evidence/INT-078/code/before/12c-tooltip/1920/material-tooltip.png" alt="12c 재료 툴팁차이 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/12c-tooltip/1920/material-tooltip.png"><img src="../../evidence/INT-078/code/after/12c-tooltip/1920/material-tooltip.png" alt="12c 재료 툴팁차이 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+<section id="ui-12d"><h2>12d 강화 버튼 눌림</h2><p>실제 버튼 누름 중에도 강화 버튼의 글자와 클릭 영역을 유지한다.</p><div class="pair">
+<figure><a href="../../evidence/INT-078/code/before/02/1920/primary-held.png"><img src="../../evidence/INT-078/code/before/02/1920/primary-held.png" alt="12d 강화 버튼 눌림 수정 전 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 전 Unity</figcaption></figure>
+<figure><a href="../../evidence/INT-078/code/after/02/1920/primary-held.png"><img src="../../evidence/INT-078/code/after/02/1920/primary-held.png" alt="12d 강화 버튼 눌림 수정 후 Unity" width="1920" height="1080" loading="lazy"></a><figcaption>수정 후 Unity</figcaption></figure>
+</div></section>
+</main></body></html>
+

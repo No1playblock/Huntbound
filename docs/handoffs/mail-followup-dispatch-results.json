@@ -1,0 +1,50 @@
+[
+  {
+    "title": "스토리/세계관",
+    "threadId": "01a1d002-ed44-7971-a036-64ae47ccc169",
+    "exitCode": 0,
+    "output": "Queued message 01a1ea8d-584d-7a00-9de8-bd9efe12c7cb for thread 01a1d002-ed44-7971-a036-64ae47ccc169.\r\nWarning: message was queued, but could not resume thread 01a1d002-ed44-7971-a036-64ae47ccc169: start a local daemon or specify a server with --remote"
+  },
+  {
+    "title": "전투시스템",
+    "threadId": "01a1d02f-f841-7602-b459-9946add2b34e",
+    "exitCode": 0,
+    "output": "Queued message 01a1ea8d-59dc-7260-be15-ac2f9dd24543 for thread 01a1d02f-f841-7602-b459-9946add2b34e.\r\nWarning: message was queued, but could not resume thread 01a1d02f-f841-7602-b459-9946add2b34e: start a local daemon or specify a server with --remote"
+  },
+  {
+    "title": "코딩대화",
+    "threadId": "01a1d26f-52ef-7211-83a6-7614202c708e",
+    "exitCode": 0,
+    "output": "Queued message 01a1ea8d-5b33-7400-9a85-68322f737cc5 for thread 01a1d26f-52ef-7211-83a6-7614202c708e.\r\nWarning: message was queued, but could not resume thread 01a1d26f-52ef-7211-83a6-7614202c708e: start a local daemon or specify a server with --remote"
+  },
+  {
+    "title": "아트제작",
+    "threadId": "01a1d0c4-874d-76d0-8d70-6bd0a187390c",
+    "exitCode": 0,
+    "output": "Queued message 01a1ea8d-5cc7-7471-a8fc-fe7b46c2dde0 for thread 01a1d0c4-874d-76d0-8d70-6bd0a187390c.\r\nWarning: message was queued, but could not resume thread 01a1d0c4-874d-76d0-8d70-6bd0a187390c: start a local daemon or specify a server with --remote"
+  },
+  {
+    "title": "성장구현",
+    "threadId": "01a1d0c1-dd15-7083-836e-145e929de974",
+    "exitCode": 0,
+    "output": "Queued message 01a1ea8d-5e17-7570-b1fc-bbc5d85ab98f for thread 01a1d0c1-dd15-7083-836e-145e929de974.\r\nWarning: message was queued, but could not resume thread 01a1d0c1-dd15-7083-836e-145e929de974: start a local daemon or specify a server with --remote"
+  },
+  {
+    "title": "강화시스템",
+    "threadId": "01a1d0a8-d9c4-7e60-be20-69a3d2fde6a0",
+    "exitCode": 0,
+    "output": "Queued message 01a1ea8d-5f70-7712-84ca-576fceff95b2 for thread 01a1d0a8-d9c4-7e60-be20-69a3d2fde6a0.\r\nWarning: message was queued, but could not resume thread 01a1d0a8-d9c4-7e60-be20-69a3d2fde6a0: start a local daemon or specify a server with --remote"
+  },
+  {
+    "title": "콘텐츠제작",
+    "threadId": "01a1d0a8-eb4a-7a91-9dab-63fbc4265cf6",
+    "exitCode": 0,
+    "output": "Queued message 01a1ea8d-60ad-7c63-ab2c-71ee953555e7 for thread 01a1d0a8-eb4a-7a91-9dab-63fbc4265cf6.\r\nWarning: message was queued, but could not resume thread 01a1d0a8-eb4a-7a91-9dab-63fbc4265cf6: start a local daemon or specify a server with --remote"
+  },
+  {
+    "title": "Huntbound · UI/UX",
+    "threadId": "01a1d287-2028-7c93-a3f4-8aabc96a06bf",
+    "exitCode": 0,
+    "output": "Queued message 01a1ea8d-61f8-7993-8d9e-6767e966fc9d for thread 01a1d287-2028-7c93-a3f4-8aabc96a06bf.\r\nWarning: message was queued, but could not resume thread 01a1d287-2028-7c93-a3f4-8aabc96a06bf: start a local daemon or specify a server with --remote"
+  }
+]

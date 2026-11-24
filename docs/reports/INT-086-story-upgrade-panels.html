@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INT-086 의뢰서 보상과 강화 재료 판</title>
+<style>
+:root { color-scheme: dark; background: #151c23; color: #f2e8d6; font-family: system-ui, sans-serif; }
+main { width: min(96%, 1560px); margin: 48px auto; }
+h1 { font-size: clamp(1.65rem, 4vw, 2.55rem); }
+section { margin-top: 36px; }
+.pair { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 390px), 1fr)); gap: 16px; }
+figure { margin: 0; background: #202b33; border: 1px solid #594b36; border-radius: 9px; overflow: hidden; }
+figure img { display: block; width: 100%; height: auto; }
+figcaption { padding: 10px 14px; }
+a { color: #f3ce8f; }
+p { line-height: 1.65; }
+</style>
+</head>
+<body>
+<main>
+<h1>의뢰서 보상과 강화 재료 판</h1>
+<p>같은 1920×1080 기준의 실제 Unity Play 캡처입니다. 이미지를 누르면 원본 크기로 열립니다.</p>
+<section>
+<h2>메인 스토리 1-2 완료 상태</h2>
+<div class="pair">
+<figure><a href="../../evidence/INT-086/code/ui-scenery-style/after/06-story-selected.png"><img width="1920" height="1080" src="../../evidence/INT-086/code/ui-scenery-style/after/06-story-selected.png" alt="기존 1-2 의뢰서"></a><figcaption>변경 전 · 기존 삽화 적용 검수</figcaption></figure>
+<figure><a href="../../evidence/INT-086/code/story-upgrade-title-clearance/runtime/1920x1080/06-story-rewards-1-2.png"><img width="1920" height="1080" src="../../evidence/INT-086/code/story-upgrade-title-clearance/runtime/1920x1080/06-story-rewards-1-2.png" alt="최초 완료 기록과 반복 보상 두 판이 보이는 1-2 의뢰서"></a><figcaption>변경 후 · 최초 완료 기록과 정비 부품 ×3, 소인 합금 ×2</figcaption></figure>
+</div>
+<p><a href="../../evidence/INT-086/code/story-upgrade-title-clearance/runtime/1920x1080/06-story-rewards-1-1.png">1-1 최초 지급 품목과 수령 상태</a> · <a href="../../evidence/INT-086/code/story-upgrade-title-clearance/runtime/1920x1080/06-story-rewards-locked.png">잠긴 스테이지</a></p>
+</section>
+<section>
+<h2>강화 작업대</h2>
+<div class="pair">
+<figure><a href="../../evidence/INT-086/code/upgrade-cost-scroll-verified/runtime/1920x1080/02-upgrade-ready.png"><img width="1920" height="1080" src="../../evidence/INT-086/code/upgrade-cost-scroll-verified/runtime/1920x1080/02-upgrade-ready.png" alt="기존 가로형 재료 표시가 있는 강화 작업대"></a><figcaption>변경 전 · 기존 검수용 장비 목록</figcaption></figure>
+<figure><a href="../../evidence/INT-086/code/story-upgrade-title-clearance/runtime/1920x1080/02-upgrade-ready.png"><img width="1920" height="1080" src="../../evidence/INT-086/code/story-upgrade-title-clearance/runtime/1920x1080/02-upgrade-ready.png" alt="효과 표 왼쪽에 강화 재료 판이 보이는 작업대"></a><figcaption>변경 후 · 첫 배달 원장의 정비 부품 4 / 3</figcaption></figure>
+</div>
+<p>재료 부족 캡처는 테스트용 Unity 사본에서 화면에 전달되는 잔액만 1로 바꿔 검증했습니다. <a href="../../evidence/INT-086/code/story-upgrade-title-clearance/runtime/1920x1080/02-upgrade-shortage-probe.png">재료 부족 표시</a> · <a href="../../evidence/INT-086/code/story-upgrade-title-clearance/runtime/1920x1080/12-upgrade-confirm.png">강화 확인 창</a></p>
+</section>
+<p><a href="../../evidence/INT-086/code/story-upgrade-panels/assets.json">제품 자산과 GUID</a> · <a href="../../evidence/INT-086/code/story-upgrade-title-clearance/runtime/result.json">Play 검증</a> · <a href="../../AssetSources/Art/INT-086/story-upgrade-mockups/compare.html">승인 아트 비교</a></p>
+</main>
+</body>
+</html>

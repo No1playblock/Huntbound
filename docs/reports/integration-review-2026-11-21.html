@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>미배달국 통합 점검 · 2026-11-21</title>
+<style>
+:root{color-scheme:light;font:16px/1.65 system-ui,"Malgun Gothic",sans-serif;color:#203039;background:#f4f2ea}
+body{margin:0}main{max-width:900px;margin:auto;padding:40px 22px 64px}header{border-top:3px solid #24485b;padding-top:18px}
+h1{font-size:clamp(25px,5vw,42px);margin:.18em 0}h2{font-size:1.2rem;margin:0}
+article{border:1px solid #d9ddd8;border-radius:10px;background:#fffefa;padding:17px 20px;margin:14px 0}
+p{margin:.45em 0}.meta{color:#4c626f}a{color:#135d77;text-underline-offset:.18em}
+</style>
+</head>
+<body><main>
+<header>
+<p class="meta">미배달국 · 2026년 11월 21일 KST</p>
+<h1>Unity에 남은 적용 작업</h1>
+<p>현재 제품 파일, 산출물, 기존 검증 기록을 대조했다. 이번 점검에서 게임 파일이나 저장 데이터를 편집하지 않았고 Unity와 Android를 새로 실행하지 않았다.</p>
+</header>
+<article>
+<h2>1. 가로형 스토리 카드와 보상 표시</h2>
+<p>Unity는 INT-067의 파란 점 지도를 실행한다. UI/UX 인계에 기록된 가로 카드 승인 방향과 후속 정산·인벤토리·강화·재료 가방·HUD는 이미지 시안까지 작성됐다. 메인 카드와 정산을 먼저 연결하면 출정 전에 본 품목과 정산에서 받은 품목을 대조할 수 있다.</p>
+<p>1-1은 최초 회수봉 1개와 정비 부품 4개다. 1-2 본선은 완료 기록과 재배달 자격을 연다. 재배달 완료는 별도 지갑에 부품 3개와 소인 합금 2개를 지급한다. 현 계약의 재배달 강화 레시피는 비어 있다. 시안의 최초 6개·4개는 배치 예시다.</p>
+<p><a href="INT-067.html">현재 제품 화면</a> · <a href="UX-027-received-rewards.html">보상 표시 시안</a> · <a href="UX-027-compact-ui.html">공통 UI 시안</a> · <a href="../../Huntbound/Assets/Resources/Delivery/Redelivery/Contract.json">재배달 계약</a></p>
+</article>
+<article>
+<h2>2. 렘의 2단 기본 공격</h2>
+<p>INT-067이 연결한 68개 PNG를 해시로 대조했다. 현재 Unity 제품은 당시 검증본과 같다. 후속 전신 회전 v4는 검토용 시안이다. v5는 원화 시트까지 확인했고 엔진에 연결할 프레임 묶음은 아직 확인되지 않았다. 새 공격을 적용할 때는 채택한 무기와 그립, 발 피벗, 방향별 표시, 기존 명중 시각을 연결하고 실제 속도에서 두 스윙을 구분할 수 있는지 확인한다.</p>
+<p><a href="../../evidence/INT-067/motion-files.json">적용 버전 기록</a> · <a href="../../AssetSources/Art/ART-076/dynamic-postmark-v4/review.html">전신 회전 v4 시안</a></p>
+</article>
+<article>
+<h2>3. 첫 골목과 모바일 검수</h2>
+<p>ART-073은 작업표에 제작 중으로 남아 있지만 INT-056에는 첫 골목에 소품을 연결하고 플레이 검증한 기록이 있다. 연결한 범위를 기준으로 작업표를 정리할 수 있다. 현재 로컬에 확인한 테스트 APK는 세계관 전환 이전판이다. 제출용 실기기 검수는 새 후보 빌드가 확보되면 새 저장에서 1-1 보상, 첫 강화, 1-2 재배달 개방과 터치 조작을 한 흐름으로 확인한다.</p>
+<p><a href="../handoffs/INT-056.md">골목 제품 통합 기록</a> · <a href="../GAME.md">프로젝트와 빌드 기준</a></p>
+</article>
+<footer class="meta"><p>검토 기준은 프로젝트 작업표와 작업별 인계, Unity 6.4 UI Toolkit·스프라이트 가이드다. <a href="https://docs.unity3d.com/6000.4/Documentation/Manual/UIElements.html">UI Toolkit</a> · <a href="https://docs.unity3d.com/6000.4/Documentation/Manual/sprite/sprite-landing.html">스프라이트</a></p></footer>
+</main></body></html>

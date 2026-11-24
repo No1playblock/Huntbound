@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>미배달국 · 목업별 UI 자산 검수</title>
+<style>
+:root{font:16px/1.7 system-ui,"Malgun Gothic",sans-serif;color:#edf3f1;background:#13242e}
+body{margin:0}main{max-width:980px;margin:auto;padding:36px 22px 60px}header{border-top:3px solid #8bd0d0}
+h1{font-size:clamp(27px,5vw,44px);line-height:1.2}h2{font-size:1.22rem}
+a{color:#a6dcdc}.meta{color:#bdd0d2}
+section{background:#20343e;padding:16px 20px;margin-top:16px;border:1px solid #48636d;border-radius:10px}img{display:block;max-width:100%;height:auto}figure{margin:0}
+</style>
+</head>
+<body><main>
+<header><p class="meta">미배달국 · INT-070 · 2026년 11월 21일 KST</p><h1>목업별 UI 자산 검수</h1><p id="status">12장 전체 분리 제작과 검수 완료</p><p>화면별로 패널, 버튼, 아이콘, 눌림 상태와 클릭 뒤 화면을 조립해 확인했다. 배포 후보 PNG는 535개이며 화면 사이에 재사용한 파일을 포함한다. 현재 단계는 1280×720 및 1920×1080 조립 검수다. Unity 반영과 실제 입력 검증은 남아 있다.</p></header>
+<section><h2>제작과 판정 방식</h2>
+<p>목업과 상호작용 목록을 인계받으면 한 화면의 패널·버튼·아이콘·상태 자산을 요청한다. 동일 부품은 재사용 여부를 확인하고, 제작한 이미지의 파일·크기·투명도와 화면 조립 결과를 검수한다. 눌림 상태와 버튼 클릭 뒤 열리는 패널을 각각 확인한다.</p>
+<p>미달 항목은 해당 화면에서 보완한다. 통과한 뒤에 다음 화면의 제작을 요청한다.</p>
+</section>
+<section><h2>제작 순서</h2>
+<ol>
+<li><a href="UX-029-inventory.html">인벤토리</a> · 교정 후 검수 통과</li>
+<li><a href="UX-029-upgrade.html">강화</a> · 교정 후 검수 통과</li>
+<li><a href="UX-029-materials.html">재료 가방</a> · 교정 후 검수 통과</li>
+<li><a href="UX-029-receipt.html">배달 정산과 영수증</a> · 교정 후 검수 통과</li>
+<li><a href="UX-029-hub.html">허브</a> · 교정 후 검수 통과</li>
+<li><a href="UX-029-story.html">스토리와 B·C</a> · 교정 후 검수 통과</li>
+<li><a href="UX-029-comparison.html">장비 비교</a> · 교정 후 검수 통과</li>
+<li><a href="UX-029-combat.html">전투 HUD</a> · 교정 후 검수 통과</li>
+<li><a href="UX-029-intro.html">도입과 대화</a> · 교정 후 검수 통과</li>
+<li><a href="UX-029-run-choices.html">출정 중 선택</a> · 교정 후 검수 통과</li>
+<li><a href="UX-029-pause-recovery.html">일시정지·패배·복구</a> · 교정 후 검수 통과</li>
+<li><a href="UX-029-common-confirm.html">공통 확인과 안내</a> · 교정 후 검수 통과</li>
+</ol>
+</section>
+<section id="review"><h2>검수 기준 목업</h2>
+<p>UI/UX가 인계한 목업 12장, 상태 확대 34개와 버튼 목적지 표를 기준으로 삼았다. 앞 화면을 승인한 뒤 다음 화면의 제작을 요청했다. <a href="UX-029.html">최종 목업 인계</a> · <a href="../../AssetSources/Art/UX-029-screen-mockups/manifest.json">목업 기준 파일</a></p>
+<figure><img src="../../AssetSources/Art/UX-029-screen-mockups/01-inventory-v2.png" alt="인벤토리 목업에서 장비 슬롯과 배달 우표 모티프를 적용한 상태"><figcaption>첫 화면의 수정 목업. 실제 피해 항목의 명칭을 반영했다.</figcaption></figure>
+<p>장비·재료 탭, 장착 슬롯, 보유품 셀, 장비 상세, 뒤로·장착 해제·강화·장비 교체의 이미지를 구분한다. 미지원 부위와 외형 표시의 비활성 상태를 유지하고, 조립 미리보기의 수치와 글자는 실제 제품에서 데이터를 연결해 표시한다.</p></section>
+<section><h2>01 인벤토리 · 검수 통과</h2>
+<p>청사진 장착판, 금속 분류함, 종이 상세 태그와 버튼·슬롯의 상태를 확인했다. 첫 검토에서 약했던 눌림 표시를 안쪽 음영으로 보강했다. 1280×720에서 일반·선택과 각각의 눌림, 장착 해제 및 빈 장비를 확인했고 1920×1080 장착 조립을 열었다.</p>
+<p>장착을 해제하면 손 슬롯, 체크, 상세와 피해량 비교가 갱신된다. 사용 가능한 무기 없는 초상 원본을 확보하지 못해 현행 고정 초상임을 표시했다. 최종 54개 PNG의 해시와 치수, 투명 자산의 알파 형식과 미리보기 해상도를 대조했다. UI/UX의 조립 검사에서 배치 278건, 글자 폭 167건이 통과했다.</p>
+<figure><img src="../../AssetSources/Art/UX-029-inventory/previews/equipped-1280.png" alt="청사진 장착판, 금속 보유품 함, 종이 장비 상세를 적용한 인벤토리 조립"><figcaption>1280×720 조립 미리보기</figcaption></figure>
+<p><a href="UX-029-inventory.html">인벤토리 산출물 HTML</a> · <a href="../../evidence/INT-070/01-generation-sources.png">생성 원본 6종</a> · <a href="../../AssetSources/Art/UX-029-inventory/previews/unequipped-1280.png">장착 해제 조립</a> · <a href="../../AssetSources/Art/UX-029-inventory/previews/control-states-1280.png">버튼 상태판</a></p>
+<p>검수 중 C 드라이브의 여유 공간이 0인 것을 확인했다. UI/UX는 프로젝트의 D 드라이브 임시 경로를 사용해 01을 마무리했다. Unity 임포트 및 기기 입력은 이번 이미지 검수 범위 밖이다.</p></section>
+<section><h2>02 강화 · 검수 통과</h2><p>작업대와 수치지, 좌측 대상 선택, 우측 재료 패널을 분리했다. 대상 없음과 부품 부족, 1920×1080 강화 성공, 1280×720 재진입 완료 상태를 확인했다. 성공 뒤에는 사용량과 잔액을, 이미 완료한 장비를 열었을 때는 현재 보유량을 표시한다. 획득처는 공통 지갑의 실제 해금 상태를 읽도록 연결표를 수정했다. 성공 화면의 확인은 목업상의 닫기 표현이며 제품에서는 기존 뒤로 경로를 사용한다. 에셋 43개와 미리보기 27개의 파일·치수 검사를 마쳤다.</p>
+<figure><img src="../../AssetSources/Art/UX-029-upgrade/previews/ready-1280.png" alt="청동 작업대와 재료판을 적용한 강화 조립 미리보기"><figcaption>강화 대상을 선택한 조립 미리보기</figcaption></figure>
+<p><a href="UX-029-upgrade.html">강화 산출물 HTML</a> · <a href="../../AssetSources/Art/UX-029-upgrade/previews/success-1920.png">강화 성공 조립</a> · <a href="../../AssetSources/Art/UX-029-upgrade/previews/done-1280.png">완료 장비 재진입 조립</a></p></section>
+<section><h2>03 재료 가방 · 검수 통과</h2><p>정비 부품과 보강 원단을 한 슬롯씩 표시하고, 수량을 슬롯 테두리 안으로 옮겼다. 1-2 선행 임무는 완료 기록과 재배달 해금만 안내하며, 직접 획득은 해금된 뒤 같은 1-2 카드의 반복 출정으로 연결한다. 실제 잠금과 강화 화면으로 돌아가는 상태를 확인했다. 에셋 48개와 미리보기 30개의 파일·치수를 대조했다.</p>
+<figure><img src="../../AssetSources/Art/UX-029-materials/previews/parts-1280.png" alt="두 공통 재료를 표시한 금속 서랍과 선택한 정비 부품의 상세 태그"><figcaption>재료 가방에서 정비 부품을 선택한 상태</figcaption></figure><p><a href="UX-029-materials.html">재료 가방 산출물 HTML</a> · <a href="../../AssetSources/Art/UX-029-materials/previews/source-prerequisite-1280.png">재배달 선행 임무</a> · <a href="../../AssetSources/Art/UX-029-materials/previews/from-upgrade-1920.png">강화에서 연 재료 가방</a></p></section>
+<section><h2>04 배달 정산과 영수증 · 검수 통과</h2><p>절취선 정산지와 목록틀, 상태 도장을 분리했다. 첫 정산과 목록의 명패 및 행 안쪽 여백을 교정했다. 재배달은 현행 출정 상세 버튼과 지급 품목 선택을 사용한다. 진행 중인 정산과 결과를 모르는 상태를 나누고, 재확인은 같은 발급 건의 결과를 보는 동작으로 표시했다. 42개 에셋과 35개 미리보기의 파일·치수를 대조했다.</p>
+<figure><img src="../../AssetSources/Art/UX-029-receipt/previews/first-1280.png" alt="처음 지급된 회수봉과 정비 부품을 표시한 배달 정산지"><figcaption>첫 배달 정산 조립 미리보기</figcaption></figure><p><a href="UX-029-receipt.html">정산 산출물 HTML</a> · <a href="../../AssetSources/Art/UX-029-receipt/previews/list-long-1280.png">긴 영수증 목록</a> · <a href="../../AssetSources/Art/UX-029-receipt/previews/unknown-1280.png">지급 결과 재확인</a></p></section>
+<section><h2>05 허브 · 검수 통과</h2><p>우편국 파노라마와 우표 틀, 내비게이션 버튼, 잠금·복구 표시를 분리했다. 메인 스토리의 기본 상태에 화살표를 더하고, 일반 잠금에서는 상세 보기가 가능하며 복구가 필요한 상태에서는 이용을 기다린다는 점을 표시했다. 1280×720 기본 상태와 1920×1080 복구 상태를 확인했다. 44개 에셋과 50개 미리보기의 파일·치수를 대조했다.</p>
+<figure><img src="../../AssetSources/Art/UX-029-hub/previews/initial-1280.png" alt="우편국 파노라마와 메인 스토리·장비 메뉴가 들어간 허브"><figcaption>메인 허브 조립 미리보기</figcaption></figure><p><a href="UX-029-hub.html">허브 산출물 HTML</a> · <a href="../../AssetSources/Art/UX-029-hub/previews/interrupted-1920.png">중단 기록 확인 상태</a></p></section>
+<section><h2>06 스토리와 B·C · 검수 통과</h2><p>1–6 가로 경로와 노드, 현재 위치 표식, 고정 탭과 임무 상세틀을 분리했다. 최초 보상, 지급 없는 완료 기록, 반복 보상을 각각 조립했다. 진행 말풍선을 분기선 위로 올리고, B/C 장소명 대비와 잠금 조건 여백을 보강했다. 큰 장소 카드의 테두리는 고해상도 원본에서 출력했다. 63개 에셋과 50개 미리보기의 파일·치수를 대조했다.</p>
+<figure><img src="../../AssetSources/Art/UX-029-story/previews/stage-repeat-1280.png" alt="파란 노드 위 진행 표식과 오른쪽의 최초 기록·반복 보상을 표시한 스토리 조립"><figcaption>스토리 1-2 반복 보상</figcaption></figure><p><a href="UX-029-story.html">스토리 산출물 HTML</a> · <a href="../../AssetSources/Art/UX-029-story/previews/stage-first-1280.png">최초 완료 보상</a> · <a href="../../AssetSources/Art/UX-029-story/previews/C-locked-1920.png">C 잠금 상세</a></p></section>
+<section><h2>07 장비 비교 · 검수 통과</h2><p>장착판과 가방은 재사용하고, 비교 종이판과 현재/선택 태그, 수치 변화 표시를 분리했다. 영수증에서 온 상태와 장착 결과 문구가 겹쳤던 위치를 한 줄로 정리했다. +1은 손 부위 강화 단계로 표시하고 회수봉 한 개로 비교했다. 54개 에셋과 28개 미리보기의 파일·치수를 대조했다.</p>
+<figure><img src="../../AssetSources/Art/UX-029-comparison/previews/receipt-equipped-1280.png" alt="한 개의 회수봉과 장착 상태·피해 비교를 보여주는 장비 화면"><figcaption>영수증에서 장착 상태를 확인한 화면</figcaption></figure><p><a href="UX-029-comparison.html">장비 비교 산출물 HTML</a> · <a href="../../AssetSources/Art/UX-029-comparison/previews/unequipped-slot1-1280.png">미장착 단계 비교</a></p></section>
+<section><h2>08 전투 HUD · 검수 통과</h2><p>빈 보관함, 보라 흡수 후보, 빨간 회피 전용, 버튼 놓기와 다시 눌러 재발송하는 상태를 구분했다. 경고에 모양과 문구를 더하고, 적 체력과 이름에 어두운 받침을 넣었다. 룸은 기존 플레이 캡처를 사용했으며 HUD 상태는 정적 조립이다. 51개 에셋, 최종 미리보기 34개와 초기 확대 PNG 1개의 파일·치수를 대조했다.</p>
+<figure><img src="../../AssetSources/Art/UX-029-combat/previews/mixed-warning-1280.png" alt="흡수 가능한 보라 공격과 회피 전용 빨강 공격이 표시된 HUD 조립"><figcaption>혼합 경고의 HUD 조립 미리보기</figcaption></figure><p><a href="UX-029-combat.html">전투 HUD 산출물 HTML</a> · <a href="../../AssetSources/Art/UX-029-combat/previews/ready-projectile-1920.png">봉인탄 재발송 준비</a></p></section>
+<section><h2>09 도입과 대화 · 검수 통과</h2><p>기존 자동 대사와 초상, 건너뛰기, 입력 해제 대기, 전투 HUD의 상태를 분리했다. 입력 대기판을 중성 회색으로 바꿔 클릭 상태와 구분했다. 현행 경로는 즉시 건너뛰기이며 확인 봉투는 제안 참고로 기록했다. 10개 에셋과 28개 최종 미리보기, 참고 1개의 파일·치수를 대조했다.</p>
+<figure><img src="../../AssetSources/Art/UX-029-intro/previews/line-destination-1280.png" alt="렘 초상 우표와 자동 대사를 분리한 도입 미리보기"><figcaption>기존 장면의 대사 조립</figcaption></figure><p><a href="UX-029-intro.html">도입 산출물 HTML</a> · <a href="../../AssetSources/Art/UX-029-intro/previews/waiting-1280.png">손 떼기 안내</a></p></section>
+<section><h2>10 출정 중 선택 · 검수 통과</h2><p>경로 선택과 확정, 출정 한정 효과, 보급의 사용·건너뛰기·다음 이동, C 중간 라운드를 나눴다. 경로 아이콘은 진한 잉크로 표현하고, 보급 전후에는 같은 열린 우편 상자 그림을 사용한다. 46개 에셋과 52개 미리보기의 파일·치수를 대조했다.</p>
+<figure><img src="../../AssetSources/Art/UX-029-run-choices/previews/supply-used-moving-1280.png" alt="소모 결과와 다음 방 이동 버튼을 표시하는 우편 보급 화면"><figcaption>보급 사용 후 이동</figcaption></figure><p><a href="UX-029-run-choices.html">출정 중 선택 산출물 HTML</a> · <a href="../../AssetSources/Art/UX-029-run-choices/previews/route-unselected-1920.png">안전·위험 경로 선택</a></p></section>
+<section><h2>11 일시정지·패배·복구 · 검수 통과</h2><p>일시정지와 포기 확인, 배달 실패, B 중단의 상태별 행동을 분리했다. 포기 봉투의 빈 사각 도장은 별도 우편 봉랍으로 교체했다. B의 조사·정산 자격·확인 차단에 각각의 실제 행동만 표시하고, 확정 영수증은 기존 내역으로 연결한다. 39개 에셋과 62개 미리보기의 파일·치수를 대조했다.</p>
+<figure><img src="../../AssetSources/Art/UX-029-pause-recovery/previews/abandon-1280.png" alt="붉은 우편 봉랍과 취소 및 포기 확정 버튼이 보이는 패널"><figcaption>출정 포기 확인</figcaption></figure><p><a href="UX-029-pause-recovery.html">일시정지와 복구 산출물 HTML</a> · <a href="../../AssetSources/Art/UX-029-pause-recovery/previews/record-eligible-1280.png">B 정산 자격 기록</a></p></section>
+<section><h2>12 공통 확인과 안내 · 검수 통과</h2><p>저장판 제목을 명패 가운데에 넣고, 확인 봉투의 접힌 선과 우편 띠에서 제목과 버튼을 띄웠다. 성장 UI, 전투, 영수증의 실제 저장·재확인 경로를 각각 확인했다. 강화 확인 봉투와 좌우 아이템 팝업은 시각 제안으로 기록했다. 41개 에셋과 56개 미리보기의 파일·치수를 대조했다.</p>
+<figure><img src="../../AssetSources/Art/UX-029-common-confirm/previews/V3-pending-1920.png" alt="같은 요청 결과 확인 버튼이 있는 저장 대기 패널"><figcaption>성장 UI 저장 대기 조립</figcaption></figure><p><a href="UX-029-common-confirm.html">공통 확인과 안내 산출물 HTML</a> · <a href="../../AssetSources/Art/UX-029-common-confirm/previews/upgrade-envelope-proposal-1280.png">강화 확인 봉투 제안</a></p></section>
+</main></body></html>

@@ -1,0 +1,37 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>미배달국 · 1-1 바닥 경계와 파괴 소품</title>
+<style>
+:root { color-scheme: dark; background: #11191d; color: #eee7d9; font: 16px/1.6 system-ui,sans-serif; }
+body { max-width: 1430px; margin:auto; padding:28px clamp(16px,4vw,50px); }
+header, section { border-bottom:1px solid #3a5158; margin-bottom:24px; padding-bottom:22px; }
+h1 { font-size:clamp(28px,4vw,49px); line-height:1.2; }
+h2 { font-size:23px; margin:0 0 12px; }
+a { color:#9de1d5; text-underline-offset:3px; }
+.grid { display:grid; grid-template-columns:repeat(2,minmax(0,1fr)); gap:14px; }
+figure { margin:0; padding:9px; background:#18262c; }
+figcaption { margin-bottom:6px; color:#e6d7b9; }
+img { display:block; width:100%; height:auto; }
+@media(max-width:760px){ .grid { grid-template-columns:1fr; } }
+</style>
+<main>
+  <header>
+    <h1>1-1 제빵소 골목</h1>
+    <p>바깥 가장자리에 흙과 깨진 돌 조각을 입혔습니다. 거친 윤곽은 기존 통행면을 따르고, 통로가 연결되는 부분에는 이음선이 생기지 않습니다.</p>
+    <p>지면에 깔리는 볼류메트릭 안개를 검정에 가까운 짙은 회색으로 진하게 조정했습니다. 서 있는 소품은 30도, 렘과 카메라는 기존 각도를 사용합니다.</p>
+    <p><a href="../../AssetSources/Art/INT-094/index.html">파괴 모션 4종</a> · <a href="../../ArtLibrary/Maps/BakeryAlley/INT-094/">프레임 PNG·GIF</a> · <a href="../handoffs/INT-094.md">통합 인계</a></p>
+  </header>
+  <section><h2>제빵소 앞</h2><div class="grid"><figure><figcaption>변경 전</figcaption><a href="../../evidence/INT-093/code/after-final-v2/fresh-profile-02-room-one-fighting.png"><img loading="lazy" src="../../evidence/INT-093/code/after-final-v2/fresh-profile-02-room-one-fighting.png" alt="변경 전"></a></figure><figure><figcaption>변경 후</figcaption><a href="../../evidence/INT-094/code/after-v4/fresh-profile-02-room-one-fighting.png"><img loading="lazy" src="../../evidence/INT-094/code/after-v4/fresh-profile-02-room-one-fighting.png" alt="변경 후"></a></figure></div></section>
+  <section><h2>골목 안쪽</h2><div class="grid"><figure><figcaption>변경 전</figcaption><a href="../../evidence/INT-093/code/after-final-v2/fresh-profile-04-room-two-arrival.png"><img loading="lazy" src="../../evidence/INT-093/code/after-final-v2/fresh-profile-04-room-two-arrival.png" alt="변경 전"></a></figure><figure><figcaption>변경 후</figcaption><a href="../../evidence/INT-094/code/after-v4/fresh-profile-04-room-two-arrival.png"><img loading="lazy" src="../../evidence/INT-094/code/after-v4/fresh-profile-04-room-two-arrival.png" alt="변경 후"></a></figure></div></section>
+  <section><h2>감독기 방</h2><div class="grid"><figure><figcaption>변경 전</figcaption><a href="../../evidence/INT-093/code/after-final-v2/fresh-profile-08-boss-arrival.png"><img loading="lazy" src="../../evidence/INT-093/code/after-final-v2/fresh-profile-08-boss-arrival.png" alt="변경 전"></a></figure><figure><figcaption>변경 후</figcaption><a href="../../evidence/INT-094/code/after-v4/fresh-profile-08-boss-arrival.png"><img loading="lazy" src="../../evidence/INT-094/code/after-v4/fresh-profile-08-boss-arrival.png" alt="변경 후"></a></figure></div></section>
+  <section>
+    <h2>회수봉 명중으로 파괴되는 지면 소품</h2>
+    <p>상자·자루·손수레·꾸러미 더미는 명중한 경우에만 파괴됩니다. 잔해는 같은 출정에서 방을 오가도 유지되고 새 출정에서 초기화됩니다.</p>
+    <div class="grid"><figure><figcaption>Unity에서 맞고 부서지는 네 종류</figcaption><a href="../../evidence/INT-094/code/animation-evidence.jpg"><img loading="lazy" src="../../evidence/INT-094/code/animation-evidence.jpg" alt="Unity에서 맞고 부서지는 네 종류"></a></figure><figure><figcaption>회수봉에 맞아 수레가 무너진 직후</figcaption><a href="../../evidence/INT-094/code/after-v4/fresh-profile-prop-cart-debris.png"><img loading="lazy" src="../../evidence/INT-094/code/after-v4/fresh-profile-prop-cart-debris.png" alt="회수봉에 맞아 수레가 무너진 직후"></a></figure></div>
+    <figure><figcaption>온전한 제품 소품과 파괴 원화 16컷</figcaption><a href="../../AssetSources/Art/INT-094/index.html"><img loading="lazy" src="../../evidence/INT-094/integration/animation-frames.jpg" alt="상자, 자루, 수레, 꾸러미 더미가 무너져 잔해가 되는 순서"></a></figure>
+  </section>
+  <section><h2>검증</h2><p>1920×1080 격리 Unity에서 소품의 각도, 안개, 기본 공격 명중과 빗나감, 잔해 유지와 새 출정 초기화를 확인했습니다. 세 방 도보 이동과 보상도 검증했습니다. 실제 휴대기기 검증은 이 결과에 포함하지 않습니다.</p><p><a href="../../evidence/INT-094/integration/data-audit.json">방별 배치·원화 대조</a>  · <a href="../../evidence/INT-094/code/after-v4/result.json">Unity Play 결과</a></p></section>
+</main>
+</html>

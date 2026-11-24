@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>미배달국 메뉴 동선 정리</title>
+<style>
+:root {color-scheme: dark; font: 16px system-ui, sans-serif; color: #f4eee2; background: #10202a}
+body {max-width: 1300px; margin: 40px auto; padding: 0 24px}
+h1 {font-size: 2rem; margin-bottom: 0.4em} h2 {margin-top: 2em}
+p, li {line-height: 1.65} a {color: #9ce9e4}
+.grid {display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(460px, 100%), 1fr))}
+figure {margin: 0; padding: 12px; background: #172c36; border: 1px solid #37505a}
+figure img {display: block; width: 100%; height: auto}
+figcaption {margin-top: 8px}
+</style>
+</head>
+<body>
+<h1>미배달국 메뉴 동선 정리</h1>
+<p>Unity 6000.4.7f1 · 가로 1920×1080</p>
+
+<h2>콘텐츠 선택</h2>
+<p>콘텐츠는 미배달국 거점의 세 카드에서 고른다. 메인 스토리, 반송품 회수, 반송국 진압의 출정 화면에서 상단 전환 탭을 제거했다.</p>
+<div class="grid">
+<figure><a href="../../evidence/INT-081/verified/06/fresh/1920/02-main-route.png"><img src="../../evidence/INT-081/verified/06/fresh/1920/02-main-route.png" alt="상단에 콘텐츠 이동 탭이 있는 이전 메인 스토리" loading="lazy"></a><figcaption>이전 메인 스토리 · 신규 검증 프로필</figcaption></figure>
+<figure><a href="../../evidence/INT-082/regression/06/fresh/1920/02-main-route.png"><img src="../../evidence/INT-082/regression/06/fresh/1920/02-main-route.png" alt="상단 탭을 제거한 메인 스토리" loading="lazy"></a><figcaption>수정 메인 스토리 · 신규 검증 프로필</figcaption></figure>
+<figure><a href="../../evidence/INT-082/verified/06/1920/04-recovery.png"><img src="../../evidence/INT-082/verified/06/1920/04-recovery.png" alt="반송품 회수의 독립 출정 화면" loading="lazy"></a><figcaption>반송품 회수</figcaption></figure>
+<figure><a href="../../evidence/INT-082/verified/06/1920/05-challenge.png"><img src="../../evidence/INT-082/verified/06/1920/05-challenge.png" alt="반송국 진압의 독립 출정 화면" loading="lazy"></a><figcaption>반송국 진압</figcaption></figure>
+</div>
+
+<h2>인벤토리와 강화</h2>
+<p>장비와 재료는 같은 인벤토리의 탭이다. 뒤로는 탭을 바꾸기 전 화면이 아니라 인벤토리의 호출 화면으로 간다. 재료의 획득처에서 돌아오면 기존 재료가 선택된다. 거점에서 바로 연 강화는 한 번의 뒤로 가기로 거점에 닿는다.</p>
+<div class="grid">
+<figure><a href="../../evidence/INT-082/verified/06/1920/07-materials.png"><img src="../../evidence/INT-082/verified/06/1920/07-materials.png" alt="뒤로 및 획득처 버튼을 하나씩 둔 재료 탭" loading="lazy"></a><figcaption>장비와 재료는 같은 인벤토리의 탭</figcaption></figure>
+<figure><a href="../../evidence/INT-082/verified/06/1920/08-upgrade.png"><img src="../../evidence/INT-082/verified/06/1920/08-upgrade.png" alt="독립 강화 작업대" loading="lazy"></a><figcaption>거점에서 직접 연 강화</figcaption></figure>
+</div>
+
+<h2>지급 결과</h2>
+<p>과거 정산 목록은 이전 출정의 지급 기록을 열람하던 기능이었다. 일반 화면에서 이를 열거나 뒤로 가기로 재생성하던 연결을 제거했다. 현재 획득한 보상과 미확정 결과를 확인하는 화면은 이용할 수 있다.</p>
+<div class="grid">
+<figure><a href="../../evidence/INT-078/code/after/04/1920/04b-history-first.png"><img src="../../evidence/INT-078/code/after/04/1920/04b-history-first.png" alt="제거 전 여러 출정 기록이 보이던 정산 목록" loading="lazy"></a><figcaption>제거한 화면 · 과거 정산 목록</figcaption></figure>
+<figure><a href="../../evidence/INT-082/verified/06/1920/09-current-result.png"><img src="../../evidence/INT-082/verified/06/1920/09-current-result.png" alt="이번 배달의 보상만 표시하는 화면" loading="lazy"></a><figcaption>이번에 받은 보상</figcaption></figure>
+</div>
+<p><a href="../../evidence/INT-082/verified/06/1920/audit.txt">메뉴 Play 검증 기록</a> · <a href="../../evidence/INT-082/regression/06/fresh/1920/audit.txt">첫 전투 회귀 검증</a> · <a href="../handoffs/INT-082.md">변경 및 버그 인계</a></p>
+</body>
+</html>

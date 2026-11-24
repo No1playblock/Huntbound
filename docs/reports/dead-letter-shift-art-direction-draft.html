@@ -1,0 +1,59 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>미배달국 그림체 기준 초안</title>
+  <style>
+    :root { color-scheme: dark; background: #101c23; color: #f0e5ce; font: 17px/1.65 system-ui, sans-serif; }
+    body { max-width: 1080px; margin: auto; padding: 2rem 1.4rem 4rem; }
+    h1, h2, h3 { line-height: 1.28; margin-bottom: .5rem; }
+    h2 { margin-top: 2.2rem; }
+    p { margin: .5rem 0 1rem; }
+    a { color: #a9d4d7; }
+    .refs { display: grid; grid-template-columns: repeat(auto-fit,minmax(240px,1fr)); gap: 1rem; }
+    figure { background: #192832; border: 1px solid #495058; border-radius: 8px; overflow: hidden; margin: 0; }
+    figure img { width: 100%; aspect-ratio: 16/9; object-fit: contain; display: block; background: #14202a; }
+    figcaption { padding: .65rem .85rem; }
+    table { width: 100%; border-collapse: collapse; }
+    th, td { padding: .65rem .8rem; text-align: left; vertical-align: top; border-bottom: 1px solid #495058; }
+    th:first-child { width: 19%; }
+    blockquote { margin: 0; border-left: 3px solid #bf9560; padding: .45rem 1rem; background: #192832; }
+  </style>
+</head>
+<body>
+  <h1>미배달국 그림체 기준 초안</h1>
+  <p>1930~40년대 산업 도시를 바탕으로 한 디젤펑크 우편 판타지. 렘의 실루엣, 인벤토리의 우편국 물건, 장소별 배경이 같은 세계의 도료와 종이, 금속을 공유하도록 한다.</p>
+
+  <h2>무엇을 기준으로 삼을까</h2>
+  <div class="refs">
+    <figure><img src="../../AssetSources/Art/DES-044/postbox-mail-carrier-reference-turnaround.png" alt="붉은 우체통 머리를 가진 렘의 정면, 측면, 후면"><figcaption><strong>렘 삼면도</strong><br>큰 우체통 머리와 작은 몸, 단순한 명암 면, 칠한 철과 닳은 황동.</figcaption></figure>
+    <figure><img src="../../evidence/INT-087/after/runtime/1920x1080/01-inventory.png" alt="황동 장비함과 종이 행택이 보이는 실제 인벤토리"><figcaption><strong>인벤토리 1920×1080 Play</strong><br>금속 장비함, 청사진, 종이 행택의 재료와 조립을 참고한다.</figcaption></figure>
+    <figure><img src="../../Huntbound/Assets/Resources/Delivery/UiKitV3/UX029/Inventory/background.png" alt="비행선과 산업 도시가 보이는 현재 인벤토리 배경"><figcaption><strong>현재 인벤토리 배경 원본</strong><br>도시 풍경, 비행선, 종이와 금속 모서리가 한 장에 들어 있다. 교체 검토 대상이다.</figcaption></figure>
+  </div>
+  <p>현재 인벤토리에서는 도시를 멀리서 본 배경 위에 우편 업무용 장비함과 행택을 크게 얹는다. 배경의 구름·연기·도시의 붓 터치와, 앞에 있는 렘의 정리된 외곽 및 판의 구조가 서로 다른 거리와 묘사 방식으로 읽힌다. 패널 주변에는 바탕과 패널 양쪽에 종이·금속 장식이 있다. 공통 청회색을 살리면서 우편국 업무대 표면으로 바꾸는 안을 첫 비교 대상으로 제안한다.</p>
+
+  <h2>제작 기준 제안</h2>
+  <table>
+    <thead><tr><th scope="col">대상</th><th scope="col">그리는 기준</th><th scope="col">조립해서 확인할 점</th></tr></thead>
+    <tbody>
+      <tr><td>공통 형태와 조명</td><td>큰 면을 먼저 나누고, 주요 외곽에 짙은 청흑색이나 갈색 선을 쓴다. 내부 선은 결합부와 재질이 바뀌는 곳에 쓴다. 넓은 색면에 얕게 그늘을 두고, 황동의 모서리와 금속 손잡이에 작은 따뜻한 반사를 둔다.</td><td>색을 빼도 렘의 머리, 조작 가능한 UI, 통행 경계가 한눈에 나뉘어야 한다.</td></tr>
+      <tr><td>렘과 장비</td><td>렘의 큰 붉은 우체통, 모자, 투입구, 작은 몸을 기준 실루엣으로 삼는다. 붉은 도장 철·짙은 제복·갈색 가죽·황동의 차이를 큰 면으로 표시한다. 장비는 축소해도 갈고리, 조끼 목선, 장갑 엄지처럼 종류를 알려 주는 부분이 남는다.</td><td>삼면도와 현재 전신을 함께 보고 머리 비율, 투입구, 모자, 색 배치가 같은 인물로 읽히는지 확인한다.</td></tr>
+      <tr><td>UI 패널과 버튼</td><td>패널에는 청남색 도장 철, 무광 황동 모서리, 따뜻한 종이 중 용도에 맞는 재료를 쓴다. 장비함에는 리벳과 접합부, 행택에는 구멍과 끈처럼 제작 구조를 보여 준다. 청록은 선택·장착처럼 이미 정한 상태에 사용한다.</td><td>같은 화면에 장식이 반복되거나 선택 강조와 섞이는 곳을 확인한다. 글자, 수치, 상태 표식을 별도 레이어로 조립한다.</td></tr>
+      <tr><td>UI용 배경</td><td>인벤토리는 청회색 업무대 매트나 제본 표지를 제안한다. 가장자리에 희미한 분류선이나 소인 한두 개를 둘 수 있다. 제목과 패널 뒤는 넓은 어두운 면으로 잡고, 결은 화면을 줄이면 거의 사라질 정도로 둔다. 거점·지역 선택의 분위기 컷은 더 단순한 도시 실루엣으로 제작한다.</td><td>1920×1080에서 배경만, 기존 패널을 얹은 화면, 작은 표시 크기 순서로 본다. 첫 시선이 렘과 제목, 선택한 항목으로 가는지 확인한다.</td></tr>
+      <tr><td>전투 맵 배경</td><td>바닥은 전투 예고가 읽히는 넓은 저채도 면으로 설계한다. 세운 2D 소품은 전경·내부·외곽에 나눠 배치한다. 가까운 소품은 재질과 외곽을 분명하게, 먼 시설은 큰 실루엣과 낮은 대비로 처리한다. 장소의 따뜻한 조명은 출구나 작업 설비에 집중한다.</td><td>카메라에서 렘의 발이 지면에 붙고, 맵 안팎이 이어져 보이며, 이동 중 적과 예고를 읽을 수 있는지 본다. 약 60도 배치 기준은 기존 GAME.md를 따른다.</td></tr>
+    </tbody>
+  </table>
+  <p>색의 역할은 청회색은 공간, 아이보리는 종이와 글자, 황동은 구조, 우편함 적색은 렘과 우편 장치로 둔다. 이미 사용하는 청록 UI 상태와 보라·빨강 전투 예고가 장식색에 묻히지 않게 한다. 장소의 조명이나 날씨는 이 역할 안에서 달라질 수 있다.</p>
+
+  <h2>공통 아트 지침에 넣을 문구</h2>
+  <blockquote>
+    <p>미배달국의 신규 캐릭터·맵·UI 제작은 공통 그림체 기준의 대표 이미지에서 시작한다. 매 작업의 제작 지시에는 기준 이미지, 사용할 재질과 색의 역할, 유지할 외곽과 묘사 밀도, 실제 표시 크기를 적는다. UI용 배경은 패널과 분리해서 만들고, 새 배경은 기존 패널과 렘을 올린 1920×1080 화면에서 먼저 비교한다. 검토본은 ArtLibrary에 등록한다.</p>
+  </blockquote>
+  <p>확정 시 세부 규격은 <code>docs/art/</code>의 단일 문서에 두고, <code>docs/roles/art.md</code>와 RPG 아트 지침은 그 문서를 가리킨다. GAME.md에는 기존 세계관 정의와 대표 기준만 연결한다. 현재 RPG 아트 지침의 윤·리아와 옛 장비 참조는 보존이 필요한 이력으로 확인한 뒤 현행 제작 참조를 렘과 회수봉 기준으로 바꾼다.</p>
+
+  <h2>첫 검토 화면</h2>
+  <p>인벤토리에서 바탕만 바꾼 두 안을 같은 1920×1080 조립본으로 대조한다. A는 청회색 업무대 매트와 약한 종이결, B는 같은 바탕의 화면 가장자리에만 단순한 분류선과 우편 소인을 둔다. 렘·패널·버튼이 보이는 순서, 글자 뒤의 대비, 재질 연결을 기준으로 고른 뒤 재료 가방과 강화에 확대할 수 있다.</p>
+  <p>현재 원화와 실제 캡처를 읽고 작성한 초안이다. 배경 교체와 그림체 확정은 검토 단계에 있다.</p>
+</body>
+</html>

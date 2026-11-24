@@ -1,0 +1,157 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>INT-086 목업과 Unity 적용 비교</title>
+  <style>
+    :root { color-scheme: dark; background: #101b24; color: #f4ecd8; font: 16px/1.55 system-ui, sans-serif; }
+    main { max-width: 1920px; margin: auto; padding: 24px; }
+    a { color: #a2e9e4; }
+    nav { display: flex; flex-wrap: wrap; gap: .4rem 1rem; }
+    section { padding: 12px 0 20px; border-bottom: 1px solid #40525d; }
+    .grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 390px), 1fr)); gap: 12px; }
+    figure { margin: 0; background: #172833; border: 1px solid #40525d; }
+    figcaption { padding: 8px 12px; }
+    img { display: block; width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>목업과 Unity 적용 비교</h1>
+    <p>캡처는 1920×1080이다. 이미지를 누르면 원본이 열린다.</p>
+    <nav aria-label="화면 선택"><a href="#screen-01">01 인벤토리</a> <a href="#screen-02">02 강화 작업대</a> <a href="#screen-03">03 재료 가방</a> <a href="#screen-04">04 배달 완료 보상</a> <a href="#screen-05">05 미배달국 거점</a> <a href="#screen-06">06 메인 스토리 · 선택</a> <a href="#screen-06d">06d 메인 스토리 · 미선택</a> <a href="#screen-07">07 장비 비교</a> <a href="#screen-08">08 첫 배달 전투 HUD</a> <a href="#screen-09">09 첫 배달 대사</a> <a href="#screen-10">10 반송품 회수 경로 선택</a> <a href="#screen-11">11 일시정지</a> <a href="#screen-12b">12b 강화 확인</a></nav>
+    <section id="screen-01">
+      <h2>01 인벤토리</h2>
+      <p>회수봉 +1 장착. 빈 가방에서는 편집 예시 아이템을 표시하지 않는다.</p>
+      <div class="grid">
+        <figure><figcaption>목업 · 인벤토리</figcaption><a href="../../ArtLibrary/UI/Mockups/01-Inventory.png"><img src="../../ArtLibrary/UI/Mockups/01-Inventory.png" loading="lazy" width="1920" height="1080" alt="목업 · 인벤토리"></a></figure>
+        <figure><figcaption>Unity Edit · 인벤토리</figcaption><a href="../../evidence/INT-086/code/final-visual/edit/01-Inventory.png"><img src="../../evidence/INT-086/code/final-visual/edit/01-Inventory.png" loading="lazy" width="1920" height="1080" alt="Unity Edit · 인벤토리"></a></figure>
+        <figure><figcaption>Unity Play · 인벤토리</figcaption><a href="../../evidence/INT-086/code/final-visual/runtime/1920x1080/01-inventory.png"><img src="../../evidence/INT-086/code/final-visual/runtime/1920x1080/01-inventory.png" loading="lazy" width="1920" height="1080" alt="Unity Play · 인벤토리"></a></figure>
+      </div>
+      <p><a href="../../evidence/INT-085/after/runtime/1920x1080/01-inventory.png">수정 전 Play</a></p>
+    </section>
+    <section id="screen-02">
+      <h2>02 강화 작업대</h2>
+      <p>Play는 +0 회수봉과 부품 4개를 보유한 검수 프로필이다.</p>
+      <div class="grid">
+        <figure><figcaption>목업 · 강화 작업대</figcaption><a href="../../ArtLibrary/UI/Mockups/02-Upgrade.png"><img src="../../ArtLibrary/UI/Mockups/02-Upgrade.png" loading="lazy" width="1920" height="1080" alt="목업 · 강화 작업대"></a></figure>
+        <figure><figcaption>Unity Edit · 강화 작업대</figcaption><a href="../../evidence/INT-086/code/final-visual/edit/02-Upgrade.png"><img src="../../evidence/INT-086/code/final-visual/edit/02-Upgrade.png" loading="lazy" width="1920" height="1080" alt="Unity Edit · 강화 작업대"></a></figure>
+        <figure><figcaption>Unity Play · 강화 작업대</figcaption><a href="../../evidence/INT-086/code/final-visual/runtime/1920x1080/02-upgrade-ready.png"><img src="../../evidence/INT-086/code/final-visual/runtime/1920x1080/02-upgrade-ready.png" loading="lazy" width="1920" height="1080" alt="Unity Play · 강화 작업대"></a></figure>
+      </div>
+      <p><a href="../../evidence/INT-085/after/runtime/1920x1080/02-upgrade-ready.png">수정 전 Play</a></p>
+    </section>
+    <section id="screen-03">
+      <h2>03 재료 가방</h2>
+      <p>선택한 재료의 실제 설명과 보유량을 표시한다.</p>
+      <div class="grid">
+        <figure><figcaption>목업 · 재료 가방</figcaption><a href="../../ArtLibrary/UI/Mockups/03-Materials.png"><img src="../../ArtLibrary/UI/Mockups/03-Materials.png" loading="lazy" width="1920" height="1080" alt="목업 · 재료 가방"></a></figure>
+        <figure><figcaption>Unity Edit · 재료 가방</figcaption><a href="../../evidence/INT-086/code/final-visual/edit/03-Materials.png"><img src="../../evidence/INT-086/code/final-visual/edit/03-Materials.png" loading="lazy" width="1920" height="1080" alt="Unity Edit · 재료 가방"></a></figure>
+        <figure><figcaption>Unity Play · 재료 가방</figcaption><a href="../../evidence/INT-086/code/final-visual/runtime/1920x1080/03-materials.png"><img src="../../evidence/INT-086/code/final-visual/runtime/1920x1080/03-materials.png" loading="lazy" width="1920" height="1080" alt="Unity Play · 재료 가방"></a></figure>
+      </div>
+      <p><a href="../../evidence/INT-085/after/runtime/1920x1080/03-materials.png">수정 전 Play</a></p>
+    </section>
+    <section id="screen-04">
+      <h2>04 배달 완료 보상</h2>
+      <p>기존 최초 지급 영수증으로 확인했다.</p>
+      <div class="grid">
+        <figure><figcaption>목업 · 배달 완료 보상</figcaption><a href="../../ArtLibrary/UI/Mockups/04-Receipt.png"><img src="../../ArtLibrary/UI/Mockups/04-Receipt.png" loading="lazy" width="1920" height="1080" alt="목업 · 배달 완료 보상"></a></figure>
+        <figure><figcaption>Unity Edit · 배달 완료 보상</figcaption><a href="../../evidence/INT-086/code/final-visual/edit/04-DeliveryReceipt.png"><img src="../../evidence/INT-086/code/final-visual/edit/04-DeliveryReceipt.png" loading="lazy" width="1920" height="1080" alt="Unity Edit · 배달 완료 보상"></a></figure>
+        <figure><figcaption>Unity Play · 배달 완료 보상</figcaption><a href="../../evidence/INT-086/code/final-visual/runtime/1920x1080/04-current-receipt.png"><img src="../../evidence/INT-086/code/final-visual/runtime/1920x1080/04-current-receipt.png" loading="lazy" width="1920" height="1080" alt="Unity Play · 배달 완료 보상"></a></figure>
+      </div>
+      <p><a href="../../evidence/INT-085/after/runtime/1920x1080/04-current-receipt.png">수정 전 Play</a></p>
+    </section>
+    <section id="screen-05">
+      <h2>05 미배달국 거점</h2>
+      <p>Play의 잠금 표시는 실제 진행 조건에 따라 달라진다.</p>
+      <div class="grid">
+        <figure><figcaption>목업 · 미배달국 거점</figcaption><a href="../../ArtLibrary/UI/Mockups/05-Hub.png"><img src="../../ArtLibrary/UI/Mockups/05-Hub.png" loading="lazy" width="1920" height="1080" alt="목업 · 미배달국 거점"></a></figure>
+        <figure><figcaption>Unity Edit · 미배달국 거점</figcaption><a href="../../evidence/INT-086/code/final-visual/edit/05-Hub.png"><img src="../../evidence/INT-086/code/final-visual/edit/05-Hub.png" loading="lazy" width="1920" height="1080" alt="Unity Edit · 미배달국 거점"></a></figure>
+        <figure><figcaption>Unity Play · 미배달국 거점</figcaption><a href="../../evidence/INT-086/code/final-visual/runtime/1920x1080/05-hub.png"><img src="../../evidence/INT-086/code/final-visual/runtime/1920x1080/05-hub.png" loading="lazy" width="1920" height="1080" alt="Unity Play · 미배달국 거점"></a></figure>
+      </div>
+      <p><a href="../../evidence/INT-085/after/runtime/1920x1080/01-hub.png">수정 전 Play</a></p>
+    </section>
+    <section id="screen-06">
+      <h2>06 메인 스토리 · 선택</h2>
+      <p>동일 여정 위에 의뢰서가 겹친다. Edit의 예시와 Play에서 선택한 스테이지가 다를 수 있다.</p>
+      <div class="grid">
+        <figure><figcaption>목업 · 메인 스토리 · 선택</figcaption><a href="../../ArtLibrary/UI/Mockups/06-Story.png"><img src="../../ArtLibrary/UI/Mockups/06-Story.png" loading="lazy" width="1920" height="1080" alt="목업 · 메인 스토리 · 선택"></a></figure>
+        <figure><figcaption>Unity Edit · 메인 스토리 · 선택</figcaption><a href="../../evidence/INT-086/code/final-visual/edit/06-MainStory.png"><img src="../../evidence/INT-086/code/final-visual/edit/06-MainStory.png" loading="lazy" width="1920" height="1080" alt="Unity Edit · 메인 스토리 · 선택"></a></figure>
+        <figure><figcaption>Unity Play · 메인 스토리 · 선택</figcaption><a href="../../evidence/INT-086/code/final-visual/runtime/1920x1080/06-story-selected.png"><img src="../../evidence/INT-086/code/final-visual/runtime/1920x1080/06-story-selected.png" loading="lazy" width="1920" height="1080" alt="Unity Play · 메인 스토리 · 선택"></a></figure>
+      </div>
+      <p><a href="../../evidence/INT-085/after/runtime/1920x1080/06-selected.png">수정 전 Play</a></p>
+    </section>
+    <section id="screen-06d">
+      <h2>06d 메인 스토리 · 미선택</h2>
+      <p>의뢰서와 닫기 버튼을 숨기고 여정 폭을 유지한다.</p>
+      <div class="grid">
+        <figure><figcaption>목업 · 메인 스토리 · 미선택</figcaption><a href="../../ArtLibrary/UI/Mockups/06-Story/06d-story-unselected.png"><img src="../../ArtLibrary/UI/Mockups/06-Story/06d-story-unselected.png" loading="lazy" width="1920" height="1080" alt="목업 · 메인 스토리 · 미선택"></a></figure>
+        <figure><figcaption>Unity Edit · 메인 스토리 · 미선택</figcaption><a href="../../evidence/INT-086/code/final-visual/edit/06-MainStory-Unselected.png"><img src="../../evidence/INT-086/code/final-visual/edit/06-MainStory-Unselected.png" loading="lazy" width="1920" height="1080" alt="Unity Edit · 메인 스토리 · 미선택"></a></figure>
+        <figure><figcaption>Unity Play · 메인 스토리 · 미선택</figcaption><a href="../../evidence/INT-086/code/final-visual/runtime/1920x1080/06-story-unselected.png"><img src="../../evidence/INT-086/code/final-visual/runtime/1920x1080/06-story-unselected.png" loading="lazy" width="1920" height="1080" alt="Unity Play · 메인 스토리 · 미선택"></a></figure>
+      </div>
+      <p><a href="../../evidence/INT-085/after/runtime/1920x1080/06-unselected.png">수정 전 Play</a></p>
+    </section>
+    <section id="screen-07">
+      <h2>07 장비 비교</h2>
+      <p>Play는 현재 장비 한 개를 조회했으므로 장비 교체가 비활성이다.</p>
+      <div class="grid">
+        <figure><figcaption>목업 · 장비 비교</figcaption><a href="../../ArtLibrary/UI/Mockups/07-EquipmentComparison.png"><img src="../../ArtLibrary/UI/Mockups/07-EquipmentComparison.png" loading="lazy" width="1920" height="1080" alt="목업 · 장비 비교"></a></figure>
+        <figure><figcaption>Unity Edit · 장비 비교</figcaption><a href="../../evidence/INT-086/code/final-visual/edit/07-EquipmentComparison.png"><img src="../../evidence/INT-086/code/final-visual/edit/07-EquipmentComparison.png" loading="lazy" width="1920" height="1080" alt="Unity Edit · 장비 비교"></a></figure>
+        <figure><figcaption>Unity Play · 장비 비교</figcaption><a href="../../evidence/INT-086/code/final-visual/runtime/1920x1080/07-comparison.png"><img src="../../evidence/INT-086/code/final-visual/runtime/1920x1080/07-comparison.png" loading="lazy" width="1920" height="1080" alt="Unity Play · 장비 비교"></a></figure>
+      </div>
+      <p><a href="../../evidence/INT-085/after/runtime/1920x1080/07-comparison.png">수정 전 Play</a></p>
+    </section>
+    <section id="screen-08">
+      <h2>08 첫 배달 전투 HUD</h2>
+      <p>Play는 실제 첫 배달 도입을 끝낸 전투 프레임이다.</p>
+      <div class="grid">
+        <figure><figcaption>목업 · 첫 배달 전투 HUD</figcaption><a href="../../ArtLibrary/UI/Mockups/08-CombatHUD.png"><img src="../../ArtLibrary/UI/Mockups/08-CombatHUD.png" loading="lazy" width="1920" height="1080" alt="목업 · 첫 배달 전투 HUD"></a></figure>
+        <figure><figcaption>Unity Edit · 첫 배달 전투 HUD</figcaption><a href="../../evidence/INT-086/code/final-visual/edit/08-CombatHUD.png"><img src="../../evidence/INT-086/code/final-visual/edit/08-CombatHUD.png" loading="lazy" width="1920" height="1080" alt="Unity Edit · 첫 배달 전투 HUD"></a></figure>
+        <figure><figcaption>Unity Play · 첫 배달 전투 HUD</figcaption><a href="../../evidence/INT-086/code/final-visual/runtime/1920x1080/08-first-battle-after-intro.png"><img src="../../evidence/INT-086/code/final-visual/runtime/1920x1080/08-first-battle-after-intro.png" loading="lazy" width="1920" height="1080" alt="Unity Play · 첫 배달 전투 HUD"></a></figure>
+      </div>
+      <p><a href="../../evidence/INT-085/after/runtime/1920x1080/08-combat-hud.png">INT-085 참고 캡처</a></p>
+    </section>
+    <section id="screen-09">
+      <h2>09 첫 배달 대사</h2>
+      <p>Play는 기존 시퀀스에서 대사판과 실제 대사가 보이는 시점이다.</p>
+      <div class="grid">
+        <figure><figcaption>목업 · 첫 배달 대사</figcaption><a href="../../ArtLibrary/UI/Mockups/09-IntroDialogue.png"><img src="../../ArtLibrary/UI/Mockups/09-IntroDialogue.png" loading="lazy" width="1920" height="1080" alt="목업 · 첫 배달 대사"></a></figure>
+        <figure><figcaption>Unity Edit · 첫 배달 대사</figcaption><a href="../../evidence/INT-086/code/final-visual/edit/09-IntroDialogue.png"><img src="../../evidence/INT-086/code/final-visual/edit/09-IntroDialogue.png" loading="lazy" width="1920" height="1080" alt="Unity Edit · 첫 배달 대사"></a></figure>
+        <figure><figcaption>Unity Play · 첫 배달 대사</figcaption><a href="../../evidence/INT-086/code/final-visual/runtime/1920x1080/09-intro-dialogue.png"><img src="../../evidence/INT-086/code/final-visual/runtime/1920x1080/09-intro-dialogue.png" loading="lazy" width="1920" height="1080" alt="Unity Play · 첫 배달 대사"></a></figure>
+      </div>
+      <p><a href="../../evidence/INT-085/after/runtime/1920x1080/09-intro-dialogue.png">INT-085 참고 캡처</a></p>
+    </section>
+    <section id="screen-10">
+      <h2>10 반송품 회수 경로 선택</h2>
+      <p>경로 미선택과 안전 경로 프리뷰는 기존 상태 흐름을 사용한다.</p>
+      <div class="grid">
+        <figure><figcaption>목업 · 반송품 회수 경로 선택</figcaption><a href="../../ArtLibrary/UI/Mockups/10-RunChoices.png"><img src="../../ArtLibrary/UI/Mockups/10-RunChoices.png" loading="lazy" width="1920" height="1080" alt="목업 · 반송품 회수 경로 선택"></a></figure>
+        <figure><figcaption>Unity Edit · 반송품 회수 경로 선택</figcaption><a href="../../evidence/INT-086/code/final-visual/edit/10-RouteChoice.png"><img src="../../evidence/INT-086/code/final-visual/edit/10-RouteChoice.png" loading="lazy" width="1920" height="1080" alt="Unity Edit · 반송품 회수 경로 선택"></a></figure>
+        <figure><figcaption>Unity Play · 반송품 회수 경로 선택</figcaption><a href="../../evidence/INT-086/code/final-visual/runtime/1920x1080/10-actual-route-selection.png"><img src="../../evidence/INT-086/code/final-visual/runtime/1920x1080/10-actual-route-selection.png" loading="lazy" width="1920" height="1080" alt="Unity Play · 반송품 회수 경로 선택"></a></figure>
+      </div>
+      <p><a href="../../evidence/INT-085/after/runtime/1920x1080/10-actual-route-selection.png">수정 전 Play</a></p>
+    </section>
+    <section id="screen-11">
+      <h2>11 일시정지</h2>
+      <p>배경은 실제 첫 배달 전투가 정지한 프레임이다.</p>
+      <div class="grid">
+        <figure><figcaption>목업 · 일시정지</figcaption><a href="../../ArtLibrary/UI/Mockups/11-PauseRecovery.png"><img src="../../ArtLibrary/UI/Mockups/11-PauseRecovery.png" loading="lazy" width="1920" height="1080" alt="목업 · 일시정지"></a></figure>
+        <figure><figcaption>Unity Edit · 일시정지</figcaption><a href="../../evidence/INT-086/code/final-visual/edit/11-Pause.png"><img src="../../evidence/INT-086/code/final-visual/edit/11-Pause.png" loading="lazy" width="1920" height="1080" alt="Unity Edit · 일시정지"></a></figure>
+        <figure><figcaption>Unity Play · 일시정지</figcaption><a href="../../evidence/INT-086/code/final-visual/runtime/1920x1080/11-pause.png"><img src="../../evidence/INT-086/code/final-visual/runtime/1920x1080/11-pause.png" loading="lazy" width="1920" height="1080" alt="Unity Play · 일시정지"></a></figure>
+      </div>
+      <p><a href="../../evidence/INT-085/after/runtime/1920x1080/11-pause.png">수정 전 Play</a></p>
+    </section>
+    <section id="screen-12b">
+      <h2>12b 강화 확인</h2>
+      <p>검수 프로필의 실제 비용과 전후 능력치를 표시한다.</p>
+      <div class="grid">
+        <figure><figcaption>목업 · 강화 확인</figcaption><a href="../../ArtLibrary/UI/Mockups/12-CommonControls/12b-upgrade-confirm.png"><img src="../../ArtLibrary/UI/Mockups/12-CommonControls/12b-upgrade-confirm.png" loading="lazy" width="1920" height="1080" alt="목업 · 강화 확인"></a></figure>
+        <figure><figcaption>Unity Edit · 강화 확인</figcaption><a href="../../evidence/INT-086/code/final-visual/edit/12-UpgradeConfirmation.png"><img src="../../evidence/INT-086/code/final-visual/edit/12-UpgradeConfirmation.png" loading="lazy" width="1920" height="1080" alt="Unity Edit · 강화 확인"></a></figure>
+        <figure><figcaption>Unity Play · 강화 확인</figcaption><a href="../../evidence/INT-086/code/final-visual/runtime/1920x1080/12-confirmation.png"><img src="../../evidence/INT-086/code/final-visual/runtime/1920x1080/12-confirmation.png" loading="lazy" width="1920" height="1080" alt="Unity Play · 강화 확인"></a></figure>
+      </div>
+      <p><a href="../../evidence/INT-085/after/runtime/1920x1080/12-confirmation.png">수정 전 Play</a></p>
+    </section>
+    <p><a href="../handoffs/INT-086-CODE.md">코딩 인계</a> · <a href="../../evidence/INT-086/code/final-visual/edit/result.json">Edit 검사</a> · <a href="../../evidence/INT-086/code/final-visual/runtime/result.json">Play 검사</a></p>
+  </main>
+</body>
+</html>

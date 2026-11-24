@@ -1,0 +1,64 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>미배달국 적 애니메이션과 신규 적 3종</title>
+<style>
+:root{color-scheme:dark}body{background:#121b24;color:#edf1f3;font:16px/1.65 system-ui,sans-serif;margin:0}main{max-width:1200px;margin:auto;padding:clamp(16px,4vw,52px)}
+h1,h2{color:#ffe1a3;line-height:1.3}a{color:#8fdddd;text-underline-offset:3px}figure{margin:0}figcaption{padding:8px 0 4px}img{display:block;width:100%;height:auto;border-radius:8px}section{margin:32px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}.grid figure,table{background:#1b2934;border-radius:8px;padding:10px}table{width:100%;text-align:left;border-collapse:collapse}td,th{padding:10px;border-bottom:1px solid #445660}a:focus-visible{outline:2px solid #ffe1a3;outline-offset:3px}
+@media(max-width:850px){.grid{grid-template-columns:1fr}}
+</style>
+<main>
+<header>
+<h1>미배달국 적 애니메이션과 신규 적 3종</h1>
+<p>INT-077 · 2026-11-22 · Unity 6000.4.7f1</p>
+<p>기존 적 3종과 신규 적 3종의 모션을 게임에 연결했다. 제품 연결은 투명 PNG 195장과 클립 64개다. 각 적의 실제 상태에 맞춰 대기, 이동 또는 조준, 공격 예고·발동·회복, 피격, 사망을 재생한다. 회수 순찰기의 독립 방향 전환은 임시 모션이다.</p>
+<p><a href="../../ArtLibrary/Characters/회수순찰기/검토판/index.html">여섯 적의 애니메이션 보기</a> · <a href="../../evidence/INT-077/code/index.html">Unity 검수 캡처와 판정표</a></p>
+</header>
+<section id="character-redesign">
+<h2>11월 23일 · 새 외형 6종 적용</h2>
+<p>회수 순찰기, 원거리 봉인기, 창고 감독기, 하역 집게기, 압송 우편기, 분류 회전기의 승인 원화를 본편에 연결했다. 게임은 새 대기·공격·피격·사망 원화를 사용한다. 8컷 걷기는 이동 재생에 연결했고 기존 전투 AI의 이동 구간에는 돌진·횡이동 원화가 재생된다.</p>
+<div class="grid">
+<figure><a href="../../evidence/INT-077/redesign-game/product-play/patrol/patrol-marked-active.png"><img src="../../evidence/INT-077/redesign-game/product-play/patrol/patrol-marked-active.png" alt="회수 순찰기의 돌진 포즈와 보라색 공격 범위"></a><figcaption>회수 순찰기 돌진</figcaption></figure>
+<figure><a href="../../evidence/INT-077/redesign-game/product-play/sealer/sealer-shot-active.png"><img src="../../evidence/INT-077/redesign-game/product-play/sealer/sealer-shot-active.png" alt="원거리 봉인기가 포구에서 빨간 봉인탄을 발사하는 장면"></a><figcaption>원거리 봉인기 발사</figcaption></figure>
+<figure><a href="../../evidence/INT-077/redesign-game/product-play/supervisor/supervisor-pulse-active.png"><img src="../../evidence/INT-077/redesign-game/product-play/supervisor/supervisor-pulse-active.png" alt="창고 감독기의 프레스 공격과 빨간 원형 범위"></a><figcaption>창고 감독기 충격파</figcaption></figure>
+<figure><a href="../../evidence/INT-077/redesign-game/product-play/int077-load-clamp/int077-clamp-pulse-active.png"><img src="../../evidence/INT-077/redesign-game/product-play/int077-load-clamp/int077-clamp-pulse-active.png" alt="하역 집게기의 집게 내려찍기"></a><figcaption>하역 집게기 내려찍기</figcaption></figure>
+<figure><a href="../../evidence/INT-077/redesign-game/product-play/int077-pressure-mailer/int077-pressure-shot-active.png"><img src="../../evidence/INT-077/redesign-game/product-play/int077-pressure-mailer/int077-pressure-shot-active.png" alt="압송 우편기가 보라색 우편탄을 발사하는 장면"></a><figcaption>압송 우편기 발사</figcaption></figure>
+<figure><a href="../../evidence/INT-077/redesign-game/product-play/int077-sorting-rotor/int077-rotor-lateral-active.png"><img src="../../evidence/INT-077/redesign-game/product-play/int077-sorting-rotor/int077-rotor-lateral-active.png" alt="분류 회전기가 전투 바닥에서 옆으로 이동하는 자세"></a><figcaption>분류 회전기 횡이동</figcaption></figure>
+</div>
+<p>Unity Play에서 몹 6종의 상태 전환과 혼합 전투방 3곳을 확인했다. <a href="../../evidence/INT-077/redesign-game/product-verified/result.json">최종 검사 487건</a> · <a href="../../AssetSources/Art/INT-077/patrol/character-redesign/four-view-motion-review/index.html">여섯 적의 대기·걷기 GIF</a> · <a href="../handoffs/INT-077.md#2026-11-23-승인-외형과-모션-교체">적용 인계</a></p>
+</section>
+<section>
+<h2>11월 22일 · 신규 편성 검증</h2>
+<div class="grid">
+<figure><a href="../../evidence/INT-077/code/native-product-final/MAIN13-R2/first-warning.png"><img src="../../evidence/INT-077/code/native-product-final/MAIN13-R2/first-warning.png" alt="하역 우회로의 집게기와 빨간 원형 경고"></a><figcaption><strong>1-3 하역 우회로</strong><br>하역 집게기가 원형으로 내려찍고 1.5초 동안 회복한다.</figcaption></figure>
+<figure><a href="../../evidence/INT-077/code/native-product-final/MAIN15-R3/first-active.png"><img src="../../evidence/INT-077/code/native-product-final/MAIN15-R3/first-active.png" alt="감독기 경로에서 발사하는 압송 우편기"></a><figcaption><strong>1-5 감독기 경로</strong><br>압송 우편기가 렘이 흡수하고 재발송할 수 있는 보라 봉인탄을 쏜다.</figcaption></figure>
+<figure><a href="../../evidence/INT-077/code/native-product-final/B-APPROACH-P/first-active.png"><img src="../../evidence/INT-077/code/native-product-final/B-APPROACH-P/first-active.png" alt="반송품 회수 순찰 경로에서 동작하는 분류 회전기"></a><figcaption><strong>반송품 회수 B 순찰 경로</strong><br>분류 회전기가 피해 없이 옆으로 움직이고 정지한 뒤 충격파를 낸다.</figcaption></figure>
+</div>
+<p>캡처는 선행 전투·정산·방 이동을 거친 실제 출정을 격리 에디터에서 띄운 화면이다. 상단 임무 문구는 검수 장면의 기본 문구다. 제품 메뉴 전체 입력과 Android 실기기, OS 강제 종료, APK는 이번 검수에서 실행하지 않았다.</p>
+</section>
+<section>
+<h2>수정 전후</h2>
+<ul>
+<li>봉인탄은 바닥 위치에서 시작하고 몸체의 포구는 위에 있어 발사점이 어긋나 보였다. 실제 탄 좌표와 판정 시점은 유지하고 포구와 탄 시작점을 90ms 동안 잇는 효과를 연결했다. 기존 양방향 비교의 두 장이 같은 방향으로 발사한 문제를 바로잡고 실제 좌우 방향과 자연 렌더의 픽셀 차이를 확인했다. <a href="../../evidence/INT-077/code/native/sealer/sealer-shot-active.png">적용 전</a> · <a href="../../evidence/INT-077/code/native-confirmed-960/pixel-difference.json">재검증</a></li>
+<li>집게기 예고 문구의 끝 두 글자가 다음 줄로 넘어갔다. 신규 공격 문구를 줄여 960×540에서 한 줄 표시를 확인했다. <a href="../../evidence/INT-077/code/native-six/int077-load-clamp/int077-clamp-pulse-warning-mid.png">적용 전</a> · <a href="../../evidence/INT-077/code/native-confirmed-960/result.json">재검증</a></li>
+<li>기존 B 저장 검수에서 검증 봉투를 저장 데이터로 직접 읽어 오류가 났다. 검수 도구가 정식 저장 읽기 경로로 봉투를 해제하도록 고친 뒤 진행 중·정산 가능·정산 완료 기록을 검증했다. 신규 편성은 새 출정부터 사용한다. <a href="../../evidence/INT-077/code/b-compat/fixture-reader-fix.json">재현과 수정</a></li>
+</ul>
+</section>
+<section>
+<h2>실행 결과</h2>
+<table><thead><tr><th scope="col">검증 범위</th><th scope="col">통과</th></tr></thead><tbody>
+<tr><td><a href="../../evidence/INT-077/code/native-product-final/result.json">Unity 여섯 적 최종 모션과 신규 편성 진입</a></td><td>171건</td></tr>
+<tr><td><a href="../../evidence/INT-077/code/native-lifecycle-final/result.json">피격 점멸·사망·재출정</a></td><td>120건</td></tr>
+<tr><td><a href="../../evidence/INT-077/code/native-absorb-final/result.json">돌진 흡수·재발송과 원 공격자 실루엣</a></td><td>55건</td></tr>
+<tr><td><a href="../../evidence/INT-077/code/native-maps-repeat-final/result.json">세 혼합 방에서 다음 공격 주기까지 이동 경로</a></td><td>6건</td></tr>
+<tr><td><a href="../../evidence/INT-077/code/native-confirmed-960/result.json">960 화면 경고 문구와 포구 좌우</a></td><td>73건</td></tr>
+<tr><td><a href="../../evidence/INT-077/code/main-maps/model-result.json">기존·신규 메인 1-2~1-6 전투·문 이동·정산</a></td><td>269건</td></tr>
+<tr><td><a href="../../evidence/INT-077/code/main-maps/tutorial-result.json">새 프로필 첫 배달 3방·첫 지급·중복 지급 방지</a></td><td>59건</td></tr>
+<tr><td><a href="../../evidence/INT-077/code/b-compat/runtime-result.json">반송품 회수 B 구 출정·신규 회전기 경로·정산</a></td><td>59건</td></tr>
+</tbody></table>
+<p>실행 간에 같은 항목을 거듭 검사한 경우가 있어 건수를 합산하지 않았다. <a href="../handoffs/INT-077-CODE.md">코딩 인계</a> · <a href="../handoffs/INT-077-ART.md">아트 인계</a> · <a href="../handoffs/INT-077-COMBAT.md">전투 인계</a></p>
+</section>
+</main>
+</html>

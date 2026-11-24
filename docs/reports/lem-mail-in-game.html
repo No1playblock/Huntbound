@@ -1,0 +1,49 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>미배달국 렘 흡수·재발송 인게임 확인</title>
+<style>
+  body { margin: 0; background: #17191b; color: #f5efe5; font: 1rem/1.55 system-ui, sans-serif; }
+  main { max-width: 1120px; margin: auto; padding: 1.5rem; }
+  h1 { margin-bottom: .3rem; } h2 { margin: 1.6rem 0 .55rem; }
+  p { margin: .4rem 0 1rem; color: #d3c8ba; }
+  .clips { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 1rem; }
+  figure { margin: 0; } img { display: block; width: 100%; height: auto; background: #131416; }
+  figcaption { margin-top: .35rem; display: flex; justify-content: space-between; gap: .5rem; }
+  a { color: #ffd597; } a:focus-visible { outline: .12rem solid #ffd597; outline-offset: .2rem; }
+  @media (max-width: 640px) { .clips { grid-template-columns: 1fr; } main { padding: 1rem; } }
+</style>
+<main>
+  <h1>렘의 흡수와 재발송</h1>
+  <p>Unity Play의 게임 카메라와 HUD를 담은 1배속 미리보기입니다. 보라 봉인탄으로 좌우 방향을 각각 검증했습니다.</p>
+  <section aria-labelledby="absorb">
+    <h2 id="absorb">흡수</h2>
+    <div class="clips">
+      <figure>
+        <img src="../../evidence/lem-approved-mail-unity/native-v1/left-absorb-play-1x.gif" alt="렘이 화면 왼쪽의 보라 봉인탄을 흡수하는 인게임 영상" width="960" height="540">
+        <figcaption>왼쪽 <a href="../../evidence/lem-approved-mail-unity/native-v1/left-absorb-open.png">1920×1080 정지 화면</a></figcaption>
+      </figure>
+      <figure>
+        <img src="../../evidence/lem-approved-mail-unity/native-v1/right-absorb-play-1x.gif" alt="렘이 화면 오른쪽의 보라 봉인탄을 흡수하는 인게임 영상" width="960" height="540">
+        <figcaption>오른쪽 <a href="../../evidence/lem-approved-mail-unity/native-v1/right-absorb-open.png">1920×1080 정지 화면</a></figcaption>
+      </figure>
+    </div>
+  </section>
+  <section aria-labelledby="resend">
+    <h2 id="resend">재발송</h2>
+    <div class="clips">
+      <figure>
+        <img src="../../evidence/lem-approved-mail-unity/native-v1/left-resend-play-1x.gif" alt="렘이 보관한 보라 봉인탄을 화면 왼쪽으로 재발송하는 인게임 영상" width="960" height="540">
+        <figcaption>왼쪽 <a href="../../evidence/lem-approved-mail-unity/native-v1/left-resend-open.png">1920×1080 정지 화면</a></figcaption>
+      </figure>
+      <figure>
+        <img src="../../evidence/lem-approved-mail-unity/native-v1/right-resend-play-1x.gif" alt="렘이 보관한 보라 봉인탄을 화면 오른쪽으로 재발송하는 인게임 영상" width="960" height="540">
+        <figcaption>오른쪽 <a href="../../evidence/lem-approved-mail-unity/native-v1/right-resend-open.png">1920×1080 정지 화면</a></figcaption>
+      </figure>
+    </div>
+    <p>기존 발사 시점에 맞춰 반송구가 가장 크게 열린 3번 자세부터 표시합니다.</p>
+  </section>
+  <p><a href="../../evidence/lem-approved-mail-unity/native-v1/result.json">Unity Play 검증 결과</a></p>
+</main>
+</html>

@@ -1,0 +1,38 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>1-1 제빵소 골목 · 외곽과 지면 안개</title>
+<style>
+  :root { color-scheme: dark; background: #10181e; color: #eee7d9; font: 16px/1.6 system-ui, sans-serif; }
+  body { max-width: 1440px; margin: auto; padding: 28px clamp(15px, 4vw, 55px); }
+  header, section { padding-bottom: 22px; margin-bottom: 24px; border-bottom: 1px solid #344a53; }
+  h1 { font-size: clamp(28px, 4.8vw, 52px); line-height: 1.18; margin: 12px 0; }
+  h2 { font-size: 23px; margin: 0 0 12px; }
+  a { color: #a1e3dd; text-underline-offset: 3px; }
+  .pair { display: grid; grid-template-columns: repeat(2, minmax(0,1fr)); gap: 14px; }
+  figure { margin: 0; padding: 8px; background: #18272d; }
+  figcaption { padding: 0 2px 6px; color: #e5d5b9; }
+  img { display: block; width: 100%; height: auto; aspect-ratio: 16 / 9; }
+  @media (max-width: 780px) { .pair { grid-template-columns: 1fr; } }
+</style>
+<main>
+  <header>
+    <h1>1-1 제빵소 골목의 외곽과 지면 안개</h1>
+    <p>외곽 원화 24종을 제작하고 세 방 각각에 30개씩 배치했습니다. 벽돌 기둥, 철골, 전신주, 창고 입면, 배관, 갈대·덩굴은 계열마다 형태가 다른 4종입니다.</p>
+    <p>기존 안개 그림을 걷어내고 바닥 높이 부근을 천천히 흐르는 월드 공간 볼류메트릭 안개로 바꿨습니다. 구조물의 투명한 틈과 깊이를 반영하고 통행 바닥과 캐릭터는 선명하게 유지합니다.</p>
+    <p><a href="../../ArtLibrary/Maps/BakeryAlley/INT-093/">개별 PNG 폴더</a> · <a href="../../AssetSources/Art/INT-093/index.html">24종 아트 비교</a> · <a href="../handoffs/INT-093.md">통합 인계</a></p>
+  </header>
+  <section><h2>첫 방 · 제빵소 앞</h2><div class="pair"><figure><figcaption>변경 전</figcaption><a href="../../evidence/INT-093/code/before/fresh-profile-02-room-one-fighting.png"><img loading="lazy" src="../../evidence/INT-093/code/before/fresh-profile-02-room-one-fighting.png" width="1920" height="1080" alt="변경 전"></a></figure><figure><figcaption>변경 후</figcaption><a href="../../evidence/INT-093/code/after-final-v2/fresh-profile-02-room-one-fighting.png"><img loading="lazy" src="../../evidence/INT-093/code/after-final-v2/fresh-profile-02-room-one-fighting.png" width="1920" height="1080" alt="변경 후"></a></figure></div></section>
+  <section><h2>두 번째 방 · 골목 안쪽</h2><div class="pair"><figure><figcaption>변경 전</figcaption><a href="../../evidence/INT-093/code/before/fresh-profile-04-room-two-arrival.png"><img loading="lazy" src="../../evidence/INT-093/code/before/fresh-profile-04-room-two-arrival.png" width="1920" height="1080" alt="변경 전"></a></figure><figure><figcaption>변경 후</figcaption><a href="../../evidence/INT-093/code/after-final-v2/fresh-profile-04-room-two-arrival.png"><img loading="lazy" src="../../evidence/INT-093/code/after-final-v2/fresh-profile-04-room-two-arrival.png" width="1920" height="1080" alt="변경 후"></a></figure></div></section>
+  <section><h2>세 번째 방 · 감독기</h2><div class="pair"><figure><figcaption>변경 전</figcaption><a href="../../evidence/INT-093/code/before/fresh-profile-08-boss-arrival.png"><img loading="lazy" src="../../evidence/INT-093/code/before/fresh-profile-08-boss-arrival.png" width="1920" height="1080" alt="변경 전"></a></figure><figure><figcaption>변경 후</figcaption><a href="../../evidence/INT-093/code/after-final-v2/fresh-profile-08-boss-arrival.png"><img loading="lazy" src="../../evidence/INT-093/code/after-final-v2/fresh-profile-08-boss-arrival.png" width="1920" height="1080" alt="변경 후"></a></figure></div></section>
+  <section><h2>같은 위치에서 안개 켜기·끄기</h2>
+    <div class="pair"><figure><figcaption>안개 끔</figcaption><a href="../../evidence/INT-093/code/after-final-v2/fresh-profile-room-one-fog-off.png"><img loading="lazy" src="../../evidence/INT-093/code/after-final-v2/fresh-profile-room-one-fog-off.png" width="1920" height="1080" alt="안개 끔"></a></figure><figure><figcaption>안개 켬</figcaption><a href="../../evidence/INT-093/code/after-final-v2/fresh-profile-room-one-fog-on.png"><img loading="lazy" src="../../evidence/INT-093/code/after-final-v2/fresh-profile-room-one-fog-on.png" width="1920" height="1080" alt="안개 켬"></a></figure></div>
+    <p>안개를 켠 상태에서 <a href="../../evidence/INT-093/code/after-final-v2/fresh-profile-room-one-fog-time5.png">5초 뒤의 화면</a>도 비교할 수 있습니다.</p>
+  </section>
+  <section><h2>1920×1080 Unity Play 검증</h2>
+    <p>최종 Play 373개 검사에서 세 방 전투, 도보 왕복, 첫 보상, 재진입 시 중복 지급 방지와 안개 합성을 확인했습니다. 별도 미지원 환경 시뮬레이션에서 안개가 비활성화되어도 첫 배달을 진행할 수 있었습니다. 실제 기기에서의 화면과 GPU 성능은 이 결과에 포함되지 않습니다.</p>
+    <p><a href="../../evidence/INT-093/code/after-final-v2/result.json">Unity 검증 기록</a> · <a href="../../evidence/INT-093/integration/data-audit.json">세 방 배치와 에셋 대조</a></p>
+  </section>
+</main>
+</html>

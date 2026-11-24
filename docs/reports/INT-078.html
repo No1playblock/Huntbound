@@ -1,0 +1,19 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>미배달국 UI 비율과 글자 검수</title>
+<style>body{margin:0;background:#15202b;color:#f1ede4;font:16px/1.65 system-ui,sans-serif}main{max-width:1024px;margin:auto;padding:clamp(16px,4vw,48px)}h1,h2{color:#ffe1a3}a{color:#91e2e3}section{margin-block:28px}</style>
+<main>
+<h1>미배달국 UI 비율과 글자 검수</h1>
+<p>가로 1920×1080을 기준으로 12개 화면군의 30개 목업 상태를 점검했다. 화면군별 수정 근거, 아트 납품과 Unity에서 확인한 범위를 아래에서 볼 수 있다.</p>
+<ul>
+<li><a href="../../evidence/INT-078/ux/final-review.html">UI/UX 최종 검토와 후속 교정 항목</a></li>
+<li><a href="INT-078-CODE-automation-end.html">Unity 적용 화면과 코딩 검증</a></li>
+<li><a href="INT-078-ART.html">에셋 원본과 아트 교정</a></li>
+<li><a href="../../evidence/INT-078/ux/index.html">목업과 검수 전 Unity 캡처의 전체 측정표</a></li>
+</ul>
+<section><h2>강화 확인 제목</h2><p>긴 제목의 양끝이 종이 봉투 밖으로 나와 어두운 배경에 걸렸다. 제목과 버튼을 ‘강화 확인’, ‘강화 확정’, ‘취소’로 간결하게 표시했다. 현재 제품 UXML을 쓰는 격리 Unity에서 1920×1080으로 제목이 종이 안에 들어오고 버튼 글자가 한 줄에 표시되는 것을 확인했다. 취소와 확정, 재료 차감을 포함한 34개 검사가 통과했다. <a href="../../evidence/INT-078/code/after/12b-confirmation/1920/confirmation.png">수정 전</a> · <a href="../../evidence/INT-078/code/confirm-title-product/12b-confirmation/1920/confirmation.png">수정 후</a> · <a href="../../evidence/INT-078/code/confirm-title-product/02/audit.txt">검사 로그</a></p></section>
+<section><h2>검토 자동화</h2><p>UI/UX 담당은 최종 검토와 근거를 저장한 뒤 자신의 예약을 종료했다. 원본 PNG와 게임 에셋은 그 종료 작업에서 수정하지 않았다. <a href="../../evidence/INT-078/ux/automation-end-result.json">종료 결과</a></p></section>
+</main>
+</html>

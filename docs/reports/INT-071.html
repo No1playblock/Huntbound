@@ -1,0 +1,61 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Dead Letter Shift · Unity UI 적용</title>
+<style>
+  :root { color-scheme: dark; background: #111b23; color: #f2ece1; font-family: system-ui, sans-serif; line-height: 1.65; }
+  body { max-width: 1160px; margin: 0 auto; padding: clamp(20px, 4vw, 48px); }
+  h1, h2 { line-height: 1.2; }
+  h1 { font-size: clamp(28px, 5vw, 46px); }
+  a { color: #7dd9e2; }
+  figure { margin: 0 0 20px; background: #182732; border: 1px solid #43515a; }
+  img { display: block; width: 100%; height: auto; }
+  figcaption { padding: 8px 12px; color: #dfd4c1; }
+  .grid { display: grid; gap: 16px; grid-template-columns: repeat(auto-fit, minmax(min(100%, 420px), 1fr)); }
+  section { margin: 34px 0; }
+  li { margin: 8px 0; }
+</style>
+<main>
+  <h1>Dead Letter Shift UI 적용</h1>
+  <p>12개 목업에 대응하는 패널, 버튼, 아이콘을 Unity의 기존 화면에 연결했다. Unity 6000.4.7f1의 <code>Hunt</code> 씬에서 적용된 화면을 볼 수 있다.</p>
+  <section>
+    <h2>Unity에서 캡처한 화면</h2>
+    <div class="grid">
+      <figure><a href="../../evidence/INT-071/live/01-hub.png"><img src="../../evidence/INT-071/live/01-hub.png" alt="우편국 메인 화면"></a><figcaption>우편국 거점</figcaption></figure>
+      <figure><a href="../../evidence/INT-071/live/02-story.png"><img src="../../evidence/INT-071/live/02-story.png" alt="파란 점으로 연결한 메인 스토리와 오른쪽 임무 상세"></a><figcaption>메인 스토리와 오른쪽 임무 상세</figcaption></figure>
+      <figure><a href="../../evidence/INT-071/live/03-inventory.png"><img src="../../evidence/INT-071/live/03-inventory.png" alt="인벤토리의 렘과 회수봉 장비 상세"></a><figcaption>인벤토리와 장비 상세</figcaption></figure>
+      <figure><a href="../../evidence/INT-071/live/04-materials.png"><img src="../../evidence/INT-071/live/04-materials.png" alt="재료와 보유량, 획득처를 보여 주는 화면"></a><figcaption>재료와 획득처</figcaption></figure>
+      <figure><a href="../../evidence/INT-071/native/1920/13-upgrade-before.png"><img src="../../evidence/INT-071/native/1920/13-upgrade-before.png" alt="회수봉 강화의 전후 스탯 및 재료 확인"></a><figcaption>회수봉 강화 · <a href="../../evidence/INT-071/native/1920/14-upgrade-after.png">강화 완료 화면</a></figcaption></figure>
+      <figure><a href="../../evidence/INT-071/native-receipts/1920/01-receipt-list.png"><img src="../../evidence/INT-071/native-receipts/1920/01-receipt-list.png" alt="정산 내역과 선택한 영수증의 상세"></a><figcaption>정산 내역</figcaption></figure>
+      <figure><a href="../../evidence/INT-071/combat/1920/02-combat.png"><img src="../../evidence/INT-071/combat/1920/02-combat.png" alt="렘의 첫 배달과 전투 HUD"></a><figcaption>첫 배달 전투와 HUD</figcaption></figure>
+      <figure><a href="../../evidence/INT-071/combat/1920/01-intro.png"><img src="../../evidence/INT-071/combat/1920/01-intro.png" alt="렘의 첫 배달 도입 대사"></a><figcaption>첫 배달 도입</figcaption></figure>
+      <figure><a href="../../evidence/INT-071/combat/1920/03-pause.png"><img src="../../evidence/INT-071/combat/1920/03-pause.png" alt="배달 일시정지 패널과 계속하기, 다시 출정, 출정 포기"></a><figcaption>전투 일시정지</figcaption></figure>
+    </div>
+  </section>
+  <section>
+    <h2>연결 범위</h2>
+    <ul>
+      <li>거점, 메인 스토리, B 반송품 회수와 C 봉인 해제전은 기존 해금 및 출정 경로를 사용한다.</li>
+      <li>장비, 강화, 재료, 정산, 장비 비교는 보유 수량과 조건을 기존 게임 데이터에서 읽는다. 인벤토리의 렘은 승인된 고정 초상을 사용한다.</li>
+      <li>전투 HUD, 도입, 출정 내 선택, 일시정지·패배·복구 및 공통 저장 안내에 해당 패널과 상태 이미지를 바인딩했다. 강화 확인은 현재 강화 화면의 승인 경로를 사용한다.</li>
+      <li>관리 카탈로그는 PNG 174장과 고유 GUID 174개를 참조한다. 기본, 눌림, 포커스, 선택, 비활성 이미지는 정의된 컨트롤에 연결했다. <a href="../../evidence/INT-071/assets-integrity.json">자산 참조 검사</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2>발견한 문제와 수정</h2>
+    <ul>
+      <li>인벤토리에서 강화 단계를 참조한 필드가 존재하지 않아 컴파일이 중단됐다. 기존 성장 스냅샷의 손 부위 강화 단계로 연결했다. <a href="../../evidence/INT-071/compile-before-fix.log">최초 컴파일 로그</a></li>
+      <li>이전 USS 선택자가 신규 카드와 전투 버튼의 배경 위에 적용됐다. 신규 상태 전용 선택자의 우선순위를 높이고 이전 전투 이미지는 전용 클래스로 옮겼다. <a href="../../evidence/INT-071/story-before-style-fix.png">수정 전 스토리</a> · <a href="../../evidence/INT-071/combat/1920/02b-attack-pressed.png">수정 후 공격 버튼</a></li>
+      <li>화면 캡처와 경계 검사에서 인벤토리와 강화 패널의 하단 잘림, 제목 정렬을 확인했다. 패널 높이와 내부 여백을 조정했다. <a href="../../evidence/INT-071/inventory-before-layout-fix.png">수정 전 인벤토리</a> · <a href="../../evidence/INT-071/upgrade-before-layout-fix.png">수정 전 강화</a></li>
+    </ul>
+  </section>
+  <section>
+    <h2>플레이 검증</h2>
+    <p>격리 복제본에서 실제 UI Toolkit 버튼과 에디터 합성 입력으로 384개 검사와 86회 포인터 조작에 통과했다. 메인 1–6 가로 스크롤과 선택, B/C 탭 복귀, 인벤토리 뒤로 가기, 첫 정산 복귀, 재료 통합 잔액과 강화 차감, 강화 전후 패널 경계를 확인했다. 별도 정산 검사는 72개를 통과했다. <a href="../../evidence/INT-071/native/result.json">화면 이동과 강화 결과</a> · <a href="../../evidence/INT-071/native-receipts/result.json">정산 검증</a></p>
+    <p>첫 배달 도입 건너뛰기, 버튼 눌림 이미지, 일시정지 → 포기 확인 → 취소 → 계속하기를 테스트 프로필에서 확인했다. 전투 HUD 표시는 1280×720과 1920×1080에서 검증했고 33개 검사에 통과했다. <a href="../../evidence/INT-071/combat/checks.txt">실행 기록</a></p>
+    <p>기기 터치와 저장 오류, 패배 및 특수 출정의 모든 분기를 아우르는 기기 플레이는 미검증이다. 에디터 실행과 테스트 프로필 캡처를 사용했다.</p>
+    <p><a href="INT-070.html">승인한 12개 UI 목업과 분리 에셋 검수 기록</a> · <a href="https://docs.unity3d.com/6000.4/Documentation/Manual/UIE-USS-Properties-Reference.html">Unity 6.4 USS 속성</a></p>
+  </section>
+</main>
+</html>

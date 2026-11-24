@@ -1,0 +1,54 @@
+<!doctype html><meta charset="utf-8"><title>INT-093 1-1 월드 높이 안개</title><style>body{background:#101d24;color:#e7eff0;font:17px sans-serif;max-width:1600px;margin:28px auto}img{max-width:100%}pre{white-space:pre-wrap;line-height:1.65}a{color:#91dce7}</style><h1>1-1 외곽 24원화 · 월드 높이 안개</h1><p>실제1920×1080 Play. 최종373 / 미지원52 / 기존진입213 검사 통과. 검토·통합 대기.</p><h2>변경 전/후 3방</h2><a href="../../evidence/INT-093/code/comparison-final.png"><img src="../../evidence/INT-093/code/comparison-final.png"></a><h2>3방 좌/중앙/우</h2><a href="../../evidence/INT-093/code/views-final.png"><img src="../../evidence/INT-093/code/views-final.png"></a><h2>같은 전투 장면: OFF / ON / shader시간+5초</h2><a href="../../evidence/INT-093/code/volume-pairs.png"><img src="../../evidence/INT-093/code/volume-pairs.png"></a><h2>정상 전투·통로 왕복·첫 정산</h2><a href="../../evidence/INT-093/code/combat-route.png"><img src="../../evidence/INT-093/code/combat-route.png"></a><h2>같은 위치의 shader 시계 비교(자연 시간 영상 아님)</h2><a href="../../evidence/INT-093/code/drift-probe.gif"><img src="../../evidence/INT-093/code/drift-probe.gif"></a><p><a href="../../evidence/INT-093/code/acceptance.json">실행 집계</a> · <a href="../../evidence/INT-093/code/source-protection.json">소스 보호</a> · <a href="../../evidence/INT-093/code/final-assets-24.json">24원본 해시</a> · <a href="../../evidence/INT-093/code/final-layouts-30.json">30배치 표</a></p><pre># INT-093 코딩 인계
+
+2026-11-24 KST. 기준 develop / 실제 제품 `D:/StealTheMove/Huntbound`. 상태: **통합 대기**. 사용자 요구·범위는 `docs/tasks/INT-093.md`를 따른다. 하위 담당은 신규 원화 등록·환경 데이터, 볼륨 C#, 검수 도구를 분리했고 root가 연결·수정·전용 Unity 실행·실제 이미지 검토를 맡았다.
+
+## 제품 변경
+
+- 기존 `DeliveryViewEnvironment.cs`에 선택적 `heightFogResource`와 전용 부분 클래스 호출만 추가했다. `DeliveryViewHeightFog.cs`, `DeliveryHeightFogSettings.cs`, `DeliveryHeightFogRenderer.cs`는 신규다. 1-1 외 환경은 경로가 없으므로 컴포넌트를 만들지 않는다.
+- `ChapterStages/INT093/HeightFog.json`, `HeightFogDepth.shader`, `HeightFogVolume.shader`를 새로 등록했다. Built-in의 카메라 한정 합성이다. 월드 Y −0.55~0.8m 매질을 카메라 광선으로 최대 24단계 적분한다. 실제 XYZ 3D noise가 모델 시계에 따라 느리게 이동한다. 화면이나 스프라이트 UV에 붙는 안개가 아니다.
+- 투명 Sprite는 원본 alpha×색상 alpha를 0.1 기준으로 컷아웃해 월드 위치를 기록한다. 정렬 레이어·SortingGroup·순서·카메라 거리와 flip을 반영한다. 바닥·캐릭터·공격/통로 표시는 보호 분류로 기록하며, 통로 끝의 실제 fade도 깊이 컷아웃에 적용한다. 낮은 해상도 안개의 높이 경계 번짐은 최종 전체 해상도 월드 Y 검사로 막았다. 다층 반투명 전체를 물리적으로 정확히 푸는 방식은 아니다.
+- 세 `INT091/Environment-BAK_T01/02/03.json`만 옵트인했다. 각 방의 안개/veil 이미지 12개와 rootFade 필드를 제거했다. 기존 안개 파일·셰이더는 다른 스테이지 사용과 GUID 보존 때문에 삭제하지 않았다. 실제 세 방의 안개 Sprite와 밑동 fade 재질 수는 0이다.
+- `Environment/INT093/{structure,upright,foliage,pipes}`의 신규 PNG 24종을 원본 SHA·PPU128·발 피벗·FullRect·Clamp·NPOT None 그대로 등록했다. 방마다 전경7/중경11/후경12, 총30개이며 독립 원본24종+중복6개다. 안개/전선/바닥 소품은 30집계에서 제외한다. 기존 긴 전선은 옛 기둥과 연결이 끊겨 배치만 제거했다.
+- 마지막 실제 시각 지적에 따라 1방 철골, 2방 배관 받침 앵커를 0.18~0.24m 내리고 중앙 전경 식물은 가장자리로 옮겼다. 객체별 alpha fade로 복귀하지 않았다. 바닥·통로·카메라·캐릭터·적·전투·저장 정의는 변경하지 않았다.
+
+## 실제 검증
+
+전용 `evidence/CODE-113/Huntbound`, Unity6000.4.7f1 / D3D11 / RTX3070, 1920×1080 Editor Play다. 공유 Editor와 실제 사용자 저장은 조작하지 않았다.
+
+| 범위 | 결과 | 근거 |
+|---|---|---|
+| 변경 전 정상 전투·왕복·지급 | 241검사, exit0 | `evidence/INT-093/code/before/result.json` |
+| 최종 새/기지급 프로필 3방 정상 전투·도보 왕복·첫 지급·중복 방지 | 373검사, exit0 / 실제90캡처 | `after-final-v2/result.json` |
+| 첫 진입부터 GPU 미지원 시뮬레이션, 3방 전투·첫 정산, 정상 재진입·자원 파괴 | 52검사, exit0 | `fallback-final/result.json` |
+| 기존 standalone/창고/본편/재배달/B·C 진입·상태, 1-1 밖 컴포넌트 없음 | 213검사, exit0 | `legacy-entry/1920/result.json` |
+
+- 같은 모델·카메라·UI·메시·환경을 유지한 on/off 12쌍에서 보호된 바닥/캐릭터/표시 변화 0, 원본 alpha와 실제 깊이를 교차한 렘 불투명 픽셀 변화 0, HP 불투명 내부 변화 0, 안개 상한보다 높은 표면 변화 0이다. 첫 방 활성 컷은 렘10,399픽셀/HP1,554픽셀 변화0이었다.
+- shader 시계만 +5초 진행한 별도12쌍에서도 모델·카메라·UI·메시·환경 해시는 동일하며 외곽 안개만 변했다. 자연 시간 영상으로 표현하지 않는다. 일반 게임에서는 Run.Time에 연결돼 일시정지 시 멈춘다.
+- 원본 PNG의 충분한 여유가 있는 투명 구멍을 실제 화면으로 투영해 연 329,698개 표본을 검사했다. 자기 평면에 잘못 쓰인 깊이는 0이었다. 일부 활성 시점은 17~20종, 중앙 시점은24종의 구멍이 보였고, 모든 활성 Sprite는30개/24종이었다. 모든 텍셀·시점의 완전 증명은 아니다.
+- 깊이 재투영 평균 오차의 최대는 0.202px 미만이다. 정밀도는 Half의 좌표별 최대 오차를 각 sprite 평면으로 전파했다. 고정 3cm 판정이 인접 평행면을 오인한 분석은 `cutout-tolerance-review.md`에 분리했다.
+- 실제 3방 전투 활성 원본, 중앙/좌/우9장, 통로 접근·도착·역방향 복귀·정산, on/off/time 컷을 직접 열어 확인했다. 상단 일부 구조물은 프레임 밖으로 이어지며, 바닥 중앙에 식물 줄기가 올라오던 배치는 가장자리로 옮겼다. 렘/적/통로 표시와 지면 경계가 읽힌다.
+- 첫 보상은 기존 계약대로 회수봉1+정비 부품4, 기지급 프로필은 추가0이었다. 같은 완료 재시도는 동일 영수증/추가 write0이며 다른 원장 bytes를 보존했다. 자연 전투 명령과 실제 이동을 썼고 적 체력·승패·위치를 강제하지 않았다.
+
+## 미지원 안전 경계와 부담
+
+- 월드 위치는 ARGBHalf 우선/ARGBFloat 대안, 매질은 ARGB32 우선, 거리 마스크는 RGBAHalf/Float 대안이다. 셰이더·포맷·할당 실패 시 안개 자원만 정리하고 원래 화면을 통과시킨다. 같은 실패 재할당을 막고 진단을 한 번 기록한다. 지원 GPU에서 미지원 분기를 시뮬레이션한 것이며 실제 미지원 기기 검수는 아니다.
+- 실제 프레임당 추가 깊이 draw56~63회 + 합성2패스다. 위치/매질 RT는18,662,400bytes, 거리 마스크524,288bytes다. 960×540×24, 최대12,441,600개 광선 표본/프레임이다.
+- OnRenderImage API 호출 경과는 평균1.64ms, 최소0.95ms/최대17.64ms였다. 제출·대기가 섞일 수 있고 전용 검수 readback도 있으므로 GPU 시간이나 일반 플레이 FPS로 해석하지 않는다. FrameTiming API는 있으나 GPU 시간이0으로 반환돼 **GPU 비용 미측정**으로 기록했다. 모바일 성능·발열·전력은 미검증이다.
+
+## 실패 보존과 교정
+
+1. `prototype-v1`: 깊이 RT 세로 반전으로 하단 복제 실루엣과 바닥 안개가 발생했다. GPU projection/viewport UV를 일치시켰다. v1자료는 보존했다.
+2. `prototype-v2`: 방향·바닥은 교정됐지만 푸른 막이 강해 색·높이·광학 밀도·경계 여유를 조정했다.
+3. `prototype-v3`: 저해상도 결과가 높이 위 가장자리3,809픽셀에 번졌다. 전체 해상도 높이 보호로 교정했고 v4에서0을 확인했다.
+4. `after-v1`: 왕복 때 같은 캡처 이름을 재사용해 증거 보호 도구가 중단했다. visit번호를 붙여 중복 쓰기를 막았다. 해당 묶음은 완료 근거가 아니다.
+5. `after-v2`: 고정3cm 투명 구멍 판정이3cm 떨어진 갈대 평면14건을 오인했다. 실제 카메라 ray/PNG bilinear alpha/Half 양자화와 대조하고 포맷 오차 기반으로 판정했다. 제품 alpha clip을 느슨하게 바꿔 통과시키지 않았다.
+6. `after-final`: 활성 렘의 전체 사각 bounds에는 투명 배경도 있어7,266픽셀이 변했다. 실제 보호 픽셀542,975개는 이미 변화0이었다. 검수 마스크를 실제 sprite alpha·평면·깊이와 교차한 불투명 영역으로 교정하고 활성 fixture를 그대로 재실행했다.
+
+## 인계 자료 / 남은 한계
+
+- `docs/reports/INT-093-code.html`: 실제 전후·3방 시야·on/off/time·통로·정산.
+- `evidence/INT-093/code/acceptance.json`, `source-protection.json`, `final-assets-24.json`, `final-layouts-30.json`: 최종 집계·소스·해시·실제 배치.
+- 기존 제품 변경은 환경 C#1개+1-1 환경 JSON3개이며 기존 meta 변경/파일 삭제0이다. 독립 신규 전투 오디오 작업은 별도 범위다. 파이프라인/씬/프로젝트 설정에 쓰지 않았다. 공용 GAME/TASKS/타 카드는 수정하지 않았다.
+- 물리 단말·Android GPU·모바일 성능/전력·임의 packed atlas 및 모든 alpha 텍셀은 미검증이다. 현재 투명 깊이는 컷아웃 근사이며 완전한 다층 반투명 광전달이 아니다.
+- 통합 담당은 최종 시각 판정과 공용 작업표·ArtLibrary 적용 상태를 갱신한다. 새로운 기능 확장은 제안하지 않는다.
+</pre>

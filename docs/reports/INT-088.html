@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>미배달국 게임 시작 복구</title>
+  <style>
+    body { max-width: 1160px; margin: 2rem auto; padding: 0 1rem; color: #f0e5ce; background: #111e26; font: 17px/1.6 system-ui, sans-serif; }
+    a { color: #a9d4d7; }
+    .compare { display: grid; grid-template-columns: repeat(auto-fit,minmax(320px,1fr)); gap: 1rem; }
+    figure { margin: 0 0 1rem; }
+    img { width: 100%; height: auto; }
+  </style>
+</head>
+<body>
+  <h1>미배달국 게임 시작 복구</h1>
+  <p>사용자 저장을 격리 Unity의 메모리 저장소로 읽어 1920×1080에서 재현했다. 전투 중에 끊긴 재배달 기록 때문에 1-3을 선택해도 게임 시작 버튼이 비활성 상태였다.</p>
+  <div class="compare">
+    <figure><a href="../../evidence/INT-088/baseline/next-stage/01-selected.png"><img src="../../evidence/INT-088/baseline/next-stage/01-selected.png" alt="수정 전, 게임 시작 버튼이 비활성인 1-3"></a><figcaption>수정 전 · 1-3 게임 시작 비활성</figcaption></figure>
+    <figure><a href="../../evidence/INT-088/fixed/next-stage/01-selected.png"><img src="../../evidence/INT-088/fixed/next-stage/01-selected.png" alt="수정 후, 게임 시작 버튼이 활성인 1-3"></a><figcaption>수정 후 · 1-3 게임 시작 활성</figcaption></figure>
+  </div>
+  <figure><a href="../../evidence/INT-088/fixed/next-stage/03-combat.png"><img src="../../evidence/INT-088/fixed/next-stage/03-combat.png" alt="게임 시작 클릭 후 실제 1-3 전투 화면"></a><figcaption>게임 시작 클릭 후 연 1-3 전투</figcaption></figure>
+  <p>출정 버튼을 누르면 원래 재배달 탐색 기록을 무보상으로 종료하고 선택한 스테이지를 시작한다. 시작 전에 원장의 기록과 리비전을 다시 확인한다. 인벤토리, 지급 내역, 이미 확정된 재료 및 장비 저장은 유지한다.</p>
+  <p>별도의 해금 검수 저장으로 1-1부터 1-6까지의 전투 진입을 각각 확인했다. 1-2의 재수행도 별도로 확인했다. 격리 Unity에서 입력과 진입을 검수했으며, 실제 사용자 저장에는 쓰지 않았다.</p>
+  <ul>
+    <li><a href="../../evidence/INT-088/baseline/next-stage/result.json">사용자 저장 복제본에서의 재현 결과</a></li>
+    <li><a href="../../evidence/INT-088/fixed/next-stage/result.json">1-3 전투 진입 결과</a></li>
+    <li><a href="../../evidence/INT-088/fixed/repeat/result.json">1-2 재수행 진입 결과</a></li>
+    <li><a href="../../evidence/INT-088/fixed/io/result.json">저장 쓰기 거부 후 재시도 결과</a></li>
+    <li><a href="../../evidence/INT-088/after/fresh/result.json">신규 프로필 1-1</a> · <a href="../../evidence/INT-088/after/orphan/result.json">이전 메인 중단 후 1-2</a></li>
+    <li><a href="../../evidence/INT-088/after/stage-4/result.json">해금된 1-4</a> · <a href="../../evidence/INT-088/after/stage-5/result.json">해금된 1-5</a> · <a href="../../evidence/INT-088/after/stage-6/result.json">해금된 1-6</a></li>
+  </ul>
+</body>
+</html>

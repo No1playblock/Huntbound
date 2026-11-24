@@ -1,0 +1,35 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>INT-078 UI 아트 교정 결과</title>
+<style>
+  :root{color-scheme:dark;background:#16202b;color:#f0e5cf;font:16px/1.6 system-ui,sans-serif}
+  body{max-width:1080px;margin:0 auto;padding:28px}
+  a{color:#8fe3e4} figure{margin:18px 0 32px}
+  img{display:block;width:100%;height:auto;border:1px solid #647481}
+  figcaption{margin-top:7px;color:#dad6cc}
+</style>
+<main>
+<h1>INT-078 UI 아트 교정 결과</h1>
+<p>2026년 11월 22일. 화면군 01~12의 1920×1080 배치를 검토했다. 재제작이 필요한 곳에 글자 없는 PNG 10장을 납품했다. 기존 버튼의 상태 PNG와 입력 연결을 검토하고, Unity에서 적용할 표시 비율과 슬라이스 값을 인계했다.</p>
+<ul>
+<li>01~04. 인벤토리 셀, 강화 버튼 외곽과 획득처 행을 대조했다. 재료 잔액, 보상판, 수량판 3장을 제작했다.</li>
+<li>05~07. B/C 장면 프레임과 세로 스크롤 레일·손잡이 4장을 제작했다. 거점 엠블럼과 비교 버튼은 기존 원본의 비율을 살릴 수 있다.</li>
+<li>08~12. 전투 목표판과 마름모를 분리하고 11b 출정 포기용 가로 봉투를 제작했다. 10 효과판 상태 7종과 11d 폴더는 기존 파일에 모서리 보호를 적용해 오프라인 검수했다.</li>
+</ul>
+<figure>
+<img src="../../evidence/INT-078/art/06bc-hero-frame-before-after.png" alt="B와 C 장면 프레임의 기존 늘림과 모서리를 보존한 조립 비교">
+<figcaption>B/C 프레임은 사진 창 영역을 유지하면서 탭과 모서리를 원본과 같은 비율로 맞췄다. 1920 화면에 들어가는 크기로 조립한 비교다.</figcaption>
+</figure>
+<figure>
+<img src="../../evidence/INT-078/art/08-objective-before-after.png" alt="목표판과 마름모가 기존 높이별로 늘어난 그림과 수정 조립 비교">
+<figcaption>전투 목표판의 세 배치를 같은 크기로 대조했다. 독립된 마름모의 크기가 판 높이와 함께 변하지 않는다.</figcaption>
+</figure>
+<figure>
+<img src="../../evidence/INT-078/art/11b-envelope-before-after.png" alt="늘어난 공용 봉투와 11b 전용 가로 봉투의 비교">
+<figcaption>11b 전용 봉투를 924×599로 맞췄다. 밀랍은 비교에서 같은 위치에 별도 레이어로 얹었다.</figcaption>
+</figure>
+<p>1920×1080 Play Mode 캡처와 계측은 코딩 담당이 수행한 결과를 사용했다. 교체 후 조립은 Pillow에서 검사했다. 06·08·11 리소스 연결을 확인했고, 08 목표판·마름모와 11b 봉투의 제품 PNG 해시를 납품 파일과 대조했다. 새 PNG를 넣은 Unity 재촬영과 작은 화면의 실입력 검증은 코딩·통합 범위에 남는다.</p>
+<p>아트 교체 후보의 제작과 인계가 끝나 자동 후속 작업을 종료한다. <a href="../handoffs/INT-078-ART.md">아트 인계와 파일별 근거</a> · <a href="../handoffs/INT-078-CODE.md">코딩 검증 기록</a></p>
+</main>

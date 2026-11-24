@@ -1,0 +1,60 @@
+{
+  "source": "evidence/INT-098/code/combined-reward-v1/result.json",
+  "stages": [
+    {
+      "stage": "MAIN_1_1",
+      "firstParts": 4,
+      "repeatParts": [
+        1,
+        1
+      ],
+      "sameRouteHash": "0b7efc430c4de159e78e1334267503ad49b86a690a880e1352bb4511189c4bcb",
+      "roomCount": 3,
+      "uniqueRunIds": 3
+    },
+    {
+      "stage": "MAIN_1_3",
+      "firstParts": 2,
+      "repeatParts": [
+        1,
+        1
+      ],
+      "sameRouteHash": "e9521491794b18b619a5478a1edb83eac7b86780f6e28b0a62264688ef3eaa56",
+      "roomCount": 3,
+      "uniqueRunIds": 3
+    },
+    {
+      "stage": "MAIN_1_4",
+      "firstParts": 2,
+      "repeatParts": [
+        1,
+        1
+      ],
+      "sameRouteHash": "a2b7e2c06b038a3bd1cc7a1259b1d29e896d7fbf387febbcdf6d271b14b7c676",
+      "roomCount": 3,
+      "uniqueRunIds": 3
+    },
+    {
+      "stage": "MAIN_1_5",
+      "firstParts": 3,
+      "repeatParts": [
+        2,
+        2
+      ],
+      "sameRouteHash": "a2065cd653b4a6e6ed7763c8246d3c5b254e097ba914df207fd054c7e6abef65",
+      "roomCount": 3,
+      "uniqueRunIds": 3
+    },
+    {
+      "stage": "MAIN_1_6",
+      "firstParts": 4,
+      "repeatParts": [
+        3,
+        3
+      ],
+      "sameRouteHash": "a4e92fe78e6d7963c1a3ae5acde6ca868849b932756bcdb0efb4e4c5c8dc19f4",
+      "roomCount": 3,
+      "uniqueRunIds": 3
+    }
+  ]
+}

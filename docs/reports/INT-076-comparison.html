@@ -1,0 +1,243 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>UI 목업과 Unity 적용 화면 비교</title>
+<style>
+:root{color-scheme:dark;--bg:#101820;--panel:#18252e;--edge:#394d57;--text:#f0eee8;--muted:#c5ced2;--gold:#f2cf87;--cyan:#90e2e1}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--text);font:16px/1.65 "Malgun Gothic",system-ui,sans-serif}
+main{max-width:1550px;margin:auto;padding:clamp(16px,3vw,48px)}h1,h2,h3{line-height:1.3}h1{font-size:clamp(27px,4vw,48px);margin:0 0 16px}h2{font-size:23px}
+a{color:var(--cyan);text-underline-offset:.2em}a:focus-visible{outline:2px solid var(--gold);outline-offset:4px}
+p{margin:9px 0}header>p,figcaption,footer{color:var(--muted)}.summary,article{border:1px solid var(--edge);border-radius:12px;background:var(--panel);padding:clamp(12px,2vw,24px)}
+.summary{margin:24px 0}.summary h2{margin:0}nav{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 28px}nav a{border:1px solid var(--edge);border-radius:7px;padding:4px 9px;text-decoration:none}
+article{margin:18px 0;scroll-margin-top:12px;break-inside:avoid}article h2{margin:0 0 10px}.tag{font-size:13px;display:inline-block;vertical-align:middle;color:var(--gold);border:1px solid var(--edge);border-radius:6px;padding:2px 8px;margin-left:8px}
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin:10px 0}figure{margin:0}figcaption{margin-bottom:6px;font-size:14px}img{display:block;width:100%;height:auto;aspect-ratio:16/9;border-radius:7px;border:1px solid var(--edge)}footer{margin:24px 0}small{font-size:13px}
+@media(max-width:720px){.pair{grid-template-columns:1fr}}
+</style>
+</head>
+<body><main id="top"><header>
+<h1>UI 목업과 Unity 적용 화면 비교</h1>
+<p>미배달국 · 12개 화면군, 30개 화면 · 가로 1920×1080</p>
+<p>왼쪽은 최신 목업, 오른쪽은 Unity 6000.4.7f1의 Hunt 씬 Play Mode 캡처다. 각 이미지를 누르면 원본이 열린다. Unity 캡처는 화면군별 적용 검수에서 촬영했으며 저장과 전투 상황에 따라 수치, 선택 항목, 배경 프레임이 달라진다.</p>
+</header>
+<section class="summary"><h2>우선 확인할 차이</h2>
+<ul>
+<li><a href="#ui-06">06 메인 스토리</a>에서 미선택 시 의뢰서 숨김, 1–6 가로 이동, 최초·반복 보상 구분을 확인했다. 반송품 회수·봉인 해제전 탭은 상단에 남아 있다.</li>
+<li><a href="#ui-02b">02b 강화 완료</a>에서 강화 전후 회수봉 그림이 빠져 있다. <a href="#ui-12b">12b 강화 확인</a>에서는 피해 증가 강조가 줄고 비용·보유량 문구가 표시된다.</li>
+<li><a href="#ui-04">04 최초 정산</a>과 <a href="#ui-04c">04c 재배달 정산</a>의 화면 제목과 표시 품목은 다르지만, 안쪽 보상 제목은 모두 ‘정산 보상’이다.</li>
+<li><a href="#ui-12">12 저장 결과 조회</a>는 목업의 조회 중과 실제 캡처의 응답 유실 뒤 재조회 상태가 다르다. 해당 이미지는 공통 봉투 배치 비교에 사용했다.</li>
+</ul></section>
+<nav aria-label="화면별 이동">
+<a href="#ui-01">01 인벤토리</a>
+<a href="#ui-02">02 회수봉 강화</a>
+<a href="#ui-02b">02b 강화 완료</a>
+<a href="#ui-03">03 재료 가방</a>
+<a href="#ui-04">04 첫 배달 정산</a>
+<a href="#ui-04b">04b 정산 내역</a>
+<a href="#ui-04c">04c 재배달 정산</a>
+<a href="#ui-05">05 우편국 거점</a>
+<a href="#ui-06">06 메인 스토리</a>
+<a href="#ui-06b">06b 반송품 회수 입장</a>
+<a href="#ui-06c">06c 봉인 해제전 입장</a>
+<a href="#ui-06d">06d 메인 스토리 미선택</a>
+<a href="#ui-06e">06e 의뢰서 보상 스크롤</a>
+<a href="#ui-07">07 장비 비교</a>
+<a href="#ui-08">08 전투 HUD</a>
+<a href="#ui-08b">08b 재발송 준비</a>
+<a href="#ui-09">09 도입 대사</a>
+<a href="#ui-09b">09b 도입 시작</a>
+<a href="#ui-10">10 경로 선택</a>
+<a href="#ui-10b">10b 출정 효과 선택</a>
+<a href="#ui-10c">10c 우편 보급</a>
+<a href="#ui-10d">10d 다음 라운드</a>
+<a href="#ui-11">11 일시정지</a>
+<a href="#ui-11b">11b 출정 포기 확인</a>
+<a href="#ui-11c">11c 패배</a>
+<a href="#ui-11d">11d 중단 기록</a>
+<a href="#ui-12">12 저장 결과 조회</a>
+<a href="#ui-12b">12b 강화 확인</a>
+<a href="#ui-12c">12c 재료 툴팁</a>
+<a href="#ui-12d">12d 강화 버튼 눌림</a>
+</nav>
+<article id="ui-01"><h2>01 인벤토리<span class="tag">일치</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-073/screens/01-inventory.png"><img src="../../AssetSources/Art/INT-073/screens/01-inventory.png" width="1920" height="1080" loading="lazy" alt="인벤토리 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/01/after/1920/equipment.png"><img src="../../evidence/INT-076/01/after/1920/equipment.png" width="1920" height="1080" loading="lazy" alt="인벤토리 Unity Play Mode"></a></figure>
+</div><p>렘&#183;보유 장비&#183;장비 상세의 3열과 6열 슬롯을 유지했다. Unity에서는 미지원 슬롯이 어둡고, 오른쪽 아래에는 닫기와 장비 교체가 함께 있다.</p>
+<p><small><a href="../../evidence/INT-076/01/after/1280/equipment.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-02"><h2>02 회수봉 강화<span class="tag">일치</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-074/screens/02-upgrade.png"><img src="../../AssetSources/Art/INT-074/screens/02-upgrade.png" width="1920" height="1080" loading="lazy" alt="회수봉 강화 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/02/after/1920/ready.png"><img src="../../evidence/INT-076/02/after/1920/ready.png" width="1920" height="1080" loading="lazy" alt="회수봉 강화 Unity Play Mode"></a></figure>
+</div><p>장비 선택과 작업대가 2열로 배치됐다. 필요 재료는 강화 전후 아이콘과 스탯 사이, 강화 버튼은 스탯 아래에 있다. 비용과 보유 수는 검증용 저장의 실제 값이다.</p>
+<p><small><a href="../../evidence/INT-076/02/after/1920/primary-held.png">같은 작업대의 눌림</a> · <a href="../../evidence/INT-076/02/after/1280/ready.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-02b"><h2>02b 강화 완료<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-074/screens/02b-upgrade-result.png"><img src="../../AssetSources/Art/INT-074/screens/02b-upgrade-result.png" width="1920" height="1080" loading="lazy" alt="강화 완료 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/02/after/1920/completed.png"><img src="../../evidence/INT-076/02/after/1920/completed.png" width="1920" height="1080" loading="lazy" alt="강화 완료 Unity Play Mode"></a></figure>
+</div><p>완료 제목&#183;스탯 변화&#183;인벤토리 복귀는 보인다. 목업의 +0 → +1 회수봉 그림 두 개가 빠졌고, 피해 증가가 문구와 작은 숫자 위주로 보인다.</p>
+<p><small><a href="../../evidence/INT-076/02/after/1280/completed.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-03"><h2>03 재료 가방<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-074/screens/03-materials.png"><img src="../../AssetSources/Art/INT-074/screens/03-materials.png" width="1920" height="1080" loading="lazy" alt="재료 가방 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/03/after/1920/03-material-return.png"><img src="../../evidence/INT-076/03/after/1920/03-material-return.png" width="1920" height="1080" loading="lazy" alt="재료 가방 Unity Play Mode"></a></figure>
+</div><p>왼쪽 9&#215;5 서랍과 오른쪽 재료 상세는 반영됐다. 목업의 필터&#183;가방 한도&#183;획득처 3행 대신 실제 보유 재료와 조회 가능한 획득처를 한 줄로 표시한다. 수량은 저장 상태에 따라 달라진다.</p>
+<p><small><a href="../../evidence/INT-076/03/after/1280/03-material-return.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-04"><h2>04 첫 배달 정산<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-074/screens/04-receipt.png"><img src="../../AssetSources/Art/INT-074/screens/04-receipt.png" width="1920" height="1080" loading="lazy" alt="첫 배달 정산 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/04/after/1920/04a-first-grant.png"><img src="../../evidence/INT-076/04/after/1920/04a-first-grant.png" width="1920" height="1080" loading="lazy" alt="첫 배달 정산 Unity Play Mode"></a></figure>
+</div><p>중앙 정산지, 지급 완료 도장, 회수봉 1개와 정비 부품 4개가 보인다. Unity에서는 ‘최초 완료 보상’이 ‘정산 보상’으로 표시되고 강화 버튼의 청록 강조가 약해졌다.</p>
+<p><small><a href="../../evidence/INT-076/04/after/1280/04a-first-grant.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-04b"><h2>04b 정산 내역<span class="tag">일치</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-073/screens/04b-receipt-history.png"><img src="../../AssetSources/Art/INT-073/screens/04b-receipt-history.png" width="1920" height="1080" loading="lazy" alt="정산 내역 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/04/after/1920/04b-history-first.png"><img src="../../evidence/INT-076/04/after/1920/04b-history-first.png" width="1920" height="1080" loading="lazy" alt="정산 내역 Unity Play Mode"></a></figure>
+</div><p>왼쪽 이력, 오른쪽 선택 영수증과 보상 두 줄의 배치를 유지했다. Unity는 실제 이력 제목과 지급 여부를 보여주며 선택 행과 목록 항목이 목업 예시와 다르다.</p>
+<p><small><a href="../../evidence/INT-076/04/after/1280/04b-history-first.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-04c"><h2>04c 재배달 정산<span class="tag">일치</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-074/screens/04c-repeat-receipt.png"><img src="../../AssetSources/Art/INT-074/screens/04c-repeat-receipt.png" width="1920" height="1080" loading="lazy" alt="재배달 정산 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/04/after/1920/04c-repeat-confirmed.png"><img src="../../evidence/INT-076/04/after/1920/04c-repeat-confirmed.png" width="1920" height="1080" loading="lazy" alt="재배달 정산 Unity Play Mode"></a></figure>
+</div><p>정비 부품 3개&#183;소인 합금 2개와 출정 지도 버튼을 확인했다. Unity에서는 화면 제목을 ‘재배달 정산’으로 구분하고 영수증 안 소제목은 ‘정산 보상’으로 표시한다.</p>
+<p><small><a href="../../evidence/INT-076/04/after/1280/04c-repeat-confirmed.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-05"><h2>05 우편국 거점<span class="tag">일치</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-075/screens/05-hub.png"><img src="../../AssetSources/Art/INT-075/screens/05-hub.png" width="1920" height="1080" loading="lazy" alt="우편국 거점 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/06/after/1920/01-hub.png"><img src="../../evidence/INT-076/06/after/1920/01-hub.png" width="1920" height="1080" loading="lazy" alt="우편국 거점 Unity Play Mode"></a></figure>
+</div><p>메인 스토리&#183;반송품 회수&#183;봉인 해제전이 같은 크기의 세로 카드이고 인벤토리&#183;강화는 하단에 있다. 배경의 건물과 부두 구도는 달라졌다.</p>
+<p><small><a href="../../evidence/INT-076/06/after/1280/01-hub.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-06"><h2>06 메인 스토리<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-075/screens/06-story.png"><img src="../../AssetSources/Art/INT-075/screens/06-story.png" width="1920" height="1080" loading="lazy" alt="메인 스토리 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/06/after/1920/03-story-selected.png"><img src="../../evidence/INT-076/06/after/1920/03-story-selected.png" width="1920" height="1080" loading="lazy" alt="메인 스토리 Unity Play Mode"></a></figure>
+</div><p>넓게 배치한 카드, 카드 사이 화살표와 우측 의뢰서는 보인다. 요청과 달리 우측 상단에 반송품 회수&#183;봉인 해제전 탭이 남아 있다. 캡처는 1-2 완료 저장이라 버튼이 ‘다시 출정’으로 표시된다.</p>
+<p><small><a href="../../evidence/INT-076/06/after/1920/04-story-sixth.png">가로로 밀어 이동한 1-6</a> · <a href="../../evidence/INT-076/06/after/1280/03-story-selected.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-06b"><h2>06b 반송품 회수 입장<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-074/screens/06b-recovery-entry.png"><img src="../../AssetSources/Art/INT-074/screens/06b-recovery-entry.png" width="1920" height="1080" loading="lazy" alt="반송품 회수 입장 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/06/after-fresh/1920/05-recovery-direct.png"><img src="../../evidence/INT-076/06/after-fresh/1920/05-recovery-direct.png" width="1920" height="1080" loading="lazy" alt="반송품 회수 입장 Unity Play Mode"></a></figure>
+</div><p>왼쪽 대표 이미지와 오른쪽 의뢰서, 잠금 상태의 비활성 출정은 반영됐다. Unity에서는 잠금 조건을 삽화 아래 안내 띠와 하단으로 나눠 보여주고 상단 콘텐츠 탭이 남아 있다.</p>
+<p><small><a href="../../evidence/INT-076/06/after-fresh/1280/05-recovery-direct.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-06c"><h2>06c 봉인 해제전 입장<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-074/screens/06c-challenge-entry.png"><img src="../../AssetSources/Art/INT-074/screens/06c-challenge-entry.png" width="1920" height="1080" loading="lazy" alt="봉인 해제전 입장 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/06/after-fresh/1920/06-seal-direct.png"><img src="../../evidence/INT-076/06/after-fresh/1920/06-seal-direct.png" width="1920" height="1080" loading="lazy" alt="봉인 해제전 입장 Unity Play Mode"></a></figure>
+</div><p>잠긴 상태의 비활성 출정 버튼이 보인다. 목업의 큰 자물쇠 중심 대신 Unity는 잠금 사유와 보상 미리보기를 의뢰서에 함께 표시한다. 상단에 콘텐츠 탭이 남아 있다.</p>
+<p><small><a href="../../evidence/INT-076/06/after-fresh/1280/06-seal-direct.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-06d"><h2>06d 메인 스토리 미선택<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-075/screens/06d-story-unselected.png"><img src="../../AssetSources/Art/INT-075/screens/06d-story-unselected.png" width="1920" height="1080" loading="lazy" alt="메인 스토리 미선택 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/06/after/1920/02-story-entry.png"><img src="../../evidence/INT-076/06/after/1920/02-story-entry.png" width="1920" height="1080" loading="lazy" alt="메인 스토리 미선택 Unity Play Mode"></a></figure>
+</div><p>미선택 상태에서 오른쪽 의뢰서와 출정 버튼이 모두 사라진다. 우측 상단 콘텐츠 탭은 이 상태에서도 남아 있다.</p>
+<p><small><a href="../../evidence/INT-076/06/after/1280/02-story-entry.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-06e"><h2>06e 의뢰서 보상 스크롤<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-075/screens/06e-story-rewards-scroll.png"><img src="../../AssetSources/Art/INT-075/screens/06e-story-rewards-scroll.png" width="1920" height="1080" loading="lazy" alt="의뢰서 보상 스크롤 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/06/after/1920/03b-story-rewards-scroll.png"><img src="../../evidence/INT-076/06/after/1920/03b-story-rewards-scroll.png" width="1920" height="1080" loading="lazy" alt="의뢰서 보상 스크롤 Unity Play Mode"></a></figure>
+</div><p>같은 1-2 의뢰서 안에서 최초 완료 보상과 반복 완료 보상을 별도 제목으로 확인했다. 버튼은 스크롤 영역 밖에 남는다. 실제 화면은 보상 아이콘을 한 줄에 작게 묶어 목업보다 읽는 위계가 약하다.</p>
+<p><small><a href="../../evidence/INT-076/06/after/1280/03b-story-rewards-scroll.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-07"><h2>07 장비 비교<span class="tag">상태 차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-073/screens/07-comparison.png"><img src="../../AssetSources/Art/INT-073/screens/07-comparison.png" width="1920" height="1080" loading="lazy" alt="장비 비교 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/07/after/1920/comparison.png"><img src="../../evidence/INT-076/07/after/1920/comparison.png" width="1920" height="1080" loading="lazy" alt="장비 비교 Unity Play Mode"></a></figure>
+</div><p>3열과 장비 비교 태그는 유지됐다. 이 캡처의 보유 장비는 현재 장착품과 동일해 교체가 비활성이다. 목업의 12 → 15 증가 비교는 아래의 미장착 후보 캡처에서도 확인할 수 있다.</p>
+<p><small><a href="../../evidence/INT-076/07/after/1920/comparison-empty-hand.png">미장착 후보와 12 → 15 비교</a> · <a href="../../evidence/INT-076/07/after/1280/comparison.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-08"><h2>08 전투 HUD<span class="tag">일치</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-074/screens/08-combat.png"><img src="../../AssetSources/Art/INT-074/screens/08-combat.png" width="1920" height="1080" loading="lazy" alt="전투 HUD 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/08/after/1920/08-empty.png"><img src="../../evidence/INT-076/08/after/1920/08-empty.png" width="1920" height="1080" loading="lazy" alt="전투 HUD Unity Play Mode"></a></figure>
+</div><p>왼쪽 위 체력&#183;목표, 왼쪽 아래 이동, 오른쪽 아래 공격&#183;회피&#183;흡수가 배치됐다. 빈 보관함 문구가 사라졌다. 적 체력과 적&#183;플레이어 위치는 실제 전투 프레임에 따라 바뀐다.</p>
+<p><small><a href="../../evidence/INT-076/08/after/1280/08-empty.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-08b"><h2>08b 재발송 준비<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-073/screens/08b-resend-ready.png"><img src="../../AssetSources/Art/INT-073/screens/08b-resend-ready.png" width="1920" height="1080" loading="lazy" alt="재발송 준비 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/08/after/1920/08-resend-ready.png"><img src="../../evidence/INT-076/08/after/1920/08-resend-ready.png" width="1920" height="1080" loading="lazy" alt="재발송 준비 Unity Play Mode"></a></figure>
+</div><p>보관 상태 표시와 재발송 버튼이 나타난다. 보관 표시가 작고 전투 프레임은 목업의 긴 빨간 예고선 대신 청색 영역이 보인다. 이 한 프레임으로 예고 색상 규칙 전체를 판정하지 않았다.</p>
+<p><small><a href="../../evidence/INT-076/08/projectile/1920/08-projectile-ready.png">봉인탄 재발송 준비</a> · <a href="../../evidence/INT-076/08/after/1280/08-resend-ready.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-09"><h2>09 도입 대사<span class="tag">일치</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-073/screens/09-intro.png"><img src="../../AssetSources/Art/INT-073/screens/09-intro.png" width="1920" height="1080" loading="lazy" alt="도입 대사 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/09/after/1920/09-dialogue-2.png"><img src="../../evidence/INT-076/09/after/1920/09-dialogue-2.png" width="1920" height="1080" loading="lazy" alt="도입 대사 Unity Play Mode"></a></figure>
+</div><p>같은 ‘파란 차양… 저기네.’ 대사와 하단 패널&#183;렘 초상&#183;우측 상단 건너뛰기를 비교했다. 실제 프레임의 캐릭터와 카메라 위치는 목업과 다르다.</p>
+<p><small><a href="../../evidence/INT-076/09/after/1280/09-dialogue-2.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-09b"><h2>09b 도입 시작<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-073/screens/09b-intro-opening.png"><img src="../../AssetSources/Art/INT-073/screens/09b-intro-opening.png" width="1920" height="1080" loading="lazy" alt="도입 시작 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/09/after/1920/09-sack-drag.png"><img src="../../evidence/INT-076/09/after/1920/09-sack-drag.png" width="1920" height="1080" loading="lazy" alt="도입 시작 Unity Play Mode"></a></figure>
+</div><p>도입 동작 재생 중 건너뛰기만 남는다. 목업의 확대된 렘&#183;팽팽한 자루 끈에 비해 Unity에서는 렘과 자루가 더 작게 보이고 당기는 동작이 한 프레임에서 덜 선명하다.</p>
+<p><small><a href="../../evidence/INT-076/09/after/1280/09-sack-drag.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-10"><h2>10 경로 선택<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-074/screens/10-run-choices.png"><img src="../../AssetSources/Art/INT-074/screens/10-run-choices.png" width="1920" height="1080" loading="lazy" alt="경로 선택 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/10/after/1920/10-route-safe.png"><img src="../../evidence/INT-076/10/after/1920/10-route-safe.png" width="1920" height="1080" loading="lazy" alt="경로 선택 Unity Play Mode"></a></figure>
+</div><p>안전&#183;위험 카드가 중앙 기준으로 나란하고 안전 카드 선택이 보인다. Unity의 선택 테두리와 확정 버튼은 목업보다 명도 차이가 작다.</p>
+<p><small><a href="../../evidence/INT-076/10/after/1280/10-route-safe.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-10b"><h2>10b 출정 효과 선택<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-073/screens/10b-boon.png"><img src="../../AssetSources/Art/INT-073/screens/10b-boon.png" width="1920" height="1080" loading="lazy" alt="출정 효과 선택 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/10/after/1920/10-buff-selected-safe.png"><img src="../../evidence/INT-076/10/after/1920/10-buff-selected-safe.png" width="1920" height="1080" loading="lazy" alt="출정 효과 선택 Unity Play Mode"></a></figure>
+</div><p>제시 효과 세 장과 선택 테두리가 적용됐다. 실제 출정에 제시된 효과가 목업 예시와 다르고, 확정 옆에 ‘임시 강화 없이 진행’ 버튼이 있다.</p>
+<p><small><a href="../../evidence/INT-076/10/after/1280/10-buff-selected-safe.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-10c"><h2>10c 우편 보급<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-073/screens/10c-supply.png"><img src="../../AssetSources/Art/INT-073/screens/10c-supply.png" width="1920" height="1080" loading="lazy" alt="우편 보급 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/10/after/1920/10-supply.png"><img src="../../evidence/INT-076/10/after/1920/10-supply.png" width="1920" height="1080" loading="lazy" alt="우편 보급 Unity Play Mode"></a></figure>
+</div><p>보급 상자&#183;회복 전후 수치&#183;받기와 지나가기의 구조는 같다. 실제 검증에서 66 → 96이며, Unity에는 목업의 ‘보급 전 / 보급 후’ 상단 라벨 대신 중앙 수치를 크게 배치했다.</p>
+<p><small><a href="../../evidence/INT-076/10/after/1280/10-supply.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-10d"><h2>10d 다음 라운드<span class="tag">일치</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-073/screens/10d-next-round.png"><img src="../../AssetSources/Art/INT-073/screens/10d-next-round.png" width="1920" height="1080" loading="lazy" alt="다음 라운드 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/10/after/1920/10d-round.png"><img src="../../evidence/INT-076/10/after/1920/10d-round.png" width="1920" height="1080" loading="lazy" alt="다음 라운드 Unity Play Mode"></a></figure>
+</div><p>라운드 1/2와 다음 라운드 버튼을 중앙에 표시한다. Unity에는 중간 보상을 정산하지 않는다는 안내가 추가됐다.</p>
+<p><small><a href="../../evidence/INT-076/10/after/1280/10d-round.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-11"><h2>11 일시정지<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-073/screens/11-pause-recovery.png"><img src="../../AssetSources/Art/INT-073/screens/11-pause-recovery.png" width="1920" height="1080" loading="lazy" alt="일시정지 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/11/after/1920/11-pause.png"><img src="../../evidence/INT-076/11/after/1920/11-pause.png" width="1920" height="1080" loading="lazy" alt="일시정지 Unity Play Mode"></a></figure>
+</div><p>계속하기&#183;다시 출정&#183;출정 포기 순서를 유지했다. Unity는 배경과 기존 HUD를 더 어둡게 처리하고 제목을 ‘배달 잠시 멈춤’으로 표시한다.</p>
+<p><small><a href="../../evidence/INT-076/11/after/1280/11-pause.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-11b"><h2>11b 출정 포기 확인<span class="tag">일치</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-073/screens/11b-abandon.png"><img src="../../AssetSources/Art/INT-073/screens/11b-abandon.png" width="1920" height="1080" loading="lazy" alt="출정 포기 확인 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/11/after/1920/11b-abandon.png"><img src="../../evidence/INT-076/11/after/1920/11b-abandon.png" width="1920" height="1080" loading="lazy" alt="출정 포기 확인 Unity Play Mode"></a></figure>
+</div><p>봉투와 왼쪽 취소&#183;오른쪽 포기 확정, 미확정 보상 안내를 확인했다. Unity는 제목이 봉랍 아래에 놓인다.</p>
+<p><small><a href="../../evidence/INT-076/11/after/1280/11b-abandon.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-11c"><h2>11c 패배<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-073/screens/11c-defeat.png"><img src="../../AssetSources/Art/INT-073/screens/11c-defeat.png" width="1920" height="1080" loading="lazy" alt="패배 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/11/after/1920/11c-defeat.png"><img src="../../evidence/INT-076/11/after/1920/11c-defeat.png" width="1920" height="1080" loading="lazy" alt="패배 Unity Play Mode"></a></figure>
+</div><p>붉은 실패 리본과 다시 출정&#183;출정 상세 버튼이 있다. Unity는 중간에 안내 문구를 추가했다. 목업의 쓰러진 렘 자세는 이 캡처에서 뚜렷하게 보이지 않는다.</p>
+<p><small><a href="../../evidence/INT-076/11/after/1280/11c-defeat.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-11d"><h2>11d 중단 기록<span class="tag">상태 차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-073/screens/11d-interrupted.png"><img src="../../AssetSources/Art/INT-073/screens/11d-interrupted.png" width="1920" height="1080" loading="lazy" alt="중단 기록 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/11/record-after/1920/11d-interrupted.png"><img src="../../evidence/INT-076/11/record-after/1920/11d-interrupted.png" width="1920" height="1080" loading="lazy" alt="중단 기록 Unity Play Mode"></a></figure>
+</div><p>중단 기록 서류철은 반영됐다. Unity의 현재 반송품 회수 전용 기록 화면 위에 열리며 같은 기록 다시 조회&#183;이 출정 포기 검토&#183;돌아가기의 세 동작이 표시된다. 목업은 전투 배경과 두 버튼을 사용한다.</p>
+<p><small><a href="../../evidence/INT-076/11/record-after/1920/11d-interrupted-recoverable.png">정산 가능한 기록</a> · <a href="../../evidence/INT-076/11/record-after/1280/11d-interrupted.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-12"><h2>12 저장 결과 조회<span class="tag">상태 차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-073/screens/12-common-confirm.png"><img src="../../AssetSources/Art/INT-073/screens/12-common-confirm.png" width="1920" height="1080" loading="lazy" alt="저장 결과 조회 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/12/recover/1920/acknowledgement-lost.png"><img src="../../evidence/INT-076/12/recover/1920/acknowledgement-lost.png" width="1920" height="1080" loading="lazy" alt="저장 결과 조회 Unity Play Mode"></a></figure>
+</div><p>목업은 조회가 진행 중인 상태로 버튼이 비활성이다. Unity 캡처는 응답 유실 뒤 재조회가 가능한 상태다. 공통 봉투 배치는 볼 수 있으나 스피너와 조회 중 비활성은 이 캡처로 확인할 수 없다.</p>
+<p><small><a href="../../evidence/INT-076/12/recover/1920/acknowledgement-recovered.png">같은 요청 재조회 뒤</a> · <a href="../../evidence/INT-076/12/recover/1280/acknowledgement-lost.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-12b"><h2>12b 강화 확인<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-074/screens/12b-upgrade-confirm.png"><img src="../../AssetSources/Art/INT-074/screens/12b-upgrade-confirm.png" width="1920" height="1080" loading="lazy" alt="강화 확인 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/12/after/1920/confirmation.png"><img src="../../evidence/INT-076/12/after/1920/confirmation.png" width="1920" height="1080" loading="lazy" alt="강화 확인 Unity Play Mode"></a></figure>
+</div><p>강화 전후 아이콘&#183;스탯과 취소/확정은 보인다. Unity에는 비용&#183;보유량 문구가 아이콘 아래에 남아 있고 피해 증가가 목업의 +3 강조 칩보다 작게 보인다.</p>
+<p><small><a href="../../evidence/INT-076/12/after/1280/confirmation.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-12c"><h2>12c 재료 툴팁<span class="tag">차이</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-074/screens/12c-item-tooltip.png"><img src="../../AssetSources/Art/INT-074/screens/12c-item-tooltip.png" width="1920" height="1080" loading="lazy" alt="재료 툴팁 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/12/tooltip/1920/material-tooltip.png"><img src="../../evidence/INT-076/12/tooltip/1920/material-tooltip.png" width="1920" height="1080" loading="lazy" alt="재료 툴팁 Unity Play Mode"></a></figure>
+</div><p>재료 셀 근처에 툴팁이 열린다. 이 캡처는 실제 강화/정산 공통 화면 버전으로 간격과 배경이 03 재료 가방 목업과 다르다. 아래에 인벤토리에서 같은 재료를 누른 캡처도 연결했다.</p>
+<p><small><a href="../../evidence/INT-076/03/after/1920/03-material-selected-touch.png">재료 가방에서 선택</a> · <a href="../../evidence/INT-076/12/tooltip/1280/material-tooltip.png">1280×720 캡처</a></small></p>
+</article>
+<article id="ui-12d"><h2>12d 강화 버튼 눌림<span class="tag">일치</span></h2><div class="pair">
+<figure><figcaption>최신 목업</figcaption><a href="../../AssetSources/Art/INT-074/screens/12d-pressed.png"><img src="../../AssetSources/Art/INT-074/screens/12d-pressed.png" width="1920" height="1080" loading="lazy" alt="강화 버튼 눌림 최신 목업"></a></figure>
+<figure><figcaption>Unity Play Mode</figcaption><a href="../../evidence/INT-076/02/after/1920/primary-held.png"><img src="../../evidence/INT-076/02/after/1920/primary-held.png" width="1920" height="1080" loading="lazy" alt="강화 버튼 눌림 Unity Play Mode"></a></figure>
+</div><p>작업대에서 강화 버튼을 누른 프레임이다. 청록 테두리는 유지되고 눌림 효과는 정지 이미지에서 미세하므로 기본 상태 02와 함께 비교하는 편이 쉽다.</p>
+<p><small><a href="../../evidence/INT-076/02/after/1920/ready.png">같은 버튼의 평상시 상태</a> · <a href="../../evidence/INT-076/02/after/1280/primary-held.png">1280×720 캡처</a></small></p>
+</article>
+<footer><p>캡처 출처 및 검증 조건은 화면별 코딩 인계 기록에 있다. 실기기 화면과 물리 입력은 이번 비교에 포함하지 않았다.</p><p><a href="../../evidence/INT-076/mockup-inputs.json">목업 기준 목록</a> · <a href="../handoffs/INT-076.md">통합 인계</a> · <a href="#top">맨 위로</a></p></footer></main></body></html>

@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="ko">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>미배달국 콘텐츠 중단 후 출정 확인</title>
+  <style>
+    body { max-width: 1160px; margin: 2rem auto; padding: 0 1rem; color: #f0e5ce; background: #111e26; font: 17px/1.6 system-ui, sans-serif; }
+    a { color: #a9d4d7; }
+    .compare { display: grid; grid-template-columns: repeat(auto-fit,minmax(320px,1fr)); gap: 1rem; }
+    figure { margin: 0 0 1rem; }
+    img { width: 100%; height: auto; }
+    th, td { text-align: left; padding: .35rem .7rem; border-bottom: 1px solid #38505a; }
+  </style>
+</head>
+<body>
+  <h1>콘텐츠 중단 후 출정 확인</h1>
+  <p>1920×1080 Unity Play에서 반송품 회수와 반송국 진압의 탐색을 원장에 등록한 뒤, 종료 처리를 실행하지 않은 상태에서 별도 프로세스로 다시 열었다. 수정 전에는 두 중단 기록 모두 메인 스토리와 상대 콘텐츠의 시작을 막았다.</p>
+  <table>
+    <thead><tr><th>중단한 콘텐츠</th><th>다른 콘텐츠 시작</th><th>같은 콘텐츠로 돌아온 경우</th></tr></thead>
+    <tbody>
+      <tr><td>반송품 회수</td><td>메인 스토리·반송국 진압 진입. 중단 기록 유지.</td><td>원래 기록에서 확인·포기 또는 남은 보상 정산.</td></tr>
+      <tr><td>반송국 진압</td><td>메인 스토리·반송품 회수 진입. 중단 기록 유지.</td><td>전투 도중의 기록은 다음 출정 요청에서 무보상 종료. 보상 자격이 저장됐으면 같은 기록으로 정산 확인.</td></tr>
+    </tbody>
+  </table>
+  <h2>반송품 회수 중단 뒤 반송국 진압</h2>
+  <div class="compare">
+    <figure><a href="../../evidence/INT-089/baseline/b-c/01-dispatch.png"><img src="../../evidence/INT-089/baseline/b-c/01-dispatch.png" alt="수정 전 반송국 진압 상세의 시작 버튼 차단"></a><figcaption>수정 전 출정 상세</figcaption></figure>
+    <figure><a href="../../evidence/INT-089/final/b-c/02-battle.png"><img src="../../evidence/INT-089/final/b-c/02-battle.png" alt="수정 후 반송국 진압 전투 진입"></a><figcaption>수정 후 반송국 진압 전투</figcaption></figure>
+  </div>
+  <h2>반송국 진압 중단 뒤 반송품 회수</h2>
+  <div class="compare">
+    <figure><a href="../../evidence/INT-089/baseline/c-b/01-dispatch.png"><img src="../../evidence/INT-089/baseline/c-b/01-dispatch.png" alt="수정 전 반송품 회수 상세의 시작 버튼 차단"></a><figcaption>수정 전 출정 상세</figcaption></figure>
+    <figure><a href="../../evidence/INT-089/final/c-b/02-battle.png"><img src="../../evidence/INT-089/final/c-b/02-battle.png" alt="수정 후 반송품 회수 전투 진입"></a><figcaption>수정 후 반송품 회수 전투</figcaption></figure>
+  </div>
+  <p>실제 사용자 저장은 검증에 사용하지 않았다. 새로 시작하기 전 원장의 포기 처리 여부는 격리 저장과 대조했다.</p>
+  <p>반송국 진압에 정산 자격이 저장된 검수용 사본은 반송품 회수 출정 중 그대로 보존됐다. 반송국 진압에서 원래 결과를 확인할 때 저장 실패를 한 번 재현했고, 재시도에서 같은 출정의 보상만 한 번 지급됐다.</p>
+  <p>메인 스토리 중단 뒤에도 반송품 회수와 반송국 진압으로 각각 들어갔다. 현재 전투 정의와 맞지 않는 이전 버전의 B 정산 대기 파일은 검증에서 제외했다.</p>
+  <ul>
+    <li><a href="../../evidence/INT-089/final/b-main/result.json">반송품 회수 중단 후 메인 스토리</a> · <a href="../../evidence/INT-089/final/c-main/result.json">반송국 진압 중단 후 메인 스토리</a></li>
+    <li><a href="../../evidence/INT-089/final/b-b/result.json">반송품 회수 자체 기록 포기 후 재출정</a> · <a href="../../evidence/INT-089/final/c-c/result.json">반송국 진압 자체 기록 종료 후 재출정</a></li>
+    <li><a href="../../evidence/INT-089/final/c-b-eligible/result.json">반송국 진압 정산 대기 중 반송품 회수 출정</a> · <a href="../../evidence/INT-089/final/c-c-eligible/result.json">반송국 진압 정산 실패 후 동일 출정의 재시도</a></li>
+    <li><a href="../../evidence/INT-089/final/main-b/result.json">메인 중단 후 반송품 회수</a> · <a href="../../evidence/INT-089/final/main-c/result.json">메인 중단 후 반송국 진압</a></li>
+  </ul>
+</body>
+</html>

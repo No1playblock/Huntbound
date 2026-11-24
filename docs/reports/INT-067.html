@@ -1,0 +1,96 @@
+<!doctype html>
+<html lang="ko">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>미배달국 작업 보고 · 메인 스토리와 렘 동작</title>
+<style>
+  :root { color-scheme: light; --ink:#18242e; --muted:#4c5963; --paper:#f5f2eb; --card:#fffcf7; --blue:#174b78; --line:#ded6c7; }
+  * { box-sizing:border-box; }
+  body { margin:0; background:var(--paper); color:var(--ink); font:16px/1.65 system-ui,"Malgun Gothic",sans-serif; }
+  main { max-width:1150px; margin:auto; padding:48px clamp(18px,5vw,64px) 70px; }
+  header { padding:28px 0 26px; border-block:2px solid var(--ink); margin-bottom:30px; }
+  h1 { margin:0; line-height:1.16; font-size:clamp(32px,5vw,56px); letter-spacing:-.043em; }
+  h2 { margin:0 0 12px; line-height:1.3; font-size:1.6rem; }
+  h3 { margin:0 0 6px; }
+  p { margin:.5em 0; }
+  .project { font-weight:750; color:var(--blue); margin-bottom:13px; }
+  .meta, figcaption { color:var(--muted); }
+  section { margin:27px 0; }
+  .grid { display:grid; grid-template-columns:repeat(auto-fit,minmax(min(320px,100%),1fr)); gap:15px; }
+  .card, figure { margin:0; padding:16px 18px; background:var(--card); border:1px solid var(--line); border-radius:12px; }
+  .sketch { max-width:680px; }
+  img { display:block; max-width:100%; height:auto; border-radius:6px; }
+  figcaption { margin-top:8px; }
+  a { color:var(--blue); text-underline-offset:.18em; }
+  ul { margin:8px 0; padding-left:22px; }
+  .status { display:inline-block; border:1px solid var(--line); border-radius:20px; padding:2px 12px; font-weight:700; }
+</style>
+</head>
+<body>
+<main>
+  <header>
+    <div class="project">DEAD LETTER SHIFT · 미배달국</div>
+    <h1>메인 스토리 지도와<br>렘의 전신 동작</h1>
+    <p class="meta">2026년 11월 20일 · Unity 6000.4.7f1 · INT-067</p>
+    <p class="status">Unity 제품 적용 및 플레이 검증</p>
+  </header>
+  <section>
+    <h2>사용자가 지정한 화면</h2>
+    <figure class="sketch">
+      <img src="../../evidence/INT-067/user-story-map-sketch.png" alt="파란 스테이지 점과 점선, 검은 현재 위치 말풍선, 오른쪽 상세 상자 스케치">
+      <figcaption>사용자 스케치. 왼쪽 경로와 오른쪽 상세를 가로 화면에 나눈다.</figcaption>
+    </figure>
+  </section>
+  <section>
+    <h2>변경 범위</h2>
+    <div class="grid">
+      <article class="card"><h3>메인 메뉴</h3><p>제품 메인 스토리와 함께 쓸 보조 콘텐츠·인벤토리를 구분한다. 구형 검수 진입은 기본 화면에서 분리한다.</p></article>
+      <article class="card"><h3>메인 스토리 지도</h3><p>파란 점과 점선으로 1장 경로를 표시한다. 검은 말풍선은 현재 진행점에 두고, 다른 점을 누르면 오른쪽 카드가 바뀐다.</p></article>
+      <article class="card"><h3>달리기와 2단 공격</h3><p>회수봉을 한 손으로 쥐고 달릴 때 갈고리가 진행 방향 앞을 향하게 한다. 두 스윙은 같은 그립과 타격 시각을 기준으로 그린다.</p></article>
+      <article class="card"><h3>흡수</h3><p>우체통으로 공격을 받으면서 빈 왼손을 몸 가까이 접고, 어깨와 무릎으로 반동을 버틴다.</p></article>
+    </div>
+  </section>
+  <section>
+    <h2>Unity 화면 비교</h2>
+    <div class="grid">
+      <figure><img src="../../evidence/INT-067/baseline/title-1280.png" alt="검수 메뉴와 기존 출정이 같은 타이틀에 표시된 이전 화면"><figcaption>이전 타이틀. 첫 배달과 검수용 진입이 같이 보였다.</figcaption></figure>
+      <figure><img src="../../evidence/INT-067/ui-release/title-1280.png" alt="메인 스토리, 별도 콘텐츠, 인벤토리를 구분한 타이틀"><figcaption>새 타이틀. 메인 스토리와 재배달·반송품 회수·봉인 해제전·인벤토리 진입을 구분했다.</figcaption></figure>
+      <figure><img src="../../evidence/INT-067/baseline/story-ready-1280.png" alt="세 열로 나뉜 예전 출정 목록"><figcaption>이전 스토리 출정. 왼쪽 목록에서 스테이지를 골랐다.</figcaption></figure>
+      <figure><img src="../../evidence/INT-067/ui-release/story-locked-1280.png" alt="검은 말풍선은 1-1에 있고 선택한 1-2의 잠금 정보는 오른쪽에 표시된 지도"><figcaption>새 출정 지도. 1-2를 선택해도 현재 진행 표시는 1-1에 남는다.</figcaption></figure>
+    </div>
+    <p>1920×1080과 1280×720에서 여섯 스테이지 표시, 지도 진입, 잠금 조건 조회, 돌아가기, 첫 배달 출정 등 40개 확인을 통과했다. 1-1의 목표가 우측 카드에서 스크롤 없이 보인다. 별도 UI/UX 검증은 221개 항목과 21회 포인터 제스처로 현재 위치 갱신, 영수증, 보유 재료, 재배달 복귀까지 확인했다. <a href="../../evidence/INT-067/ui-release/story-ready-1920.png">1920×1080 지도 캡처</a> · <a href="../../evidence/INT-067/ui-release/checks.txt">통합 UI 검증</a> · <a href="../../evidence/UX-027/map-final/result.txt">UI/UX 상세 검증</a></p>
+  </section>
+  <section>
+    <h2>렘의 동작 전후</h2>
+    <p>아래 GIF는 회수봉과 왼손의 움직임을 확인할 수 있는 원화 재생 자료다.</p>
+    <div class="grid">
+      <figure><img src="../../AssetSources/Art/ART-074/previews/run.gif" alt="수정 전 달리기 원화"><figcaption>이전 달리기. 일부 프레임에서 갈고리가 손과 머리 뒤를 향했다.</figcaption></figure>
+      <figure><img src="../../AssetSources/Art/ART-076/run/previews/run.gif" alt="새 달리기 원화, 갈고리가 진행 방향 앞"><figcaption>새 달리기. 8컷에서 갈고리를 진행 방향 앞에 유지하고 손과 무기의 움직임을 함께 그렸다.</figcaption></figure>
+      <figure><img src="../../AssetSources/Art/ART-074/previews/combo.gif" alt="이전 2단 콤보 원화"><figcaption>이전 2단 콤보.</figcaption></figure>
+      <figure><img src="../../AssetSources/Art/ART-076/attacks/previews/combo.gif" alt="새 2단 콤보 원화"><figcaption>새 2단 콤보. 같은 손으로 쥔 회수봉을 1타에서 가로로 휘두르고 2타에서 반대로 휘두른다.</figcaption></figure>
+      <figure><img src="../../AssetSources/Art/ART-075/previews/absorb.gif" alt="수정 전 왼손을 내미는 흡수 원화"><figcaption>이전 흡수. 빈 왼손이 몸 바깥으로 뻗었다.</figcaption></figure>
+      <figure><img src="../../AssetSources/Art/ART-076/absorb/previews/absorb.gif" alt="새 흡수 원화, 접은 왼손과 우체통 머리"><figcaption>새 흡수. 왼손을 몸 가까이 접고 어깨와 무릎으로 버틴다. 흡수 효과를 새 투입구 위치에 맞췄다.</figcaption></figure>
+    </div>
+  </section>
+  <section>
+    <h2>Unity 첫 방 플레이</h2>
+    <div class="grid">
+      <figure><img src="../../evidence/INT-067/combat-product/bakery-live-run.png" alt="첫 배달 첫 방에서 실제 이동 중인 렘"><figcaption>제빵소 첫 방에서 실제 이동 입력으로 달리기 컷을 재생했다.</figcaption></figure>
+      <figure><img src="../../evidence/INT-067/combat-product/absorb-immediate-1280-0.png" alt="봉인탄을 받아낸 직후의 렘"><figcaption>봉인탄 흡수 직후. 선택한 공격이 우체통에 저장되고 HUD에 표시된다.</figcaption></figure>
+      <figure><img src="../../evidence/INT-067/combat-product/new-attack-one-0.png" alt="Unity에서 재생한 기본 공격 1타 타격 컷"><figcaption>기본 공격 1타 명중.</figcaption></figure>
+      <figure><img src="../../evidence/INT-067/combat-product/new-attack-two-0.png" alt="Unity에서 재생한 기본 공격 2타 타격 컷"><figcaption>기본 공격 2타 명중. 두 공격의 피해 이벤트를 각각 확인했다.</figcaption></figure>
+    </div>
+    <p>Unity 6000.4.7f1에서 검증용 프로필과 입력으로 전투 검증 488개를 통과했다. 좌우·양쪽 대각 공격에서 명중과 방향별 원화를 확인했다. 돌진·봉인탄을 각각 흡수하고 기존 입력으로 한 번 재발송하는 흐름도 통과했다. 실제 Android 기기 입력은 미검증이다. <a href="../../evidence/INT-067/combat-product/play-result.json">플레이 결과</a> · <a href="../../evidence/INT-067/combat-product/play-trace.txt">입력 및 판정 기록</a></p>
+  </section>
+  <section>
+    <h2>변경과 검증 기록</h2>
+    <p>사용자가 지정한 지도 구조, 회수봉 방향, 흡수 자세를 바탕으로 UI/UX·코딩·아트·전투 대화에 업무를 나눴다. 통합에서 68개 PNG를 연결하고 두 타격의 방향별 표시 영역과 투입구 합성 위치를 맞췄다. 달리기 후보는 몸 비율과 외곽 알파를 보정한 버전을 채택했다. Unity 에셋 참조와 기존 명중·흡수 입력 규칙은 유지했다. <a href="../../evidence/INT-067/motion-files.json">적용 파일 및 변경 전후 해시</a> · <a href="CODE-112.html">타이틀 코딩 보고서</a> · <a href="DES-072.html">전투 검수 보고서</a></p>
+  </section>
+  <section>
+    <h2>자동화 종료 근거</h2>
+    <p>최종 Unity 검증과 캡처를 확보한 뒤 이번 작업에 등록한 5분 자동화 다섯 개를 종료했다. 통합·UI/UX·아트 예약은 통합에서 종료했고, 코딩·전투 예약은 각 담당 대화에서 종료했다.</p>
+  </section>
+</main>
+</body>
+</html>

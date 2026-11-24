@@ -1,0 +1,85 @@
+{
+  "protectedSha256": {
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/Presentation.json": "c1cc37e2ddc7b916c131c831b05812e8317ff4eb62bce70b82a5c1f909391f29",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/Contracts.json": "938bf4c07cef5eb43ff8aa671dc808818dfa9c58636d29a3c3ba1e520f556741",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/BakeryTraversal.json": "212091c8c435ed347f0dbc2276a48f5c9bc79001351e5c8f7264bbac8dd560ac",
+    "Huntbound/Assets/Resources/Delivery/Redelivery/Contract.json": "6b1ce6ee18f48b0ce6b4bc938b421f8b8a5b2d9fce5366eb04cf9a666504e271",
+    "Huntbound/Assets/Resources/Delivery/Redelivery/Presentation.json": "19c5c3f9874afdb58107d5b7a09113b84a4307742bd32c42c1a4c694941d4ae3",
+    "Huntbound/Assets/Resources/Delivery/Redelivery/Stage.json": "e640502d3997d9a88eec54d5bb4ec33e8b766948e063d43845edef15e15c3add",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Stage12.json": "2b015e261d0767a8f7ad82b817058e8be204b431eeb885331564c742d5d691ed",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Stage13.json": "fb3cc521817195c5b5a0d059ceaed0412bb0b0185ecaa724007db57380219937",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Stage14.json": "208e08622e35447f5cab9c5b6a0096eceedcccca0f613880ab1cb0e4375650e0",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Stage15.json": "6dda9ae3e6c9f894febdde05477a85109f1534c464af79e5f9eb6903007e3093",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Stage16.json": "366301de47723a06ad3d847b49e79addf796182a68e86a3b88241e4b21f7f251",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-BAK_T01.json": "1dfd5f286b58011513ba3dd0d1c5f9cc2767a25cfc1c64f172da0a4b32759987",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-BAK_T02.json": "915b02a14408da0a3ef52cd78758a339ba1881819f299c2e4bc13fa726d630fa",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-BAK_T03.json": "741823e77115441adab43f22494f383cb5761bc3e2bbb556f468e4213d84956b",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-D66_12_R1.json": "825ef53a2f205c70f5bca9e3cbb2268e6200553109c284c4b88aca76e158cf50",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-D66_12_R2.json": "10ce8ae05af2bcd90c675e06b5ba79d0316243b6e85a4b49694def0c97321551",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-D66_12_R3.json": "622acb2891ff870c3e48a3b0c1bf71f2712fd2ec47a1a36a72205705d5e7f0bf",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-D66_13_R1.json": "0a2ec8abd1296ff8761acb084b2e7a42016cfbcae648b616eb37b120175e293c",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-D66_13_R2.json": "bda46be89298f21428f327fe10c1b6e734b49bc915056bddce6fd109b559577f",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-D66_13_R3.json": "9187af2e3b5c63a4a83bb976c6a746ae980fdfcf73cb9529f118c1a42e1adf00",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-D66_14_R1.json": "1fd2e436a78e472922c58b9f6272866dc2b446aeb619e894c0dc9dc100c5adf4",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-D66_14_R2.json": "e235a24116c33dd597f9a3da8d264dd68751d75d5105f0f04bb9804222c3c618",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-D66_14_R3.json": "f7d15e1cc9befc976fe10f54fe6ef3720f34b9f1166ffec04e99d9003891f6e0",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-D66_15_R1.json": "e90c69157d80efc4861cc188de1cbe897070b5c04fb6922d84777bb09b80d474",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-D66_15_R2.json": "3cc008fe32959d017b3dafa0d20e4c91128a0b27692b319a8a45b987efd7729c",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-D66_15_R3.json": "26993f4f8be6a06c77fb519dcc22ef1e308b76113c0527a3344b78e78ed8167c",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-D66_16_R1.json": "160cdf3f24676a8f424dbfc39ee956e0be8d2090f6b9aab2362b69535c8bc56e",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-D66_16_R2.json": "9e6f6fc2ffea96bf7edba2869b199cf69b46cecea162b68c029b07b5c85dfb35",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Environment-D66_16_R3.json": "b19aaf960ae267c137f9dbfb73f89f8bf77447cfcba331c4c4868d5cb104cccb",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-BAK_T01.json": "adefbce127d0a4257d408b17b7721d2620ecfa8557fe1a27553f5ba85b288e18",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-BAK_T02.json": "c8df7de058841f50d6ead8c8013d0bb5c4c5b3a4137b097aec0be609001cb2e4",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-BAK_T03.json": "ce42457888633137f3add256f5db8e47618d2a6b4082fca5ac78700a59a32e7b",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-D66_12_R1.json": "d182a1ed914b11197f0d276d1dc8fbc2d66c8a3f8ca7f39c20baaf5e5327b8d6",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-D66_12_R2.json": "d5615aa57a067372317ff3e17f782c235b0a25170ceeba339ab49ee6ecf29c6d",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-D66_12_R3.json": "ad1b73acbc4eacfd94955b42763e336ff05af9bf874e1aff9b902fb1f5b7d8ff",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-D66_13_R1.json": "0610f500a57fb1ea990b8558eb822a7f4368a53b9d33c8e52d81e7f0e480833e",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-D66_13_R2.json": "b0ccfa438080f3dbc78b0bea512885763c455819dca35cf5514b1b85c40500fa",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-D66_13_R3.json": "5ffb0f3e5cf765cfa1426d4e531a0eb5814e932f3503974d7750ef2a11c96c93",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-D66_14_R1.json": "aa4bc8960e0c03d0bc05f7b60017500806b2ef2f8f4dc8e8a33d6e62251d11f3",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-D66_14_R2.json": "cccbe8be981d85604deaf425a9087cfe26dd3d7a0a2b20b6b8c61ef03f5a8c0e",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-D66_14_R3.json": "232763ff9feb2c7d3636a26866e9753c0ee7951be9a59a917ef5c4862486e449",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-D66_15_R1.json": "34d3209924f3013d2447ebf4aaa4b5d78b15c2cdc5747e8493f5cd3b201c1b74",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-D66_15_R2.json": "a89c590b387d2a42f134a878285a700c3422763579431d2d7869b664105a0eae",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-D66_15_R3.json": "46b0c5c4eed2cc61097a51c604a01226cc28d03e9c9d4b6b88be1fb29ea10082",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-D66_16_R1.json": "e7b0716e4048c16026984d6607eed1596d67469311aa4e8cad9185a56e5dc5d5",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-D66_16_R2.json": "90c35a4c3ada323629ae1c6415af1a80c991ef4d19c06c8e7dccd9fce8719f6f",
+    "Huntbound/Assets/Resources/Delivery/ChapterStages/INT095/Footprint-D66_16_R3.json": "6120de782af3ede511309afc75a96485cc8db6ab526a6b758e8e6099faa4f824",
+    "Huntbound/Assets/Resources/Delivery/RecoveryExpedition/Product/SettlementContract.json": "0f00488277e97d1f9085939cd408621d6c518c94b7c3a4f72c024ab6051e4d9a"
+  },
+  "untouched12ExistingConflict": {
+    "first": [
+      {
+        "id": "D66_12_R1",
+        "environment": "Delivery/ChapterStages/INT095/Environment-D66_12_R1",
+        "walkFootprint": "Delivery/ChapterStages/INT095/Footprint-D66_12_R1"
+      },
+      {
+        "id": "D66_12_R2",
+        "environment": "Delivery/ChapterStages/INT095/Environment-D66_12_R2",
+        "walkFootprint": "Delivery/ChapterStages/INT095/Footprint-D66_12_R2"
+      },
+      {
+        "id": "D66_12_R3",
+        "environment": "Delivery/ChapterStages/INT095/Environment-D66_12_R3",
+        "walkFootprint": "Delivery/ChapterStages/INT095/Footprint-D66_12_R3"
+      }
+    ],
+    "repeat": [
+      {
+        "id": "D66_12_R1",
+        "environment": "Delivery/ChapterStages/Environment-D66_12_R1"
+      },
+      {
+        "id": "D66_12_R2",
+        "environment": "Delivery/ChapterStages/Environment-D66_12_R2"
+      },
+      {
+        "id": "D66_12_R3",
+        "environment": "Delivery/ChapterStages/Environment-D66_12_R3"
+      }
+    ]
+  }
+}
