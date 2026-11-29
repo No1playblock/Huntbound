@@ -1,0 +1,23 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>방 클리어 직후 이동과 렘 스프라이트</title>
+<style>
+body{margin:2rem auto;max-width:52rem;padding:0 1rem;background:#131b20;color:#eee5d5;font:1rem/1.65 system-ui,sans-serif}h1{line-height:1.2}table{width:100%;border-collapse:collapse}th,td{border-bottom:1px solid #3a454a;padding:.65rem;text-align:left}a{color:#96e1dc}
+</style>
+<main>
+<h1>방 클리어 직후 이동과 렘 스프라이트</h1>
+<p>마지막 적을 처치하면 바로 같은 방에서 움직일 수 있습니다. 눌러 둔 이동 입력이 이어지고 렘은 현재 대기·달리기 원화를 사용합니다. 타격 숫자와 점멸은 이동 중에 사라집니다.</p>
+<table>
+<thead><tr><th scope="col">확인 항목</th><th scope="col">수정 전</th><th scope="col">수정 후</th></tr></thead>
+<tbody>
+<tr><th scope="row">같은 방에서 이동</th><td>1-1·1-2에서 다음 이동량 0</td><td>본편 17방·재배달 3방에서 즉시 이동. 직후 10ms 이동 3회씩 모두 약 0.03 월드 단위</td></tr>
+<tr><th scope="row">렘 스프라이트</th><td>예전 공격 첫 이미지로 전환</td><td>클리어 순간부터 현재 대기 또는 달리기 원화를 사용</td></tr>
+<tr><th scope="row">타격과 다음 행동</th><td>타격 표시가 끝날 때까지 대기</td><td>타격 숫자가 떠 있는 중에도 이동 가능. 반송품 회수의 첫 보너스 선택도 즉시 열림</td></tr>
+</tbody>
+</table>
+<p>격리 Unity 6000.4.7f1, 1920×1080 Play에서 실제 적을 처치하고 UI Toolkit의 포인터를 잡은 상태로 확인했습니다. 1-6 준비 방은 적 없이 통과했습니다. 물리 모바일 검증은 별도입니다.</p>
+<p><a href="../../evidence/INT-101/before/result.json">수정 전</a> · <a href="../../evidence/INT-101/all-rooms-v2/result.json">본편·재배달 결과</a> · <a href="../../evidence/INT-101/recovery/result.json">반송품 회수 결과</a> · <a href="../handoffs/INT-101.md">작업 인계</a></p>
+</main>
+</html>

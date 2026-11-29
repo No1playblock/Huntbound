@@ -160,6 +160,8 @@ UI 화면 적용 코딩 대화 `01a1fef4-7e5c-7612-a264-574aa1aa970a`에 사용�
 
 두 1920×1080 목업을 열어 표시 계층과 간격을 확인했다. 검토본을 ArtLibrary에 복사했다. Unity 연결과 버튼 상태 자산 제작은 목업 승인 이후 범위다. [비교 HTML](../../AssetSources/Art/INT-086/pause-settlement-mockups/compare.html) · [배치 및 동작표](../../AssetSources/Art/INT-086/pause-settlement-mockups/button-state-panel-map.json) · [ArtLibrary 병합 행](../../AssetSources/Art/INT-086/pause-settlement-mockups/art-library-rows.csv)
 
+후속 작업에서 04 정산 받침판·명판·종이·보상 카드·출정 지도 버튼 3상태를 분리 제작해 연결했다. 1-2 재배달 Play 캡처와 검증은 [스테이지 정산 UI 인계](INT-086-settlement-button-states.md)에 기록했다.
+
 ### 렘 캐릭터 기준 전체 화면 화풍 시안
 
 사용자가 회수봉을 든 렘 이미지를 기준으로 모든 UI 목업의 화풍을 변경하되 배치·크기를 고정하도록 요청했다. ArtLibrary의 1920×1080 목업 35장과 별도 타이틀 Play 기준 1장, 닫기 대안 2장을 사용했다. 상태별 원본과 최근 설계안은 갤러리에서 각각 선택할 수 있다. 정산 내역 보관 시안은 스타일 비교 자료다.

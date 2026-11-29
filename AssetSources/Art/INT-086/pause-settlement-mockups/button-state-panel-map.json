@@ -1,0 +1,92 @@
+{
+  "canvas": [
+    1920,
+    1080
+  ],
+  "screens": [
+    {
+      "screen": "11-Pause",
+      "mockup": "11-Pause-Dispatch-Console.png",
+      "surface": [
+        530,
+        278,
+        860,
+        520
+      ],
+      "buttons": [
+        {
+          "id": "approvedResume",
+          "rect": [
+            618,
+            493,
+            684,
+            94
+          ],
+          "currentAction": "Resume the current dispatch"
+        },
+        {
+          "id": "approvedRestart",
+          "rect": [
+            618,
+            623,
+            328,
+            83
+          ],
+          "currentAction": "Restart via the current flow"
+        },
+        {
+          "id": "approvedAbandon",
+          "rect": [
+            974,
+            623,
+            328,
+            83
+          ],
+          "currentAction": "Abandon via the current confirmation flow"
+        }
+      ]
+    },
+    {
+      "screen": "04 repeat settlement",
+      "mockup": "04-Stage-Settlement-Brass-Board.png",
+      "backingRect": [
+        262,
+        173,
+        1396,
+        839
+      ],
+      "stagePlateRect": [
+        337,
+        215,
+        1246,
+        109
+      ],
+      "paperRect": [
+        330,
+        351,
+        1260,
+        537
+      ],
+      "bindings": [
+        "stage number",
+        "stage title",
+        "final room title",
+        "confirmed payout status",
+        "receipt.materials"
+      ],
+      "buttons": [
+        {
+          "id": "chapterStageReturn",
+          "rect": [
+            730,
+            904,
+            460,
+            77
+          ],
+          "currentAction": "Return to the dispatch map"
+        }
+      ]
+    }
+  ],
+  "status": "Design review. Proposed geometry, no Unity runtime change."
+}

@@ -1,0 +1,284 @@
+{
+  "task": "INT-086",
+  "screen": "04 Stage Settlement",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "mockup": "../pause-settlement-mockups/04-Stage-Settlement-Brass-Board.png",
+  "assets": [
+    {
+      "file": "board.png",
+      "role": "settlementBacking",
+      "targetRect": [
+        262,
+        173,
+        1396,
+        839
+      ],
+      "canvas": [
+        1396,
+        839
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        1396,
+        839
+      ],
+      "sha256": "87f99adc57b2b6c27c7cb8b21dfb843da3d839c906f9843972b910447eaa0f64",
+      "source": "source/board-imagegen.png",
+      "normalization": "uniform width scale, adjust only interior height; preserve top/bottom 145px",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "unityFixedRectSlice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "stage-plate.png",
+      "role": "settlementStagePlate",
+      "targetRect": [
+        337,
+        215,
+        1246,
+        109
+      ],
+      "canvas": [
+        1246,
+        109
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        1246,
+        109
+      ],
+      "sha256": "822ea18f36695d9c6e2c96525a973b744fdad4a6916eafce25982e87e74fac09",
+      "source": "source/details-imagegen.png",
+      "normalization": "uniform height scale, adjust interior width; preserve 52px end caps",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "unityFixedRectSlice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "stage-number-badge.png",
+      "role": "settlementStageNumber",
+      "targetRect": [
+        358,
+        232,
+        120,
+        74
+      ],
+      "canvas": [
+        120,
+        74
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        120,
+        74
+      ],
+      "sha256": "027290ee19c41351734780c7bf41c516f0ac945f61ac667dac58e2b3f46b2542",
+      "source": "source/details-imagegen.png",
+      "normalization": "uniform height scale, adjust interior width; preserve 26px end caps",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "unityFixedRectSlice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "reward-card.png",
+      "role": "settlementRewardCard",
+      "targetRect": [
+        437,
+        577,
+        514,
+        188
+      ],
+      "canvas": [
+        514,
+        188
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        514,
+        188
+      ],
+      "sha256": "7c54c4ea46ca171a4dde227e0a5bb0fed15e7c79b16f608e3bb8ae1b12c09486",
+      "source": "source/details-imagegen.png",
+      "normalization": "uniform height scale, adjust interior width; preserve 44px end caps",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "unityFixedRectSlice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "map-button-normal.png",
+      "role": "chapterStageReturn",
+      "targetRect": [
+        730,
+        904,
+        460,
+        77
+      ],
+      "canvas": [
+        460,
+        77
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        460,
+        77
+      ],
+      "sha256": "b44ca813bc491da17a39d94a6610894e19a7726d70f5c09718c447b1fd1b66c8",
+      "source": "source/details-imagegen.png",
+      "normalization": "uniform height scale, adjust interior width; preserve 31px end caps",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "unityFixedRectSlice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "map-button-focus.png",
+      "role": "chapterStageReturn",
+      "targetRect": [
+        730,
+        904,
+        460,
+        77
+      ],
+      "canvas": [
+        460,
+        77
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        460,
+        77
+      ],
+      "sha256": "73b8d1488edeb0cf7ae3f28b4e0e115af8d707f32ab8ce9fb5338d5983a193c2",
+      "source": "map-button-normal.png",
+      "normalization": "shared silhouette and alpha; focus color grade",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "unityFixedRectSlice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "map-button-pressed.png",
+      "role": "chapterStageReturn",
+      "targetRect": [
+        730,
+        904,
+        460,
+        77
+      ],
+      "canvas": [
+        460,
+        77
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        460,
+        77
+      ],
+      "sha256": "1d93438ec07d0ab893ac00a5035cecfed76c07b2c2652a3b54aa9a14efcaf7b0",
+      "source": "map-button-normal.png",
+      "normalization": "shared silhouette and alpha; pressed color grade",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "unityFixedRectSlice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    },
+    {
+      "file": "paper.png",
+      "role": "settlementPaper",
+      "targetRect": [
+        330,
+        351,
+        1260,
+        537
+      ],
+      "canvas": [
+        1260,
+        537
+      ],
+      "alphaBounds": [
+        0,
+        0,
+        1260,
+        537
+      ],
+      "sha256": "88a1cbf6ffc73ff120cd1c3dd20e12a00db9a9895d79f0b53bb80ae516948b67",
+      "source": "source/paper-imagegen.png",
+      "normalization": "uniform height scale, adjust interior width; preserve 190px perforated sides",
+      "pivot": [
+        0.5,
+        0.5
+      ],
+      "unityFixedRectSlice": [
+        0,
+        0,
+        0,
+        0
+      ]
+    }
+  ],
+  "import": {
+    "colorSpace": "sRGB",
+    "wrap": "Clamp",
+    "filter": "Bilinear",
+    "mipmaps": false,
+    "npot": "None",
+    "preserveTransparency": true
+  },
+  "provenance": "Generated new artwork from project-owned mockup reference using ImageGen. Trimmed source art, fitted interior lengths, and derived button state color grades while keeping alpha identical."
+}

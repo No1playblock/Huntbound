@@ -1,0 +1,12 @@
+{
+  "task": "INT-086",
+  "status": "art-ready",
+  "manifest": "manifest.json",
+  "map": "button-state-panel-map.json",
+  "artworkCount": 8,
+  "target": "UI Toolkit 1920x1080",
+  "artAssembly": "evidence/INT-086/art/stage-settlement/04-assembled-art.png",
+  "unityApplied": true,
+  "unityPlayCapture": "evidence/INT-086/code/stage-settlement-brass/runtime/1920x1080/04-stage-1-2-repeat-settlement.png",
+  "unityPlayVerification": "evidence/INT-086/code/stage-settlement-brass/runtime/result.json"
+}

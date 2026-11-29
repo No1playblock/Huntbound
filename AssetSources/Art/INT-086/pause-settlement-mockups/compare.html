@@ -1,0 +1,44 @@
+<!doctype html>
+<html lang="ko">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>미배달국 · 일시 정지와 스테이지 정산</title>
+<style>
+  :root { color-scheme: dark; background: #101c24; color: #f6e4c3; font: 16px/1.55 system-ui, sans-serif; }
+  body { max-width: 1570px; padding: clamp(18px, 4vw, 54px); margin: auto; }
+  header { border-bottom: 1px solid #776248; margin-bottom: 32px; }
+  h1 { margin: 0; font-size: clamp(26px, 4vw, 42px); }
+  h2 { margin: 0; font-size: clamp(21px, 3vw, 30px); }
+  p { color: #d6c7ae; margin: 7px 0 20px; }
+  section + section { margin-top: 38px; }
+  .compare { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+  figure { background: #172933; margin: 0; min-width: 0; border: 1px solid #6d5b43; }
+  figure.proposal { border-color: #bd9768; }
+  img { width: 100%; height: auto; display: block; }
+  figcaption { padding: 8px 12px; }
+  a:focus-visible { outline: 3px solid #8de3d5; }
+  @media (max-width: 835px) { .compare { grid-template-columns: 1fr; } }
+</style>
+<header>
+  <h1>일시 정지와 스테이지 정산</h1>
+  <p>기존 Unity 캡처와 새 디자인을 비교합니다. 이미지를 누르면 원본 크기로 열립니다.</p>
+</header>
+<main>
+  <section aria-labelledby="pause">
+    <h2 id="pause">일시 정지</h2>
+    <p>모서리를 깎은 남청색 금속판과 황동 테두리를 사용합니다. 계속하기를 위에 넓게 두고 다시 출정과 출정 포기를 아래에 배치했습니다.</p>
+    <div class="compare">
+      <figure><a href="../../../../evidence/INT-086/code/final-visual/runtime/1920x1080/11-pause.png"><img src="../../../../evidence/INT-086/code/final-visual/runtime/1920x1080/11-pause.png" width="1920" height="1080" alt="기존 일시 정지 화면의 곡선 판과 둥근 버튼 세 개"></a><figcaption>기존 Unity 화면</figcaption></figure>
+      <figure class="proposal"><a href="11-Pause-Dispatch-Console.png"><img src="11-Pause-Dispatch-Console.png" width="1920" height="1080" alt="황동 금속판 위에 넓은 계속하기 버튼과 두 보조 버튼"></a><figcaption>새 목업</figcaption></figure>
+    </div>
+  </section>
+  <section aria-labelledby="settlement">
+    <h2 id="settlement">스테이지 정산 · 1-2</h2>
+    <p>기존 정산 용지 뒤에 큰 금속 받침판을 둡니다. 받침판 상단 명판은 번호, 스테이지 이름과 최종 구역을 보여줍니다.</p>
+    <div class="compare">
+      <figure><a href="../../../../evidence/INT-078/code/after/04/1920/04c-repeat-confirmed.png"><img src="../../../../evidence/INT-078/code/after/04/1920/04c-repeat-confirmed.png" width="1920" height="1080" alt="1-2 재배달의 기존 정산 종이와 좁은 이름표"></a><figcaption>기존 1-2 Unity 캡처</figcaption></figure>
+      <figure class="proposal"><a href="04-Stage-Settlement-Brass-Board.png"><img src="04-Stage-Settlement-Brass-Board.png" width="1920" height="1080" alt="금속 받침판 위에 스테이지 명판과 지급 완료 종이, 두 보상 카드가 배치된 새 정산 화면"></a><figcaption>새 목업</figcaption></figure>
+    </div>
+  </section>
+</main>
+</html>
