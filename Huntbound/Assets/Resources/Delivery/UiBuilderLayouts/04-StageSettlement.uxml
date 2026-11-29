@@ -1,0 +1,60 @@
+<ui:UXML xmlns:ui="UnityEngine.UIElements">
+  <Style src="PreviewCommon.uss" />
+  <Style src="../GrowthUI/StageSettlement04.uss" />
+  <ui:VisualElement name="canvas1920x1080" class="preview-canvas" picking-mode="Ignore">
+    <ui:VisualElement name="background" class="stage-settlement-backdrop preview-art" picking-mode="Ignore" />
+    <ui:VisualElement name="receiptPerimeter" class="stage-settlement-perimeter preview-frame" picking-mode="Ignore" />
+    <ui:VisualElement name="receiptEmblem" class="stage-settlement-emblem preview-art" picking-mode="Ignore" />
+    <ui:VisualElement name="titleRuleLeft" class="stage-title-rule stage-title-rule-left" picking-mode="Ignore" />
+    <ui:VisualElement name="titleRuleRight" class="stage-title-rule stage-title-rule-right" picking-mode="Ignore" />
+    <ui:Label name="receiptTitle" class="stage-settlement-title preview-title" text="스테이지 정산" picking-mode="Ignore" />
+    <ui:VisualElement name="receiptBoard" class="stage-settlement-board preview-frame" picking-mode="Ignore">
+      <ui:VisualElement name="receiptStagePlate" class="stage-settlement-plate preview-frame" picking-mode="Ignore">
+        <ui:Label name="receiptStageNumber" class="stage-settlement-number preview-frame" text="1-2" picking-mode="Ignore" />
+        <ui:VisualElement class="stage-header-rule stage-header-rule-first" picking-mode="Ignore" />
+        <ui:Label name="receiptStageMode" class="stage-header-kicker stage-brief" text="메인 스토리 · 반복 완료" picking-mode="Ignore" />
+        <ui:Label name="receiptSubtitle" class="stage-header-name stage-brief" text="구호품 회수길" picking-mode="Ignore" />
+        <ui:VisualElement class="stage-header-rule stage-header-rule-final" picking-mode="Ignore" />
+        <ui:Label name="receiptFinalRoomLabel" class="stage-header-kicker stage-final" text="최종 구역" picking-mode="Ignore" />
+        <ui:Label name="receiptFinalRoom" class="stage-header-name stage-final" text="구호품 인계 지점" picking-mode="Ignore" />
+      </ui:VisualElement>
+      <ui:VisualElement name="receiptPaper" class="stage-settlement-paper preview-frame" picking-mode="Ignore">
+        <ui:VisualElement name="receiptLeftClip" class="stage-settlement-clip stage-settlement-clip-left preview-art" picking-mode="Ignore" />
+        <ui:VisualElement name="receiptRightClip" class="stage-settlement-clip stage-settlement-clip-right preview-art" picking-mode="Ignore" />
+        <ui:VisualElement name="receiptPostmark" class="stage-settlement-postmark preview-art" picking-mode="Ignore" />
+        <ui:VisualElement name="receiptDepotInk" class="stage-settlement-depot-ink preview-art" picking-mode="Ignore" />
+        <ui:VisualElement name="paidStamp" class="stage-settlement-stamp preview-art" picking-mode="Ignore">
+          <ui:Label name="growthPaidStatus" class="stage-settlement-status preview-ink" text="지급 완료" picking-mode="Ignore" />
+        </ui:VisualElement>
+        <ui:VisualElement class="stage-rewards-rule stage-rewards-rule-left" picking-mode="Ignore" />
+        <ui:VisualElement class="stage-rewards-rule stage-rewards-rule-right" picking-mode="Ignore" />
+        <ui:Label name="receiptHeading" class="stage-rewards-title preview-ink" text="정산 보상" picking-mode="Ignore" />
+        <ui:ScrollView name="receiptScroll" class="stage-rewards-scroll" mode="Vertical" horizontal-scroller-visibility="Hidden" vertical-scroller-visibility="Hidden">
+          <ui:VisualElement name="growthReceiptItems" class="stage-rewards-list" picking-mode="Ignore">
+            <ui:Button name="weaponReward" class="stage-reward preview-frame" picking-mode="Ignore" focusable="false">
+              <ui:VisualElement name="weaponRewardIcon" class="stage-reward-icon stage-reward-preview-part preview-art" picking-mode="Ignore" />
+              <ui:VisualElement class="stage-reward-rule" picking-mode="Ignore" />
+              <ui:VisualElement class="stage-reward-copy" picking-mode="Ignore">
+                <ui:Label name="weaponRewardName" class="stage-reward-name" text="정비 부품" picking-mode="Ignore" />
+                <ui:Label name="weaponRewardAmount" class="stage-reward-amount preview-frame" text="×3" picking-mode="Ignore" />
+              </ui:VisualElement>
+            </ui:Button>
+            <ui:Button name="partReward" class="stage-reward preview-frame" picking-mode="Ignore" focusable="false">
+              <ui:VisualElement name="partRewardIcon" class="stage-reward-icon stage-reward-preview-alloy preview-art" picking-mode="Ignore" />
+              <ui:VisualElement class="stage-reward-rule" picking-mode="Ignore" />
+              <ui:VisualElement class="stage-reward-copy" picking-mode="Ignore">
+                <ui:Label name="partRewardName" class="stage-reward-name" text="소인 합금" picking-mode="Ignore" />
+                <ui:Label name="partRewardAmount" class="stage-reward-amount preview-frame" text="×2" picking-mode="Ignore" />
+              </ui:VisualElement>
+            </ui:Button>
+          </ui:VisualElement>
+        </ui:ScrollView>
+      </ui:VisualElement>
+      <ui:Button name="showDispatch" class="stage-settlement-map preview-frame" text="출정 지도">
+        <ui:Image name="actionIcon" class="stage-map-icon" picking-mode="Ignore" scale-mode="ScaleToFit" source="project://database/Assets/Resources/Delivery/UiKitV3/UX029/Receipt04/icon-route-truck.png?fileID=2800000&amp;guid=29aac1431871415fb23e46a22d589221&amp;type=3#icon-route-truck" />
+        <ui:VisualElement class="stage-map-rule" picking-mode="Ignore" />
+        <ui:Label name="receiptMapArrow" class="stage-map-arrow" text="›" picking-mode="Ignore" />
+      </ui:Button>
+    </ui:VisualElement>
+  </ui:VisualElement>
+</ui:UXML>

@@ -12,6 +12,11 @@ public sealed partial class DeliveryView
     private DeliveryApprovedLemLoop approvedLemLoop;
     private int approvedLemLoopGeneration;
     private double approvedLemLoopStart, approvedLemLoopTime;
+    private bool approvedLemMoving;
+    // Facing is presentation only: pure north uses right art, pure south uses left art.
+    private static bool ApprovedLemLeft(Vector2 direction)
+        => direction.x < 0 || direction.x == 0 && direction.y < 0;
+    public float PlayerVisualScale => playerBaseVisualScale * (approvedLem?.visualScale ?? 1);
     public string RenderedApprovedLemMotion { get; private set; }
     public int RenderedApprovedLemFrame { get; private set; } = -1;
     public double RenderedApprovedWalkPhase { get; private set; }
@@ -67,7 +72,8 @@ public sealed partial class DeliveryView
     private void ApplyApprovedLemPose()
     {
         approvedLemAttack=false;approvedLemFacing=null;RenderedApprovedLemMotion=null;RenderedApprovedLemFrame=-1;RenderedApprovedWalkPhase=0;
-        if (approvedLemCaches==null || Run.State!=DeliveryState.Battle || Run.Absorbing || Run.Resending)
+        bool hasPlayablePose = Run.State == DeliveryState.Battle || Run.Result?.State == DeliveryState.Won;
+        if (approvedLemCaches==null || !hasPlayablePose || Run.Absorbing || Run.Resending)
         {
             approvedLemLoop=null;
             return;
@@ -75,8 +81,7 @@ public sealed partial class DeliveryView
         if (Run.Dodging)
         {
             approvedLemLoop=null;
-            if (!IsApprovedLemHorizontal(Run.DodgeForward)) return;
-            var facing=Array.Find(approvedLemCaches,c=>c.data.id==(Run.DodgeForward.x<0?"left":"right"));
+            var facing=Array.Find(approvedLemCaches,c=>c.data.id==(ApprovedLemLeft(Run.DodgeForward)?"left":"right"));
             if (facing?.dodge==null) return;
             var clip=facing.data.dodge;
             double phase=Run.DodgeProgress*clip.duration;
@@ -86,21 +91,20 @@ public sealed partial class DeliveryView
             RenderedApprovedLemMotion="dodge-"+facing.data.id;RenderedApprovedLemFrame=frame;
             return;
         }
-        bool left=(Run.Step>0?Run.AttackForward:Run.Forward).x<0;
+        bool left=ApprovedLemLeft(Run.Step>0?Run.AttackForward:Run.Forward);
         var cache=Array.Find(approvedLemCaches,c=>c.data.id==(left?"left":"right"));
         if (Run.Step>0)
         {
             approvedLemLoop=null;
-            if (!IsApprovedLemHorizontal(Run.AttackForward)) return;
             var clip=cache.data.attacks[Run.Step-1];
             int frame=clip.Frame(Run.AttackElapsed,Run.Config.clips[Run.Step-1],Run.Step==1?Run.Config.EffectiveComboLinkAt:Run.Config.clips[1].duration);
             PlayerSprite.sprite=cache.attacks[Run.Step-1][frame];PlayerSprite.flipX=false;
             approvedLemAttack=true;approvedLemFacing=cache;RenderedApprovedLemMotion="attack-"+cache.data.id;
             RenderedApprovedLemFrame=frame;
         }
-        else if (IsApprovedLemHorizontal(Run.Forward) && (RenderedWalkFrame<0 || walkSpeedFraction>=approvedLem.runSpeedFraction))
+        else
         {
-            bool moving=RenderedWalkFrame>=0;
+            bool moving=approvedLemMoving;
             var loop=moving?cache.data.run:cache.data.idle;
             double time=Run.Time;
             if (approvedLemLoop!=loop || !ReferenceEquals(approvedLemLoopRun,Run) ||
@@ -118,15 +122,6 @@ public sealed partial class DeliveryView
             RenderedApprovedLemMotion=(moving?"run-":"idle-")+cache.data.id;
             RenderedApprovedLemFrame=frame;
         }
-        else if (RenderedWalkFrame>=0)
-        {
-            approvedLemLoop=null;
-            RenderedApprovedWalkPhase=walkDistance/Run.Config.speed%approvedLem.walkDuration;
-            int frame=0;while(frame+1<cache.walk.Length && cache.data.walkStarts[frame+1]<=RenderedApprovedWalkPhase)frame++;
-            PlayerSprite.sprite=cache.walk[frame];PlayerSprite.flipX=false;
-            RenderedApprovedLemMotion="walk-"+cache.data.id;RenderedApprovedLemFrame=frame;
-        }
-        else approvedLemLoop=null;
     }
     private void DisposeApprovedLem()
     {
@@ -142,11 +137,13 @@ public sealed partial class DeliveryView
     public int schema;
     public float walkDuration;
     public float runSpeedFraction;
+    public float visualScale = 1;
     public DeliveryApprovedLemFacing[] facings;
     public void Validate()
     {
         if(schema!=1 || !float.IsFinite(walkDuration) || walkDuration<=0 || facings?.Length!=2 ||
-            !float.IsFinite(runSpeedFraction) || runSpeedFraction<=0 || runSpeedFraction>1)
+            !float.IsFinite(runSpeedFraction) || runSpeedFraction<=0 || runSpeedFraction>1 ||
+            !float.IsFinite(visualScale) || visualScale<=0)
             throw new ArgumentException("Invalid approved Lem clips.");
         foreach(string id in new[]{"left","right"})
         {

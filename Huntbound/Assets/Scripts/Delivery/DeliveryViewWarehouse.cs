@@ -81,12 +81,17 @@ public sealed partial class DeliveryView
         if (Warehouse.Central != null) BuildCentralCombat();
     }
 
-    private void ClearWarehouseInput()
+    private void ClearRoomCombatInput()
     {
         pendingInputs.Clear(); pendingRegionToken = default;
         specialPressed = false;
         if (specialPointer.HasValue && special.HasPointerCapture(specialPointer.Value)) special.ReleasePointer(specialPointer.Value);
         specialPointer = null;
+    }
+
+    private void ClearWarehouseInput()
+    {
+        ClearRoomCombatInput();
         var stick = root.Q("deliveryStick");
         if (pointer.HasValue && stick.HasPointerCapture(pointer.Value)) stick.ReleasePointer(pointer.Value);
         pointer = null; movement = Vector2.zero;

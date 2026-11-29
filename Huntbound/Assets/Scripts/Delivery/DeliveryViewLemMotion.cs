@@ -65,6 +65,7 @@ public sealed partial class DeliveryView
         // Use the attack's locked XZ direction, never the moving target or current stick.
         foreach (var cache in lemDirectionCaches)
         {
+            if (approvedLemAttack) break;
             if (!cache.data.Matches(Run.AttackForward)) continue;
             var directionalClip = cache.data.clips[Run.Step - 1];
             int index = Array.IndexOf(directionalClip.frameNumbers, Run.Frame + 1);

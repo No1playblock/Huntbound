@@ -10,25 +10,42 @@ internal sealed class DeliveryReceipt04 : VisualElement
     readonly VisualElement canvas, rewards;
     readonly Button routeAction, upgradeAction, closeAction;
     readonly Button[] authoredRewards;
+    readonly bool stageSettlement;
     int rewardIndex;
 
-    public DeliveryReceipt04(bool repeat, string title, string chapter, string status, string rewardTitle)
+    internal sealed class StageSummary
     {
+        public string Number, Name, Mode, FinalRoomLabel, FinalRoom;
+    }
+
+    public DeliveryReceipt04(bool repeat, string title, string chapter, string status, string rewardTitle,
+        StageSummary stage = null)
+    {
+        stageSettlement = stage != null;
         AddToClassList("receipt04");
         DeliveryUiKit.Apply(this, repeat ? "int076-receipt-depot" : "int076-receipt-street");
         style.backgroundSize = new BackgroundSize(BackgroundSizeType.Cover);
-        layout = Resources.Load<VisualTreeAsset>("Delivery/UiBuilderLayouts/04-DeliveryReceipt")
-            ?? throw new ArgumentException("Missing the 04-DeliveryReceipt layout.");
+        string layoutName = stageSettlement ? "04-StageSettlement" : "04-DeliveryReceipt";
+        layout = Resources.Load<VisualTreeAsset>("Delivery/UiBuilderLayouts/" + layoutName)
+            ?? throw new ArgumentException("Missing receipt layout " + layoutName);
         canvas = layout.Instantiate();
         canvas.AddToClassList("receipt04-canvas");
-        canvas.Q("receiptBakeryInk").style.display = repeat ? DisplayStyle.None : DisplayStyle.Flex;
+        if (!stageSettlement)
+            canvas.Q("receiptBakeryInk").style.display = repeat ? DisplayStyle.None : DisplayStyle.Flex;
         canvas.pickingMode = PickingMode.Ignore;
         Add(canvas);
         var backdrop = canvas.Q("background");
         DeliveryUiKit.Apply(backdrop, repeat ? "int076-receipt-depot" : "int076-receipt-street");
         backdrop.pickingMode = PickingMode.Ignore;
         canvas.Q<Label>("receiptTitle").text = title;
-        canvas.Q<Label>("receiptSubtitle").text = chapter;
+        canvas.Q<Label>("receiptSubtitle").text = stage?.Name ?? chapter;
+        if (stageSettlement)
+        {
+            canvas.Q<Label>("receiptStageNumber").text = stage.Number;
+            canvas.Q<Label>("receiptStageMode").text = stage.Mode;
+            canvas.Q<Label>("receiptFinalRoomLabel").text = stage.FinalRoomLabel;
+            canvas.Q<Label>("receiptFinalRoom").text = stage.FinalRoom;
+        }
         canvas.Q<Label>("growthPaidStatus").text = status;
         canvas.Q<Label>("receiptHeading").text = rewardTitle;
         canvas.Q("receiptPaper").name = "growthSettlementCard";
@@ -41,7 +58,7 @@ internal sealed class DeliveryReceipt04 : VisualElement
         styleSheets.Add(Resources.Load<StyleSheet>("Delivery/GrowthUI/CompactInventory"));
         foreach (var element in new[] { routeAction, upgradeAction, closeAction,
                      authoredRewards[0], authoredRewards[1] })
-            element.style.display = DisplayStyle.None;
+            if (element != null) element.style.display = DisplayStyle.None;
         RegisterCallback<GeometryChangedEvent>(Fit);
     }
 
@@ -72,7 +89,7 @@ internal sealed class DeliveryReceipt04 : VisualElement
         slot.name = id;
         slot.style.display = DisplayStyle.Flex;
         slot.text = "";
-        DeliveryUiKit.Apply(slot, "int076-receipt-reward-card");
+        if (!stageSettlement) DeliveryUiKit.Apply(slot, "int076-receipt-reward-card");
         var picture = slot.Q(prefix + "Icon");
         DeliveryUiKit.Apply(picture, icon);
         picture.name = id + "Icon";
@@ -108,7 +125,7 @@ internal sealed class DeliveryReceipt04 : VisualElement
         button.text = caption;
         button.style.display = DisplayStyle.Flex;
         button.clicked += action;
-        DeliveryUiKit.Apply(button, art);
+        if (!stageSettlement) DeliveryUiKit.Apply(button, art);
         var image = button.Q<Image>("actionIcon");
         button.EnableInClassList("receipt04-no-action-icon", icon == null);
         if (icon != null)

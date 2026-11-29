@@ -20,7 +20,6 @@ public sealed partial class DeliveryView
     private RecoveryToken recoveryInputToken;
     public bool RecoveryProductBlocked => recoveryOwner?.Blocked == true;
     public DeliveryGrowthV2Receipt RecoveryProductReceipt => recoveryOwner?.LastReceipt;
-    private bool RecoveryFeedback => RecoverySession != null && Run != null && Run.State == DeliveryState.Won && (RenderedDamageNumbers > 0 || RenderedHitFlashes > 0);
     public static DeliveryView OpenRecoveryProduct(UIDocument owner, Action closed = null)
     {
         if (owner == null) throw new ArgumentNullException(nameof(owner));
@@ -76,26 +75,35 @@ public sealed partial class DeliveryView
     }
     private void SyncRecoveryProduct()
     {
-        if (RecoverySession == null || world == null || RecoveryFeedback) return;
+        if (RecoverySession == null || world == null) return;
         bool fighting = RecoverySession.State == RecoveryState.Fighting && RecoverySession.Battle != null && !RecoveryProductBlocked;
         var next = fighting ? RecoverySession.Battle : null;
         if (recoveryRoom == RecoverySession.CurrentNode.id && recoveryBoundState == RecoverySession.State && (!fighting || ReferenceEquals(Run, next)) &&
             (!RecoveryProductBlocked || Run.NavigationOnly)) return;
         config = fighting ? next.Config : DeliveryConfig.Parse(JsonUtility.ToJson(Run?.Config ?? config));
         config.health = RecoverySession.EffectiveStats.maximumHealth;
+        bool roomCleared = !fighting && recoveryRoom == RecoverySession.CurrentNode.id && Run?.State == DeliveryState.Won;
         if (!fighting)
         {
+            if (roomCleared)
+            {
+                config.playerSpawn = Run.PlayerPosition;
+                config.initialForward = Run.Forward;
+            }
             next = new DeliveryRun(config, true);
             if (RecoverySession.Health > 0 && !next.TryRestoreEntry(RecoverySession.Health, RecoverySession.StoredAttack)) throw new InvalidOperationException("Cannot display captured B room state.");
+            if (roomCleared) CarryRoomClearHitFeedback(next);
         }
         Run = next; ClearWarehouseInput(); walkSource = null; patrolSprite = LoadSprite(config.enemySprite);
+        recoveryBoundState = RecoverySession.State;
+        if (roomCleared) return;
         foreach (var item in environmentRoots.Values) Destroy(item.gameObject);
         environmentRoots.Clear(); environmentDefinitions.Clear(); environmentSprites.Clear();
         var node = RecoverySession.Content.nodes.Single(n => n.id == RecoverySession.CurrentNode.id);
         var asset = Resources.Load<TextAsset>(node.environment); if (asset == null) throw new ArgumentException("Missing B environment.");
         var layout = JsonUtility.FromJson<DeliveryEnvironmentDefinition>(asset.text); layout.Validate(node.environment); environmentDefinitions.Add(layout);
         foreach (var item in layout.placements) if (!environmentSprites.ContainsKey(item.resource)) environmentSprites.Add(item.resource, LoadSprite(item.resource));
-        recoveryRoom = node.id; recoveryBoundState = RecoverySession.State;
+        recoveryRoom = node.id;
     }
     private void RecoveryButton(string label, string id, Action action, VisualElement parent = null)
     {
@@ -200,8 +208,7 @@ public sealed partial class DeliveryView
             { RecoveryLabel(recoveryText.failed); RecoveryButton(recoveryText.restart, "bProductRestart", RestartRecoveryProduct); RecoveryButton(recoveryText.exit, "bProductReturn", Close); }
         }
         foreach (var button in recoveryMenu.Query<Button>().ToList())
-            if (button.name == "bProductBuffConfirm" || button.name == "bProductRouteConfirm")button.SetEnabled(!RecoveryFeedback&&approvedChoice!=null);
-            else if (button.name != "bProductSupply") button.SetEnabled(!RecoveryFeedback);
+            if (button.name == "bProductBuffConfirm" || button.name == "bProductRouteConfirm")button.SetEnabled(approvedChoice!=null);
     }
     private void RenderRecoveryReceipt()
     {

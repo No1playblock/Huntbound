@@ -60,10 +60,10 @@ public sealed partial class DeliveryView
         {
             attackAudio96?.OnBasic(source, source.BasicAttackId);
             if (combatVfx96 == null) return;
-            bool approvedHorizontal=IsApprovedLemHorizontal(source.AttackForward);
-            string direction = approvedHorizontal ? (source.AttackForward.x<0?"horizontal-left":"horizontal-right") : "horizontal";
+            bool approvedHorizontal=approvedLemCaches!=null;
+            string direction = approvedHorizontal ? (ApprovedLemLeft(source.AttackForward)?"horizontal-left":"horizontal-right") : "horizontal";
             foreach (var cache in lemDirectionCaches)
-                if (cache.data.Matches(source.AttackForward)) { direction = cache.data.id; break; }
+                if (!approvedHorizontal && cache.data.Matches(source.AttackForward)) { direction = cache.data.id; break; }
             if (basicCues96.Count >= combatVfx96.Catalog.maxTrackedEvents) basicCues96.RemoveAt(0);
             basicCues96.Add(new BasicCue96 { id=source.BasicAttackId,step=source.Step,at=source.Time,
                 position=source.PlayerPosition,direction=direction,flipped=!approvedHorizontal && source.AttackForward.x<0 });

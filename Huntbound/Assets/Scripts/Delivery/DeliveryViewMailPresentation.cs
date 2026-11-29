@@ -228,7 +228,7 @@ public sealed partial class DeliveryView
     {
         Vector2 anchor = clip.slotLocal[frame];
         if (flipped) anchor.x = -anchor.x;
-        return Ground(rootPosition) + ViewCamera.transform.rotation * new Vector3(anchor.x, anchor.y, 0) * config.playerScale;
+        return Ground(rootPosition) + ViewCamera.transform.rotation * new Vector3(anchor.x, anchor.y, 0) * PlayerVisualScale;
     }
 
     private DeliveryMailBodyClip ApprovedMailClip(bool absorbing, Vector2 direction)
@@ -253,7 +253,7 @@ public sealed partial class DeliveryView
         RenderedMailAimDegrees = MailScreenAngle(aim);
         mailFx.transform.SetPositionAndRotation(RenderedMailSlot + ViewCamera.transform.forward * mailSettings.layerDepthOffset,
             ViewCamera.transform.rotation * Quaternion.Euler(0, 0, RenderedMailAimDegrees));
-        mailFx.transform.localScale = Vector3.one * (clip.scale * config.playerScale);
+        mailFx.transform.localScale = Vector3.one * (clip.scale * PlayerVisualScale);
         mailFx.sortingOrder = PlayerSprite.sortingOrder + mailSettings.mailFxInternalOffset;
         mailFx.color = Color.white;
         mailFx.enabled = true;
@@ -311,9 +311,9 @@ public sealed partial class DeliveryView
             if (mailEchoMaterial != null) mailEcho.sharedMaterial = mailEchoMaterial;
             SetMailEchoSprite(mailEcho, mailEcho.sprite);
             mailEcho.transform.SetPositionAndRotation(Ground(launch.Position) +
-                ViewCamera.transform.rotation * new Vector3(offset.x, offset.y, 0) * config.playerScale +
+                ViewCamera.transform.rotation * new Vector3(offset.x, offset.y, 0) * PlayerVisualScale +
                 ViewCamera.transform.forward * mailSettings.echoDepthOffset, ViewCamera.transform.rotation);
-            mailEcho.transform.localScale = Vector3.one * (echo.scale * config.playerScale);
+            mailEcho.transform.localScale = Vector3.one * (echo.scale * PlayerVisualScale);
             mailEcho.flipX = flipped;
             mailEcho.sortingOrder = ActorSortingOrder(launch.Position.y) + mailSettings.echoSortingOffset;
             Color color = mailEchoMaterial == null ? echo.tint : Color.white;

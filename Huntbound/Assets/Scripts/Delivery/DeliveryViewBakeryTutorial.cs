@@ -33,7 +33,6 @@ public sealed partial class DeliveryView
     private void FlushBakeryInput()
     {
         if (BakeryIntroBlocked) { ClearWarehouseInput(); pendingBakeryToken = default; return; }
-        // View may retain the real winning Run for feedback while the session already owns the clear/navigation state.
         if (Bakery.CanUseRoomActions && ReferenceEquals(Run, Bakery.Run) && CurrentBakeryInput)
         {
             Run.SetMovement(movement);
@@ -48,22 +47,16 @@ public sealed partial class DeliveryView
         if (TickBakeryIntro(delta)) return;
         if (BakeryGrowthBlocked) return;
         if (Bakery.Status != DeliveryBakeryTutorialStatus.Exploring) return;
-        if (Run.State == DeliveryState.Won)
-        {
-            Bakery.Step(Bakery.CurrentToken, 0, Vector2.zero);
-            ObserveBakeryGrowth();
-            if (BakeryGrowthBlocked) return;
-            // CODE-066 owns the feedback module. Use its existing lifetime/count API without replacing its hit source.
-            if (RenderedDamageNumbers > 0 || RenderedHitFlashes > 0) return;
-            SyncBakeryRun();
-            return;
-        }
+        double battleStart = Run.Time;
         Run.Tick(delta, movement);
         SyncHitFeedback();
+        bool won = Run.State == DeliveryState.Won;
+        double remaining = won ? Math.Max(0, delta - (Run.Time - battleStart)) : 0;
         Bakery.Step(Bakery.CurrentToken, 0, movement);
         SyncBakeryRun();
         ObserveBakeryGrowth();
         if (BakeryGrowthBlocked) return;
+        if (remaining > 0 && Run.NavigationOnly) Bakery.Step(Bakery.CurrentToken, remaining, movement);
         if (Run.NavigationOnly && Bakery.Status == DeliveryBakeryTutorialStatus.Exploring && Bakery.AtNextDoor())
         {
             string doorId = Bakery.TraversalEnabled ? Bakery.DoorAtPlayer()?.id : Bakery.NextDoor?.id;
@@ -73,12 +66,19 @@ public sealed partial class DeliveryView
     private void SyncBakeryRun()
     {
         if (Bakery == null || ReferenceEquals(Run, Bakery.Run)) return;
-        if (Run != null && Run.State == DeliveryState.Won && (RenderedDamageNumbers > 0 || RenderedHitFlashes > 0)) return;
+        bool roomCleared = Run?.State == DeliveryState.Won && Bakery.Run.NavigationOnly;
+        if (roomCleared) CarryRoomClearHitFeedback(Bakery.Run);
         Run = Bakery.Run;
         config = Run.Config;
         patrolSprite = LoadSprite(config.enemySprite);
         walkSource = null;
-        ClearWarehouseInput(); pendingBakeryToken = default;
+        if (roomCleared)
+        {
+            ClearRoomCombatInput();
+            UpdateWalk();
+        }
+        else ClearWarehouseInput();
+        pendingBakeryToken = default;
         if (Bakery.Status == DeliveryBakeryTutorialStatus.Exploring) CompletedBakeryRunId = null;
     }
     private void CompleteBakery()
@@ -149,16 +149,14 @@ public sealed partial class DeliveryView
         var room = Bakery.CurrentRoom;
         bool exploring = Bakery.Status == DeliveryBakeryTutorialStatus.Exploring;
         bool fighting = exploring && !Run.NavigationOnly && Run.State == DeliveryState.Battle;
-        bool wonPresentation = exploring && Run.State == DeliveryState.Won;
         objective.text = Bakery.Status == DeliveryBakeryTutorialStatus.Failed ? "출정 실패 · 첫 골목부터 다시 시작하세요" :
             Bakery.Status == DeliveryBakeryTutorialStatus.Completed ? "첫 배달 완료" : room.title;
         message.text = Bakery.Status == DeliveryBakeryTutorialStatus.Completed ? "배달 완료 저장 · 정산에서 받은 장비와 재료를 확인하세요" :
-            Run.NavigationOnly || wonPresentation ? room.clearedObjective : room.objective;
-        if (wonPresentation) message.text = "제압 완료 · 타격 표시 후 다음 행동을 안내합니다";
+            Run.NavigationOnly ? room.clearedObjective : room.objective;
         if (Bakery.Status == DeliveryBakeryTutorialStatus.Failed) message.text = "다시 출정하면 첫 골목에서 HP와 보관함을 초기화합니다";
         if (BakeryGrowth.Blocked || bakeryGrowthError != null) message.text = "저장 결과를 확인하지 못했습니다 · 같은 요청으로 재시도하세요\n" + bakeryGrowthError;
         if (Run.NavigationOnly || Bakery.Status == DeliveryBakeryTutorialStatus.Completed) status.text = $"HP {Run.Health}/{Bakery.MaxHealth}";
-        controls.style.display = exploring && !wonPresentation && !BakeryGrowthBlocked ? DisplayStyle.Flex : DisplayStyle.None;
+        controls.style.display = exploring && !BakeryGrowthBlocked ? DisplayStyle.Flex : DisplayStyle.None;
         bakeryGrowthRetry.style.display = BakeryGrowth.Blocked || bakeryGrowthError != null ? DisplayStyle.Flex : DisplayStyle.None;
         bakeryInventory.style.display = Bakery.Status == DeliveryBakeryTutorialStatus.Completed && BakeryReceipt != null ? DisplayStyle.Flex : DisplayStyle.None;
         root.Q<Button>("deliveryRestart").SetEnabled(!BakeryGrowthBlocked && !Bakery.CompletionEligible);

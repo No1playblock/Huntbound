@@ -59,6 +59,8 @@ public sealed partial class DeliveryView : MonoBehaviour
     private int? pointer;
     private long inputSequence;
     private DeliveryConfig config;
+    private Quaternion cameraTilt;
+    private float cameraFollowDistance, cameraFieldOfView, playerBaseVisualScale;
     private StyleEnum<DisplayStyle> originalDisplay;
     private bool previousCameraEnabled, disposed;
     private bool unboundVerification;
@@ -121,6 +123,11 @@ public sealed partial class DeliveryView : MonoBehaviour
     {
         unboundVerification = !bindProgress && central == null;
         config = DeliveryConfig.Load();
+        // Keep the viewing scale independent of the combat and geometry loaded for each room.
+        cameraTilt = Quaternion.Euler(config.cameraPitch, 0, 0);
+        cameraFollowDistance = config.cameraDistance;
+        cameraFieldOfView = config.fieldOfView;
+        playerBaseVisualScale = config.playerScale;
         config.resendHpBonus = 0; // Standalone first delivery always uses the base profile.
         if(recoveryProduct)InitializeRecoveryProduct();
         if (sealProduct) InitializeSealProduct();
@@ -445,10 +452,11 @@ public sealed partial class DeliveryView : MonoBehaviour
         PlayerSprite.sprite = RenderedWalkFrame >= 0 ? walkFrames[RenderedWalkFrame] : frames[Run.Step > 0 ? Run.Step - 1 : 0][Run.Step > 0 ? Run.Frame : 0];
         PlayerSprite.flipX = (Run.Step > 0 ? Run.AttackForward : Run.Forward).x < 0;
         PlayerSprite.transform.position = Ground(Run.PlayerPosition);
-        PlayerSprite.transform.rotation = Quaternion.Euler(config.cameraPitch, 0, 0);
+        PlayerSprite.transform.rotation = cameraTilt;
+        PlayerSprite.transform.localScale = Vector3.one * PlayerVisualScale;
         ApplyApprovedLemPose();
         RenderAbsorption();
-        PlayerSprite.color = Run.Dodging ? new Color(.6f, .85f, 1) : Color.white;
+        PlayerSprite.color = Color.white;
         playerShadow.transform.position = Ground(Run.PlayerPosition) + Vector3.up * .008f;
         RenderEnemies(candidate);
         phaseLabel.text = Run.Absorbing ? config.absorbBusy : waitingRelease ? config.releaseSpecial :
@@ -465,8 +473,7 @@ public sealed partial class DeliveryView : MonoBehaviour
             resendPreview.transform.localScale = new Vector3(resendLine.magnitude, resend.width * 2, 1);
         }
         PlayerSprite.sortingOrder = ActorSortingOrder(Run.PlayerPosition.y);
-        Quaternion rotation = Quaternion.Euler(config.cameraPitch, 0, 0);
-        ViewCamera.transform.SetPositionAndRotation(Ground(Run.PlayerPosition) + Vector3.up - rotation * Vector3.forward * config.cameraDistance, rotation);
+        ViewCamera.transform.SetPositionAndRotation(Ground(Run.PlayerPosition) + Vector3.up - cameraTilt * Vector3.forward * cameraFollowDistance, cameraTilt);
         PositionSignals();
         RenderProjectiles();
         RenderContactHits();
@@ -570,14 +577,16 @@ public sealed partial class DeliveryView : MonoBehaviour
         bool eligible = Run.State == DeliveryState.Battle && Run.Step == 0 && !Run.Dodging && !Run.Absorbing && !Run.Resending;
         if (!ReferenceEquals(walkSource, Run) || Run.Time < walkTime)
         {
+            approvedLemMoving = false;
             walkSource = Run; walkPosition = Run.PlayerPosition; walkTime = Run.Time; walkEligible = eligible;
             walkSpeedFraction = walkDistance = RenderedWalkPhase = 0; RenderedWalkFrame = -1; return;
         }
         if (!eligible)
-        { walkSpeedFraction = walkDistance = RenderedWalkPhase = 0; RenderedWalkFrame = -1; }
+        { approvedLemMoving = false; walkSpeedFraction = walkDistance = RenderedWalkPhase = 0; RenderedWalkFrame = -1; }
         else if (Run.Time > walkTime)
         {
             float distance = Vector2.Distance(walkPosition, Run.PlayerPosition);
+            approvedLemMoving = distance > 0;
             if (walkEligible && distance > config.walk.minimumDistance)
             {
                 walkSpeedFraction = distance / ((Run.Time - walkTime) * Run.Config.speed);
@@ -644,7 +653,7 @@ public sealed partial class DeliveryView : MonoBehaviour
         float maxX = flipped ? -surface.left.x : surface.right.x;
         float inset = (maxX - minX) * fx.surfaceInsetRatio;
         float surfaceX = hit.Source.x <= hit.Target.x ? minX + inset : maxX - inset;
-        return Ground(hit.Target) + Quaternion.Euler(config.cameraPitch, 0, 0) * new Vector3(surfaceX * scale, surface.left.y * scale, 0)
+        return Ground(hit.Target) + cameraTilt * new Vector3(surfaceX * scale, surface.left.y * scale, 0)
             - ViewCamera.transform.forward * fx.depthOffset;
     }
 
@@ -928,7 +937,7 @@ public sealed partial class DeliveryView : MonoBehaviour
         }
 
         var transform = PlayerSprite.transform;
-        Vector3 center = frames[0][0].bounds.center * config.playerScale;
+        Vector3 center = frames[0][0].bounds.center * PlayerVisualScale;
         Vector3 liftedCenter = transform.position + transform.rotation * center + lift;
         float spin = (Run.Forward.x < 0 ? 1 : -1) * 360 * progress;
         transform.rotation *= Quaternion.Euler(0, 0, spin);
@@ -966,7 +975,7 @@ public sealed partial class DeliveryView : MonoBehaviour
         ViewCamera.transform.SetParent(world, false);
         ViewCamera.clearFlags = CameraClearFlags.SolidColor;
         ViewCamera.backgroundColor = config.backgroundColor;
-        ViewCamera.fieldOfView = config.fieldOfView;
+        ViewCamera.fieldOfView = cameraFieldOfView;
         ViewCamera.nearClipPlane = .05f;
         ViewCamera.farClipPlane = 100;
         var square = UnityEngine.Sprite.Create(Texture2D.whiteTexture, new Rect(0, 0, 2, 2), new Vector2(.5f, .5f), 2);
@@ -977,7 +986,7 @@ public sealed partial class DeliveryView : MonoBehaviour
         floor.transform.localScale = new Vector3(config.arena.x * 2, config.arena.y * 2, 1);
         floor.color = config.floorColor;
         PlayerSprite = Sprite("Lem", frames[0][0], 100, true);
-        PlayerSprite.transform.localScale = Vector3.one * config.playerScale;
+        PlayerSprite.transform.localScale = Vector3.one * PlayerVisualScale;
         groundSquare = square;
         resendPreview = Sprite("Resend direction", square, -40, false);
         resendPreview.color = config.previewColor;
@@ -1011,7 +1020,7 @@ public sealed partial class DeliveryView : MonoBehaviour
     {
         var renderer = new GameObject(name).AddComponent<SpriteRenderer>();
         renderer.transform.SetParent(world, false); renderer.sprite = sprite; renderer.sortingOrder = order;
-        if (billboard) renderer.transform.rotation = Quaternion.Euler(config.cameraPitch, 0, 0);
+        if (billboard) renderer.transform.rotation = cameraTilt;
         return renderer;
     }
 
