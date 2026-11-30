@@ -1,0 +1,169 @@
+{
+  "task": "INT-086",
+  "screen": "04 repeat stage settlement",
+  "canvas": [
+    1920,
+    1080
+  ],
+  "coordinates": "x,y,width,height from the canvas top left, target visible bounds",
+  "manifest": "manifest.json",
+  "mockup": "../pause-settlement-mockups/04-Stage-Settlement-Brass-Board.png",
+  "layers": [
+    {
+      "id": "settlementBacking",
+      "image": "board.png",
+      "rect": [
+        262,
+        173,
+        1396,
+        839
+      ],
+      "z": 10,
+      "safe": [
+        292,
+        200,
+        1336,
+        775
+      ]
+    },
+    {
+      "id": "settlementStagePlate",
+      "image": "stage-plate.png",
+      "rect": [
+        337,
+        215,
+        1246,
+        109
+      ],
+      "z": 20,
+      "safe": [
+        510,
+        231,
+        1038,
+        76
+      ]
+    },
+    {
+      "id": "settlementStageNumber",
+      "image": "stage-number-badge.png",
+      "rect": [
+        358,
+        232,
+        120,
+        74
+      ],
+      "z": 21,
+      "safe": [
+        370,
+        245,
+        96,
+        49
+      ]
+    },
+    {
+      "id": "growthSettlementCard",
+      "image": "paper.png",
+      "rect": [
+        330,
+        351,
+        1260,
+        537
+      ],
+      "z": 30,
+      "safe": [
+        426,
+        387,
+        1068,
+        414
+      ]
+    },
+    {
+      "id": "firstReward",
+      "image": "reward-card.png",
+      "rect": [
+        437,
+        577,
+        514,
+        188
+      ],
+      "z": 40
+    },
+    {
+      "id": "secondReward",
+      "image": "reward-card.png",
+      "rect": [
+        971,
+        577,
+        514,
+        188
+      ],
+      "z": 40
+    },
+    {
+      "id": "chapterStageReturn",
+      "image": "map-button-normal.png",
+      "rect": [
+        730,
+        904,
+        460,
+        77
+      ],
+      "z": 50,
+      "safe": [
+        853,
+        923,
+        274,
+        39
+      ]
+    }
+  ],
+  "buttons": [
+    {
+      "id": "chapterStageReturn",
+      "rect": [
+        730,
+        904,
+        460,
+        77
+      ],
+      "states": {
+        "normal": "map-button-normal.png",
+        "focus": "map-button-focus.png",
+        "pressed": "map-button-pressed.png"
+      },
+      "priority": [
+        "pressed",
+        "focus",
+        "normal"
+      ],
+      "activate": "Single click/tap release inside, or normal supported keyboard activation, invokes the existing route-to-map action.",
+      "cancel": "Pointer leaving before release or cancel clears pressed styling without navigation.",
+      "onSuccess": "Return to the existing dispatch map.",
+      "notes": "Button states share alpha and rect. No persistent selected state. Focus styling need not appear on touch. Keep the current navigation and selection behavior."
+    }
+  ],
+  "reuse": {
+    "root": "Huntbound/Assets/Resources/Delivery/UiKitV3/UX029/Receipt04/",
+    "art": {
+      "backdrop": "depot.png",
+      "perimeter": "receipt-perimeter.png",
+      "postalEmblem": "postal-emblem.png",
+      "clip": "receipt-clip.png",
+      "postmark": "postmark-ink.png",
+      "paidStampFrame": "paid-stamp-outline.png",
+      "depotInk": "depot-ink.png",
+      "quantityBadge": "count-chip.png",
+      "mapIcon": "icon-route-truck.png"
+    },
+    "rewardIcon": "Use existing Receipt reward icon binding by item ID."
+  },
+  "dataBindings": [
+    "stage number",
+    "stage title",
+    "playthrough mode",
+    "final room name",
+    "actual paid status",
+    "actual rewards, item icons and quantities",
+    "action caption"
+  ]
+}

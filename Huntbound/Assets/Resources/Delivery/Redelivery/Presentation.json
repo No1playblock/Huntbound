@@ -25,6 +25,9 @@
   "receiptPaid": "지급 완료",
   "receiptRewards": "정산 보상",
   "receiptMap": "출정 지도",
+  "receiptSourceStageId": "MAIN_1_2",
+  "receiptStageMode": "메인 스토리 · 반복 완료",
+  "receiptFinalRoomLabel": "최종 구역",
   "rewardPreview": "완료 보상 · {0}",
   "view": {
     "status": "체력 {0}/{1} · 남은 적 {2} · 대상 {3}/{4} · 가드 {5}",

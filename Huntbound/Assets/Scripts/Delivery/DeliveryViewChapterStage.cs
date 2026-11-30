@@ -58,21 +58,30 @@ public sealed partial class DeliveryView
     private void StepChapterStage(double delta)
     {
         if(ChapterBlocked)return;
+        var battleStart = ChapterStage.Run.Time;
         ChapterStage.Tick(delta,movement);SyncHitFeedback();if(redeliveryProduct!=null)redeliveryProduct.Observe();else chapterProduct.Main.Observe();
         if(ChapterBlocked){ClearChapterStageInput();return;}
         if(ChapterStage.Run.State==DeliveryState.Won)
         {
-            if(RenderedDamageNumbers>0||RenderedHitFlashes>0)return;
-            ChapterStage.PrepareNavigation();SyncChapterStageRun();
+            double remaining = Math.Max(0, delta - (ChapterStage.Run.Time - battleStart));
+            ChapterStage.PrepareNavigation();SyncChapterStageRun(roomCleared: true);
+            if (remaining > 0 && Run.NavigationOnly) ChapterStage.Tick(remaining, movement);
         }
         var entryDoor=ChapterStage.DoorAtPlayer;
         if(entryDoor!=null&&ChapterStage.EnterDoor(ChapterStage.Token,entryDoor.id,Guid.NewGuid()))SyncChapterStageRun();
     }
-    private void SyncChapterStageRun()
+    private void SyncChapterStageRun(bool roomCleared = false)
     {
         redeliveryProduct?.Session?.ObserveCurrentBattle();
         if(ChapterStage==null||ReferenceEquals(Run,ChapterStage.Run))return;
-        Run=ChapterStage.Run;config=Run.Config;patrolSprite=LoadSprite(config.enemySprite);walkSource=null;ClearChapterStageInput();
+        if (roomCleared) CarryRoomClearHitFeedback(ChapterStage.Run);
+        Run=ChapterStage.Run;config=Run.Config;patrolSprite=LoadSprite(config.enemySprite);walkSource=null;
+        if (roomCleared)
+        {
+            ClearRoomCombatInput(); pendingChapterToken = default;
+            UpdateWalk();
+        }
+        else ClearChapterStageInput();
     }
     private void ConfirmChapterStage(){ClearChapterStageInput();if(redeliveryProduct!=null)redeliveryProduct.Confirm();else chapterProduct.Main.Confirm();}
     private void RenderConfirmedRepeatReceipt()
@@ -86,7 +95,16 @@ public sealed partial class DeliveryView
         if (receipt == null) return;
 
         var text = redeliveryProduct.Text;
-        repeatReceiptView = new DeliveryReceipt04(true, text.currentReceiptTitle, text.title, text.receiptPaid, text.receiptRewards)
+        var stageTitle = redeliveryProduct.ReceiptStageTitle.Split(new[] { " · " }, 2, StringSplitOptions.None);
+        var summary = new DeliveryReceipt04.StageSummary
+        {
+            Number = stageTitle.Length == 2 ? stageTitle[0] : "",
+            Name = stageTitle[stageTitle.Length - 1],
+            Mode = text.receiptStageMode,
+            FinalRoomLabel = text.receiptFinalRoomLabel,
+            FinalRoom = ChapterStage.CurrentRoom.title
+        };
+        repeatReceiptView = new DeliveryReceipt04(true, text.currentReceiptTitle, text.title, text.receiptPaid, text.receiptRewards, summary)
         {
             name = "deliveryRepeatReceipt",
             userData = receipt.runId

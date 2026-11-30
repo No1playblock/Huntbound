@@ -95,6 +95,16 @@ public sealed partial class DeliveryView
             EnemyHitPresented?.Invoke(hit);
         }
     }
+
+    private void CarryRoomClearHitFeedback(DeliveryRun navigation)
+    {
+        if (!ReferenceEquals(hitSource, Run)) return;
+        // The view is still in the same room. Keep the last-hit visuals and their real-time clock.
+        hitSource = navigation;
+        hitGeneration = navigation.Generation;
+        lastPresentedHit = 0;
+        hitSoundGroups.Clear();
+    }
     private void AddDamageNumber(DeliveryDamageHit hit)
     {
         if (damageNumbers.Count >= hitSettings.maximumNumbers)
@@ -135,7 +145,8 @@ public sealed partial class DeliveryView
     {
         if (hitSettings == null) return Time.deltaTime;
         SyncHitFeedback();
-        return hitClock.Advance(Time.deltaTime, Time.unscaledDeltaTime, Time.timeScale <= 0 || CentralCombatInputBlocked);
+        float combatDelta = hitClock.Advance(Time.deltaTime, Time.unscaledDeltaTime, Time.timeScale <= 0 || CentralCombatInputBlocked);
+        return Run.NavigationOnly ? Time.deltaTime : combatDelta;
     }
     private void RenderHitFeedback()
     {

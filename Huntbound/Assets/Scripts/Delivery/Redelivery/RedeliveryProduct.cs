@@ -14,7 +14,7 @@ namespace Delivery.Redelivery
         public int schemaVersion;
         public string offerId, activityId, stageResource, catalogResource, saveDirectory, title, objective, rewardPreview, receiptTitle, failedReceiptTitle,
             walletLabel, pending, unknown, available, persistenceProblem, rewardLine,
-            currentReceiptTitle, receiptPaid, receiptRewards, receiptMap;
+            currentReceiptTitle, receiptPaid, receiptRewards, receiptMap, receiptSourceStageId, receiptStageMode, receiptFinalRoomLabel;
         public ChapterPresentation view;
         public RedeliveryItemText[] items;
     }
@@ -66,6 +66,7 @@ namespace Delivery.Redelivery
         public string Error { get; private set; }
         public string DiagnosticError { get; private set; }
         public RedeliverySettings Text => DeliveryGrowthV2Catalog.Copy(settings);
+        public string ReceiptStageTitle => chapter.Text.stages.Single(stage => stage.id == settings.receiptSourceStageId).title;
         public DeliveryGrowthV2Snapshot Snapshot => Settlement.Snapshot;
         public string InterruptedRunId => Session == null ? Snapshot.runs.FirstOrDefault(r => r.state == DeliveryGrowthV2RunState.Exploring || r.state == DeliveryGrowthV2RunState.Eligible)?.id : null;
         public bool HasPending => Blocked || Session != null && Session.Stage.State != ChapterStageState.Completed && !terminalRecorded || InterruptedRunId != null;

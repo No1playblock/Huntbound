@@ -156,8 +156,6 @@ public sealed class DeliveryEnvironmentDefinition
     public string[] hideLaneEdgesInBakeryRooms;
     public string[] uprightPitchBakeryRooms;
     public float uprightPitch;
-    // Optional presentation values; omitted fields preserve existing rooms.
-    public float playerVisualScale = 1;
     public Color backdropColor;
     public string floorResource, floorShader;
     // Optional world-anchored four-texture presentation; no variants preserves the single tile.
@@ -195,8 +193,7 @@ public sealed class DeliveryEnvironmentDefinition
         if (schema != 1 || roomIds == null || (standalone ? roomIds.Length != 0 : roomIds.Length == 0) ||
             !float.IsFinite(arena.x) || !float.IsFinite(arena.y) || arena.x <= 0 || arena.y <= 0 ||
             !float.IsFinite(depthSortUnits) || depthSortUnits <= 0 || placements == null || placements.Length == 0 ||
-            !float.IsFinite(uprightPitch) || Mathf.Abs(uprightPitch) >= 90 ||
-            !float.IsFinite(playerVisualScale) || playerVisualScale <= 0)
+            !float.IsFinite(uprightPitch) || Mathf.Abs(uprightPitch) >= 90)
             throw new ArgumentException("Invalid environment layout: " + resource);
         var rooms = new HashSet<string>();
         foreach (string room in roomIds)

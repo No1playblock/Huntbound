@@ -10,7 +10,6 @@ public sealed partial class DeliveryView
         if (string.IsNullOrEmpty(resource) || activeWalkEnvironment == resource) return;
         var definition = GetRoomEnvironment(resource, config.walkFootprint != null);
         environmentDefinitions.Clear(); environmentDefinitions.Add(definition);
-        PlayerSprite.transform.localScale = Vector3.one * (config.playerScale * definition.playerVisualScale);
         activeWalkEnvironment = resource;
     }
 
